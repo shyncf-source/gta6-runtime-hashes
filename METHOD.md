@@ -21,7 +21,13 @@ def joaat(s):
     return (h + (h << 15)) & 0xFFFFFFFF
 ```
 
-All hashes in `data/` are written as 8-digit upper-case hex.
+All 32-bit hashes in `data/` are written as 8-digit upper-case hex.
+
+**Model keys are different.** Vehicle model keys are 64-bit: the low 64 bits of murmur3 x64 128 (seed 0) of the lower-case model name, the same value `GET_ENTITY_MODEL` returns. They are written as 16-digit upper-case hex.
+
+## Names from the game's own strings
+
+Where a table holds only hashes, names are found by brute force over the game's own strings. Every identifier-like string found in the running game's memory (`[A-Za-z0-9_-]{2,40}`, about 4.1 million distinct strings) is a candidate. A candidate is kept only if its hash matches. Nothing is guessed: a column `*_guessed` says so explicitly where it applies.
 
 ## Sections
 
@@ -69,11 +75,82 @@ These are entries of the text table that hold radio song titles, artists and sta
 
 The game's region polygons were not found in memory. Instead, many places carry their district in the name ("Fleeca - Washington Beach"). Every such place becomes a reference point of that district.
 
-The district names kept are the game's region labels (`region_*_name`, resolved through the text table), plus place-name suffixes seen on at least two places far apart. The district of any position is the district of its nearest reference points.
+A district name is kept when it appears as a place-name suffix on at least two places more than 150 m apart, **or** when the game has a POI of kind 18 (the regions table) with exactly that name; that POI is then a reference point too. (The game's `region_*_name` strings were not found in memory, so no region label is used.) The district of any position is the district of its nearest reference points.
 
 ### `npc_outfits.json`: NPC outfits
 
 Outfits of NPCs found in memory. `look` is the 12-byte look value, and `outfit` is its first 4 bytes. An earlier version also listed "labels": 4-byte values near the outfit that matched the text table. They turned out to be coincidences (vehicle names, radio, UI text) and were removed.
+
+### `pois.tsv`: map points with a kind
+
+24-byte records:
+
+```
+{ u32 flags, u32 text_label, u32 kind, float x, float y, float z }
+```
+
+A record is valid when:
+- bytes 1–3 of `flags` are equal and nonzero;
+- `kind` < 256;
+- the label is in the text table;
+- |x|, |y| < 20000 and |z| < 3000.
+
+Only runs of at least 3 valid records, 24 bytes apart, are kept. The game keeps several copies of each table, so rows are de-duplicated by (label, rounded x, rounded y). Templates at the origin (|x| and |y| < 50) are dropped.
+
+`kind` is the game's number. The meanings below are **inferred** from the names in each kind, not read from the game:
+
+| Kind | Looks like |
+|---|---|
+| 5, 7, 8, 28, 30 | missions, challenges and jobs |
+| 9 | contacts |
+| 12, 18 | places, regions and activities |
+| 19 | pool tables |
+| 21 | businesses and services |
+| 24 | interaction points (drive-thru speakers, counters) |
+| 25 | homes and garages |
+
+`pois.tsv` and `places.tsv` are two different game tables that overlap. About half of the places sit within 15 m of a POI; the rest (bridges, depots, labs…) never get a map icon.
+
+### `items.tsv`: item lists
+
+The item database keeps sorted lists of u32 item hashes, and an item's hash is its text label. A list is accepted when:
+- it is a strictly ascending run of at least 20 u32 values;
+- more than 70% of its values are labels in the text table.
+
+Addresses change between runs, so a list is identified by its first item hash and its length (for example `001C44E7+438`). Five lists were found, 749 items in total: consumables (438), two weapon and equipment lists (130 and 131), drinks and food (25), and melee weapons (25).
+
+### `shops.tsv`: shops
+
+20-byte records:
+
+```
+{ u32 shop_type, u32 flags, u32, u32 subtype, u32 shop_id }
+```
+
+In these records, bytes 1–3 of `flags` are equal and nonzero.
+
+1. Start from a record whose type is `joaat("clothing")` and that has valid records on both sides.
+2. Walk both ways while the records stay valid. This gives 152 shops.
+3. **Name:** for each `shop_id`, the u32 8 bytes before an occurrence of that id in memory is a text label.
+4. **Position:** taken from the POI with the same label. It is 0, 0, 0 when there is none.
+5. **Type and subtype:** named from the game's strings, confirmed by joaat. They are left as hex when no string matches.
+
+### `vehicles.tsv`: vehicle models
+
+1. **Model infos.** Every model info starts with a 64-bit header, and 8 bytes later comes the model's 64-bit key. In the header, bits 48–63 are `0x0B00`, bits 16–31 are `0x0140`, and bits 32–47 are a running index. About 17,700 model infos match this shape.
+2. **The vehicle pool.** Model infos sit in pools with a fixed stride. The vehicle pool has a stride of 0x430 bytes and 327 objects. In it, u32 values at fixed offsets are labels found in the text table, and that link is what identifies the pool as the vehicles:
+
+   | Offset | Label |
+   |---|---|
+   | +0x10 | short name |
+   | +0xC0 | display name |
+   | +0xC4 | make |
+   | +0xC8 | class |
+
+3. **Model names.** Every game-memory string whose 64-bit model key is one of the 327 keys in the pool becomes a model name. All 327 were confirmed this way, so `model_name_guessed` is `no` everywhere. Names are lower case, because the key ignores case.
+4. **Missing texts.** About 30 display names are not in our text table yet, so their `text` is empty.
+
+**Cross-check (comparison only, not a source).** After the extraction, the keys were compared with a public native/model database. All 327 keys and all 327 names match.
 
 ## Checking against other projects
 

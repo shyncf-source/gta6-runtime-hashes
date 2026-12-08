@@ -5,7 +5,7 @@
  "hash_format": "32-bit hashes, upper-case hex, as the game stores them",
  "coordinates": "world x, y, z of the game",
  "counts": {
-  "texts": 115970,
+  "texts": 124459,
   "streets": 2206,
   "radio": 1695,
   "scenarios": 742,
@@ -18,9 +18,12 @@
   "items": 769,
   "shops": 152,
   "vehicles": 327,
-  "map_points": 3997,
-  "label_tables": 625,
-  "label_table_entries": 19836
+  "map_points": 3033,
+  "label_tables": 645,
+  "label_table_entries": 20104,
+  "locations": 3535,
+  "location_categories": 43,
+  "label_table_entries_published": 11443
  },
  "sections": {
   "texts": "hash -> game text string (text table read from memory)",
@@ -37,7 +40,7 @@
   "label_tables": "every other game table of text labels a fixed stride apart (at least 15 entries, not dialogue): animals, fish, characters, clothing, weapons, food, loot, categories... Table id = first label hash + stride; entries in table order.",
   "npc_outfits": "outfits worn by NPCs seen in memory: outfit hash (first 4 bytes of the look) and the full look bytes"
  },
- "overlap_with_public_projects": "Checked on 2026-12-08 against the public GTA VI modding repos we know of (VISE docs, SDK, profiles and static asset catalog, and others): texts 24 of a 3,000 sample (v1 data), street names 53 of 1,541 (1 hash), scenarios 2 of 742, radio 93 of 1,580, districts 11 of 33 names (no positions), pois 24 of 1,136, shops 1 of 139, items 22 of 595. Vehicles: all 327 model names and 64-bit keys are already in VISE's static asset catalog; this data adds the runtime confirmation, pt-BR names, make and class. map_points and label_tables (new in v4) were not compared yet.",
+ "overlap_with_public_projects": "Checked on 2026-12-08 against the public GTA VI modding repos we know of (VISE docs, SDK, profiles and static asset catalog, and others): texts 24 of a 3,000 sample (v1 data), street names 53 of 1,541 (1 hash), scenarios 2 of 742, radio 93 of 1,580, districts 11 of 33 names (no positions), pois 24 of 1,136, shops 1 of 139, items 22 of 595. Vehicles: all 327 model names and 64-bit keys are already in VISE's static asset catalog; this data adds the runtime confirmation, pt-BR names, make and class. Map points and label tables were not compared yet.",
  "license": "Shared for modding research. Contains no game files; the strings and names are game text and belong to their owner.",
- "layout": "pois, shops, items, map_points and label_tables are folders with one .tsv per category (data/<section>/<category>.tsv); category names are ours, given from each table's content."
+ "layout": "locations/, items/ and label_tables/ are folders with one .tsv per category (data/<section>/<category>.tsv); category names are ours, given from each table's content. locations/ merges the game's places, POIs, shops and generic map tables: one row per location, 'sources' says which game tables it was found in. label_tables/place_names holds only place names that have no position."
 }

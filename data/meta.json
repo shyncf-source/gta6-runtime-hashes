@@ -5,13 +5,13 @@
  "hash_format": "32-bit hashes, upper-case hex, as the game stores them",
  "coordinates": "world x, y, z of the game",
  "counts": {
-  "texts": 61618,
+  "texts": 97435,
   "streets": 2206,
   "radio": 1695,
   "scenarios": 742,
-  "places": 1108,
+  "places": 1283,
   "districts": 33,
-  "district_points": 290,
+  "district_points": 345,
   "npc_outfits": 64
  },
  "sections": {
@@ -23,6 +23,6 @@
   "districts": "district -> reference points (x, y, nearest named place). The district of any position is the district of the nearest points.",
   "npc_outfits": "outfits worn by NPCs seen in memory: outfit hash (first 4 bytes of the look) and the full look bytes"
  },
- "overlap_with_public_projects": "Checked on 2026-12-08 against the public GTA VI modding repos we know of (VISE docs, SDK and profiles, and others): texts 24 of a 3,000 sample, street names 53 of 1,541 (1 hash), scenarios 2 of 742, radio 93 of 1,580, districts 11 of 33 names (no positions). Almost all of this is new.",
+ "overlap_with_public_projects": "Checked on 2026-12-08 against the public GTA VI modding repos we know of (VISE docs, SDK and profiles, and others): texts 24 of a 3,000 sample, street names 53 of 1,541 (1 hash), scenarios 2 of 742, radio 93 of 1,580, districts 11 of 33 names (no positions). Almost all of this is new. This check covers the v1 data; the NPC dialogue and subtitle lines added later were not compared.",
  "license": "Shared for modding research. Contains no game files; the strings and names are game text and belong to their owner."
 }

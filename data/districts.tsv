@@ -8,6 +8,8 @@ Ambrosia	-2704.0	4013.0	Pay 'n' Spray - Ambrosia
 Ambrosia	-2660.0	4159.0	Mercado Xero - Ambrosia
 Ambrosia	-2660.0	4159.0	Posto de Gasolina Xero - Ambrosia
 Ambrosia	-2320.0	3797.0	Famosa Hamburgueria Cody's - Ambrosia
+Ambrosia	-2672.0	4151.0	Posto de Gasolina Xero - Ambrosia
+Ambrosia	-2662.0	4156.0	Mercado Xero - Ambrosia
 Areias Poentes	-2770.0	4130.0	Pollo Diablo - Areias Poentes
 Areias Poentes	-322.0	3960.0	Shiners Leonida - Areias Poentes
 Areias Poentes	-321.0	4232.0	Posto de Gasolina Arrow - Areias Poentes
@@ -35,6 +37,7 @@ Balsero	-2068.0	1145.0	RON Stop'n'Snack - Balsero
 Balsero	-2059.0	1134.0	Posto de Gasolina RON - Balsero
 Balsero	-2032.0	1147.0	Lava-rápido RON - Balsero
 Balsero	-1829.0	357.0	Pay 'n' Spray - Balsero
+Balsero	-2756.0	917.0	RON Stop'n'Snack - Balsero
 Bayside	-420.0	1621.0	247 - Bayside
 Bayside	-418.0	866.0	Alderney Joe's - Bayside
 Bayside	-399.0	1262.0	Uncle Jack's Liquor - Bayside
@@ -43,6 +46,7 @@ Bayside	-76.0	1937.0	RON Stop'n'Snack - Bayside
 Bayside	-69.0	1919.0	RON Stop'n'Snack - Bayside
 Bayside	-69.0	1928.0	Posto de Gasolina RON - Bayside
 Bayside	-56.0	1934.0	Lava-rápido RON - Bayside
+Bayside	-425.0	865.0	Alderney Joe's - Bayside
 Belville	-1798.0	2702.0	247 - Belville
 Belville	-1424.0	2523.0	Mercado Xero - Belville
 Belville	-1421.0	2523.0	Posto de Gasolina Xero - Belville
@@ -64,6 +68,10 @@ Capri	-6798.0	372.0	Mezzasega Espresso - Capri
 Capri	-6536.0	-184.0	Mercado Xero - Capri
 Capri	-6530.0	-201.0	Posto de Gasolina Xero - Capri
 Capri	-6409.0	367.0	The Toss Spot - Capri
+Capri	-6935.0	368.0	Ferruccio Tucci - Capri
+Capri	-6860.0	543.0	Posto de Gasolina LTD - Capri
+Capri	-6534.0	-189.0	Mercado Xero - Capri
+Capri	-6530.0	-199.0	Posto de Gasolina Xero - Capri
 Centro	-2780.0	744.0	Homeslice - Centro
 Centro	-897.0	98.0	Pães Torreri - Centro
 Centro	-897.0	106.0	247 - Centro
@@ -104,6 +112,8 @@ Distrito Decor	-244.0	2176.0	Nola - Distrito Decor
 Distrito Decor	-234.0	2324.0	This / That - Distrito Decor
 Distrito Decor	-212.0	2244.0	Callus - Distrito Decor
 Distrito Decor	-24.0	2220.0	Posto de Gasolina Arrow - Distrito Decor
+Distrito Decor	-340.0	2085.0	Mezzasega Espresso - Distrito Decor
+Distrito Decor	-234.0	2323.0	This / That - Distrito Decor
 Distrito Vice-Dale (oeste)	-4489.0	224.0	Posto de Gasolina 247 - Distrito Vice-Dale (oeste)
 Distrito Vice-Dale (oeste)	-4487.0	224.0	247 - Distrito Vice-Dale (oeste)
 Distrito Vice-Dale (oeste)	-4412.0	241.0	Marbles - Distrito Vice-Dale (oeste)
@@ -114,6 +124,7 @@ Emerald Springs	-3357.0	2798.0	Posto de Gasolina 247 - Emerald Springs
 Estaleiro	-444.0	1766.0	Pay 'n' Spray - Estaleiro
 Estaleiro	-254.0	1828.0	Crust Fund - Estaleiro
 Estaleiro	-250.0	1783.0	Chido! - Estaleiro
+Estaleiro	-256.0	1788.0	Chido! - Estaleiro
 Gellhorn	-7389.0	2202.0	Famosa Hamburgueria Cody's - Gellhorn
 Gellhorn	-5282.0	3577.0	Loja de Conveniência Alpha - Gellhorn
 Gellhorn	-5248.0	3513.0	Taco Bomb - Gellhorn
@@ -136,6 +147,12 @@ Hamlet	-2552.0	-3642.0	Quick Buck - Hamlet
 Hamlet	-2361.0	-3481.0	Posto de Gasolina Arrow - Hamlet
 Hamlet	-2349.0	-3265.0	Pollo Diablo - Hamlet
 Hamlet	-2223.0	-3188.0	247 - Hamlet
+Hamlet	-3255.0	-2954.0	Posto de Gasolina Xero - Hamlet
+Hamlet	-2807.0	-3423.0	Posto de Gasolina Globe Oil - Hamlet
+Hamlet	-2584.0	-3047.0	Mercado LTD - Hamlet
+Hamlet	-2584.0	-3038.0	Posto de Gasolina LTD - Hamlet
+Hamlet	-2348.0	-3482.0	Posto de Gasolina Arrow - Hamlet
+Hamlet	-2232.0	-3186.0	247 - Hamlet
 Key Lento	-3083.0	-6527.0	One Stop Liquor - Key Lento
 Key Lento	-2685.0	-6152.0	Fleeca - Key Lento
 Key Lento	-2479.0	-6045.0	Pay 'n' Spray - Key Lento
@@ -143,12 +160,15 @@ Key Lento	-2179.0	-5749.0	Chihuahua Hotdogs - Key Lento
 Key Lento	-2016.0	-5346.0	Posto de Gasolina 247 - Key Lento
 Key Lento	-2000.0	-5353.0	247 - Key Lento
 Key Lento	-1993.0	-5336.0	Marbles - Key Lento
+Key Lento	-2005.0	-5333.0	Marbles - Key Lento
+Key Lento	-2004.0	-5353.0	247 - Key Lento
 La Perle	-1134.0	1208.0	Pay 'n' Spray - La Perle
 La Perle	-985.0	1599.0	Posto de Gasolina Arrow - La Perle
 La Perle	-647.0	1914.0	Posto de Gasolina Xero - La Perle
 La Perle	-629.0	1645.0	Quick Buck - La Perle
 La Perle	-622.0	1918.0	Mercado Xero - La Perle
 La Perle	-596.0	1886.0	Lava-rápido Xero - La Perle
+La Perle	-624.0	1916.0	Mercado Xero - La Perle
 Lado Sul	-1770.0	-2504.0	Chacey's - Lado Sul
 Lado Sul	-1756.0	-2422.0	Slinger - Lado Sul
 Lado Sul	-1738.0	-2417.0	Podium Sports - Lado Sul
@@ -160,10 +180,17 @@ Lado Sul	-1672.0	-2190.0	Posto de Gasolina Xero - Lado Sul
 Lado Sul	-1656.0	-2370.0	Peewees - Lado Sul
 Lado Sul	-1653.0	-2046.0	Empréstimos Payday - Lado Sul
 Lado Sul	-1604.0	-1948.0	Chihuahua Hotdogs - Lado Sul
+Lado Sul	-1757.0	-2422.0	Slinger - Lado Sul
+Lado Sul	-1710.0	-1772.0	RON Stop'n'Snack - Lado Sul
+Lado Sul	-1703.0	-1756.0	Posto de Gasolina RON - Lado Sul
+Lado Sul	-1678.0	-2191.0	Posto de Gasolina Xero - Lado Sul
+Lado Sul	-1671.0	-2184.0	Mercado Xero - Lado Sul
 Little Cuba	-1298.0	442.0	Empréstimos Payday - Little Cuba
 Little Cuba	-1186.0	58.0	WHS - Little Cuba
 Little Cuba	-1057.0	204.0	Posto de Gasolina RON - Little Cuba
 Little Cuba	-1053.0	212.0	RON Stop'n'Snack - Little Cuba
+Little Cuba	-1056.0	204.0	Posto de Gasolina RON - Little Cuba
+Little Cuba	-1053.0	214.0	RON Stop'n'Snack - Little Cuba
 Millport	-1426.0	6359.0	247 - Millport
 Millport	-1426.0	6359.0	Posto de Gasolina 247 - Millport
 Millport	-1388.0	6437.0	Pollo Diablo - Millport
@@ -221,6 +248,22 @@ Ocean Beach	1858.0	689.0	Ferruccio Tucci - Ocean Beach
 Ocean Beach	1922.0	-175.0	Milk King - Ocean Beach
 Ocean Beach	2124.0	316.0	La Sombrilla - Ocean Beach
 Ocean Beach	2134.0	-35.0	Quiosque de sucos - Ocean Beach
+Ocean Beach	1416.0	1273.0	Pães Torreri - Ocean Beach
+Ocean Beach	1417.0	1259.0	Homeslice - Ocean Beach
+Ocean Beach	1585.0	1309.0	Ferruccio Tucci - Ocean Beach
+Ocean Beach	1593.0	1313.0	Mezzasega Espresso - Ocean Beach
+Ocean Beach	1611.0	123.0	Mercado LTD - Ocean Beach
+Ocean Beach	1641.0	286.0	Pollo Diablo - Ocean Beach
+Ocean Beach	1649.0	1341.0	Chido! - Ocean Beach
+Ocean Beach	1668.0	1319.0	Nola - Ocean Beach
+Ocean Beach	1673.0	1344.0	Slinger - Ocean Beach
+Ocean Beach	1683.0	1345.0	Café Mamma Cita's - Ocean Beach
+Ocean Beach	1703.0	-149.0	This / That - Ocean Beach
+Ocean Beach	1715.0	179.0	Burger Shot - Ocean Beach
+Ocean Beach	1732.0	1050.0	Homeslice - Ocean Beach
+Ocean Beach	1735.0	580.0	This / That - Ocean Beach
+Ocean Beach	1776.0	1394.0	One Stop Liquor - Ocean Beach
+Ocean Beach	1781.0	1352.0	MID - Ocean Beach
 Peacock Bay	-1318.0	-1803.0	Lombank - Peacock Bay
 Peacock Bay	-1305.0	-1612.0	The Good Dough Bagel Co. - Peacock Bay
 Peacock Bay	-1303.0	-1634.0	Nola - Peacock Bay
@@ -228,17 +271,21 @@ Peacock Bay	-1294.0	-1640.0	Slinger - Peacock Bay
 Peacock Bay	-1265.0	-1654.0	Milk King - Peacock Bay
 Peacock Bay	-1264.0	-1698.0	Fleeca - Peacock Bay
 Peacock Bay	-1221.0	-1812.0	Los Bollos - Peacock Bay
+Peacock Bay	-1219.0	-1813.0	Los Bollos - Peacock Bay
 Port Gellhorn	-6585.0	3905.0	Pay 'n' Spray - Port Gellhorn
 Port Gellhorn	-6374.0	3861.0	Uncle Jack's Liquor - Port Gellhorn
 Port Gellhorn	-6362.0	3532.0	247 - Port Gellhorn
 Port Gellhorn	-6361.0	3890.0	WHS - Port Gellhorn
 Port Gellhorn	-6347.0	3365.0	Pawn & Gun - Port Gellhorn
 Port Gellhorn	-6343.0	3517.0	Posto de Gasolina Arrow - Port Gellhorn
+Port Gellhorn	-6363.0	3861.0	Uncle Jack's Liquor - Port Gellhorn
+Port Gellhorn	-6357.0	3532.0	247 - Port Gellhorn
 Rockridge	-1355.0	801.0	ShoreFront - Rockridge
 Rockridge	-1338.0	528.0	Peewees - Rockridge
 Rockridge	-1303.0	986.0	Posto de Gasolina Xero - Rockridge
 Rockridge	-1289.0	996.0	Mercado Xero - Rockridge
 Rockridge	-1151.0	1010.0	Empréstimos Payday - Rockridge
+Rockridge	-1293.0	1005.0	Mercado Xero - Rockridge
 Salton	-2320.0	159.0	Chacey's - Salton
 Salton	-1985.0	198.0	Lava-rápido RON - Salton
 Salton	-1980.0	157.0	Alderney Joe's - Salton
@@ -250,6 +297,9 @@ Salton	-1568.0	-76.0	Posto de Gasolina Xero - Salton
 Salton	-1519.0	-194.0	Volcano Coffee Co. - Salton
 Salton	-1423.0	-1456.0	Chihuahua Hotdogs - Salton
 Salton	-1281.0	-808.0	Marbles - Salton
+Salton	-1978.0	178.0	RON Stop'n'Snack - Salton
+Salton	-1571.0	-89.0	Mercado Xero - Salton
+Salton	-1559.0	-62.0	Posto de Gasolina Xero - Salton
 Sul do Distrito Kelly	-5332.0	1098.0	Mercado Xero - Sul do Distrito Kelly
 Sul do Distrito Kelly	-4489.0	224.0	Posto de Gasolina Xero - Sul do Distrito Kelly
 Tequesta	-1162.0	-1192.0	Los Bollos - Tequesta
@@ -263,6 +313,11 @@ Tequesta	-899.0	-1087.0	Mezzasega Espresso - Tequesta
 Tequesta	-892.0	-1033.0	Slinger - Tequesta
 Tequesta	-820.0	-973.0	Uncle Jack's Liquor - Tequesta
 Tequesta	-686.0	-838.0	TechPoint - Tequesta
+Tequesta	-1108.0	-887.0	Mercado Xero - Tequesta
+Tequesta	-1066.0	-1241.0	Spin-Itch! - Tequesta
+Tequesta	-938.0	-989.0	Café Mamma Cita's - Tequesta
+Tequesta	-911.0	-1074.0	Tasty Temaki - Tequesta
+Tequesta	-900.0	-1088.0	Mezzasega Espresso - Tequesta
 Transversal	-765.0	660.0	Centro Alimentício Globe Oil - Transversal
 Transversal	-760.0	651.0	Pawn & Gun - Transversal
 Transversal	-756.0	670.0	Posto de Gasolina Globe Oil - Transversal

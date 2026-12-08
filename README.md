@@ -4,7 +4,7 @@ This repository holds data read from the memory of the running game (Xbox 1.0.2.
 
 We checked it against the public GTA VI modding projects we know of, such as VISE. Almost none of it is in them, so it may be useful to other people.
 
-**How it was made:** see [METHOD.md](METHOD.md). **Contributing more indexes:** see [CONTRIBUTING.md](CONTRIBUTING.md).
+**How it was made:** see [METHOD.md](METHOD.md). **Contributing more indexes:** see [CONTRIBUTING.md](CONTRIBUTING.md). To build your own scanner with an AI assistant, use the prompt in [LLM_PROMPT.md](LLM_PROMPT.md).
 
 **Download everything:** go to [Releases](../../releases/latest) and get the zip there. Each version of the data is one release.
 
@@ -14,12 +14,12 @@ The `.tsv` files are UTF-8 with a header row, one entry per line and tab-separat
 
 | File | Entries | Columns |
 |---|---|---|
-| [`data/texts.tsv`](data/texts.tsv) | 61,618 | `hash`, `text` (the game's text table) |
+| [`data/texts.tsv`](data/texts.tsv) | 97,435 | `hash`, `text` (the game's text table) |
 | [`data/streets.tsv`](data/streets.tsv) | 2,206 | `hash`, `street` |
 | [`data/radio.tsv`](data/radio.tsv) | 1,695 | `hash`, `name` (song, artist or station) |
 | [`data/scenarios.tsv`](data/scenarios.tsv) | 742 | `hash`, `scenario` (NPC scenario names, each checked against the game's own scenario table) |
-| [`data/places.tsv`](data/places.tsv) | 1,108 | `name`, `x`, `y`, `z`, `label` (named map places) |
-| [`data/districts.tsv`](data/districts.tsv) | 290 points, 33 districts | `district`, `x`, `y`, `nearest_place`. The district of any position is the district of its nearest points. |
+| [`data/places.tsv`](data/places.tsv) | 1,283 | `name`, `x`, `y`, `z`, `label` (named map places) |
+| [`data/districts.tsv`](data/districts.tsv) | 345 points, 33 districts | `district`, `x`, `y`, `nearest_place`. The district of any position is the district of its nearest points. |
 | [`data/npc_outfits.json`](data/npc_outfits.json) | 64 | outfit hash (first 4 bytes of the look) and the full look bytes |
 | [`data/meta.json`](data/meta.json) | — | counts, section descriptions, overlap check |
 
@@ -29,7 +29,7 @@ The `.tsv` files are UTF-8 with a header row, one entry per line and tab-separat
 - **Hashes:** 32-bit, upper-case hex, as the game stores them.
 - **Escapes:** a tab, newline or backslash inside a value is written as `\t`, `\n` or `\\`. Only two texts have one.
 - **Source:** everything was observed live in memory. Nothing comes from static RE or from other projects' data.
-- **Overlap with public projects** (checked 2026-12-08):
+- **Overlap with public projects** (checked 2026-12-08 on the v1 data; the NPC dialogue and subtitle lines added in v2 were not compared):
 
   | Section | Already public |
   |---|---|

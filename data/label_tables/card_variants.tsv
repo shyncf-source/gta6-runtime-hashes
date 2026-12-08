@@ -1,0 +1,919 @@
+table	index	label	text
+E98E7441+16	0	E98E7441	DireitAsa - Bronze
+E98E7441+16	1	B6E2A9A7	DireitAsa - Prata
+E98E7441+16	2	0B092B1F	Ratface - Prata
+E98E7441+16	3	6060D25B	Ratface - Ouro
+E98E7441+16	4	BDF7E361	Feminêmese - Ouro
+E98E7441+16	5	E5D65D0F	Ratface - Bronze
+E98E7441+16	6	99165A10	Feminêmese - Bronze
+E98E7441+16	7	8F9A1DD6	Feminêmese - Prata
+E98E7441+16	8	84243039	Hilariosso - Laranja
+E98E7441+16	9	424A74F9	Hilariosso - Azul-clara
+E98E7441+16	10	E1F42C14	Hilariosso - Rosa
+E98E7441+16	11	8AD04A5E	Fornicador - Laranja
+E98E7441+16	12	11AFF1E9	Fornicador - Azul-clara
+E98E7441+16	13	66F8927C	Fornicador - Rosa
+E98E7441+16	14	B9D063E0	Ressonância - Laranja
+E98E7441+16	15	3285F11F	Ressonância - Azul-clara
+E98E7441+16	16	D4162E48	Ressonância - Rosa
+E98E7441+16	17	B5896095	Dr. Placebo - Laranja
+E98E7441+16	18	EBB7DA48	Dr. Placebo - Azul-clara
+E98E7441+16	19	82CB8B85	Dr. Placebo - Rosa
+E98E7441+16	20	6F8C53E3	Vacirine - Rosa
+E98E7441+16	21	108C0AF3	Vacirine - Laranja
+E98E7441+16	22	0183CAF3	Efeito Colateral - Laranja
+E98E7441+16	23	F33D98B8	Vacirine - Azul-clara
+E98E7441+16	24	2A31FB5B	Efeito Colateral - Rosa
+E98E7441+16	25	43400B21	Diagnose - Laranja
+E98E7441+16	26	577D19CF	Efeito Colateral - Azul-clara
+E98E7441+16	27	0A5F276F	Diagnose - Azul-clara
+E98E7441+16	28	A8373218	Diagnose - Rosa
+E98E7441+16	29	DC2DCD96	General Cirurgião - Rosa
+E98E7441+16	30	5BA22FAD	General Cirurgião - Laranja
+E98E7441+16	31	6114195B	Cápsula - Laranja
+E98E7441+16	32	E8617E0B	General Cirurgião - Azul-clara
+E98E7441+16	33	3871B82A	Cápsula - Azul-clara
+E98E7441+16	34	5294F00F	Cápsula - Rosa
+E98E7441+16	35	6F5E60A2	Tiozão Sam e Presidente Bucha - Azul
+E98E7441+16	36	CB0631AA	Tiozão Sam e Presidente Bucha - Branca
+E98E7441+16	37	4F270065	Tiozão Sam e Presidente Bucha - Vermelha
+E98E7441+16	38	85C0A816	Bichama e DireitAsa - Azul
+E98E7441+16	39	A1726110	Bichama e DireitAsa - Branca
+E98E7441+16	40	0A7A1865	Bichama e DireitAsa - Vermelha
+E98E7441+16	41	8EE535C9	DireitAsa vs. EsquerdAsa - Azul
+E98E7441+16	42	E5F55BAB	DireitAsa vs. EsquerdAsa - Branca
+E98E7441+16	43	4A9A3058	DireitAsa vs. EsquerdAsa - Vermelha
+E98E7441+16	44	9680E62C	Monster Truck do DireitAsa - Azul
+E98E7441+16	45	902A86A0	Monster Truck do DireitAsa - Branca
+E98E7441+16	46	61B0E851	Monster Truck do DireitAsa - Vermelha
+E98E7441+16	47	B262B93D	Imigrantasma - Azul
+E98E7441+16	48	7945BDCD	Imigrantasma - Branca
+E98E7441+16	49	89EAC83E	Imigrantasma - Vermelha
+E98E7441+16	50	8E20947F	Presidente Quinn - Branca
+E98E7441+16	51	F9AF6CB0	Presidente Quinn - Azul
+E98E7441+16	52	FDB60EF0	Presidente Quinn - Vermelha
+E98E7441+16	53	1639E31A	Elu - Azul
+E98E7441+16	54	B3EFC003	Elu - Branca
+E98E7441+16	55	E94D3E71	Elu - Vermelha
+E98E7441+16	56	CFD49D2A	A Mulher Instruída - Azul
+E98E7441+16	57	4F9D7C7A	A Mulher Instruída - Branca
+E98E7441+16	58	6D8A2B11	A Mulher Instruída - Vermelha
+E98E7441+16	59	097646B9	Tiozão Sam - Azul
+E98E7441+16	60	4A16045D	Tiozão Sam - Branca
+E98E7441+16	61	CE9F9858	Tiozão Sam - Vermelha
+E98E7441+16	62	7D979B09	Presidente Bucha - Azul
+E98E7441+16	63	8129963C	Presidente Bucha - Branca
+E98E7441+16	64	A8B0F874	Presidente Bucha - Vermelha
+E98E7441+16	65	E24CAA3B	DireitAsa - Azul
+E98E7441+16	66	C09F63A6	DireitAsa - Branca
+E98E7441+16	67	34AB35E4	DireitAsa - Vermelha
+E98E7441+16	68	B8E2608A	Bichama - Azul
+E98E7441+16	69	30162A3C	Bichama - Branca
+E98E7441+16	70	A1C126C5	Bichama - Vermelha
+E98E7441+16	71	E40CC153	Traição na Era de Prata - Azul
+E98E7441+16	72	8A96CD39	Traição na Era de Prata - Bordô
+E98E7441+16	73	7002A2B0	Traição na Era de Prata - Roxa
+E98E7441+16	74	5E2BB105	Dupla Desastrosa - Azul
+E98E7441+16	75	7E461B9E	Dupla Desastrosa - Bordô
+E98E7441+16	76	E02DF49B	Dupla Desastrosa - Roxa
+E98E7441+16	77	238528F0	A Morte do Rolinha - Azul
+E98E7441+16	78	1188F562	A Morte do Rolinha - Bordô
+E98E7441+16	79	9E2266A3	A Morte do Rolinha - Roxa
+E98E7441+16	80	8F37D463	Lacrola - Azul
+E98E7441+16	81	0EB577A1	Lacrola - Bordô
+E98E7441+16	82	FEF89DDA	Lacrola - Roxa
+E98E7441+16	83	098AF602	Todd - Azul
+E98E7441+16	84	7AB1667C	Todd - Bordô
+E98E7441+16	85	EC017107	Todd - Roxa
+E98E7441+16	86	DC4F3EF7	Ratomóvel - Azul
+E98E7441+16	87	8BBC3D32	Ratomóvel - Bordô
+E98E7441+16	88	5D9CB39A	Ratomóvel - Roxa
+E98E7441+16	89	6F4582EE	Rolinha - Azul
+E98E7441+16	90	3942BADA	Rolinha - Bordô
+E98E7441+16	91	9EBE8542	Rolinha - Roxa
+E98E7441+16	92	00AC5F01	Capitão Kreuks - Azul
+E98E7441+16	93	91BD8F82	Capitão Kreuks - Bordô
+E98E7441+16	94	4BF746C0	Capitão Kreuks - Roxa
+E98E7441+16	95	3F905BBF	Illumifode - Azul
+E98E7441+16	96	1C0DBA86	Illumifode - Bordô
+E98E7441+16	97	2EF563BC	Illumifode - Roxa
+E98E7441+16	98	1D5221B4	iFred - Azul
+E98E7441+16	99	AF84929F	iFred - Bordô
+E98E7441+16	100	B239231E	iFred - Roxa
+E98E7441+16	101	C6616B4F	Dedada - Azul
+E98E7441+16	102	D200A153	Dedada - Bordô
+E98E7441+16	103	DC900C97	Dedada - Roxa
+E98E7441+16	104	C6643117	Ratface - Azul
+E98E7441+16	105	537C3602	Ratface - Bordô
+E98E7441+16	106	8E8B1D58	Ratface - Roxa
+E98E7441+16	107	D91C0B2B	Chip - Padrão
+E98E7441+16	108	CADF0A03	Lance - Padrão
+E98E7441+16	109	7DA1611B	Mario - Padrão
+E98E7441+16	110	0E0AFDBC	Jason - Padrão
+E98E7441+16	111	89A93886	Cyrus - Padrão
+E98E7441+16	112	5EF96B24	Lucky - Padrão
+E98E7441+16	113	50D26808	Daisy - Padrão
+E98E7441+16	114	F4752C8B	Cleo - Padrão
+E98E7441+16	115	1E0BB066	Perla - Padrão
+E98E7441+16	116	5F1CB75A	Nevaeh - Padrão
+E98E7441+16	117	B1546AE4	Tracy - Padrão
+E98E7441+16	118	E1750EDA	Crystal - Padrão
+E98E7441+16	119	0BB1A300	Kandi - Padrão
+E98E7441+16	120	38845506	Amber - Padrão
+E98E7441+16	121	56239D87	Thelma - Padrão
+E98E7441+16	122	887FFEF8	Harley - Padrão
+E98E7441+16	123	BFE4BC01	Nicole - Padrão
+E98E7441+16	124	A8C93E54	Vicki - Padrão
+E98E7441+16	125	187EAED1	Jada Watts - Ouro
+E98E7441+16	126	ACDCF8C9	Jada Watts - Prata
+E98E7441+16	127	8670C4D1	Jada Watts - Bronze
+E98E7441+16	128	181E0D88	Pricilla Pace - Ouro
+E98E7441+16	129	773DF4D1	Pricilla Pace - Prata
+E98E7441+16	130	3A249E68	Pricilla Pace - Bronze
+E98E7441+16	131	CC1C0C00	Vanessa - Ouro
+E98E7441+16	132	8B84904F	Vanessa - Prata
+E98E7441+16	133	011BCD1E	Vanessa - Bronze
+E98E7441+16	134	247EF803	Lexi Campbell - Ouro
+E98E7441+16	135	2B56264F	Lexi Campbell - Prata
+E98E7441+16	136	582AE0B2	Lexi Campbell - Bronze
+E98E7441+16	137	91CC9C06	MonaLi$a - Ouro
+E98E7441+16	138	4089BABB	MonaLi$a - Prata
+E98E7441+16	139	2129973A	MonaLi$a - Bronze
+E98E7441+16	140	C5677F21	Zaria "RI RI" Luckett - Ouro
+E98E7441+16	141	A5F95E1F	Zaria "RI RI" Luckett - Prata
+E98E7441+16	142	265C5333	Zaria "RI RI" Luckett - Bronze
+E98E7441+16	143	1F35CF76	Jemila - Rosa
+E98E7441+16	144	09F68107	Jemila - Roxa
+E98E7441+16	145	57774AFE	Jemila - Vermelho-profunda
+E98E7441+16	146	743FD232	Malena - Rosa
+E98E7441+16	147	F2991444	Malena - Roxa
+E98E7441+16	148	C5E68CAF	Malena - Vermelho-profunda
+E98E7441+16	149	75DF15B2	Brianna Blue - Rosa
+E98E7441+16	150	ADB39921	Brianna Blue - Roxa
+E98E7441+16	151	3EBDEDF4	Brianna Blue - Vermelho-profunda
+E98E7441+16	152	36C0C54D	Christel - Rosa
+E98E7441+16	153	53C6C6C5	Christel - Roxa
+E98E7441+16	154	439CB022	Christel - Vermelho-profunda
+E98E7441+16	155	A42A186C	Kelly - Roxa
+E98E7441+16	156	E23602D6	Kelly - Rosa
+E98E7441+16	157	0B3AC213	Kelly - Vermelho-profunda
+E98E7441+16	158	66C1F9E5	Kadisha - Rosa
+E98E7441+16	159	A2C29BEA	Kadisha - Roxa
+E98E7441+16	160	9E01D11F	Kadisha - Vermelho-profunda
+E98E7441+16	161	6C532ED8	Julia - Ouro
+E98E7441+16	162	A35D2D24	Julia - Prata
+E98E7441+16	163	C59EBB1C	Julia - Bronze
+E98E7441+16	164	97ED64CF	Louise - Ouro
+E98E7441+16	165	E599B358	Louise - Prata
+E98E7441+16	166	FF1B0088	Louise - Bronze
+E98E7441+16	167	BBE76628	Serena - Ouro
+E98E7441+16	168	F8FA6AB5	Serena - Prata
+E98E7441+16	169	C9F76DE5	Serena - Bronze
+E98E7441+16	170	ABB12925	Meghan - Ouro
+E98E7441+16	171	4702FB2E	Meghan - Prata
+E98E7441+16	172	3D6B815E	Meghan - Bronze
+E98E7441+16	173	8AACE121	Clarissa - Ouro
+E98E7441+16	174	93A5DEC7	Clarissa - Prata
+E98E7441+16	175	69051A99	Clarissa - Bronze
+E98E7441+16	176	004F662A	Jesenia - Ouro
+E98E7441+16	177	E8CF3A5E	Jesenia - Prata
+E98E7441+16	178	F4E701E5	Jesenia - Bronze
+E98E7441+16	179	5B536BD7	Georgia - Vermelho-profunda
+E98E7441+16	180	95743CC6	Georgia - Roxa
+E98E7441+16	181	C2986D32	Georgia - Rosa
+E98E7441+16	182	E7257DA8	Lenora - Vermelho-profunda
+E98E7441+16	183	CE57660E	Lenora - Roxa
+E98E7441+16	184	C4B31622	Lenora - Rosa
+E98E7441+16	185	54ECBC08	Lavinia - Vermelho-profunda
+E98E7441+16	186	6E934365	Lavinia - Roxa
+E98E7441+16	187	ABA0D2BC	Lavinia - Rosa
+E98E7441+16	188	65A0FDD0	Chrissie - Vermelho-profunda
+E98E7441+16	189	1BAC2D4E	Chrissie - Roxa
+E98E7441+16	190	2F5D221E	Chrissie - Rosa
+E98E7441+16	191	D74B0660	Braelynn - Vermelho-profunda
+E98E7441+16	192	B928A048	Braelynn - Roxa
+E98E7441+16	193	E7296178	Braelynn - Rosa
+E98E7441+16	194	7D0A7B4B	Aimie - Vermelho-profunda
+E98E7441+16	195	9117BD52	Aimie - Roxa
+E98E7441+16	196	FC687176	Aimie - Rosa
+E98E7441+16	197	D346EB10	Sapphire - Ouro
+E98E7441+16	198	B4F81009	Sapphire - Prata
+E98E7441+16	199	4B19D735	Sapphire - Bronze
+E98E7441+16	200	BAFAA5D3	Angel - Ouro
+E98E7441+16	201	15B72301	Angel - Prata
+E98E7441+16	202	2E5BE598	Angel - Bronze
+E98E7441+16	203	91FB76BE	Beverly - Ouro
+E98E7441+16	204	7183C8B1	Beverly - Prata
+E98E7441+16	205	5B425BA6	Beverly - Bronze
+E98E7441+16	206	2D059FBD	Drake - Ouro
+E98E7441+16	207	B29DF0E0	Drake - Prata
+E98E7441+16	208	698340D0	Drake - Bronze
+E98E7441+16	209	3F3EE6FC	Kalisha - Ouro
+E98E7441+16	210	CEFE5C73	Kalisha - Prata
+E98E7441+16	211	E4CB0A63	Kalisha - Bronze
+E98E7441+16	212	AF9B613E	Boris - Ouro
+E98E7441+16	213	C9ECE599	Boris - Prata
+E98E7441+16	214	CABB9C7F	Boris - Bronze
+E98E7441+16	215	D288A1A2	Bambi - Padrão
+E98E7441+16	216	759B992E	Skyla - Padrão
+E98E7441+16	217	407B1422	Diego - Padrão
+E98E7441+16	218	31148AAA	Chastity - Padrão
+E98E7441+16	219	47130B69	Crystal - Padrão
+E98E7441+16	220	61D13E6D	Kalvyn - Padrão
+E98E7441+16	221	19DAC670	Danny McLean - Padrão
+E98E7441+16	222	CCD34222	J.D. Wild - Padrão
+E98E7441+16	223	0E13CD46	L.Heavy - Padrão
+E98E7441+16	224	BF864E03	Blood Smith - Padrão
+E98E7441+16	225	249C15DB	Shovel - Padrão
+E98E7441+16	226	C49F48CC	Luke X - Padrão
+E98E7441+16	227	1CBB2946	Chrissy DeAngelo - Padrão
+E98E7441+16	228	B233299C	Katie K - Padrão
+E98E7441+16	229	E9DB31F9	Cherry O'Glade - Padrão
+E98E7441+16	230	6AE549E5	Axel Hughes - Padrão
+E98E7441+16	231	46B3CC44	Judas Sterling - Padrão
+E98E7441+16	232	46186C24	Chico Bonez - Padrão
+E98E7441+16	233	DE306013	Leon Correo - Rosa-esmaecida
+E98E7441+16	234	D6637F49	Leon Correo - Ouro
+E98E7441+16	235	BF69AAED	Leon Correo - Prata
+E98E7441+16	236	FEDDE7D3	Emma Croydon - Rosa-esmaecida
+E98E7441+16	237	88BC8549	Emma Croydon - Ouro
+E98E7441+16	238	A776CE82	Emma Croydon - Prata
+E98E7441+16	239	C7FF1F09	Ian Harris - Rosa-esmaecida
+E98E7441+16	240	3724B23D	Ian Harris - Ouro
+E98E7441+16	241	A69F3D6F	Ian Harris - Prata
+E98E7441+16	242	71832F73	Renata Vasquez - Rosa-esmaecida
+E98E7441+16	243	122217E0	Renata Vasquez - Cerceta
+E98E7441+16	244	69C63C9C	Ellie Burke - Rosa-esmaecida
+E98E7441+16	245	B2247035	Renata Vasquez - Prata
+E98E7441+16	246	9F5C4145	Ellie Burke - Cerceta
+E98E7441+16	247	EFDD24B9	Ellie Burke - Prata
+E98E7441+16	248	39950F98	Anne Florence - Rosa-esmaecida
+E98E7441+16	249	978BD9D5	Anne Florence - Cerceta
+E98E7441+16	250	A29C60AB	Anne Florence - Prata
+E98E7441+16	251	E9409A85	Oskar Wolff - Rosa-esmaecida
+E98E7441+16	252	954E7F7A	Oskar Wolff - Cerceta
+26C82620+16	0	26C82620	Ayokunumi Kasimu - Padrão
+26C82620+16	1	9AEEF9FB	Lupin Juarez - Padrão
+26C82620+16	2	5E91EAF4	Gerry Northgate - Padrão
+26C82620+16	3	CE7AA2D1	Sue Prettyman - Padrão
+26C82620+16	4	635EBD15	Escudo - Rosa-esmaecida
+26C82620+16	5	CCA7728F	Escudo - Cerceta
+26C82620+16	6	A901CA35	Escudo - Ouro
+26C82620+16	7	7206C01A	Escudo - Prata
+26C82620+16	8	26446C84	Escudo - Bronze
+26C82620+16	9	FF4754A5	Randolph Topolski - Ouro
+26C82620+16	10	4D6E3AA6	Randolph Topolski - Prata
+26C82620+16	11	45C22C5F	Randolph Topolski - Bronze
+26C82620+16	12	48FD6808	Laki Maivia - Ouro
+26C82620+16	13	D682E892	Laki Maivia - Prata
+26C82620+16	14	BD7CD441	Laki Maivia - Bronze
+26C82620+16	15	D0866A27	Rider Butler - Ouro
+26C82620+16	16	2C8E62A1	Rider Butler - Prata
+26C82620+16	17	2F319DC8	Rider Butler - Bronze
+26C82620+16	18	010FB75B	Maximus Goldbart - Amarela
+26C82620+16	19	87FD434F	Maximus Goldbart - Vermelho-profunda
+26C82620+16	20	DA23B97A	Maximus Goldbart - Prata
+26C82620+16	21	555CD5CD	Dravy Mease - Amarela
+26C82620+16	22	DD7F8869	Dravy Mease - Vermelho-profunda
+26C82620+16	23	5631C78E	Dravy Mease - Prata
+26C82620+16	24	4DCDC1FF	Sione Apa - Amarela
+26C82620+16	25	5E111556	Sione Apa - Vermelho-profunda
+26C82620+16	26	D4447384	Sione Apa - Prata
+3CE7154A+16	0	3CE7154A	Anthony Ross - Prata
+3CE7154A+16	1	5072080E	Anthony Ross - Rosa-esmaecida
+3CE7154A+16	2	515304C0	Anthony Ross - Verde
+3CE7154A+16	3	5D223021	Georgie Macklerath - Bronze
+3CE7154A+16	4	7994DF56	Georgie Macklerath - Prata
+3CE7154A+16	5	4D65D19B	Nicky McVee - Bronze
+3CE7154A+16	6	E9CB7BCB	Dylan Ezequiel Mack Jr. - Ouro
+3CE7154A+16	7	E0E929CF	Nicky McVee - Ouro
+3CE7154A+16	8	6EAB07B0	Leroy Rook - Prata
+3CE7154A+16	9	62CB5E4A	Nicky McVee - Prata
+3CE7154A+16	10	149F5044	Leroy Rook - Bronze
+3CE7154A+16	11	F77FB98D	Leroy Rook - Ouro
+3CE7154A+16	12	A5E14F54	Lloyd Robinson - Padrão
+3CE7154A+16	13	63628E7A	Carl Camp - Padrão
+3CE7154A+16	14	58818A33	Marquise Bernard - Padrão
+3CE7154A+16	15	CCAC60B4	Oluwa Mohammed - Padrão
+3CE7154A+16	16	5967ECC3	Santiago Lopez - Padrão
+3CE7154A+16	17	BAF3CBA4	Nikkander Orlov - Prata
+3CE7154A+16	18	A231350D	Jackson Belton - Padrão
+3CE7154A+16	19	584B55A6	Nikkander Orlov - Roxa
+3CE7154A+16	20	0D88F318	Nikkander Orlov - Amarela
+3CE7154A+16	21	991266E0	Jakob Markic - Prata
+3CE7154A+16	22	68E1D5F4	Jakob Markic - Amarela
+3CE7154A+16	23	5E649FC3	Jakob Markic - Roxa
+3CE7154A+16	24	E16A93CB	Damarion Carter - Prata
+3CE7154A+16	25	1CF5C466	Damarion Carter - Amarela
+3CE7154A+16	26	12DF5CC7	Damarion Carter - Roxa
+3CE7154A+16	27	759873B6	Chibuike Bello - Bronze
+3CE7154A+16	28	1C1F8026	Chibuike Bello - Prata
+3CE7154A+16	29	DBF1AF3F	Chibuike Bello - Ouro
+3CE7154A+16	30	808E9D20	Terrance Ericks - Bronze
+3CE7154A+16	31	437A3781	Terrance Ericks - Prata
+3CE7154A+16	32	89637F50	Terrance Ericks - Ouro
+3CE7154A+16	33	C4F5A57B	Quinton Allen - Bronze
+3CE7154A+16	34	0C673DB7	Quinton Allen - Prata
+3CE7154A+16	35	70587277	Quinton Allen - Ouro
+3CE7154A+16	36	226A0304	Asher Rodriguez - Padrão
+3CE7154A+16	37	EA3C7CE9	Wenyen Deng - Padrão
+3CE7154A+16	38	E429C235	Lamont Berry - Padrão
+3CE7154A+16	39	CEB3C854	D'Angelou Miles - Padrão
+3CE7154A+16	40	21144E3D	Dimitri Petrov - Padrão
+3CE7154A+16	41	34933F66	Taylor Blanc - Padrão
+3CE7154A+16	42	2600AB73	Alexander Avain - Prata
+3CE7154A+16	43	B81C40F6	Alexander Avain - Laranja-clara
+3CE7154A+16	44	9975B46E	Remy Herbert - Azul-marinho
+3CE7154A+16	45	32F7896B	Alexander Avain - Azul-marinho
+3CE7154A+16	46	0903D073	Remy Herbert - Prata
+3CE7154A+16	47	48B77985	Rion Yapa - Prata
+3CE7154A+16	48	3E31C434	Remy Herbert - Laranja-clara
+3CE7154A+16	49	3EEE66D2	Rion Yapa - Azul-marinho
+3CE7154A+16	50	83EF8755	Rion Yapa - Laranja-clara
+3CE7154A+16	51	675D1D14	Lev Volkov - Bronze
+3CE7154A+16	52	2E558E5A	Lev Volkov - Prata
+3CE7154A+16	53	F5C991F8	Lev Volkov - Ouro
+3CE7154A+16	54	6FB57B16	Demario Richardson - Bronze
+3CE7154A+16	55	65A595C3	Demario Richardson - Prata
+3CE7154A+16	56	FB9AD7FD	Noah Marcus - Bronze
+3CE7154A+16	57	8C28C2EC	Demario Richardson - Ouro
+3CE7154A+16	58	C1892BD4	Noah Marcus - Prata
+3CE7154A+16	59	F3979BFC	Noah Marcus - Ouro
+3CE7154A+16	60	51DFCBA4	Manniken Stills - Padrão
+3CE7154A+16	61	4FD9F1AD	Jacob Schneeman - Padrão
+3CE7154A+16	62	2EB02A13	Ali Zeidan - Padrão
+3CE7154A+16	63	C4D94EC3	Reggie Pierce - Padrão
+3CE7154A+16	64	EEA77696	Delord Nathan Alford - Padrão
+3CE7154A+16	65	F81CBCBC	Tusi Taufua - Verde
+3CE7154A+16	66	155F20A7	Gouwan Marcus - Padrão
+3CE7154A+16	67	3DC133A9	Tusi Taufua - Rosa-esmaecida
+3CE7154A+16	68	2ED124E7	Tusi Taufua - Prata
+3CE7154A+16	69	DC5EA7A6	John Morgan - Prata
+3CE7154A+16	70	F8F56E89	John Morgan - Verde
+3CE7154A+16	71	C9B0133C	John Morgan - Rosa-esmaecida
+67B0D772+16	0	67B0D772	Otis Adams - Laranja
+67B0D772+16	1	A5789394	Otis Adams - Cerceta
+67B0D772+16	2	52203263	Otis Adams - Prata
+67B0D772+16	3	2CEB1D4E	Beck R. Heffer - Laranja
+67B0D772+16	4	4E2E7190	Beck R. Heffer - Cerceta
+67B0D772+16	5	4D05C6D9	Beck R. Heffer - Prata
+67B0D772+16	6	7818D5A1	Kyle Lewicki - Laranja
+67B0D772+16	7	AE1B4DDC	Kyle Lewicki - Cerceta
+67B0D772+16	8	ED7C3D81	Christoph Schulz - Padrão
+67B0D772+16	9	BB4F7867	Kyle Lewicki - Prata
+67B0D772+16	10	EB004D72	Antoine Bello - Padrão
+67B0D772+16	11	DCD90830	Andre Stevenson - Padrão
+67B0D772+16	12	E719B664	Branko Roncevic - Padrão
+67B0D772+16	13	B9E6E094	Carl Kasey - Padrão
+67B0D772+16	14	7D4A0AD6	Bryson Powers - Padrão
+67B0D772+16	15	0F5BC280	Anthony Herndon - Ouro
+67B0D772+16	16	78830409	Anthony Herndon - Prata
+67B0D772+16	17	9B4B59B8	Carlos Larios - Prata
+67B0D772+16	18	06BFC6F2	Anthony Herndon - Bronze
+67B0D772+16	19	05D3D9B1	Carlos Larios - Ouro
+67B0D772+16	20	2BD3BE62	Mario Rugama - Azul-marinho
+67B0D772+16	21	8B3F214D	Mario Rugama - Vermelho-profunda
+67B0D772+16	22	852EBB34	Carlos Larios - Bronze
+67B0D772+16	23	F1863692	Franklin Turner - Ouro
+67B0D772+16	24	2C7DE9A1	Franklin Turner - Prata
+67B0D772+16	25	2F3822F4	Franklin Turner - Bronze
+67B0D772+16	26	93D74D62	Samuel Buono - Azul-marinho
+67B0D772+16	27	EB7BC886	Samuel Buono - Vermelho-profunda
+67B0D772+16	28	CA0AB1D0	Samuel Buono - Prata
+67B0D772+16	29	63D7107B	Jonah Clemmons - Azul-marinho
+67B0D772+16	30	4C0C97F9	Jonah Clemmons - Vermelho-profunda
+67B0D772+16	31	0DFC8AB0	Jonah Clemmons - Prata
+67B0D772+16	32	E39DDD8B	Terrence Jackson - Azul-marinho
+67B0D772+16	33	4A34C251	Terrence Jackson - Vermelho-profunda
+67B0D772+16	34	D6D65E91	Terrence Jackson - Prata
+67B0D772+16	35	A2CDABC8	Jesus De Fuente - Padrão
+67B0D772+16	36	95ACE1AA	Xavier Gomez - Padrão
+67B0D772+16	37	2315BE52	Miguel Ayala - Padrão
+67B0D772+16	38	0DE6A29A	Si-Woo Choo - Padrão
+67B0D772+16	39	88099F20	Victor Maravilla - Padrão
+67B0D772+16	40	F889D215	Aoi Watanabe - Padrão
+67B0D772+16	41	441BB4DC	Ichiro Yamada - Ouro
+67B0D772+16	42	AAEFF334	Ichiro Yamada - Prata
+67B0D772+16	43	7E40EDF3	Ichiro Yamada - Bronze
+67B0D772+16	44	E608FF92	Lalo Velasco - Ouro
+67B0D772+16	45	025ED890	Lalo Velasco - Prata
+67B0D772+16	46	061FAC9B	Lalo Velasco - Bronze
+67B0D772+16	47	3D233130	Blake Balls - Ouro
+67B0D772+16	48	5C01FDA8	Blake Balls - Prata
+67B0D772+16	49	9BA7C25E	Blake Balls - Bronze
+67B0D772+16	50	DD03CD61	Christian Freeman - Azul-marinho
+67B0D772+16	51	838C8CF1	Christian Freeman - Vermelho-profunda
+67B0D772+16	52	2D0677DF	Christian Freeman - Prata
+67B0D772+16	53	73A1CFC3	Duke King - Azul-marinho
+67B0D772+16	54	4C728DB6	Duke King - Vermelho-profunda
+67B0D772+16	55	AED8C9F4	Duke King - Prata
+67B0D772+16	56	83B6AC32	Juan Carlos Garcia - Padrão
+67B0D772+16	57	5FDF0660	Mario Rugama - Prata
+67B0D772+16	58	ACA237ED	Steven Kendricks - Padrão
+67B0D772+16	59	DAB99F75	Christian Delgado - Padrão
+67B0D772+16	60	2A243A3A	Seo-Jun Kim - Padrão
+67B0D772+16	61	2B0478B0	Ricardo Zamudio - Padrão
+67B0D772+16	62	99273A0A	Garth Buxton - Padrão
+67B0D772+16	63	12790968	Julian Hall - Padrão
+67B0D772+16	64	5E1B9C6E	Thunder Lee - Padrão
+67B0D772+16	65	4F917321	Bill Norton - Padrão
+67B0D772+16	66	7628B200	Ulysses Whitlock - Ouro
+67B0D772+16	67	7975FC3D	Ulysses Whitlock - Prata
+67B0D772+16	68	0CBF5643	Ulysses Whitlock - Bronze
+67B0D772+16	69	0D580C72	Mateo Caballero - Ouro
+67B0D772+16	70	CFDDD462	Mateo Caballero - Prata
+67B0D772+16	71	03E0F65E	Mateo Caballero - Bronze
+67B0D772+16	72	1F3379B9	Julian Cruz - Ouro
+67B0D772+16	73	D7DE76B4	Julian Cruz - Prata
+67B0D772+16	74	F6C9F4CB	Julian Cruz - Bronze
+67B0D772+16	75	99F9EAF6	Harold Toye - Azul-clara
+67B0D772+16	76	3A6D15C5	Harold Toye - Rosa
+67B0D772+16	77	6A7F9160	Harold Toye - Prata
+67B0D772+16	78	A7CF598A	Elias Delgado - Azul-clara
+67B0D772+16	79	24882221	Elias Delgado - Rosa
+67B0D772+16	80	02405BE8	Elias Delgado - Prata
+67B0D772+16	81	D938D3A2	Angel Cienfuegos - Azul-clara
+67B0D772+16	82	07E515BD	Angel Cienfuegos - Rosa
+67B0D772+16	83	AE17F614	Angel Cienfuegos - Prata
+67B0D772+16	84	47356C6C	Charlie Spears - Padrão
+67B0D772+16	85	92B95C68	Sammy Woodsworth - Padrão
+67B0D772+16	86	86FCCDFA	Jude Flores - Padrão
+D91C0B2B+128	0	D91C0B2B	Chip - Padrão
+D91C0B2B+128	1	8E8B1D58	Ratface - Roxa
+D91C0B2B+128	2	537C3602	Ratface - Bordô
+D91C0B2B+128	3	C6643117	Ratface - Azul
+D91C0B2B+128	4	DC900C97	Dedada - Roxa
+D91C0B2B+128	5	D200A153	Dedada - Bordô
+D91C0B2B+128	6	C6616B4F	Dedada - Azul
+D91C0B2B+128	7	B239231E	iFred - Roxa
+D91C0B2B+128	8	AF84929F	iFred - Bordô
+D91C0B2B+128	9	1D5221B4	iFred - Azul
+D91C0B2B+128	10	2EF563BC	Illumifode - Roxa
+D91C0B2B+128	11	1C0DBA86	Illumifode - Bordô
+D91C0B2B+128	12	3F905BBF	Illumifode - Azul
+D91C0B2B+128	13	4BF746C0	Capitão Kreuks - Roxa
+D91C0B2B+128	14	91BD8F82	Capitão Kreuks - Bordô
+D91C0B2B+128	15	00AC5F01	Capitão Kreuks - Azul
+D91C0B2B+128	16	9EBE8542	Rolinha - Roxa
+D91C0B2B+128	17	3942BADA	Rolinha - Bordô
+D91C0B2B+128	18	6F4582EE	Rolinha - Azul
+D91C0B2B+128	19	5D9CB39A	Ratomóvel - Roxa
+D91C0B2B+128	20	8BBC3D32	Ratomóvel - Bordô
+D91C0B2B+128	21	DC4F3EF7	Ratomóvel - Azul
+D91C0B2B+128	22	EC017107	Todd - Roxa
+D91C0B2B+128	23	7AB1667C	Todd - Bordô
+D91C0B2B+128	24	098AF602	Todd - Azul
+D91C0B2B+128	25	FEF89DDA	Lacrola - Roxa
+D91C0B2B+128	26	0EB577A1	Lacrola - Bordô
+D91C0B2B+128	27	8F37D463	Lacrola - Azul
+D91C0B2B+128	28	9E2266A3	A Morte do Rolinha - Roxa
+D91C0B2B+128	29	1188F562	A Morte do Rolinha - Bordô
+D91C0B2B+128	30	238528F0	A Morte do Rolinha - Azul
+D91C0B2B+128	31	E02DF49B	Dupla Desastrosa - Roxa
+D91C0B2B+128	32	7E461B9E	Dupla Desastrosa - Bordô
+D91C0B2B+128	33	5E2BB105	Dupla Desastrosa - Azul
+D91C0B2B+128	34	7002A2B0	Traição na Era de Prata - Roxa
+D91C0B2B+128	35	8A96CD39	Traição na Era de Prata - Bordô
+D91C0B2B+128	36	E40CC153	Traição na Era de Prata - Azul
+D91C0B2B+128	37	A1C126C5	Bichama - Vermelha
+D91C0B2B+128	38	30162A3C	Bichama - Branca
+D91C0B2B+128	39	B8E2608A	Bichama - Azul
+D91C0B2B+128	40	34AB35E4	DireitAsa - Vermelha
+D91C0B2B+128	41	C09F63A6	DireitAsa - Branca
+D91C0B2B+128	42	E24CAA3B	DireitAsa - Azul
+D91C0B2B+128	43	A8B0F874	Presidente Bucha - Vermelha
+D91C0B2B+128	44	8129963C	Presidente Bucha - Branca
+D91C0B2B+128	45	7D979B09	Presidente Bucha - Azul
+D91C0B2B+128	46	CE9F9858	Tiozão Sam - Vermelha
+D91C0B2B+128	47	4A16045D	Tiozão Sam - Branca
+D91C0B2B+128	48	097646B9	Tiozão Sam - Azul
+D91C0B2B+128	49	6D8A2B11	A Mulher Instruída - Vermelha
+D91C0B2B+128	50	4F9D7C7A	A Mulher Instruída - Branca
+D91C0B2B+128	51	CFD49D2A	A Mulher Instruída - Azul
+D91C0B2B+128	52	E94D3E71	Elu - Vermelha
+D91C0B2B+128	53	B3EFC003	Elu - Branca
+D91C0B2B+128	54	1639E31A	Elu - Azul
+D91C0B2B+128	55	FDB60EF0	Presidente Quinn - Vermelha
+D91C0B2B+128	56	8E20947F	Presidente Quinn - Branca
+D91C0B2B+128	57	F9AF6CB0	Presidente Quinn - Azul
+D91C0B2B+128	58	89EAC83E	Imigrantasma - Vermelha
+D91C0B2B+128	59	7945BDCD	Imigrantasma - Branca
+D91C0B2B+128	60	B262B93D	Imigrantasma - Azul
+D91C0B2B+128	61	61B0E851	Monster Truck do DireitAsa - Vermelha
+D91C0B2B+128	62	902A86A0	Monster Truck do DireitAsa - Branca
+D91C0B2B+128	63	9680E62C	Monster Truck do DireitAsa - Azul
+D91C0B2B+128	64	4A9A3058	DireitAsa vs. EsquerdAsa - Vermelha
+D91C0B2B+128	65	E5F55BAB	DireitAsa vs. EsquerdAsa - Branca
+D91C0B2B+128	66	8EE535C9	DireitAsa vs. EsquerdAsa - Azul
+D91C0B2B+128	67	0A7A1865	Bichama e DireitAsa - Vermelha
+D91C0B2B+128	68	A1726110	Bichama e DireitAsa - Branca
+D91C0B2B+128	69	85C0A816	Bichama e DireitAsa - Azul
+D91C0B2B+128	70	4F270065	Tiozão Sam e Presidente Bucha - Vermelha
+D91C0B2B+128	71	CB0631AA	Tiozão Sam e Presidente Bucha - Branca
+D91C0B2B+128	72	6F5E60A2	Tiozão Sam e Presidente Bucha - Azul
+D91C0B2B+128	73	3871B82A	Cápsula - Azul-clara
+D91C0B2B+128	74	5294F00F	Cápsula - Rosa
+D91C0B2B+128	75	6114195B	Cápsula - Laranja
+D91C0B2B+128	76	E8617E0B	General Cirurgião - Azul-clara
+D91C0B2B+128	77	DC2DCD96	General Cirurgião - Rosa
+D91C0B2B+128	78	5BA22FAD	General Cirurgião - Laranja
+D91C0B2B+128	79	0A5F276F	Diagnose - Azul-clara
+D91C0B2B+128	80	A8373218	Diagnose - Rosa
+D91C0B2B+128	81	43400B21	Diagnose - Laranja
+D91C0B2B+128	82	577D19CF	Efeito Colateral - Azul-clara
+D91C0B2B+128	83	2A31FB5B	Efeito Colateral - Rosa
+D91C0B2B+128	84	0183CAF3	Efeito Colateral - Laranja
+D91C0B2B+128	85	F33D98B8	Vacirine - Azul-clara
+D91C0B2B+128	86	6F8C53E3	Vacirine - Rosa
+D91C0B2B+128	87	108C0AF3	Vacirine - Laranja
+D91C0B2B+128	88	EBB7DA48	Dr. Placebo - Azul-clara
+D91C0B2B+128	89	82CB8B85	Dr. Placebo - Rosa
+D91C0B2B+128	90	B5896095	Dr. Placebo - Laranja
+D91C0B2B+128	91	3285F11F	Ressonância - Azul-clara
+D91C0B2B+128	92	D4162E48	Ressonância - Rosa
+D91C0B2B+128	93	B9D063E0	Ressonância - Laranja
+D91C0B2B+128	94	11AFF1E9	Fornicador - Azul-clara
+D91C0B2B+128	95	66F8927C	Fornicador - Rosa
+D91C0B2B+128	96	8AD04A5E	Fornicador - Laranja
+D91C0B2B+128	97	424A74F9	Hilariosso - Azul-clara
+D91C0B2B+128	98	E1F42C14	Hilariosso - Rosa
+D91C0B2B+128	99	84243039	Hilariosso - Laranja
+D91C0B2B+128	100	99165A10	Feminêmese - Bronze
+D91C0B2B+128	101	8F9A1DD6	Feminêmese - Prata
+D91C0B2B+128	102	BDF7E361	Feminêmese - Ouro
+D91C0B2B+128	103	E5D65D0F	Ratface - Bronze
+D91C0B2B+128	104	0B092B1F	Ratface - Prata
+D91C0B2B+128	105	6060D25B	Ratface - Ouro
+D91C0B2B+128	106	E98E7441	DireitAsa - Bronze
+D91C0B2B+128	107	B6E2A9A7	DireitAsa - Prata
+D91C0B2B+128	108	38777C4E	DireitAsa - Ouro
+70587277+128	0	70587277	Quinton Allen - Ouro
+70587277+128	1	226A0304	Asher Rodriguez - Padrão
+70587277+128	2	EA3C7CE9	Wenyen Deng - Padrão
+70587277+128	3	CEB3C854	D'Angelou Miles - Padrão
+70587277+128	4	E429C235	Lamont Berry - Padrão
+70587277+128	5	21144E3D	Dimitri Petrov - Padrão
+70587277+128	6	34933F66	Taylor Blanc - Padrão
+70587277+128	7	2600AB73	Alexander Avain - Prata
+70587277+128	8	32F7896B	Alexander Avain - Azul-marinho
+70587277+128	9	B81C40F6	Alexander Avain - Laranja-clara
+70587277+128	10	0903D073	Remy Herbert - Prata
+70587277+128	11	9975B46E	Remy Herbert - Azul-marinho
+70587277+128	12	3E31C434	Remy Herbert - Laranja-clara
+70587277+128	13	48B77985	Rion Yapa - Prata
+70587277+128	14	3EEE66D2	Rion Yapa - Azul-marinho
+70587277+128	15	83EF8755	Rion Yapa - Laranja-clara
+70587277+128	16	675D1D14	Lev Volkov - Bronze
+70587277+128	17	2E558E5A	Lev Volkov - Prata
+70587277+128	18	F5C991F8	Lev Volkov - Ouro
+70587277+128	19	6FB57B16	Demario Richardson - Bronze
+70587277+128	20	65A595C3	Demario Richardson - Prata
+70587277+128	21	8C28C2EC	Demario Richardson - Ouro
+70587277+128	22	FB9AD7FD	Noah Marcus - Bronze
+70587277+128	23	C1892BD4	Noah Marcus - Prata
+70587277+128	24	F3979BFC	Noah Marcus - Ouro
+70587277+128	25	4FD9F1AD	Jacob Schneeman - Padrão
+70587277+128	26	51DFCBA4	Manniken Stills - Padrão
+70587277+128	27	C4D94EC3	Reggie Pierce - Padrão
+70587277+128	28	2EB02A13	Ali Zeidan - Padrão
+70587277+128	29	155F20A7	Gouwan Marcus - Padrão
+70587277+128	30	EEA77696	Delord Nathan Alford - Padrão
+70587277+128	31	2ED124E7	Tusi Taufua - Prata
+70587277+128	32	F81CBCBC	Tusi Taufua - Verde
+70587277+128	33	3DC133A9	Tusi Taufua - Rosa-esmaecida
+70587277+128	34	DC5EA7A6	John Morgan - Prata
+70587277+128	35	F8F56E89	John Morgan - Verde
+70587277+128	36	C9B0133C	John Morgan - Rosa-esmaecida
+70587277+128	37	3CE7154A	Anthony Ross - Prata
+70587277+128	38	515304C0	Anthony Ross - Verde
+70587277+128	39	5072080E	Anthony Ross - Rosa-esmaecida
+70587277+128	40	5D223021	Georgie Macklerath - Bronze
+70587277+128	41	7994DF56	Georgie Macklerath - Prata
+70587277+128	42	31F55326	Georgie Macklerath - Ouro
+70587277+128	43	E171F9A2	Dominic Brizzolato - Bronze
+70587277+128	44	411ED51E	Dominic Brizzolato - Prata
+70587277+128	45	F93E0857	Dominic Brizzolato - Ouro
+70587277+128	46	71D8461D	Maleek Rivers - Bronze
+70587277+128	47	6922A899	Maleek Rivers - Prata
+70587277+128	48	370E28E6	Maleek Rivers - Ouro
+70587277+128	49	67EFACB0	Atonga Alaalatoa - Padrão
+70587277+128	50	729A71CB	Alvin Orlowski - Padrão
+70587277+128	51	E4913175	Dartanyon Pearson - Padrão
+70587277+128	52	686F8544	Armando Ibarra Jr. - Padrão
+70587277+128	53	4E2CE494	Bruce Goosen - Padrão
+70587277+128	54	D2BDB53B	Tayson Briggs - Padrão
+70587277+128	55	38B78733	Christian Yee - Prata
+70587277+128	56	7FC1EF21	Christian Yee - Vermelho-profunda
+70587277+128	57	5CD15EB3	Christian Yee - Azul-marinho
+70587277+128	58	5467B2D2	Anthony Poke II - Prata
+70587277+128	59	63B264B3	Anthony Poke II - Vermelho-profunda
+70587277+128	60	5911609B	Anthony Poke II - Azul-marinho
+70587277+128	61	2EAC085E	James Bowery - Prata
+70587277+128	62	931E9E99	James Bowery - Vermelho-profunda
+70587277+128	63	CAAE35BF	James Bowery - Azul-marinho
+70587277+128	64	A0A753BE	B'ryan Barnett - Bronze
+70587277+128	65	533D7D4A	B'ryan Barnett - Prata
+70587277+128	66	1DFBAD65	B'ryan Barnett - Ouro
+70587277+128	67	04730232	Robbie Stine - Bronze
+70587277+128	68	C100A92C	Robbie Stine - Prata
+70587277+128	69	283423CB	Robbie Stine - Ouro
+70587277+128	70	30EB9E71	Thien Trinh - Bronze
+70587277+128	71	3E52546C	Thien Trinh - Prata
+70587277+128	72	89599BE2	Thien Trinh - Ouro
+70587277+128	73	2F50CF90	Granian Beach - Padrão
+70587277+128	74	03AA1C8B	Zander Paton - Padrão
+70587277+128	75	D0A1D183	Lionel Taber - Padrão
+70587277+128	76	C1DB695D	Tyson Brooks - Padrão
+70587277+128	77	55F89860	Benjamin Quintana - Padrão
+70587277+128	78	C705B52D	Bingo Johnson - Padrão
+70587277+128	79	D4447384	Sione Apa - Prata
+70587277+128	80	5E111556	Sione Apa - Vermelho-profunda
+70587277+128	81	4DCDC1FF	Sione Apa - Amarela
+70587277+128	82	5631C78E	Dravy Mease - Prata
+70587277+128	83	DD7F8869	Dravy Mease - Vermelho-profunda
+70587277+128	84	555CD5CD	Dravy Mease - Amarela
+70587277+128	85	DA23B97A	Maximus Goldbart - Prata
+70587277+128	86	87FD434F	Maximus Goldbart - Vermelho-profunda
+70587277+128	87	010FB75B	Maximus Goldbart - Amarela
+70587277+128	88	2F319DC8	Rider Butler - Bronze
+70587277+128	89	2C8E62A1	Rider Butler - Prata
+70587277+128	90	D0866A27	Rider Butler - Ouro
+70587277+128	91	BD7CD441	Laki Maivia - Bronze
+70587277+128	92	D682E892	Laki Maivia - Prata
+70587277+128	93	48FD6808	Laki Maivia - Ouro
+70587277+128	94	45C22C5F	Randolph Topolski - Bronze
+70587277+128	95	4D6E3AA6	Randolph Topolski - Prata
+70587277+128	96	FF4754A5	Randolph Topolski - Ouro
+70587277+128	97	26446C84	Escudo - Bronze
+70587277+128	98	7206C01A	Escudo - Prata
+70587277+128	99	A901CA35	Escudo - Ouro
+70587277+128	100	CCA7728F	Escudo - Cerceta
+70587277+128	101	635EBD15	Escudo - Rosa-esmaecida
+70587277+128	102	CE7AA2D1	Sue Prettyman - Padrão
+70587277+128	103	5E91EAF4	Gerry Northgate - Padrão
+70587277+128	104	9AEEF9FB	Lupin Juarez - Padrão
+70587277+128	105	26C82620	Ayokunumi Kasimu - Padrão
+954E7F7A+128	0	954E7F7A	Oskar Wolff - Cerceta
+954E7F7A+128	1	E9409A85	Oskar Wolff - Rosa-esmaecida
+954E7F7A+128	2	A29C60AB	Anne Florence - Prata
+954E7F7A+128	3	978BD9D5	Anne Florence - Cerceta
+954E7F7A+128	4	39950F98	Anne Florence - Rosa-esmaecida
+954E7F7A+128	5	EFDD24B9	Ellie Burke - Prata
+954E7F7A+128	6	9F5C4145	Ellie Burke - Cerceta
+954E7F7A+128	7	69C63C9C	Ellie Burke - Rosa-esmaecida
+954E7F7A+128	8	B2247035	Renata Vasquez - Prata
+954E7F7A+128	9	122217E0	Renata Vasquez - Cerceta
+954E7F7A+128	10	71832F73	Renata Vasquez - Rosa-esmaecida
+954E7F7A+128	11	A69F3D6F	Ian Harris - Prata
+954E7F7A+128	12	3724B23D	Ian Harris - Ouro
+954E7F7A+128	13	C7FF1F09	Ian Harris - Rosa-esmaecida
+954E7F7A+128	14	A776CE82	Emma Croydon - Prata
+954E7F7A+128	15	88BC8549	Emma Croydon - Ouro
+954E7F7A+128	16	FEDDE7D3	Emma Croydon - Rosa-esmaecida
+954E7F7A+128	17	BF69AAED	Leon Correo - Prata
+954E7F7A+128	18	D6637F49	Leon Correo - Ouro
+92B95C68+128	0	92B95C68	Sammy Woodsworth - Padrão
+92B95C68+128	1	86FCCDFA	Jude Flores - Padrão
+92B95C68+128	2	47356C6C	Charlie Spears - Padrão
+92B95C68+128	3	4F917321	Bill Norton - Padrão
+92B95C68+128	4	5E1B9C6E	Thunder Lee - Padrão
+92B95C68+128	5	12790968	Julian Hall - Padrão
+92B95C68+128	6	AE17F614	Angel Cienfuegos - Prata
+92B95C68+128	7	07E515BD	Angel Cienfuegos - Rosa
+92B95C68+128	8	D938D3A2	Angel Cienfuegos - Azul-clara
+92B95C68+128	9	02405BE8	Elias Delgado - Prata
+92B95C68+128	10	24882221	Elias Delgado - Rosa
+92B95C68+128	11	A7CF598A	Elias Delgado - Azul-clara
+92B95C68+128	12	6A7F9160	Harold Toye - Prata
+92B95C68+128	13	3A6D15C5	Harold Toye - Rosa
+92B95C68+128	14	99F9EAF6	Harold Toye - Azul-clara
+92B95C68+128	15	F6C9F4CB	Julian Cruz - Bronze
+92B95C68+128	16	D7DE76B4	Julian Cruz - Prata
+92B95C68+128	17	1F3379B9	Julian Cruz - Ouro
+92B95C68+128	18	03E0F65E	Mateo Caballero - Bronze
+92B95C68+128	19	CFDDD462	Mateo Caballero - Prata
+92B95C68+128	20	0D580C72	Mateo Caballero - Ouro
+92B95C68+128	21	0CBF5643	Ulysses Whitlock - Bronze
+92B95C68+128	22	7975FC3D	Ulysses Whitlock - Prata
+92B95C68+128	23	7628B200	Ulysses Whitlock - Ouro
+92B95C68+128	24	83B6AC32	Juan Carlos Garcia - Padrão
+92B95C68+128	25	99273A0A	Garth Buxton - Padrão
+92B95C68+128	26	2B0478B0	Ricardo Zamudio - Padrão
+92B95C68+128	27	2A243A3A	Seo-Jun Kim - Padrão
+92B95C68+128	28	DAB99F75	Christian Delgado - Padrão
+92B95C68+128	29	ACA237ED	Steven Kendricks - Padrão
+92B95C68+128	30	5FDF0660	Mario Rugama - Prata
+92B95C68+128	31	8B3F214D	Mario Rugama - Vermelho-profunda
+92B95C68+128	32	2BD3BE62	Mario Rugama - Azul-marinho
+92B95C68+128	33	AED8C9F4	Duke King - Prata
+92B95C68+128	34	4C728DB6	Duke King - Vermelho-profunda
+92B95C68+128	35	73A1CFC3	Duke King - Azul-marinho
+92B95C68+128	36	2D0677DF	Christian Freeman - Prata
+92B95C68+128	37	838C8CF1	Christian Freeman - Vermelho-profunda
+92B95C68+128	38	DD03CD61	Christian Freeman - Azul-marinho
+92B95C68+128	39	9BA7C25E	Blake Balls - Bronze
+92B95C68+128	40	5C01FDA8	Blake Balls - Prata
+92B95C68+128	41	3D233130	Blake Balls - Ouro
+92B95C68+128	42	061FAC9B	Lalo Velasco - Bronze
+92B95C68+128	43	025ED890	Lalo Velasco - Prata
+92B95C68+128	44	E608FF92	Lalo Velasco - Ouro
+92B95C68+128	45	7E40EDF3	Ichiro Yamada - Bronze
+92B95C68+128	46	AAEFF334	Ichiro Yamada - Prata
+92B95C68+128	47	441BB4DC	Ichiro Yamada - Ouro
+92B95C68+128	48	F889D215	Aoi Watanabe - Padrão
+92B95C68+128	49	88099F20	Victor Maravilla - Padrão
+92B95C68+128	50	0DE6A29A	Si-Woo Choo - Padrão
+92B95C68+128	51	2315BE52	Miguel Ayala - Padrão
+92B95C68+128	52	95ACE1AA	Xavier Gomez - Padrão
+92B95C68+128	53	A2CDABC8	Jesus De Fuente - Padrão
+92B95C68+128	54	D6D65E91	Terrence Jackson - Prata
+92B95C68+128	55	4A34C251	Terrence Jackson - Vermelho-profunda
+92B95C68+128	56	E39DDD8B	Terrence Jackson - Azul-marinho
+92B95C68+128	57	0DFC8AB0	Jonah Clemmons - Prata
+92B95C68+128	58	4C0C97F9	Jonah Clemmons - Vermelho-profunda
+92B95C68+128	59	63D7107B	Jonah Clemmons - Azul-marinho
+92B95C68+128	60	CA0AB1D0	Samuel Buono - Prata
+92B95C68+128	61	EB7BC886	Samuel Buono - Vermelho-profunda
+92B95C68+128	62	93D74D62	Samuel Buono - Azul-marinho
+92B95C68+128	63	2F3822F4	Franklin Turner - Bronze
+92B95C68+128	64	2C7DE9A1	Franklin Turner - Prata
+92B95C68+128	65	F1863692	Franklin Turner - Ouro
+92B95C68+128	66	852EBB34	Carlos Larios - Bronze
+92B95C68+128	67	9B4B59B8	Carlos Larios - Prata
+92B95C68+128	68	05D3D9B1	Carlos Larios - Ouro
+92B95C68+128	69	06BFC6F2	Anthony Herndon - Bronze
+92B95C68+128	70	78830409	Anthony Herndon - Prata
+92B95C68+128	71	0F5BC280	Anthony Herndon - Ouro
+92B95C68+128	72	7D4A0AD6	Bryson Powers - Padrão
+92B95C68+128	73	B9E6E094	Carl Kasey - Padrão
+92B95C68+128	74	E719B664	Branko Roncevic - Padrão
+92B95C68+128	75	DCD90830	Andre Stevenson - Padrão
+92B95C68+128	76	EB004D72	Antoine Bello - Padrão
+92B95C68+128	77	ED7C3D81	Christoph Schulz - Padrão
+92B95C68+128	78	BB4F7867	Kyle Lewicki - Prata
+92B95C68+128	79	AE1B4DDC	Kyle Lewicki - Cerceta
+92B95C68+128	80	7818D5A1	Kyle Lewicki - Laranja
+92B95C68+128	81	4D05C6D9	Beck R. Heffer - Prata
+92B95C68+128	82	4E2E7190	Beck R. Heffer - Cerceta
+92B95C68+128	83	2CEB1D4E	Beck R. Heffer - Laranja
+92B95C68+128	84	52203263	Otis Adams - Prata
+92B95C68+128	85	A5789394	Otis Adams - Cerceta
+92B95C68+128	86	67B0D772	Otis Adams - Laranja
+92B95C68+128	87	9DCD37F1	Dylan Ezequiel Mack Jr. - Bronze
+92B95C68+128	88	647D4F40	Dylan Ezequiel Mack Jr. - Prata
+92B95C68+128	89	E9CB7BCB	Dylan Ezequiel Mack Jr. - Ouro
+92B95C68+128	90	4D65D19B	Nicky McVee - Bronze
+92B95C68+128	91	62CB5E4A	Nicky McVee - Prata
+92B95C68+128	92	E0E929CF	Nicky McVee - Ouro
+92B95C68+128	93	149F5044	Leroy Rook - Bronze
+92B95C68+128	94	6EAB07B0	Leroy Rook - Prata
+92B95C68+128	95	F77FB98D	Leroy Rook - Ouro
+92B95C68+128	96	63628E7A	Carl Camp - Padrão
+92B95C68+128	97	A5E14F54	Lloyd Robinson - Padrão
+92B95C68+128	98	58818A33	Marquise Bernard - Padrão
+92B95C68+128	99	5967ECC3	Santiago Lopez - Padrão
+92B95C68+128	100	CCAC60B4	Oluwa Mohammed - Padrão
+92B95C68+128	101	A231350D	Jackson Belton - Padrão
+92B95C68+128	102	BAF3CBA4	Nikkander Orlov - Prata
+92B95C68+128	103	0D88F318	Nikkander Orlov - Amarela
+92B95C68+128	104	584B55A6	Nikkander Orlov - Roxa
+92B95C68+128	105	991266E0	Jakob Markic - Prata
+92B95C68+128	106	68E1D5F4	Jakob Markic - Amarela
+92B95C68+128	107	5E649FC3	Jakob Markic - Roxa
+92B95C68+128	108	E16A93CB	Damarion Carter - Prata
+92B95C68+128	109	1CF5C466	Damarion Carter - Amarela
+92B95C68+128	110	12DF5CC7	Damarion Carter - Roxa
+92B95C68+128	111	759873B6	Chibuike Bello - Bronze
+92B95C68+128	112	1C1F8026	Chibuike Bello - Prata
+92B95C68+128	113	DBF1AF3F	Chibuike Bello - Ouro
+92B95C68+128	114	808E9D20	Terrance Ericks - Bronze
+92B95C68+128	115	437A3781	Terrance Ericks - Prata
+92B95C68+128	116	89637F50	Terrance Ericks - Ouro
+92B95C68+128	117	C4F5A57B	Quinton Allen - Bronze
+92B95C68+128	118	0C673DB7	Quinton Allen - Prata
+DE306013+128	0	DE306013	Leon Correo - Rosa-esmaecida
+DE306013+128	1	46186C24	Chico Bonez - Padrão
+DE306013+128	2	46B3CC44	Judas Sterling - Padrão
+DE306013+128	3	6AE549E5	Axel Hughes - Padrão
+DE306013+128	4	E9DB31F9	Cherry O'Glade - Padrão
+DE306013+128	5	B233299C	Katie K - Padrão
+DE306013+128	6	1CBB2946	Chrissy DeAngelo - Padrão
+DE306013+128	7	C49F48CC	Luke X - Padrão
+DE306013+128	8	249C15DB	Shovel - Padrão
+DE306013+128	9	BF864E03	Blood Smith - Padrão
+DE306013+128	10	0E13CD46	L.Heavy - Padrão
+DE306013+128	11	CCD34222	J.D. Wild - Padrão
+DE306013+128	12	19DAC670	Danny McLean - Padrão
+DE306013+128	13	61D13E6D	Kalvyn - Padrão
+DE306013+128	14	31148AAA	Chastity - Padrão
+DE306013+128	15	47130B69	Crystal - Padrão
+DE306013+128	16	407B1422	Diego - Padrão
+DE306013+128	17	759B992E	Skyla - Padrão
+DE306013+128	18	D288A1A2	Bambi - Padrão
+DE306013+128	19	CABB9C7F	Boris - Bronze
+DE306013+128	20	C9ECE599	Boris - Prata
+DE306013+128	21	AF9B613E	Boris - Ouro
+DE306013+128	22	E4CB0A63	Kalisha - Bronze
+DE306013+128	23	CEFE5C73	Kalisha - Prata
+DE306013+128	24	3F3EE6FC	Kalisha - Ouro
+DE306013+128	25	698340D0	Drake - Bronze
+DE306013+128	26	B29DF0E0	Drake - Prata
+DE306013+128	27	2D059FBD	Drake - Ouro
+DE306013+128	28	5B425BA6	Beverly - Bronze
+DE306013+128	29	7183C8B1	Beverly - Prata
+DE306013+128	30	91FB76BE	Beverly - Ouro
+DE306013+128	31	2E5BE598	Angel - Bronze
+DE306013+128	32	15B72301	Angel - Prata
+DE306013+128	33	BAFAA5D3	Angel - Ouro
+DE306013+128	34	4B19D735	Sapphire - Bronze
+DE306013+128	35	B4F81009	Sapphire - Prata
+DE306013+128	36	D346EB10	Sapphire - Ouro
+DE306013+128	37	FC687176	Aimie - Rosa
+DE306013+128	38	9117BD52	Aimie - Roxa
+DE306013+128	39	7D0A7B4B	Aimie - Vermelho-profunda
+DE306013+128	40	E7296178	Braelynn - Rosa
+DE306013+128	41	B928A048	Braelynn - Roxa
+DE306013+128	42	D74B0660	Braelynn - Vermelho-profunda
+DE306013+128	43	2F5D221E	Chrissie - Rosa
+DE306013+128	44	1BAC2D4E	Chrissie - Roxa
+DE306013+128	45	65A0FDD0	Chrissie - Vermelho-profunda
+DE306013+128	46	ABA0D2BC	Lavinia - Rosa
+DE306013+128	47	6E934365	Lavinia - Roxa
+DE306013+128	48	54ECBC08	Lavinia - Vermelho-profunda
+DE306013+128	49	C4B31622	Lenora - Rosa
+DE306013+128	50	CE57660E	Lenora - Roxa
+DE306013+128	51	E7257DA8	Lenora - Vermelho-profunda
+DE306013+128	52	C2986D32	Georgia - Rosa
+DE306013+128	53	95743CC6	Georgia - Roxa
+DE306013+128	54	5B536BD7	Georgia - Vermelho-profunda
+DE306013+128	55	F4E701E5	Jesenia - Bronze
+DE306013+128	56	E8CF3A5E	Jesenia - Prata
+DE306013+128	57	004F662A	Jesenia - Ouro
+DE306013+128	58	69051A99	Clarissa - Bronze
+DE306013+128	59	93A5DEC7	Clarissa - Prata
+DE306013+128	60	8AACE121	Clarissa - Ouro
+DE306013+128	61	3D6B815E	Meghan - Bronze
+DE306013+128	62	4702FB2E	Meghan - Prata
+DE306013+128	63	ABB12925	Meghan - Ouro
+DE306013+128	64	C9F76DE5	Serena - Bronze
+DE306013+128	65	F8FA6AB5	Serena - Prata
+DE306013+128	66	BBE76628	Serena - Ouro
+DE306013+128	67	FF1B0088	Louise - Bronze
+DE306013+128	68	E599B358	Louise - Prata
+DE306013+128	69	97ED64CF	Louise - Ouro
+DE306013+128	70	C59EBB1C	Julia - Bronze
+DE306013+128	71	A35D2D24	Julia - Prata
+DE306013+128	72	6C532ED8	Julia - Ouro
+DE306013+128	73	9E01D11F	Kadisha - Vermelho-profunda
+DE306013+128	74	A2C29BEA	Kadisha - Roxa
+DE306013+128	75	66C1F9E5	Kadisha - Rosa
+DE306013+128	76	0B3AC213	Kelly - Vermelho-profunda
+DE306013+128	77	A42A186C	Kelly - Roxa
+DE306013+128	78	E23602D6	Kelly - Rosa
+DE306013+128	79	439CB022	Christel - Vermelho-profunda
+DE306013+128	80	53C6C6C5	Christel - Roxa
+DE306013+128	81	36C0C54D	Christel - Rosa
+DE306013+128	82	3EBDEDF4	Brianna Blue - Vermelho-profunda
+DE306013+128	83	ADB39921	Brianna Blue - Roxa
+DE306013+128	84	75DF15B2	Brianna Blue - Rosa
+DE306013+128	85	C5E68CAF	Malena - Vermelho-profunda
+DE306013+128	86	F2991444	Malena - Roxa
+DE306013+128	87	743FD232	Malena - Rosa
+DE306013+128	88	57774AFE	Jemila - Vermelho-profunda
+DE306013+128	89	09F68107	Jemila - Roxa
+DE306013+128	90	1F35CF76	Jemila - Rosa
+DE306013+128	91	265C5333	Zaria "RI RI" Luckett - Bronze
+DE306013+128	92	A5F95E1F	Zaria "RI RI" Luckett - Prata
+DE306013+128	93	C5677F21	Zaria "RI RI" Luckett - Ouro
+DE306013+128	94	2129973A	MonaLi$a - Bronze
+DE306013+128	95	4089BABB	MonaLi$a - Prata
+DE306013+128	96	91CC9C06	MonaLi$a - Ouro
+DE306013+128	97	582AE0B2	Lexi Campbell - Bronze
+DE306013+128	98	2B56264F	Lexi Campbell - Prata
+DE306013+128	99	247EF803	Lexi Campbell - Ouro
+DE306013+128	100	011BCD1E	Vanessa - Bronze
+DE306013+128	101	8B84904F	Vanessa - Prata
+DE306013+128	102	CC1C0C00	Vanessa - Ouro
+DE306013+128	103	3A249E68	Pricilla Pace - Bronze
+DE306013+128	104	773DF4D1	Pricilla Pace - Prata
+DE306013+128	105	181E0D88	Pricilla Pace - Ouro
+DE306013+128	106	8670C4D1	Jada Watts - Bronze
+DE306013+128	107	ACDCF8C9	Jada Watts - Prata
+DE306013+128	108	187EAED1	Jada Watts - Ouro
+DE306013+128	109	A8C93E54	Vicki - Padrão
+DE306013+128	110	BFE4BC01	Nicole - Padrão
+DE306013+128	111	887FFEF8	Harley - Padrão
+DE306013+128	112	56239D87	Thelma - Padrão
+DE306013+128	113	38845506	Amber - Padrão
+DE306013+128	114	0BB1A300	Kandi - Padrão
+DE306013+128	115	E1750EDA	Crystal - Padrão
+DE306013+128	116	B1546AE4	Tracy - Padrão
+DE306013+128	117	5F1CB75A	Nevaeh - Padrão
+DE306013+128	118	1E0BB066	Perla - Padrão
+DE306013+128	119	F4752C8B	Cleo - Padrão
+DE306013+128	120	50D26808	Daisy - Padrão
+DE306013+128	121	5EF96B24	Lucky - Padrão
+DE306013+128	122	89A93886	Cyrus - Padrão
+DE306013+128	123	0E0AFDBC	Jason - Padrão
+DE306013+128	124	7DA1611B	Mario - Padrão
+DE306013+128	125	CADF0A03	Lance - Padrão

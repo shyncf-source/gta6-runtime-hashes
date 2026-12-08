@@ -81,7 +81,7 @@ A district name is kept when it appears as a place-name suffix on at least two p
 
 Outfits of NPCs found in memory. `look` is the 12-byte look value, and `outfit` is its first 4 bytes. An earlier version also listed "labels": 4-byte values near the outfit that matched the text table. They turned out to be coincidences (vehicle names, radio, UI text) and were removed.
 
-### `pois.tsv`: map points with a kind
+### `pois/`: map points with a kind
 
 24-byte records:
 
@@ -109,17 +109,19 @@ Only runs of at least 3 valid records, 24 bytes apart, are kept. The game keeps 
 | 24 | interaction points (drive-thru speakers, counters) |
 | 25 | homes and garages |
 
-`pois.tsv` and `places.tsv` are two different game tables that overlap. About half of the places sit within 15 m of a POI; the rest (bridges, depots, labs…) never get a map icon.
+Each kind is one file in `pois/`, named from the table above (for example kind 21 → `businesses.tsv`).
 
-### `items.tsv`: item lists
+`pois/` and `places.tsv` are two different game tables that overlap. About half of the places sit within 15 m of a POI; the rest (bridges, depots, labs…) never get a map icon.
+
+### `items/`: item lists
 
 The item database keeps sorted lists of u32 item hashes, and an item's hash is its text label. A list is accepted when:
 - it is a strictly ascending run of at least 20 u32 values;
 - more than 70% of its values are labels in the text table.
 
-Addresses change between runs, so a list is identified by its first item hash and its length (for example `001C44E7+438`). Five lists were found, 749 items in total: consumables (438), two weapon and equipment lists (130 and 131), drinks and food (25), and melee weapons (25).
+Addresses change between runs, so a list is identified by its first item hash and its length (for example `001C44E7+438`). Six lists were found, 769 items in total: consumables (438), two weapon and equipment lists (130 and 131), drinks and food (25), melee weapons (25) and weapons (20). Each list is one file in `items/`.
 
-### `shops.tsv`: shops
+### `shops/`: shops
 
 20-byte records:
 
@@ -134,6 +136,7 @@ In these records, bytes 1–3 of `flags` are equal and nonzero.
 3. **Name:** for each `shop_id`, the u32 8 bytes before an occurrence of that id in memory is a text label.
 4. **Position:** taken from the POI with the same label. It is 0, 0, 0 when there is none.
 5. **Type and subtype:** named from the game's strings, confirmed by joaat. They are left as hex when no string matches.
+6. **Files:** one file per type in `shops/`. Types left as hex got a file name from their shops (for example `51029D88` → `pawn_and_gun`).
 
 ### `vehicles.tsv`: vehicle models
 
@@ -151,6 +154,45 @@ In these records, bytes 1–3 of `flags` are equal and nonzero.
 4. **Missing texts.** About 30 display names are not in our text table yet, so their `text` is empty.
 
 **Cross-check (comparison only, not a source).** After the extraction, the keys were compared with a public native/model database. All 327 keys and all 327 names match.
+
+### Any table of labels: `map_points/` and `label_tables/`
+
+The sections above each needed a known entry shape. This scan finds tables of text labels **whatever their layout**.
+
+1. **Label hits.** Read every u32 in the game's data regions and keep the ones that are hashes in the text table. One pass finds about 490,000 hits.
+2. **Tables.**
+   - For each stride from 4 to 4092 bytes (multiples of 4), chain hits that are exactly one stride apart.
+   - A chain of at least 8 labels, with at least 60% of them distinct, is a table.
+   - Each label belongs to one table: the one with the smallest stride.
+   - About 16,500 tables are found, about 12,100 after removing copies and subsets.
+3. **Table id.** The id is the first label hash + the stride (for example `C6B06619+24`). When a table grows in a later pass, it keeps its old id if it has the same kind and stride and shares at least half of its labels (Jaccard ≥ 0.5) or contains at least 80% of the old labels. So ids stay the same between passes.
+4. **Coordinates.**
+   - Read the records around each label: one stride before and one stride after.
+   - Look for a float triple {x, y, z} at a fixed offset from the label.
+   - The offset counts when, in at least 80% of the records, |x| and |y| < 20,000, |z| < 3,000, the point is not at the origin, and x varies between records.
+
+**Map points** are the records of every table with a coordinate offset. Some tables pass the float test but hold other numbers, so a whole table is rejected when any of these holds:
+- more than 50% of records have y == 0, or more than 50% have z == 0 (on-screen layout, such as elevator menus);
+- more than 50% of consecutive records have z[i] == x[i+1] (floats read at the wrong stride);
+- x is strictly monotonic and the table has more than 5 records;
+- more than 50% of records hold small whole numbers (0–1000) in x, y and z (colours or stats, for example 200/200/200).
+
+Single points with x == y == z are dropped too, and points are de-duplicated by (label, x/10, y/10).
+
+**Label tables** are the other tables with at least 15 labels. Entries keep the table's order (`index`).
+
+**Left out of both:**
+- tables whose labels are mostly vehicle names (live vehicles in the world);
+- dialogue-like tables: median text longer than 40 characters, or more than 20% of texts with emoji, hashtags or @handles, or more than 25% of texts that end like a sentence or look like chat lines.
+
+**Categories.** The game does not say what a table is, so each table got a category from its content:
+- **Seed tables:** some tables were read and named by hand (for example a list of fish). All their texts form the vocabulary of that category.
+- **Known sections:** texts already in `pois`, `shops`, `places`, `streets`, `radio`, `vehicles` and the item lists count for `locations`, `road_segments`, `radio_stations`, `vehicles` and `shop_items`.
+- **Patterns:** a few categories are found by the shape of the text, for example `(Imaculada)` / `(Boa)` / `(Arruinada)` for `animal_quality`, `↔` for `bus_routes`, or `Nº andar` for `building_floors`.
+- A table goes to the category that matches **at least 60% of its texts**. A few tables with mixed content were assigned by hand.
+- Remaining label tables with a 16-byte stride hold dialogue speaker names and go to `speakers`; remaining map tables go to `locations`.
+
+The categories are our reading of the content, not game data. If you find a table in the wrong file, please open an issue.
 
 ## Checking against other projects
 

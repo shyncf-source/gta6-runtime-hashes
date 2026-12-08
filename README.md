@@ -1,0 +1,42 @@
+# GTA VI runtime data dump: Xbox build 1.0.2.1
+
+This repository holds data read from the memory of the running game (Xbox 1.0.2.1, under the larp emulator). We collected it while building an NPC AI mod.
+
+We checked it against the public GTA VI modding projects we know of, such as VISE. Almost none of it is in them, so it may be useful to other people.
+
+**Download everything:** go to [Releases](../../releases/latest) and get the zip there. Each version of the data is one release.
+
+## Files
+
+The `.tsv` files are UTF-8 with a header row, one entry per line and tab-separated columns. GitHub shows them as searchable tables.
+
+| File | Entries | Columns |
+|---|---|---|
+| [`data/texts.tsv`](data/texts.tsv) | 61,618 | `hash`, `text` (the game's text table) |
+| [`data/streets.tsv`](data/streets.tsv) | 2,206 | `hash`, `street` |
+| [`data/radio.tsv`](data/radio.tsv) | 1,695 | `hash`, `name` (song, artist or station) |
+| [`data/scenarios.tsv`](data/scenarios.tsv) | 742 | `hash`, `scenario` (NPC scenario names, each checked against the game's own scenario table) |
+| [`data/places.tsv`](data/places.tsv) | 1,108 | `name`, `x`, `y`, `z`, `label` (named map places) |
+| [`data/districts.tsv`](data/districts.tsv) | 290 points, 33 districts | `district`, `x`, `y`, `nearest_place`. The district of any position is the district of its nearest points. |
+| [`data/npc_outfits.json`](data/npc_outfits.json) | 64 | outfit hash (first 4 bytes of the look), full look bytes, and the text labels found near it |
+| [`data/meta.json`](data/meta.json) | — | counts, section descriptions, overlap check |
+
+## Notes
+
+- **Language:** the strings are the game's **Brazilian Portuguese (pt-BR)** localisation. The hashes do not depend on the language, so you can join them with the text of other languages.
+- **Hashes:** 32-bit, upper-case hex, as the game stores them.
+- **Escapes:** a tab, newline or backslash inside a value is written as `\t`, `\n` or `\\`. Only two texts have one.
+- **Source:** everything was observed live in memory. Nothing comes from static RE or from other projects' data.
+- **Overlap with public projects** (checked 2026-12-08):
+
+  | Section | Already public |
+  |---|---|
+  | texts | 24 of a 3,000 sample |
+  | street names | 53 of 1,541 (1 hash) |
+  | scenarios | 2 of 742 |
+  | radio | 93 of 1,580 |
+  | districts | 11 of 33 names, with no positions |
+
+## Licence
+
+This is shared for modding research and contains no game files. The strings and names are game text and belong to their owner. Credit is welcome but not required.

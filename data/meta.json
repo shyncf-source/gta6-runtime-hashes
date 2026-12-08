@@ -1,0 +1,28 @@
+{
+ "title": "GTA VI runtime data dump (Xbox build 1.0.2.1)",
+ "description": "Data read from the memory of the running game (Xbox 1.0.2.1 under the larp emulator) while building an NPC AI mod. Not static RE: everything here was observed live in memory.",
+ "game_language": "Brazilian Portuguese (pt-BR). The strings are the game's own pt-BR localisation; the hashes are language-independent, so they can be matched to the text of other languages.",
+ "hash_format": "32-bit hashes, upper-case hex, as the game stores them",
+ "coordinates": "world x, y, z of the game",
+ "counts": {
+  "texts": 61618,
+  "streets": 2206,
+  "radio": 1695,
+  "scenarios": 742,
+  "places": 1108,
+  "districts": 33,
+  "district_points": 290,
+  "npc_outfits": 64
+ },
+ "sections": {
+  "texts": "hash -> game text string (text table read from memory)",
+  "streets": "hash -> street name",
+  "radio": "hash -> song, artist or station name",
+  "scenarios": "hash -> NPC scenario name, each checked against the game's own scenario table",
+  "places": "named map places: name, x, y, z, label hash",
+  "districts": "district -> reference points (x, y, nearest named place). The district of any position is the district of the nearest points.",
+  "npc_outfits": "outfits worn by NPCs seen in memory: outfit hash (first 4 bytes of the look), full look bytes, and the text labels found near it"
+ },
+ "overlap_with_public_projects": "Checked on 2026-12-08 against the public GTA VI modding repos we know of (VISE docs, SDK and profiles, and others): texts 24 of a 3,000 sample, street names 53 of 1,541 (1 hash), scenarios 2 of 742, radio 93 of 1,580, districts 11 of 33 names (no positions). Almost all of this is new.",
+ "license": "Shared for modding research. Contains no game files; the strings and names are game text and belong to their owner."
+}

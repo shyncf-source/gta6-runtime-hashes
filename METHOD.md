@@ -109,7 +109,7 @@ Only runs of at least 3 valid records, 24 bytes apart, are kept. The game keeps 
 | 24 | interaction points (drive-thru speakers, counters) |
 | 25 | homes and garages |
 
-Each kind is one file in `pois/`, named from the table above (for example kind 21 → `businesses.tsv`).
+Each kind is one file in `pois/`, named from the table above. Kind 21 mixes every kind of business, so it is split by name: first by name patterns (for example `Carregador de veículo elétrico` → `ev_chargers`, `Academia` → `gyms`), then by the `map_points` category of a point with the same name. Names that match nothing go to `other_businesses`.
 
 `pois/` and `places.tsv` are two different game tables that overlap. About half of the places sit within 15 m of a POI; the rest (bridges, depots, labs…) never get a map icon.
 

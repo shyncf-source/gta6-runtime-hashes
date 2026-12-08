@@ -4,6 +4,8 @@ This repository holds data read from the memory of the running game (Xbox 1.0.2.
 
 We checked it against the public GTA VI modding projects we know of, such as VISE. Almost none of it is in them, so it may be useful to other people.
 
+**How it was made:** see [METHOD.md](METHOD.md). **Contributing more indexes:** see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 **Download everything:** go to [Releases](../../releases/latest) and get the zip there. Each version of the data is one release.
 
 ## Files

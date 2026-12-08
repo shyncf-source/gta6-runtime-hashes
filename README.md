@@ -18,7 +18,7 @@ The `.tsv` files are UTF-8 with a header row, one entry per line and tab-separat
 | [`data/scenarios.tsv`](data/scenarios.tsv) | 742 | `hash`, `scenario` (NPC scenario names, each checked against the game's own scenario table) |
 | [`data/places.tsv`](data/places.tsv) | 1,108 | `name`, `x`, `y`, `z`, `label` (named map places) |
 | [`data/districts.tsv`](data/districts.tsv) | 290 points, 33 districts | `district`, `x`, `y`, `nearest_place`. The district of any position is the district of its nearest points. |
-| [`data/npc_outfits.json`](data/npc_outfits.json) | 64 | outfit hash (first 4 bytes of the look), full look bytes, and the text labels found near it |
+| [`data/npc_outfits.json`](data/npc_outfits.json) | 64 | outfit hash (first 4 bytes of the look) and the full look bytes |
 | [`data/meta.json`](data/meta.json) | — | counts, section descriptions, overlap check |
 
 ## Notes

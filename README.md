@@ -20,7 +20,7 @@ The `.tsv` files are UTF-8 with a header row, one entry per line and tab-separat
 | [`data/streets.tsv`](data/streets.tsv) | 2,193 | `hash`, `street`, `kind` (`location` 1,686, `street` 411, `region` 96: the file name is historic), `label` (the name's text label) |
 | [`data/radio.tsv`](data/radio.tsv) | 1,695 | `hash`, `name` (song, artist or station; the game's `trackid` text table) |
 | [`data/scenarios.tsv`](data/scenarios.tsv) | 742 | `hash`, `scenario` (NPC scenario names, each checked against the game's own scenario table; every hash is also in the game's scenario definition files) |
-| [`data/districts.tsv`](data/districts.tsv) | 434 points, 35 districts | `district`, `x`, `y`, `nearest_place`. The district of any position is the district of its nearest points. |
+| [`data/districts.tsv`](data/districts.tsv) | 443 points, 35 districts | `district`, `x`, `y`, `nearest_place`. The district of any position is the district of its nearest points. |
 | [`data/vehicles.tsv`](data/vehicles.tsv) | 327 | `model_hash` (64-bit), `model_name`, `model_name_guessed`, `label`, `text`, `make_label`, `make`, `class_label`, `class` |
 | [`data/npc_outfits.json`](data/npc_outfits.json) | 64 | outfit hash (first 4 bytes of the look) and the full look bytes |
 | [`data/meta.json`](data/meta.json) | — | counts, section descriptions, overlap check |
@@ -39,7 +39,7 @@ Each of these folders has one file per category. All files in a folder have the 
 
 **Checked against the game files.** Every key in `texts.tsv` was looked up in the game's own pt-BR language files (`brazilian_final`, `brazilian_story000`, `brazilian_minigame000`): all exist and all are identical (read with the escapes described under the file format below: a backslash in a text is written `\\`). The game has about 579,000 pt-BR texts, so `texts.tsv` holds about a quarter of them.
 
-The other lists were checked the same way: every `vehicles.tsv` model hash is the MurmurHash3 of its model name and every model has its model file in the game's vehicle archives; every item of every list in `items/` is in the game's item catalog; all `npc_outfits.json` outfits are in the game's population profiles; 392 of the 613 label tables with 5 or more labels have most of their labels in one game data file (the rest, mostly dialogue speaker lists, exist only at run time). Positions are the part the files confirm least: only `game_file` locations are checked against them.
+The other lists were checked the same way: every `vehicles.tsv` model hash is the MurmurHash3 of its model name and every model has its model file in the game's vehicle archives; every item of every list in `items/` is in the game's item catalog; all `npc_outfits.json` outfits are in the game's population profiles; 453 of the 686 label tables with 5 or more labels have most of their labels in one game data file (the rest, mostly dialogue speaker lists, exist only at run time). Positions are the part the files confirm least: only `game_file` locations are checked against them.
 
 **Reading the game files directly.** These lists are collected from the running game and keep growing, but much of the text can also be read straight from the game's archives with an RPF9 reader such as [SparkIV](https://github.com/reditec/SparkIV) (it exports the text tables as `key`, `table`, `text`; the `key` is the same hash as here):
 

@@ -139,7 +139,7 @@ Check against the game files: every published item is in the story pack's item c
 In these records, bytes 1–3 of `flags` are equal and nonzero.
 
 1. Start from a record whose type is `joaat("clothing")` and that has valid records on both sides.
-2. Walk both ways while the records stay valid. This gives 152 shops.
+2. Walk both ways while the records stay valid. This gives 148 shops.
 3. **Name:** for each `shop_id`, the u32 8 bytes before an occurrence of that id in memory is a text label.
 4. **Position:** taken from the POI with the same label. It is 0, 0, 0 when there is none.
 5. **Type and subtype:** named from the game's strings, confirmed by joaat. They are left as hex when no string matches.

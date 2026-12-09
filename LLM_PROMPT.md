@@ -9,6 +9,7 @@ RULES
 - Read-only. Open the emulator process with PROCESS_QUERY_INFORMATION | PROCESS_VM_READ and use ReadProcessMemory. Never write to the game's memory, inject code or change game files.
 - Never hard-code addresses. They change between emulators and runs (larp puts game data from 0x24_0000_0000). Enumerate the committed, readable regions with VirtualQueryEx and search inside them.
 - Every name you output must be verified against a table the game itself holds. A 32-bit value that happens to match a hash is NOT proof: random matches are common (an earlier dump wrongly tagged outfits with vehicle names this way).
+- Many names are also in the game's archives (texts, shop setups, map placement files; the README of this repo says where). When they are, check your table against them too and say how many match.
 - Ask me before closing the game, downloading anything or installing packages.
 
 HASH

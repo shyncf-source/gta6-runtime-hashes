@@ -1,2 +1,2 @@
-name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id
-Sapatos raros	-993.5	1494.6	4.6	438562BD	poi;map:6DE7F4B9+2688	14	06060600			
+name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id	position_check
+Sapatos raros	-993.5	1494.6	4.6	438562BD	poi;map:6DE7F4B9+2688	14	06060600				game_table

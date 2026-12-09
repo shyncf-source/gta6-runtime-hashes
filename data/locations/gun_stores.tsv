@@ -1,2 +1,2 @@
-name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id
-Quickscope	-655.3	216.8	4.4	94603B73	place;poi;map:14D08AFA+224,89686DEB+64,EB28FF69+24	21	06060612			
+name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id	position_check
+Quickscope	-655.3	216.8	4.4	94603B73	place;poi;map:14D08AFA+224,89686DEB+64,EB28FF69+24	21	06060612				game_file

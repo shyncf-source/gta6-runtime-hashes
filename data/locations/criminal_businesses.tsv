@@ -1,5 +1,4 @@
-name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id
-Comércio ilegal de tênis	-1001.4	1488.9	5.5	35846D38	map:70FF4669+240					
-Galeria de fachada para ácido	-2951.2	-6369.7	3.5	8649CD48	map:70FF4669+240					
-Laboratório em Ocean Beach	1804.2	601.2	4.5	30EA0A2A	map:70FF4669+240					
-Sala dos fundos de fachada para maconha	-6336.4	3281.0	5.8	70FF4669	map:70FF4669+240					
+name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id	position_check
+Comércio ilegal de tênis	-1001.4	1488.9	5.5	35846D38	map:70FF4669+240						near_game_location
+Galeria de fachada para ácido	-2951.2	-6369.7	3.5	8649CD48	map:70FF4669+240						near_game_location
+Laboratório em Ocean Beach	1804.2	601.2	4.5	30EA0A2A	map:70FF4669+240						near_game_location

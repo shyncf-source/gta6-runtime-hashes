@@ -1,4 +1,8 @@
 label	text	tables
+306259FB	Clube de Lama: organizador da corrida	27D085D7+4:16
+3F0F686B	Corrida de potentes	27D085D7+4:25
+CABB48DC	Corrida esportiva	27D085D7+4:26
+9F8843E2	Corrida off-road	27D085D7+4:15
 6F1DFC45	Estande curvado	F13DBBB8+4:14;7B86B5D0+24:10
 ABD9EF40	Estande cíclico	F13DBBB8+4:13;7B86B5D0+24:11
 40848EAF	Estande de 3 pontos	F13DBBB8+4:8;7B86B5D0+24:9
@@ -10,6 +14,7 @@ DF428BDA	Estande de feira	7B86B5D0+24:4
 7B86B5D0	Estande de saloon	7B86B5D0+24:0
 687B69E4	Estande de vila	F13DBBB8+4:11;7B86B5D0+24:7
 D9449166	Estande de zumbis	7B86B5D0+24:5
+BC05CAEB	Moto de corrida	27D085D7+4:27
 117B8C09	Tempo de referência superado	BDBE4CCB+544:19
 22DA7A6C	Tempo de referência superado	BDBE4CCB+544:10
 37EAEAD6	Tempo de referência superado	BDBE4CCB+544:8
@@ -35,3 +40,4 @@ F0F8B439	Tempo de referência superado	BDBE4CCB+544:15
 F14CF49B	Tempo de referência superado	BDBE4CCB+544:1
 F79A5D4B	Tempo de referência superado	BDBE4CCB+544:6
 FF554501	Tempo de referência superado	BDBE4CCB+544:3
+27D085D7	Área de caça	27D085D7+4:0

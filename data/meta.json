@@ -5,31 +5,34 @@
  "hash_format": "32-bit hashes, upper-case hex, as the game stores them",
  "coordinates": "world x, y, z of the game",
  "counts": {
-  "texts": 142742,
-  "streets": 2206,
+  "texts": 156142,
+  "streets": 2193,
   "radio": 1695,
   "scenarios": 742,
-  "places": 1444,
+  "places": 1502,
   "districts": 35,
-  "district_points": 434,
+  "district_points": 443,
   "npc_outfits": 64,
-  "pois": 1385,
-  "item_lists": 6,
-  "items": 769,
-  "shops": 152,
+  "pois": 1328,
+  "item_lists": 8,
+  "items": 834,
+  "shops": 148,
   "vehicles": 327,
-  "map_points": 3766,
-  "label_tables": 841,
-  "label_table_entries": 30587,
-  "locations": 3548,
-  "location_categories": 43,
+  "map_points": 4833,
+  "label_tables": 1000,
+  "label_table_entries": 35953,
+  "locations": 4189,
+  "items_published": 613,
+  "streets_not_in_game_file_removed": 13,
+  "location_categories": 42,
   "locations_fake_positions_removed": {
-   "impossible_positions": 16,
-   "map_rows_from_rejected_tables": 47,
-   "placeholder_positions": 60,
-   "rejected_tables": 5
+   "impossible_positions": 4,
+   "map_tables_checked": 181,
+   "moved_to_game_file_position": 41,
+   "placeholder_positions": 22,
+   "rejected_tables": 0
   },
-  "label_table_entries_published": 6921
+  "label_table_entries_published": 7023
  },
  "sections": {
   "texts": "hash -> game text string (text table read from memory)",
@@ -48,5 +51,5 @@
  },
  "overlap_with_public_projects": "Checked on 2026-12-08 against the public GTA VI modding repos we know of (VISE docs, SDK, profiles and static asset catalog, and others): texts 24 of a 3,000 sample (v1 data), street names 53 of 1,541 (1 hash), scenarios 2 of 742, radio 93 of 1,580, districts 11 of 33 names (no positions), pois 24 of 1,136, shops 1 of 139, items 22 of 595. Vehicles: all 327 model names and 64-bit keys are already in VISE's static asset catalog; this data adds the runtime confirmation, pt-BR names, make and class. Map points and label tables were not compared yet.",
  "license": "Shared for modding research. Contains no game files; the strings and names are game text and belong to their owner.",
- "layout": "locations/, items/ and label_tables/ are folders with one .tsv per category (data/<section>/<category>.tsv); category names are ours, given from each table's content. locations/ merges the game's places, POIs, shops and generic map tables: one row per location, 'sources' says which game tables it was found in. label_tables/place_names holds only place names that have no position."
+ "layout": "locations/, items/ and label_tables/ are folders with one .tsv per category (data/<section>/<category>.tsv); category names are ours, given from each table's content. locations/ merges the game's places, POIs, shops and generic map tables: one row per location, 'sources' says which game tables it was found in; 'position_check' says whether the position comes from the game's own shop / location setup files or its interiors placed on the map (game_file), a game table (game_table), a map table checked against game positions (checked_table), a map point within 60 m of a game-placed location (near_game_location) or nothing to compare (unchecked). label_tables/place_names holds only place names that have no position."
 }

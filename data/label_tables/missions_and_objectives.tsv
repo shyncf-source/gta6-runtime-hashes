@@ -43,6 +43,7 @@ E29AF524	Billy	DCA32BD5+80:86
 F934FF79	Billy	DCA32BD5+80:84
 3EC2313D	Bravado Gauntlet Hellfire	CE6EF82C+1312:4;B2833A15+72:12
 0F65B139	Brecha arquitetônica	699EA5DD+72:14
+FA1BFBCF	Brecha arquitetônica	FA1BFBCF+272:0
 2A8BFA7C	Buckingham Jubilee	75C6F564+72:12
 2CD08A9A	Bungee jumper	DCA32BD5+80:17
 DC5DF0AE	Bungee jumper	DCA32BD5+80:16
@@ -55,7 +56,7 @@ A086F078	Cachorro do Seashark	DCA32BD5+80:55
 6F9E0D6D	Carro autônomo	DCA32BD5+80:47
 8A782BA6	Carro autônomo	DCA32BD5+80:46
 217F9E1A	Casa das Keys	DCA32BD5+80:172
-5FF9FE76	Casa das Keys	DCA32BD5+80:173
+5FF9FE76	Casa das Keys	D3841A77+240:0;DCA32BD5+80:173
 3595D9B9	Caçador	DCA32BD5+80:37
 4939CB82	Caçador	DCA32BD5+80:36
 D3D05CEA	Caçador	EB47306C+16:10
@@ -81,9 +82,10 @@ B5FCBD0A	Desative o laboratório	B2833A15+72:2
 128808B6	Descobertas subaquáticas encontradas	9F37C0DD+16:14;9F37C0DD+32:14
 A19E4D2A	Destrua o laboratório de sintéticos	2DD294D5+4:5;2DD294D5+48:5;C6DC08C2+96:11
 30E4BC96	Devolva os itens do Estreito de Belpoint	B2833A15+72:11
-7C407083	Dinheiro	A6D437AF+48:14
-84B5D2CC	Dinheiro	8BFD1C07+336:3;59DE5C6C+336:11
+7C407083	Dinheiro	A6D437AF+48:14;CBBC1170+48:20
+84B5D2CC	Dinheiro	59DE5C6C+336:11
 2508E837	Distrito Kelly (norte)	9A6B339B+40:17;75C6F564+72:7
+2358CE4C	Dores privatizadas, ganhos socializados	FA1BFBCF+272:3
 01C5D832	Economize para o futuro	B2833A15+72:10
 A92918B3	Encontre o meteorito debaixo d'água	B2833A15+72:14
 FE0D7BD2	Encontre-se com a Mia	0D461993+72:6
@@ -168,6 +170,7 @@ CF6B90A6	NVL ~1~/~2~ ~BLIP_STYLE_PSI_HEALTH~	2094077E+48:2
 CC6184D4	Narcóticos vendidos para receptador	9F37C0DD+16:6;9F37C0DD+32:6
 310C580B	O Clube de Lama Caipiração tem um prêmio em dinheiro se você não tiver medo de se sujar.	2094077E+48:12
 DDFBA6AB	Objetivo	F375E1F2+336:6
+AF477E80	Oi. O Bandito, hã... sumiu.	04CEDA3C+4:14
 FE548564	Operações de gangue eliminadas	9F37C0DD+16:1;9F37C0DD+32:1
 257F31D6	Oponentes derrotados na Sinuca	9F37C0DD+16:24;9F37C0DD+32:24
 289056C5	Participe de uma corrida de rua	0D461993+72:7
@@ -189,8 +192,8 @@ DCA32BD5	Presidente Russo	DCA32BD5+80:0
 8DF8204B	Problema com gangues	DCA32BD5+80:141
 645BAD8F	Procure as três efígies	699EA5DD+72:7
 D4941AEA	Provas de tempo com drone concluídas	9F37C0DD+16:27;9F37C0DD+32:27
-98C85F2A	Prólogo	5CB7DB5C+24:4;F8FB7ACC+32:21;5CB7DB5C+96:4
-DA78A0BA	Randy	811CE82D+4:15
+98C85F2A	Prólogo	5CB7DB5C+24:4;F8FB7ACC+32:21;B8033A30+32:7;5CB7DB5C+96:4
+DA78A0BA	Randy	811CE82D+4:15;811CE82D+16:15
 CD66BE13	Rastreador	CD66BE13+4:0
 2872E9E9	Rebolar	DCA32BD5+80:69
 42CB7AD8	Rebolar	DCA32BD5+80:68
@@ -220,12 +223,14 @@ FED04F02	Roubo de carro	DCA32BD5+80:58
 AA41B184	Scattered Pines	0D461993+72:13
 5BBFAAD0	Se Borrando de Medo!	DCA32BD5+80:24
 EA283C7E	Se Borrando de Medo!	DCA32BD5+80:25
+311A69CF	Serviço de extração	FA1BFBCF+272:2
 904D026D	Sol no períneo	DCA32BD5+80:4
 AE42791E	Sol no períneo	DCA32BD5+80:5
 BB1F6E09	Surfista de carro	DCA32BD5+80:66
 DD7E8721	Surfista de carro	DCA32BD5+80:67
 F39A200A	Sêmen de chimpanzé	DCA32BD5+80:90
 9F37C0DD	Tarefas opcionais concluídas	9F37C0DD+16:0;9F37C0DD+32:0
+EBD45F40	Teatro da conformidade	FA1BFBCF+272:1
 B5A9D06A	Terraoquista	DCA32BD5+80:6
 B78CF56D	Terraoquista	DCA32BD5+80:7
 3C113127	Todos os itens valiosos encontrados	2094077E+48:9
@@ -242,6 +247,7 @@ D73089DB	Tritão	DCA32BD5+80:8
 D1DCBBE0	Veículos modelo base	9F37C0DD+16:31;9F37C0DD+32:31
 2C5D73EB	Veículos vendidos para receptador	9F37C0DD+16:10;9F37C0DD+32:10
 DED2DF88	Videogames jogados	9F37C0DD+16:23;9F37C0DD+32:23
+D4FF319A	Você aceitou os termos e condições	FA1BFBCF+272:4
 1F786862	Vá até a nova casa da Andy	B2833A15+72:3
 DD3CB651	Vá para casa e descanse	0018A952+64:38
 88FE3FB1	Vídeo de influencer	DCA32BD5+80:77

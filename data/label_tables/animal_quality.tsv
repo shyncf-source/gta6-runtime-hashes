@@ -1,801 +1,628 @@
-table	index	label	text
-007E2424+4	0	007E2424	Cariacu macho
-007E2424+4	2	036EAC8E	Touro-holandês
-007E2424+4	4	038FB580	Pantera-de-Leonida (Boa)
-007E2424+4	6	053BD42A	Guaxinim-do-norte albino (Imaculada)
-007E2424+4	8	05AC10CC	Crocodilo-americano (Boa)
-007E2424+4	10	05F42C33	Urso notável (Boa)
-007E2424+4	12	06F9797F	Pavão-azul (Imaculada)
-007E2424+4	14	08983124	Pantera-negra-encoleirada (Imaculada)
-007E2424+4	16	08F159F4	Iguana supervermelha (Imaculada)
-007E2424+4	18	096C6EE5	Lince-de-Leonida (Boa)
-007E2424+4	20	0B4AD810	Cangambá-pintado-oriental (Imaculada)
-007E2424+4	22	0B8DA305	Jacaré-americano (Boa)
-007E2424+4	24	0BF1E8BC	Iguana-azul (Boa)
-007E2424+4	26	0F5AACBA	Crocodilo-americano (Boa)
-007E2424+4	28	1119AA3E	Raposa-preta (Boa)
-007E2424+4	30	11D67023	Tartaruga-caixa-da-Costa-do-Golfo (Boa)
-007E2424+4	32	1384C816	Cariacu macho (Imaculada)
-007E2424+4	34	13A5F2D0	Gary, o jacaré (Boa)
-007E2424+4	36	1464EC4F	Nútria (Imaculada)
-007E2424+4	38	14A7B0C8	Jacaré de campo de golfe
-007E2424+4	40	15DBAE83	Ganso-do-Canadá (Boa)
-007E2424+4	42	173F20C9	Tatuetê (Imaculada)
-007E2424+4	44	18CADCFB	Cangambá-pintado-oriental (Boa)
-007E2424+4	46	194E64E7	Iguana-verde adulta (Imaculada)
-007E2424+4	48	1B818486	Lince-de-Leonida (Imaculada)
-007E2424+4	50	208149F1	Gambá-saruê-de-Gloriana (Boa)
-007E2424+4	52	21DC283C	Raposa-dourada (Imaculada)
-007E2424+4	54	230CD064	Cariacu malhado macho (Boa)
-007E2424+4	56	2A11E41C	Crocodilo-americano jovem-adulto
-007E2424+4	58	2AF4334B	Tigre-de-Bengala (Boa)
-007E2424+4	60	2D531DAF	Jacaré notável (Imaculada)
-007E2424+4	62	2DAAD74E	Coiote notável (Boa)
-007E2424+4	64	2EC408AF	Tigre-de-Bengala com coleira de diamantes (Imaculada)
-007E2424+4	66	3006E604	Gary, o jacaré (Imaculada)
-007E2424+4	68	30942078	Coelho-cauda-de-algodão-manchado (Boa)
-007E2424+4	70	322B3CB7	Jumbo, o jacaré (Boa)
-2E92CFED+4	1	33312427	Coelho-do-brejo (Imaculada)
-2E92CFED+4	3	3380BA6B	Pato malhado pintado (Boa)
-2E92CFED+4	5	34B38765	Raposa-vermelha-americana (Boa)
-2E92CFED+4	7	35BE9C27	Pantera-negra-de-Leonida
-2E92CFED+4	9	3676B702	Pantera-de-Leonida (Imaculada)
-2E92CFED+4	11	39F29F10	Cariacu fêmea
-2E92CFED+4	13	39FC3289	Sapo-cururu (Imaculada)
-2E92CFED+4	15	3A35A301	Tartaruga-mordedora (Imaculada)
-2E92CFED+4	17	3C910496	Jacaré-americano adulto
-2E92CFED+4	19	3CA65183	Lontra-de-rio-branca (Boa)
-2E92CFED+4	21	3CEDDEA6	Jacaré-americano albino (Boa)
-2E92CFED+4	23	3E8FD52A	Jacaré de campo de golfe (Boa)
-2E92CFED+4	25	4086E9C5	Perua-selvagem-de-Leonida (Imaculada)
-2E92CFED+4	27	41E9A07C	Cobra-do-milho (Imaculada)
-5BACFB3D+4	1	440E0AD1	Jacaré notável (Boa)
-5BACFB3D+4	3	447E8C62	Cascavel-diamante-oriental (Imaculada)
-5BACFB3D+4	5	4665F945	Peru-branco-selvagem-de-Leonida (Boa)
-5BACFB3D+4	7	473878BB	Gambá-saruê-de-Gloriana (Imaculada)
-5BACFB3D+4	9	4800420D	Iguana-verde adulta
-5BACFB3D+4	11	4A760078	Urso polar (Boa)
-5BACFB3D+4	13	4B0FC783	Iguana supervermelha (Boa)
-5BACFB3D+4	15	4C65DBE6	Javali selvagem (Imaculada)
-5BACFB3D+4	17	4E1152EF	Coiote-do-norte (Boa)
-5BACFB3D+4	19	4E24C179	Esquilo-cinzento-oriental (Imaculada)
-5BACFB3D+4	21	50031AF3	Tartaruga-caixa (Imaculada)
-B3667CDD+4	1	538E7429	Javali selvagem (Boa)
-B3667CDD+4	3	548A74A3	Cariacu macho (Boa)
-B3667CDD+4	5	55734002	Peru-selvagem-de-Leonida
-B3667CDD+4	7	55C863FF	Jacaré-americano (Boa)
-B3667CDD+4	9	57E72B27	Cobra-coral-oriental (Boa)
-B3667CDD+4	11	586A4968	Iguana-azul (Imaculada)
-B3667CDD+4	13	5A01468D	Urso notável (Imaculada)
-B3667CDD+4	15	5C4FCAA1	Peru-selvagem-de-Leonida (Boa)
-B3667CDD+4	17	5D9F1F52	Gary, o Jacaré
-B3667CDD+4	19	5ED4FE5F	Pato malhado pintado (Imaculada)
-B3667CDD+4	21	625543AF	Peru-branco-selvagem-de-Leonida (Imaculada)
-B3667CDD+4	23	62A1F350	Crocodilo-americano (Imaculada)
-B3667CDD+4	25	6314B21E	Cobra-rei-de-Leonida (Imaculada)
-B3667CDD+4	27	63FA4B11	Lagarto-do-Nilo (Imaculada)
-B3667CDD+4	29	65F4FC6E	Tatuetê (Boa)
-B3667CDD+4	31	661CB1FD	Pavão-azul (Boa)
-B3667CDD+4	33	661D1D51	Karkinos (Boa)
-B3667CDD+4	35	69905AD4	Caiman-de-óculos albino (Imaculada)
-B3667CDD+4	37	6B60B454	Coelho-cauda-de-algodão-manchado (Imaculada)
-B3667CDD+4	39	6E0569A3	Javali notável (Boa)
-B3667CDD+4	41	6FB0ADE9	Galinha cubalaya
-B3667CDD+4	43	7118259E	Raposa-preta (Imaculada)
-B3667CDD+4	45	72A41D15	Lontra-de-rio-norte-americana (Imaculada)
-B3667CDD+4	47	72B10959	Raposa-vermelha-americana (Imaculada)
-3A399858+4	1	72F5A84C	Urso polar (Imaculada)
-3A399858+4	3	7371EDB4	Coelho-cauda-de-algodão-oriental (Imaculada)
-3A399858+4	5	74E81F6B	Cervo notável (Imaculada)
-3A399858+4	7	75FBC9D2	Rato-almiscarado-de-cauda-redonda (Boa)
-3A399858+4	9	781B6DD0	Esquilo-cinzento-oriental (Boa)
-3A399858+4	11	78A0F8D9	Lontra-de-rio-branca (Imaculada)
-3A399858+4	13	79143356	Mocassim-do-pântano-de-Leonida (Boa)
-3A399858+4	15	7A6FCDAB	Vaca-holandesa
-3A399858+4	17	7DA7F0B3	Coelho-do-brejo (Boa)
-3A399858+4	19	7F371B8D	Iguana-verde juvenil
-3A399858+4	21	80EA8646	Javali selvagem manchado (Imaculada)
-3A399858+4	23	8136266C	Coiote notável (Imaculada)
-3A399858+4	25	81A7F37E	Iguana-verde adulta (Boa)
-3A399858+4	27	81CD863A	Cariacu fêmea (Boa)
-3A399858+4	29	842DAA30	Crocodilo notável (Boa)
-3A399858+4	31	8595D1DC	Cariacu fêmea (Imaculada)
-3A399858+4	33	86669F41	Iguana-verde juvenil (Imaculada)
-3A399858+4	35	871A26E1	Lontra-de-rio-norte-americana (Boa)
-3A399858+4	37	87CDB8A7	Cobra-rei-de-Leonida (Boa)
-3A399858+4	39	8804EF7C	Cobra-do-milho (Boa)
-3A399858+4	41	899D59A4	Becky, a jacaré
-3A399858+4	43	8A56500B	Tartaruga-de-casco-mole (Boa)
-3A399858+4	45	8BF0E6D7	Cobra-coral-oriental (Imaculada)
-3A399858+4	47	8C58FBC2	Crocodilo-americano adulto
-3A399858+4	49	8E31FB26	Sapo-cururu (Boa)
-3A399858+4	51	8F4972F5	Crocodilo notável (Imaculada)
-3A399858+4	53	8F67F7ED	Raposa-dourada (Boa)
-3A399858+4	55	910BD0A3	Jacaré-americano juvenil
-3A399858+4	57	92337282	Coiote-do-norte prateado (Imaculada)
-3A399858+4	59	940697DD	Tartaruga-caixa-da-Costa-do-Golfo (Imaculada)
-3A399858+4	61	948803E3	Guaxinim-do-norte (Boa)
-3A399858+4	63	95006FC5	Lagarto-do-Nilo (Boa)
-3A399858+4	65	973BB452	Jacaré-americano (Imaculada)
-3A399858+4	67	997B218D	Pantera notável (Imaculada)
-3A399858+4	69	99AB5804	Jacaré-americano (Imaculada)
-3A399858+4	71	9BB5491A	Crocodilo-americano (Imaculada)
-3A399858+4	73	9D46DDCD	Caiman-de-óculos (Boa)
-3A399858+4	75	9F42798C	Jacaré-americano albino (Imaculada)
-3A399858+4	77	A24D73CF	Peru-selvagem-de-Leonida (Imaculada)
-3A399858+4	79	A47D816F	Tigre-de-Bengala-encoleirado (Imaculada)
-3A399858+4	81	A570F661	Pantera-negra-de-Leonida (Boa)
-3A399858+4	83	A73CBBBA	Ganso-do-Canadá (Imaculada)
-3A399858+4	85	A7DDC4CC	Tigre-de-Bengala com coleira de diamantes (Boa)
-3A399858+4	87	AAB1BE19	Jacaré-americano (Boa)
-3A399858+4	89	AB6C1985	Javali selvagem manchado (Boa)
-3A399858+4	91	AB8E7B8F	Cariacu malhado macho (Imaculada)
-3A399858+4	93	ACE9D76B	Urso-negro-americano (Boa)
-3A399858+4	95	AFA24201	Lince-preto-de-Leonida (Boa)
-3A399858+4	97	B0F31710	Jacaré-americano (Imaculada)
-3A399858+4	99	B1CFEBDC	Crocodilo-americano (Imaculada)
-3A399858+4	103	B37B58CB	Javali notável (Imaculada)
-3A399858+4	105	B4C09BBE	Raposa notável (Imaculada)
-3A399858+4	107	B7F0046F	Cervo notável (Boa)
-3A399858+4	109	B83DD765	Pato malhado (Boa)
-3A399858+4	111	B8B10B61	Rato-almiscarado-de-cauda-redonda (Imaculada)
-3A399858+4	113	B9545B53	Caiman-de-óculos (Imaculada)
-3A399858+4	115	BD484D48	Pato malhado (Imaculada)
-3A399858+4	117	BFE29971	Lince-preto-de-Leonida (Imaculada)
-3A399858+4	119	C2EA22EC	Galinha legorne
-3A399858+4	121	C3AF40A5	Tigre-de-Bengala-encoleirado (Boa)
-3A399858+4	123	C424E7DA	Pantera notável (Boa)
-3A399858+4	125	C73975FE	Jacaré-americano jovem-adulto
-3A399858+4	127	C94920D1	Cascavel-diamante-oriental (Boa)
-3A399858+4	129	CBABAA56	Tartaruga-caixa (Boa)
-3A399858+4	131	CC2DF1A9	Nútria (Boa)
-3A399858+4	133	CF9F134D	Coelho-cauda-de-algodão-oriental (Boa)
-3A399858+4	135	D038A801	Tartaruga-de-casco-mole (Imaculada)
-3A399858+4	137	D20B64E9	Guaxinim-do-norte (Imaculada)
-3A399858+4	139	D3AD4CFA	Jumbo, o jacaré (Imaculada)
-3A399858+4	141	D4167008	Urso-negro-americano (Imaculada)
-3A399858+4	143	D44AFE72	Pantera-negra-de-Leonida (Imaculada)
-3A399858+4	145	D66C9E94	Mocassim-do-pântano-de-Leonida (Imaculada)
-3A399858+4	147	D94724EB	Raposa-cinza (Imaculada)
-3A399858+4	149	DABD068C	Cheddar Biscuit
-3A399858+4	151	DE7184AA	Karkinos (Imaculada)
-3A399858+4	153	E2356A5D	Coiote-do-norte (Imaculada)
-3A399858+4	155	E29743D5	Coiote-do-norte preto (Boa)
-3A399858+4	157	E4EC8C90	Perua-selvagem-de-Leonida (Boa)
-3A399858+4	159	E5AF5BBB	Coiote-do-norte prateado (Boa)
-3A399858+4	161	E5FC56D3	Raposa notável (Boa)
-3A399858+4	163	E7FC0CBD	Tigre-de-Bengala (Imaculada)
-3A399858+4	165	E9712689	Perua-selvagem-de-Leonida
-3A399858+4	167	EAA5DEC2	Crocodilo-americano juvenil
-3A399858+4	169	ECCF608E	Crocodilo-americano (Boa)
-3A399858+4	171	ED78A12F	Pantera-negra-encoleirada (Boa)
-3A399858+4	1	EEEFBE1E	Raposa-cinza (Boa)
-3A399858+4	3	F14B782D	Guaxinim-do-norte albino (Boa)
-3A399858+4	5	F1F04A01	Caiman-de-óculos albino (Boa)
-3A399858+4	7	F73807F3	Coiote-do-norte preto (Imaculada)
-3A399858+4	9	F760A65E	Tartaruga-mordedora (Boa)
-3A399858+4	11	F8095E97	Iguana-verde juvenil (Boa)
-3A399858+4	13	F9BD37B0	Galo legorne
-3A399858+4	15	FB0A3C1E	Jacaré de campo de golfe (Imaculada)
-3A399858+4	17	FC21C64E	Galo cubalaya
-2EC408AF+128	0	2EC408AF	Tigre-de-Bengala com coleira de diamantes (Imaculada)
-2EC408AF+128	1	4C65DBE6	Javali selvagem (Imaculada)
-2EC408AF+128	2	0BD20141	Cisne-trombeteiro (Imaculada)
-2EC408AF+128	3	31C5AFF4	Galinha legorne (Imaculada)
-2EC408AF+128	4	973BB452	Jacaré-americano (Imaculada)
-2EC408AF+128	5	C9555558	Border collie (Imaculada)
-2EC408AF+128	6	06F9797F	Pavão-azul (Imaculada)
-2EC408AF+128	7	63FA4B11	Lagarto-do-Nilo (Imaculada)
-2EC408AF+128	8	31113C63	Cão-leopardo-de-Catahoula (Imaculada)
-2EC408AF+128	9	BF3680C5	Garça-grande-tricolor (Imaculada)
-2EC408AF+128	10	72A41D15	Lontra-de-rio-norte-americana (Imaculada)
-2EC408AF+128	11	B7CBDFB3	Foxhound-americano (Imaculada)
-2EC408AF+128	12	AE5686E6	Gaivota-alegre (Imaculada)
-2EC408AF+128	13	5ED4FE5F	Pato malhado pintado (Imaculada)
-2EC408AF+128	14	94B9F2AC	Pelicano mutante (Imaculada)
-2EC408AF+128	15	A1CB619F	Águia-pesqueira (Imaculada)
-2EC408AF+128	16	B0F31710	Jacaré-americano (Imaculada)
-2EC408AF+128	17	324FF6AB	Dingo de Gloriana (Imaculada)
-2EC408AF+128	18	02E6BAF7	Galinha cubalaya (Imaculada)
-2EC408AF+128	19	22A332E8	Biguatinga (Imaculada)
-2EC408AF+128	20	6B60B454	Coelho-cauda-de-algodão-manchado (Imaculada)
-2EC408AF+128	21	C04647F5	Morcego-marrom-grande (Imaculada)
-2EC408AF+128	22	2D531DAF	Jacaré notável (Imaculada)
-2EC408AF+128	23	53601DC7	Cavalo (Imaculada)
-2EC408AF+128	24	2FE48455	Pastor-australiano (Imaculada)
-2EC408AF+128	25	447E8C62	Cascavel-diamante-oriental (Imaculada)
-2EC408AF+128	26	A47D816F	Tigre-de-Bengala-encoleirado (Imaculada)
-2EC408AF+128	27	4ADA1A8A	Maltês (Imaculada)
-2EC408AF+128	28	1CF19F44	Gaio-azul (Imaculada)
-2EC408AF+128	29	451D01CA	Cágado-gopher (Imaculada)
-2EC408AF+128	30	69905AD4	Caiman-de-óculos albino (Imaculada)
-2EC408AF+128	31	6F05652C	Border collie (Imaculada)
-2EC408AF+128	32	50E8A28E	Chihuahua (Imaculada)
-2EC408AF+128	33	6DFA96F9	Poodle grande (Imaculada)
-2EC408AF+128	34	20BA1C23	Poodle grande (Imaculada)
-2EC408AF+128	35	40D72F47	Íbis-preto (Imaculada)
-2EC408AF+128	36	A73CBBBA	Ganso-do-Canadá (Imaculada)
-2EC408AF+128	37	1FC67D87	Pato-de-Pequim (Imaculada)
-2EC408AF+128	38	764CF8E2	Corvo-americano (Imaculada)
-2EC408AF+128	39	473878BB	Gambá-saruê-de-Gloriana (Imaculada)
-2EC408AF+128	40	92337282	Coiote-do-norte prateado (Imaculada)
-2EC408AF+128	41	350326C7	Águia-careca (Imaculada)
-2EC408AF+128	42	5BE830A7	Rã-leopardo meridional (Imaculada)
-2EC408AF+128	43	ADF906EF	Abutre-preto (Imaculada)
-2EC408AF+128	44	4086E9C5	Perua-selvagem-de-Leonida (Imaculada)
-2EC408AF+128	45	1C890878	Colhereiro-americano (Imaculada)
-2EC408AF+128	46	62A1F350	Crocodilo-americano (Imaculada)
-2EC408AF+128	47	CE1DCA8B	Rato-castanho (Imaculada)
-2EC408AF+128	48	0ACA4D56	Camundongo doméstico (Imaculada)
-2EC408AF+128	49	21DC283C	Raposa-dourada (Imaculada)
-2EC408AF+128	50	E2B60959	Labrador retriever (Imaculada)
-2EC408AF+128	51	B24E671E	Corrupião-de-peito-manchado (Imaculada)
-2EC408AF+128	52	DA053CD0	Galo cubalaya (Imaculada)
-2EC408AF+128	53	194E64E7	Iguana-verde adulta (Imaculada)
-2EC408AF+128	54	79F28E31	Maçarico-branco (Imaculada)
-2EC408AF+128	55	9BB5491A	Crocodilo-americano (Imaculada)
-2EC408AF+128	56	72B10959	Raposa-vermelha-americana (Imaculada)
-2EC408AF+128	57	8A95548B	Caturrita (Imaculada)
-2EC408AF+128	58	C4BE6CF4	Mobelha-grande (Imaculada)
-2EC408AF+128	59	AF6D5E0A	Gavião-de-ombros-vermelhos (Imaculada)
-2EC408AF+128	60	616D6B35	Galo legorne (Imaculada)
-A7DDC4CC+128	0	A7DDC4CC	Tigre-de-Bengala com coleira de diamantes (Boa)
-A7DDC4CC+128	1	538E7429	Javali selvagem (Boa)
-A7DDC4CC+128	2	F7BF525B	Cisne-trombeteiro (Boa)
-A7DDC4CC+128	3	C4F0BE95	Galinha legorne (Boa)
-A7DDC4CC+128	4	55C863FF	Jacaré-americano (Boa)
-A7DDC4CC+128	5	720FB53E	Border collie (Boa)
-A7DDC4CC+128	6	661CB1FD	Pavão-azul (Boa)
-A7DDC4CC+128	7	95006FC5	Lagarto-do-Nilo (Boa)
-A7DDC4CC+128	8	BE577588	Cão-leopardo-de-Catahoula (Boa)
-A7DDC4CC+128	9	32B530C7	Garça-grande-tricolor (Boa)
-A7DDC4CC+128	10	871A26E1	Lontra-de-rio-norte-americana (Boa)
-A7DDC4CC+128	11	1B8C4EA3	Foxhound-americano (Boa)
-A7DDC4CC+128	12	182B6CB2	Gaivota-alegre (Boa)
-A7DDC4CC+128	13	3380BA6B	Pato malhado pintado (Boa)
-A7DDC4CC+128	14	B3694F4D	Pelicano mutante (Boa)
-A7DDC4CC+128	15	3B65BA35	Águia-pesqueira (Boa)
-A7DDC4CC+128	16	0B8DA305	Jacaré-americano (Boa)
-A7DDC4CC+128	17	AC88A4E4	Dingo de Gloriana (Boa)
-A7DDC4CC+128	18	8ADF2F0A	Galinha cubalaya (Boa)
-A7DDC4CC+128	19	55523EFA	Biguatinga (Boa)
-A7DDC4CC+128	20	30942078	Coelho-cauda-de-algodão-manchado (Boa)
-A7DDC4CC+128	21	192C2905	Morcego-marrom-grande (Boa)
-A7DDC4CC+128	22	440E0AD1	Jacaré notável (Boa)
-A7DDC4CC+128	23	917C77FE	Cavalo (Boa)
-A7DDC4CC+128	24	74CF0165	Pastor-australiano (Boa)
-A7DDC4CC+128	25	C94920D1	Cascavel-diamante-oriental (Boa)
-A7DDC4CC+128	26	C3AF40A5	Tigre-de-Bengala-encoleirado (Boa)
-A7DDC4CC+128	27	68EF7C9A	Maltês (Boa)
-A7DDC4CC+128	28	5E67DC81	Gaio-azul (Boa)
-A7DDC4CC+128	29	FA11EE60	Cágado-gopher (Boa)
-A7DDC4CC+128	30	F1F04A01	Caiman-de-óculos albino (Boa)
-A7DDC4CC+128	31	04C1338A	Border collie (Boa)
-A7DDC4CC+128	32	68FBE30D	Chihuahua (Boa)
-A7DDC4CC+128	33	63ACBA32	Poodle grande (Boa)
-A7DDC4CC+128	34	616C52C0	Poodle grande (Boa)
-A7DDC4CC+128	35	7BCB2FAF	Íbis-preto (Boa)
-A7DDC4CC+128	36	15DBAE83	Ganso-do-Canadá (Boa)
-A7DDC4CC+128	37	BA2CCAEA	Pato-de-Pequim (Boa)
-A7DDC4CC+128	38	97AC3C84	Corvo-americano (Boa)
-A7DDC4CC+128	39	208149F1	Gambá-saruê-de-Gloriana (Boa)
-A7DDC4CC+128	40	E5AF5BBB	Coiote-do-norte prateado (Boa)
-A7DDC4CC+128	41	DC7FC2CD	Águia-careca (Boa)
-A7DDC4CC+128	42	43A0E625	Rã-leopardo meridional (Boa)
-A7DDC4CC+128	43	585AA4CF	Abutre-preto (Boa)
-A7DDC4CC+128	44	E4EC8C90	Perua-selvagem-de-Leonida (Boa)
-A7DDC4CC+128	45	0AA3D286	Colhereiro-americano (Boa)
-A7DDC4CC+128	46	0F5AACBA	Crocodilo-americano (Boa)
-A7DDC4CC+128	47	55A6A0C5	Rato-castanho (Boa)
-A7DDC4CC+128	48	A75C70B1	Camundongo doméstico (Boa)
-A7DDC4CC+128	49	8F67F7ED	Raposa-dourada (Boa)
-A7DDC4CC+128	50	2AD2880A	Labrador retriever (Boa)
-A7DDC4CC+128	51	D34D66A4	Corrupião-de-peito-manchado (Boa)
-A7DDC4CC+128	52	4A9BE3B1	Galo cubalaya (Boa)
-A7DDC4CC+128	53	81A7F37E	Iguana-verde adulta (Boa)
-A7DDC4CC+128	54	735AE34E	Maçarico-branco (Boa)
-A7DDC4CC+128	55	05AC10CC	Crocodilo-americano (Boa)
-A7DDC4CC+128	56	34B38765	Raposa-vermelha-americana (Boa)
-A7DDC4CC+128	57	0159B8A4	Caturrita (Boa)
-A7DDC4CC+128	58	CC630FC9	Mobelha-grande (Boa)
-A7DDC4CC+128	59	9D2E38C2	Gavião-de-ombros-vermelhos (Boa)
-A7DDC4CC+128	60	51C9EE0C	Galo legorne (Boa)
-0C989A10+128	0	0C989A10	Tigre-de-Bengala com coleira de diamantes (Arruinada)
-0C989A10+128	1	13C07312	Javali selvagem (Arruinada)
-0C989A10+128	2	B4B6CB4A	Cisne-trombeteiro (Arruinada)
-0C989A10+128	3	C4C0FF32	Galinha legorne (Arruinada)
-0C989A10+128	4	CACDDF21	Jacaré-americano (Arruinada)
-0C989A10+128	5	0C7CDBFF	Border collie (Arruinada)
-0C989A10+128	6	C3763A79	Pavão-azul (Arruinada)
-0C989A10+128	7	D2BE1EEB	Lagarto-do-Nilo (Arruinada)
-0C989A10+128	8	8D7684DF	Cão-leopardo-de-Catahoula (Arruinada)
-0C989A10+128	9	C9204318	Garça-grande-tricolor (Arruinada)
-0C989A10+128	10	999B5F07	Lontra-de-rio-norte-americana (Arruinada)
-0C989A10+128	11	652F69B0	Foxhound-americano (Arruinada)
-0C989A10+128	12	3246432E	Gaivota-alegre (Arruinada)
-0C989A10+128	13	DD76B36D	Pato malhado pintado (Arruinada)
-0C989A10+128	14	CEFFD976	Pelicano mutante (Arruinada)
-0C989A10+128	15	24AEAAD1	Águia-pesqueira (Arruinada)
-0C989A10+128	16	B1B75288	Jacaré-americano (Arruinada)
-0C989A10+128	17	50ED12B5	Dingo de Gloriana (Arruinada)
-0C989A10+128	18	A90B7EAD	Galinha cubalaya (Arruinada)
-0C989A10+128	19	44D644F7	Biguatinga (Arruinada)
-0C989A10+128	20	6023F867	Coelho-cauda-de-algodão-manchado (Arruinada)
-0C989A10+128	21	CE64E4B6	Morcego-marrom-grande (Arruinada)
-0C989A10+128	22	069B06B6	Jacaré notável (Arruinada)
-0C989A10+128	23	5704D61A	Cavalo (Arruinada)
-0C989A10+128	24	DFAAD4C9	Pastor-australiano (Arruinada)
-0C989A10+128	25	ED9061E1	Cascavel-diamante-oriental (Arruinada)
-0C989A10+128	26	C5B6ECB1	Tigre-de-Bengala-encoleirado (Arruinada)
-0C989A10+128	27	F7DCAB3F	Maltês (Arruinada)
-0C989A10+128	28	51F3BDA4	Gaio-azul (Arruinada)
-0C989A10+128	29	45767AE1	Cágado-gopher (Arruinada)
-0C989A10+128	30	0E5AADEA	Caiman-de-óculos albino (Arruinada)
-0C989A10+128	31	864D26A7	Border collie (Arruinada)
-0C989A10+128	32	9BF3BF62	Chihuahua (Arruinada)
-0C989A10+128	33	C5A32AAA	Poodle grande (Arruinada)
-0C989A10+128	34	4DF57D36	Poodle grande (Arruinada)
-0C989A10+128	35	0FF0AD43	Íbis-preto (Arruinada)
-0C989A10+128	36	EFD975EF	Ganso-do-Canadá (Arruinada)
-0C989A10+128	37	A0551A82	Pato-de-Pequim (Arruinada)
-0C989A10+128	38	423263A8	Corvo-americano (Arruinada)
-0C989A10+128	39	E55F43BF	Gambá-saruê-de-Gloriana (Arruinada)
-0C989A10+128	40	E744EEB5	Coiote-do-norte prateado (Arruinada)
-0C989A10+128	41	B01B907F	Águia-careca (Arruinada)
-0C989A10+128	42	8CEEF694	Rã-leopardo meridional (Arruinada)
-0C989A10+128	43	DF2D4410	Abutre-preto (Arruinada)
-0C989A10+128	44	7AE2B7E9	Perua-selvagem-de-Leonida (Arruinada)
-0C989A10+128	45	00014CF8	Colhereiro-americano (Arruinada)
-0C989A10+128	46	BE139BDD	Crocodilo-americano (Arruinada)
-0C989A10+128	47	75DDABAA	Rato-castanho (Arruinada)
-0C989A10+128	48	B16797A8	Camundongo doméstico (Arruinada)
-0C989A10+128	49	ACC8672D	Raposa-dourada (Arruinada)
-0C989A10+128	50	67CB02BD	Labrador retriever (Arruinada)
-0C989A10+128	51	88403760	Corrupião-de-peito-manchado (Arruinada)
-0C989A10+128	52	D4653183	Galo cubalaya (Arruinada)
-0C989A10+128	53	4CF15671	Iguana-verde adulta (Arruinada)
-0C989A10+128	54	B9CC03AC	Maçarico-branco (Arruinada)
-0C989A10+128	55	3636BA1F	Crocodilo-americano (Arruinada)
-0C989A10+128	56	E1A80411	Raposa-vermelha-americana (Arruinada)
-0C989A10+128	57	6DB472B5	Caturrita (Arruinada)
-0C989A10+128	58	C9D13123	Mobelha-grande (Arruinada)
-0C989A10+128	59	3391AB1E	Gavião-de-ombros-vermelhos (Arruinada)
-0C989A10+128	60	53840943	Galo legorne (Arruinada)
-4F40563C+128	0	4F40563C	Maçarico-maculado (Imaculada)
-4F40563C+128	1	5B06B030	American pit bull terrier (Imaculada)
-4F40563C+128	2	8BF0E6D7	Cobra-coral-oriental (Imaculada)
-4F40563C+128	3	653AE39A	Píton-birmanesa (Imaculada)
-4F40563C+128	4	D4167008	Urso-negro-americano (Imaculada)
-4F40563C+128	5	5AE98B10	Chimpanzé (Imaculada)
-4F40563C+128	6	E2356A5D	Coiote-do-norte (Imaculada)
-4F40563C+128	7	3676B702	Pantera-de-Leonida (Imaculada)
-4F40563C+128	8	4E24C179	Esquilo-cinzento-oriental (Imaculada)
-4F40563C+128	9	E2BE53FD	Sapo-do-sul (Imaculada)
-4F40563C+128	10	8FEF410D	Foxhound-americano (Imaculada)
-4F40563C+128	11	3D448996	Maltês (Imaculada)
-4F40563C+128	12	07EB064D	Labradora retriever (Imaculada)
-4F40563C+128	13	D2924BE0	Macaco-rhesus (Imaculada)
-4F40563C+128	14	F03A6A83	Sapo-boi-americano (Imaculada)
-4F40563C+128	15	C302F3EB	Gaio (Imaculada)
-4F40563C+128	16	1E86503A	American pit bull terrier (Imaculada)
-4F40563C+128	17	33312427	Coelho-do-brejo (Imaculada)
-4F40563C+128	18	BFE29971	Lince-preto-de-Leonida (Imaculada)
-4F40563C+128	19	6332B9ED	Dingo de Gloriana (Imaculada)
-4F40563C+128	20	904EBC47	American pit bull terrier (Imaculada)
-4F40563C+128	21	053BD42A	Guaxinim-do-norte albino (Imaculada)
-4F40563C+128	22	9F42798C	Jacaré-americano albino (Imaculada)
-4F40563C+128	23	C4780311	Garça-branca-grande (Imaculada)
-4F40563C+128	24	1B818486	Lince-de-Leonida (Imaculada)
-4F40563C+128	25	7F98D212	Rottweiler (Imaculada)
-4F40563C+128	26	EF58E7E7	Gaivota-prateada-americana (Imaculada)
-4F40563C+128	27	78A0F8D9	Lontra-de-rio-branca (Imaculada)
-4F40563C+128	28	8DF6CFBE	Cacatua-sulfúrea (Imaculada)
-4F40563C+128	29	D66E5693	Urubu-de-cabeça-vermelha (Imaculada)
-4F40563C+128	30	8136266C	Coiote notável (Imaculada)
-4F40563C+128	31	BDD92939	Rottweiler (Imaculada)
-4F40563C+128	32	EBBA5B70	Araracanga (Imaculada)
-4F40563C+128	33	8FA8084C	Buldogue-francês (Imaculada)
-4F40563C+128	34	85D74F76	Cão-leopardo-de-Catahoula (Imaculada)
-4F40563C+128	35	9CE9DD1D	Tigre-de-Bengala (Imaculada)
-4F40563C+128	36	41E9A07C	Cobra-do-milho (Imaculada)
-4F40563C+128	37	32BADAB2	Rã-arborícola-verde (Imaculada)
-4F40563C+128	38	173F20C9	Tatuetê (Imaculada)
-4F40563C+128	39	6D3F6AF0	Cão-leopardo-de-Catahoula (Imaculada)
-4F40563C+128	40	D66C9E94	Mocassim-do-pântano-de-Leonida (Imaculada)
-4F40563C+128	41	D94724EB	Raposa-cinza (Imaculada)
-4F40563C+128	42	D44AFE72	Pantera-negra-de-Leonida (Imaculada)
-4F40563C+128	43	997B218D	Pantera notável (Imaculada)
-4F40563C+128	44	8595D1DC	Cariacu fêmea (Imaculada)
-4F40563C+128	45	3ECBFD63	Rottweiler (Imaculada)
-4F40563C+128	46	D20B64E9	Guaxinim-do-norte (Imaculada)
-4F40563C+128	47	86669F41	Iguana-verde juvenil (Imaculada)
-4F40563C+128	48	78072F69	Águia-real (Imaculada)
-4F40563C+128	49	7E4C38FB	Corrupião-laranja (Imaculada)
-4F40563C+128	50	F23E0726	Chihuahua (Imaculada)
-4F40563C+128	51	17730ABB	Labrador retriever (Imaculada)
-4F40563C+128	52	0F826992	Labrador retriever (Imaculada)
-4F40563C+128	53	6DE3A27A	Porco Yorkshire americano (Imaculada)
-4F40563C+128	54	7371EDB4	Coelho-cauda-de-algodão-oriental (Imaculada)
-4F40563C+128	55	FA7E463F	Falcão-peregrino (Imaculada)
-4F40563C+128	56	36790A9F	Pelicano-branco (Imaculada)
-4F40563C+128	57	924216D1	Pastor-alemão (Imaculada)
-4F40563C+128	58	6314B21E	Cobra-rei-de-Leonida (Imaculada)
-4F40563C+128	59	3E7F3ABD	Corujão-orelhudo-oriental (Imaculada)
-4F40563C+128	60	1847FA5D	Pica-pau-de-crista-vermelha (Imaculada)
-4F40563C+128	61	809DC0E5	Gaivota mutante (Imaculada)
-4F40563C+128	62	9A54F91B	Corrupião-dos-pomares (Imaculada)
-4F40563C+128	63	625543AF	Peru-branco-selvagem-de-Leonida (Imaculada)
-4F40563C+128	64	AB8E7B8F	Cariacu malhado macho (Imaculada)
-4F40563C+128	65	B4C09BBE	Raposa notável (Imaculada)
-4F40563C+128	66	8F4972F5	Crocodilo notável (Imaculada)
-4F40563C+128	67	6FFE8280	Grou-americano (Imaculada)
-4F40563C+128	68	28658BC8	Pintassilgo-americano (Imaculada)
-4F40563C+128	69	892958DF	Gavião-de-cauda-vermelha (Imaculada)
-4F40563C+128	70	BE5DA2F3	Coruja-de-igreja (Imaculada)
-4F40563C+128	71	6BFD5138	Boxer (Imaculada)
-4F40563C+128	72	BD484D48	Pato malhado (Imaculada)
-4F40563C+128	73	2AFEEEEE	Íbis-branco-americano (Imaculada)
-4F40563C+128	74	1384C816	Cariacu macho (Imaculada)
-4F40563C+128	75	7687160B	Buldogue-francês (Imaculada)
-4F40563C+128	76	B8B10B61	Rato-almiscarado-de-cauda-redonda (Imaculada)
-4F40563C+128	77	2C3B15A8	Cabeça-seca (Imaculada)
-4F40563C+128	78	DAD63783	Boxer (Imaculada)
-4F40563C+128	79	7727497A	Doberman (Imaculada)
-4F40563C+128	80	586A4968	Iguana-azul (Imaculada)
-4F40563C+128	81	BAD81097	Pardal-doméstico (Imaculada)
-4F40563C+128	82	25079DDC	Guaiamu (Imaculada)
-4F40563C+128	83	3A35A301	Tartaruga-mordedora (Imaculada)
-4F40563C+128	84	CBC692DC	Imitador-poliglota (Imaculada)
-4F40563C+128	85	4320094F	Pastor-belga (Imaculada)
-4F40563C+128	86	96BBE0E9	Pastor-alemão (Imaculada)
-4F40563C+128	87	08F159F4	Iguana supervermelha (Imaculada)
-4F40563C+128	88	D038A801	Tartaruga-de-casco-mole (Imaculada)
-4F40563C+128	89	DE7184AA	Karkinos (Imaculada)
-4F40563C+128	90	85C60446	Cormorão-de-orelhas (Imaculada)
-4F40563C+128	91	FE1F9989	Arara-canindé (Imaculada)
-4F40563C+128	92	7118259E	Raposa-preta (Imaculada)
-4F40563C+128	93	1464EC4F	Nútria (Imaculada)
-4F40563C+128	94	3F43A35B	Buldogue-francês (Imaculada)
-4F40563C+128	95	407C3682	Border collie (Imaculada)
-4F40563C+128	96	30368055	Ganso-patola (Imaculada)
-4F40563C+128	97	4501F96E	Tentilhão-doméstico (Imaculada)
-4F40563C+128	98	39FC3289	Sapo-cururu (Imaculada)
-4F40563C+128	99	91D15854	Papagaio-de-coroa-vermelha (Imaculada)
-4F40563C+128	100	50031AF3	Tartaruga-caixa (Imaculada)
-4F40563C+128	101	1AD93AFA	Chapim-da-Carolina (Imaculada)
-4F40563C+128	102	72F5A84C	Urso polar (Imaculada)
-4F40563C+128	103	F73807F3	Coiote-do-norte preto (Imaculada)
-4F40563C+128	104	F21D047A	Doberman (Imaculada)
-4F40563C+128	105	74E81F6B	Cervo notável (Imaculada)
-4F40563C+128	106	08983124	Pantera-negra-encoleirada (Imaculada)
-4F40563C+128	107	0B4AD810	Cangambá-pintado-oriental (Imaculada)
-4F40563C+128	108	71890B93	Cardeal-do-norte (Imaculada)
-4F40563C+128	109	5F01EFD9	Frango-de-água-azul (Imaculada)
-4F40563C+128	110	A24D73CF	Peru-selvagem-de-Leonida (Imaculada)
-4F40563C+128	111	21F0A646	Gato (Imaculada)
-4F40563C+128	112	B1CFEBDC	Crocodilo-americano (Imaculada)
-4F40563C+128	113	FFF47D7F	Touro-holandês (Imaculada)
-4F40563C+128	114	D155B507	Gato doméstico (Imaculada)
-4F40563C+128	115	6BA3323F	Vaca-holandesa (Imaculada)
-4F40563C+128	116	80A1F7AB	Carcará (Imaculada)
-4F40563C+128	117	7871EA55	Flamingo-americano (Imaculada)
-4F40563C+128	118	EDFD4107	Borrelho-de-dupla-coleira (Imaculada)
-4F40563C+128	119	34FAF06A	Pelicano-pardo-oriental (Imaculada)
-4F40563C+128	120	80B8C5E3	Pastor-alemão (Imaculada)
-4F40563C+128	121	940697DD	Tartaruga-caixa-da-Costa-do-Golfo (Imaculada)
-4F40563C+128	122	8F8DB036	Yorkshire terrier (Imaculada)
-4F40563C+128	123	45C2B7AE	Yorkshire terrier (Imaculada)
-4F40563C+128	124	C752E146	Garça-grande-azul (Imaculada)
-4F40563C+128	125	8B1C9C35	Pica-pau-de-barriga-vermelha (Imaculada)
-E79AAD68+128	0	E79AAD68	Maçarico-maculado (Boa)
-E79AAD68+128	1	68E71B6C	American pit bull terrier (Boa)
-E79AAD68+128	2	57E72B27	Cobra-coral-oriental (Boa)
-E79AAD68+128	3	ADC37EFA	Píton-birmanesa (Boa)
-E79AAD68+128	4	ACE9D76B	Urso-negro-americano (Boa)
-E79AAD68+128	5	26298ADD	Chimpanzé (Boa)
-E79AAD68+128	6	4E1152EF	Coiote-do-norte (Boa)
-E79AAD68+128	7	038FB580	Pantera-de-Leonida (Boa)
-E79AAD68+128	8	781B6DD0	Esquilo-cinzento-oriental (Boa)
-E79AAD68+128	9	DC993929	Sapo-do-sul (Boa)
-E79AAD68+128	10	2AFB156F	Foxhound-americano (Boa)
-E79AAD68+128	11	A15F1C25	Maltês (Boa)
-E79AAD68+128	12	F8B1F3A6	Labradora retriever (Boa)
-E79AAD68+128	13	ED979774	Macaco-rhesus (Boa)
-E79AAD68+128	14	8B6A7396	Sapo-boi-americano (Boa)
-E79AAD68+128	15	F6CA20BE	Gaio (Boa)
-E79AAD68+128	16	EE693950	American pit bull terrier (Boa)
-E79AAD68+128	17	7DA7F0B3	Coelho-do-brejo (Boa)
-E79AAD68+128	18	AFA24201	Lince-preto-de-Leonida (Boa)
-E79AAD68+128	19	A85DBE6E	Dingo de Gloriana (Boa)
-E79AAD68+128	20	5532AFEB	American pit bull terrier (Boa)
-E79AAD68+128	21	F14B782D	Guaxinim-do-norte albino (Boa)
-E79AAD68+128	22	3CEDDEA6	Jacaré-americano albino (Boa)
-E79AAD68+128	23	9574487E	Garça-branca-grande (Boa)
-E79AAD68+128	24	096C6EE5	Lince-de-Leonida (Boa)
-E79AAD68+128	25	74F1C68C	Rottweiler (Boa)
-E79AAD68+128	26	2D626A88	Gaivota-prateada-americana (Boa)
-E79AAD68+128	27	3CA65183	Lontra-de-rio-branca (Boa)
-E79AAD68+128	28	2A282091	Cacatua-sulfúrea (Boa)
-E79AAD68+128	29	7F3C706F	Urubu-de-cabeça-vermelha (Boa)
-E79AAD68+128	30	2DAAD74E	Coiote notável (Boa)
-E79AAD68+128	31	B04CD4A1	Rottweiler (Boa)
-E79AAD68+128	32	8DF880FE	Araracanga (Boa)
-E79AAD68+128	33	96B588F1	Buldogue-francês (Boa)
-E79AAD68+128	34	AF6A2C20	Cão-leopardo-de-Catahoula (Boa)
-E79AAD68+128	35	EF8EBD56	Tigre-de-Bengala (Boa)
-E79AAD68+128	36	8804EF7C	Cobra-do-milho (Boa)
-E79AAD68+128	37	55427BA0	Rã-arborícola-verde (Boa)
-E79AAD68+128	38	65F4FC6E	Tatuetê (Boa)
-E79AAD68+128	39	E9ECF970	Cão-leopardo-de-Catahoula (Boa)
-E79AAD68+128	40	79143356	Mocassim-do-pântano-de-Leonida (Boa)
-E79AAD68+128	41	EEEFBE1E	Raposa-cinza (Boa)
-E79AAD68+128	42	A570F661	Pantera-negra-de-Leonida (Boa)
-E79AAD68+128	43	C424E7DA	Pantera notável (Boa)
-E79AAD68+128	44	81CD863A	Cariacu fêmea (Boa)
-E79AAD68+128	45	3CF0F699	Rottweiler (Boa)
-E79AAD68+128	46	948803E3	Guaxinim-do-norte (Boa)
-E79AAD68+128	47	F8095E97	Iguana-verde juvenil (Boa)
-E79AAD68+128	48	766EF169	Águia-real (Boa)
-E79AAD68+128	49	D8128EE1	Corrupião-laranja (Boa)
-E79AAD68+128	50	3B4DC843	Chihuahua (Boa)
-E79AAD68+128	51	F3BEB433	Labradora retriever (Boa)
-E79AAD68+128	52	6B8EB45A	Labradora retriever (Boa)
-E79AAD68+128	53	DCB581D4	Porco Yorkshire americano (Boa)
-E79AAD68+128	54	CF9F134D	Coelho-cauda-de-algodão-oriental (Boa)
-E79AAD68+128	55	675F954B	Falcão-peregrino (Boa)
-E79AAD68+128	56	29F8A4B6	Pelicano-branco (Boa)
-E79AAD68+128	57	7A11B40F	Pastor-alemão (Boa)
-E79AAD68+128	58	87CDB8A7	Cobra-rei-de-Leonida (Boa)
-E79AAD68+128	59	4BE72C62	Corujão-orelhudo-oriental (Boa)
-E79AAD68+128	60	5A160776	Pica-pau-de-crista-vermelha (Boa)
-E79AAD68+128	61	269AF734	Gaivota mutante (Boa)
-E79AAD68+128	62	60AD292B	Corrupião-dos-pomares (Boa)
-E79AAD68+128	63	4665F945	Peru-branco-selvagem-de-Leonida (Boa)
-E79AAD68+128	64	230CD064	Cariacu malhado macho (Boa)
-E79AAD68+128	65	E5FC56D3	Raposa notável (Boa)
-E79AAD68+128	66	842DAA30	Crocodilo notável (Boa)
-E79AAD68+128	67	C6265909	Grou-americano (Boa)
-E79AAD68+128	68	36FDBB99	Pintassilgo-americano (Boa)
-E79AAD68+128	69	32FFA2E0	Gavião-de-cauda-vermelha (Boa)
-E79AAD68+128	70	E2FBD684	Coruja-de-igreja (Boa)
-E79AAD68+128	71	02DDD71D	Boxer (Boa)
-E79AAD68+128	72	B83DD765	Pato malhado (Boa)
-E79AAD68+128	73	6570E475	Íbis-branco-americano (Boa)
-E79AAD68+128	74	548A74A3	Cariacu macho (Boa)
-E79AAD68+128	75	2B73B3DF	Buldogue-francês (Boa)
-E79AAD68+128	76	75FBC9D2	Rato-almiscarado-de-cauda-redonda (Boa)
-E79AAD68+128	77	28947E5F	Cabeça-seca (Boa)
-E79AAD68+128	78	41F753A0	Boxer (Boa)
-E79AAD68+128	79	189FAB15	Doberman (Boa)
-E79AAD68+128	80	0BF1E8BC	Iguana-azul (Boa)
-E79AAD68+128	81	2FC9AE32	Pardal-doméstico (Boa)
-E79AAD68+128	82	D02EDAF8	Guaiamu (Boa)
-E79AAD68+128	83	F760A65E	Tartaruga-mordedora (Boa)
-E79AAD68+128	84	29801686	Imitador-poliglota (Boa)
-E79AAD68+128	85	2BAD2CC9	Pastor-belga (Boa)
-E79AAD68+128	86	DB9A03CF	Pastor-alemão (Boa)
-E79AAD68+128	87	4B0FC783	Iguana supervermelha (Boa)
-E79AAD68+128	88	8A56500B	Tartaruga-de-casco-mole (Boa)
-E79AAD68+128	89	661D1D51	Karkinos (Boa)
-E79AAD68+128	90	E161592E	Cormorão-de-orelhas (Boa)
-E79AAD68+128	91	068D92FA	Arara-canindé (Boa)
-E79AAD68+128	92	1119AA3E	Raposa-preta (Boa)
-E79AAD68+128	93	CC2DF1A9	Nútria (Boa)
-E79AAD68+128	94	D9A47FF3	Buldogue-francês (Boa)
-E79AAD68+128	95	20DA7282	Border collie (Boa)
-E79AAD68+128	96	A8B5319E	Ganso-patola (Boa)
-E79AAD68+128	97	2D7B29B9	Tentilhão-doméstico (Boa)
-E79AAD68+128	98	8E31FB26	Sapo-cururu (Boa)
-E79AAD68+128	99	F60165B3	Papagaio-de-coroa-vermelha (Boa)
-E79AAD68+128	100	CBABAA56	Tartaruga-caixa (Boa)
-E79AAD68+128	101	633A8736	Chapim-da-Carolina (Boa)
-E79AAD68+128	102	4A760078	Urso polar (Boa)
-E79AAD68+128	103	E29743D5	Coiote-do-norte preto (Boa)
-E79AAD68+128	104	0B08A79E	Doberman (Boa)
-E79AAD68+128	105	B7F0046F	Cervo notável (Boa)
-E79AAD68+128	106	ED78A12F	Pantera-negra-encoleirada (Boa)
-E79AAD68+128	107	18CADCFB	Cangambá-pintado-oriental (Boa)
-E79AAD68+128	108	FC2E5E5B	Cardeal-do-norte (Boa)
-E79AAD68+128	109	F1BB0EFA	Frango-de-água-azul (Boa)
-E79AAD68+128	110	5C4FCAA1	Peru-selvagem-de-Leonida (Boa)
-E79AAD68+128	111	77F1007C	Gato (Boa)
-E79AAD68+128	112	ECCF608E	Crocodilo-americano (Boa)
-E79AAD68+128	113	842C527B	Touro-holandês (Boa)
-E79AAD68+128	114	EC7AEFC9	Gato doméstico (Boa)
-E79AAD68+128	115	0EF97238	Vaca-holandesa (Boa)
-E79AAD68+128	116	01FD3213	Carcará (Boa)
-E79AAD68+128	117	95433E38	Flamingo-americano (Boa)
-E79AAD68+128	118	4748277B	Borrelho-de-dupla-coleira (Boa)
-E79AAD68+128	119	5A26D323	Pelicano-pardo-oriental (Boa)
-E79AAD68+128	120	FE8096A3	Pastor-alemão (Boa)
-E79AAD68+128	121	11D67023	Tartaruga-caixa-da-Costa-do-Golfo (Boa)
-E79AAD68+128	122	745BED9C	Yorkshire terrier (Boa)
-E79AAD68+128	123	8C1E8596	Yorkshire terrier (Boa)
-E79AAD68+128	124	D812B88A	Garça-grande-azul (Boa)
-E79AAD68+128	125	0C835E5A	Pica-pau-de-barriga-vermelha (Boa)
-955D982A+128	0	955D982A	Maçarico-maculado (Arruinada)
-955D982A+128	1	6F63DC66	American pit bull terrier (Arruinada)
-955D982A+128	2	7E5D3074	Cobra-coral-oriental (Arruinada)
-955D982A+128	3	6B480746	Píton-birmanesa (Arruinada)
-955D982A+128	4	E5C25B99	Urso-negro-americano (Arruinada)
-955D982A+128	5	F5AE1730	Chimpanzé (Arruinada)
-955D982A+128	6	DA7F42BF	Coiote-do-norte (Arruinada)
-955D982A+128	7	6C304DEC	Pantera-de-Leonida (Arruinada)
-955D982A+128	8	4ECEFD22	Esquilo-cinzento-oriental (Arruinada)
-955D982A+128	9	0CFC032F	Sapo-do-sul (Arruinada)
-955D982A+128	10	1D2F72DF	Foxhound-americano (Arruinada)
-955D982A+128	11	F2014DF6	Maltês (Arruinada)
-955D982A+128	12	FDE5B051	Labradora retriever (Arruinada)
-955D982A+128	13	79090918	Macaco-rhesus (Arruinada)
-955D982A+128	14	A837906C	Sapo-boi-americano (Arruinada)
-955D982A+128	15	E22320A4	Gaio (Arruinada)
-955D982A+128	16	85824F04	American pit bull terrier (Arruinada)
-955D982A+128	17	636FB5C4	Coelho-do-brejo (Arruinada)
-955D982A+128	18	CC4B456C	Lince-preto-de-Leonida (Arruinada)
-955D982A+128	19	D24AE398	Dingo de Gloriana (Arruinada)
-955D982A+128	20	AB087744	American pit bull terrier (Arruinada)
-955D982A+128	21	4559B740	Guaxinim-do-norte albino (Arruinada)
-955D982A+128	22	43CE09B9	Jacaré-americano albino (Arruinada)
-955D982A+128	23	FDAE0DC6	Garça-branca-grande (Arruinada)
-955D982A+128	24	8C4EEA8C	Lince-de-Leonida (Arruinada)
-955D982A+128	25	759183A7	Rottweiler (Arruinada)
-955D982A+128	26	B55414FF	Gaivota-prateada-americana (Arruinada)
-955D982A+128	27	478C29EF	Lontra-de-rio-branca (Arruinada)
-955D982A+128	28	B5C6814B	Cacatua-sulfúrea (Arruinada)
-955D982A+128	29	30E48E8D	Urubu-de-cabeça-vermelha (Arruinada)
-955D982A+128	30	443A8E19	Coiote notável (Arruinada)
-955D982A+128	31	A9CC4B87	Rottweiler (Arruinada)
-955D982A+128	32	09DD4E2D	Araracanga (Arruinada)
-955D982A+128	33	B85F6772	Buldogue-francês (Arruinada)
-955D982A+128	34	2DAE788B	Cão-leopardo-de-Catahoula (Arruinada)
-955D982A+128	35	4D934CAF	Tigre-de-Bengala (Arruinada)
-955D982A+128	36	553F2157	Cobra-do-milho (Arruinada)
-955D982A+128	37	299674A5	Rã-arborícola-verde (Arruinada)
-955D982A+128	38	D9F7FD32	Tatuetê (Arruinada)
-955D982A+128	39	8A9DB53B	Cão-leopardo-de-Catahoula (Arruinada)
-955D982A+128	40	2CBAE24A	Mocassim-do-pântano-de-Leonida (Arruinada)
-955D982A+128	41	356B09E0	Raposa-cinza (Arruinada)
-955D982A+128	42	08093524	Pantera-negra-de-Leonida (Arruinada)
-955D982A+128	43	6EA164AB	Pantera notável (Arruinada)
-955D982A+128	44	BAB4BCEB	Cariacu fêmea (Arruinada)
-955D982A+128	45	BBED0C5A	Rottweiler (Arruinada)
-955D982A+128	46	25A6422B	Guaxinim-do-norte (Arruinada)
-955D982A+128	47	300CCFBA	Iguana-verde juvenil (Arruinada)
-955D982A+128	48	CC3124FA	Águia-real (Arruinada)
-955D982A+128	49	1DE2929D	Corrupião-laranja (Arruinada)
-955D982A+128	50	4B96D127	Chihuahua (Arruinada)
-955D982A+128	51	CA442FC2	Labradora retriever (Arruinada)
-955D982A+128	52	9D77F66B	Labradora retriever (Arruinada)
-955D982A+128	53	ABA9EB13	Porco Yorkshire americano (Arruinada)
-955D982A+128	54	6448B886	Coelho-cauda-de-algodão-oriental (Arruinada)
-955D982A+128	55	349C6E7A	Falcão-peregrino (Arruinada)
-955D982A+128	56	4D84504F	Pelicano-branco (Arruinada)
-955D982A+128	57	2E965BB4	Pastor-alemão (Arruinada)
-955D982A+128	58	83ED2A03	Cobra-rei-de-Leonida (Arruinada)
-955D982A+128	59	DC4BCC11	Corujão-orelhudo-oriental (Arruinada)
-955D982A+128	60	6972EF55	Pica-pau-de-crista-vermelha (Arruinada)
-955D982A+128	61	CAD2D00F	Gaivota mutante (Arruinada)
-955D982A+128	62	F137D28A	Corrupião-dos-pomares (Arruinada)
-955D982A+128	63	89DEA2DA	Peru-branco-selvagem-de-Leonida (Arruinada)
-955D982A+128	64	4C317B63	Cariacu malhado macho (Arruinada)
-955D982A+128	65	16561AB5	Raposa notável (Arruinada)
-955D982A+128	66	2A103E5E	Crocodilo notável (Arruinada)
-955D982A+128	67	FFF1C04B	Grou-americano (Arruinada)
-955D982A+128	68	2BC2BFF7	Pintassilgo-americano (Arruinada)
-955D982A+128	69	29B9E837	Gavião-de-cauda-vermelha (Arruinada)
-955D982A+128	70	B4CA3694	Coruja-de-igreja (Arruinada)
-955D982A+128	71	92507446	Boxer (Arruinada)
-955D982A+128	72	49A1A0E6	Pato malhado (Arruinada)
-955D982A+128	73	A957C528	Íbis-branco-americano (Arruinada)
-955D982A+128	74	EB66AEBD	Cariacu macho (Arruinada)
-955D982A+128	75	D8577304	Buldogue-francês (Arruinada)
-955D982A+128	76	64111107	Rato-almiscarado-de-cauda-redonda (Arruinada)
-955D982A+128	77	894F4DDC	Cabeça-seca (Arruinada)
-955D982A+128	78	D604D4DC	Boxer (Arruinada)
-955D982A+128	79	3D4B7106	Doberman (Arruinada)
-955D982A+128	80	FDDE42DF	Iguana-azul (Arruinada)
-955D982A+128	81	22160BE6	Pardal-doméstico (Arruinada)
-955D982A+128	82	DC30A5F4	Guaiamu (Arruinada)
-955D982A+128	83	DB22ABD2	Tartaruga-mordedora (Arruinada)
-955D982A+128	84	49E0CA79	Imitador-poliglota (Arruinada)
-955D982A+128	85	DAE99C3F	Pastor-belga (Arruinada)
-955D982A+128	86	33B07E17	Pastor-alemão (Arruinada)
-955D982A+128	87	6392773C	Iguana supervermelha (Arruinada)
-955D982A+128	88	32A8C832	Tartaruga-de-casco-mole (Arruinada)
-955D982A+128	89	ADECD2C7	Karkinos (Arruinada)
-955D982A+128	90	9951AB32	Cormorão-de-orelhas (Arruinada)
-955D982A+128	91	06E81878	Arara-canindé (Arruinada)
-955D982A+128	92	67D09003	Raposa-preta (Arruinada)
-955D982A+128	93	418358A9	Nútria (Arruinada)
-955D982A+128	94	902B57EA	Buldogue-francês (Arruinada)
-955D982A+128	95	A6D5A02A	Border collie (Arruinada)
-955D982A+128	96	84A54796	Ganso-patola (Arruinada)
-955D982A+128	97	9CC0648C	Tentilhão-doméstico (Arruinada)
-955D982A+128	98	68075DD6	Sapo-cururu (Arruinada)
-955D982A+128	99	B9F59561	Papagaio-de-coroa-vermelha (Arruinada)
-955D982A+128	100	E9C6E55F	Tartaruga-caixa (Arruinada)
-955D982A+128	101	0261E1F8	Chapim-da-Carolina (Arruinada)
-955D982A+128	102	62A3DF50	Urso polar (Arruinada)
-955D982A+128	103	11A568E2	Coiote-do-norte preto (Arruinada)
-955D982A+128	104	1BE78FB6	Doberman (Arruinada)
-955D982A+128	105	837E8BF1	Cervo notável (Arruinada)
-955D982A+128	106	96B97330	Pantera-negra-encoleirada (Arruinada)
-955D982A+128	107	AF6CD6D2	Cangambá-pintado-oriental (Arruinada)
-955D982A+128	108	09820BF0	Cardeal-do-norte (Arruinada)
-955D982A+128	109	C06D9504	Frango-de-água-azul (Arruinada)
-955D982A+128	110	4EF89DBF	Peru-selvagem-de-Leonida (Arruinada)
-955D982A+128	111	B621215D	Gato (Arruinada)
-955D982A+128	112	A41DE6B6	Crocodilo-americano (Arruinada)
-955D982A+128	113	331F9D34	Touro-holandês (Arruinada)
-955D982A+128	114	9E667E8F	Gato doméstico (Arruinada)
-955D982A+128	115	DD11FC12	Vaca-holandesa (Arruinada)
-955D982A+128	116	E0165BCF	Carcará (Arruinada)
-955D982A+128	117	55D584CA	Flamingo-americano (Arruinada)
-955D982A+128	118	BDEEA936	Borrelho-de-dupla-coleira (Arruinada)
-955D982A+128	119	9ACDBE7C	Pelicano-pardo-oriental (Arruinada)
-955D982A+128	120	8A517244	Pastor-alemão (Arruinada)
-955D982A+128	121	8C2A4BB4	Tartaruga-caixa-da-Costa-do-Golfo (Arruinada)
-955D982A+128	122	0E6B2292	Yorkshire terrier (Arruinada)
-955D982A+128	123	50D07D1E	Yorkshire terrier (Arruinada)
-955D982A+128	124	DDA6E1B0	Garça-grande-azul (Arruinada)
-955D982A+128	125	B433A1D9	Pica-pau-de-barriga-vermelha (Arruinada)
-B6976C1C+128	0	B6976C1C	Ovino-da-Costa-do-Golfo (Imaculada)
-B6976C1C+128	1	B4B52227	Pombo-comum (Imaculada)
-B6976C1C+128	2	B37B58CB	Javali notável (Imaculada)
-B6976C1C+128	3	7AD79BBB	Boxer (Imaculada)
-B6976C1C+128	4	FB0A3C1E	Jacaré de campo de golfe (Imaculada)
-B6976C1C+128	5	CE5F3BCA	Pato mutante (Imaculada)
-B6976C1C+128	6	DDB1CFF3	Rabiforcado-magnífico (Imaculada)
-B6976C1C+128	7	B61721D0	Garajau-grande (Imaculada)
-B6976C1C+128	8	5A01468D	Urso notável (Imaculada)
-B6976C1C+128	9	4581640F	Dingo de Gloriana (Imaculada)
-B6976C1C+128	10	3290AAD8	Dingo de Gloriana (Imaculada)
-B6976C1C+128	11	A2728436	Macaco-prego (Imaculada)
-B6976C1C+128	12	E7FC0CBD	Tigre-de-Bengala (Imaculada)
-B6976C1C+128	13	F1DE6477	Caranguejo-de-Leonida (Imaculada)
-B6976C1C+128	14	3F883751	Cabra-alpina (Imaculada)
-B6976C1C+128	15	99AB5804	Jacaré-americano (Imaculada)
-B6976C1C+128	16	B9545B53	Caiman-de-óculos (Imaculada)
-B6976C1C+128	17	72E844BD	Chihuahua (Imaculada)
-B6976C1C+128	18	80EA8646	Javali selvagem manchado (Imaculada)
-B6976C1C+128	19	2C89127D	Pastor-belga (Imaculada)
-61A71CC2+128	0	61A71CC2	Ovino-da-Costa-do-Golfo (Boa)
-61A71CC2+128	1	CB8CF0B7	Pombo-comum (Boa)
-61A71CC2+128	2	6E0569A3	Javali notável (Boa)
-61A71CC2+128	3	C133AD03	Boxer (Boa)
-61A71CC2+128	4	3E8FD52A	Jacaré de campo de golfe (Boa)
-61A71CC2+128	5	C9E2A79C	Pato mutante (Boa)
-61A71CC2+128	6	5CDD86A0	Rabiforcado-magnífico (Boa)
-61A71CC2+128	7	FFF411F2	Garajau-grande (Boa)
-61A71CC2+128	8	05F42C33	Urso notável (Boa)
-61A71CC2+128	9	853CFD5E	Dingo de Gloriana (Boa)
-61A71CC2+128	10	69696860	Dingo de Gloriana (Boa)
-61A71CC2+128	11	8A697AFC	Macaco-prego (Boa)
-61A71CC2+128	12	2AF4334B	Tigre-de-Bengala (Boa)
-61A71CC2+128	13	7B39993C	Caranguejo-de-Leonida (Boa)
-61A71CC2+128	14	409C1922	Cabra-alpina (Boa)
-61A71CC2+128	15	AAB1BE19	Jacaré-americano (Boa)
-61A71CC2+128	16	9D46DDCD	Caiman-de-óculos (Boa)
-61A71CC2+128	17	6E3110A7	Chihuahua (Boa)
-61A71CC2+128	18	AB6C1985	Javali selvagem manchado (Boa)
-61A71CC2+128	19	29C074BB	Pastor-belga (Boa)
-C8CF3F42+128	0	C8CF3F42	Ovino-da-Costa-do-Golfo (Arruinada)
-C8CF3F42+128	1	C79EF18A	Pombo-comum (Arruinada)
-C8CF3F42+128	2	DBD5E588	Javali notável (Arruinada)
-C8CF3F42+128	3	5CBBCE75	Boxer (Arruinada)
-C8CF3F42+128	4	F8A4C121	Jacaré de campo de golfe (Arruinada)
-C8CF3F42+128	5	D4618156	Pato mutante (Arruinada)
-C8CF3F42+128	6	C2AC452D	Rabiforcado-magnífico (Arruinada)
-C8CF3F42+128	7	30467D03	Garajau-grande (Arruinada)
-C8CF3F42+128	8	E96D377B	Urso notável (Arruinada)
-C8CF3F42+128	9	0E9E176F	Dingo de Gloriana (Arruinada)
-C8CF3F42+128	10	B0262734	Dingo de Gloriana (Arruinada)
-C8CF3F42+128	11	BF02531A	Macaco-prego (Arruinada)
-C8CF3F42+128	12	9D4E2B90	Tigre-de-Bengala (Arruinada)
-C8CF3F42+128	13	ACA3CBF9	Caranguejo-de-Leonida (Arruinada)
-C8CF3F42+128	14	155AC00A	Cabra-alpina (Arruinada)
-C8CF3F42+128	15	170A6B37	Jacaré-americano (Arruinada)
-C8CF3F42+128	16	8E3E0B4D	Caiman-de-óculos (Arruinada)
-C8CF3F42+128	17	9225655B	Chihuahua (Arruinada)
-C8CF3F42+128	18	1B136009	Javali selvagem manchado (Arruinada)
-C8CF3F42+128	19	8E1E1C2D	Pastor-belga (Arruinada)
+label	text	tables
+DF2D4410	Abutre-preto (Arruinada)	0C989A10+128:43
+585AA4CF	Abutre-preto (Boa)	A7DDC4CC+128:43
+ADF906EF	Abutre-preto (Imaculada)	2EC408AF+128:43
+6F63DC66	American pit bull terrier (Arruinada)	955D982A+128:1
+85824F04	American pit bull terrier (Arruinada)	955D982A+128:16
+AB087744	American pit bull terrier (Arruinada)	955D982A+128:20
+5532AFEB	American pit bull terrier (Boa)	E79AAD68+128:20
+68E71B6C	American pit bull terrier (Boa)	E79AAD68+128:1
+EE693950	American pit bull terrier (Boa)	E79AAD68+128:16
+1E86503A	American pit bull terrier (Imaculada)	4F40563C+128:16
+5B06B030	American pit bull terrier (Imaculada)	4F40563C+128:1
+904EBC47	American pit bull terrier (Imaculada)	4F40563C+128:20
+06E81878	Arara-canindé (Arruinada)	955D982A+128:91
+068D92FA	Arara-canindé (Boa)	E79AAD68+128:91
+FE1F9989	Arara-canindé (Imaculada)	4F40563C+128:91
+09DD4E2D	Araracanga (Arruinada)	955D982A+128:32
+8DF880FE	Araracanga (Boa)	E79AAD68+128:32
+EBBA5B70	Araracanga (Imaculada)	4F40563C+128:32
+899D59A4	Becky, a jacaré	3A399858+4:41
+44D644F7	Biguatinga (Arruinada)	0C989A10+128:19
+55523EFA	Biguatinga (Boa)	A7DDC4CC+128:19
+22A332E8	Biguatinga (Imaculada)	2EC408AF+128:19
+0C7CDBFF	Border collie (Arruinada)	0C989A10+128:5
+864D26A7	Border collie (Arruinada)	0C989A10+128:31
+A6D5A02A	Border collie (Arruinada)	955D982A+128:95
+04C1338A	Border collie (Boa)	A7DDC4CC+128:31
+20DA7282	Border collie (Boa)	E79AAD68+128:95
+720FB53E	Border collie (Boa)	A7DDC4CC+128:5
+407C3682	Border collie (Imaculada)	4F40563C+128:95
+6F05652C	Border collie (Imaculada)	2EC408AF+128:31
+C9555558	Border collie (Imaculada)	2EC408AF+128:5
+BDEEA936	Borrelho-de-dupla-coleira (Arruinada)	955D982A+128:118
+4748277B	Borrelho-de-dupla-coleira (Boa)	E79AAD68+128:118
+EDFD4107	Borrelho-de-dupla-coleira (Imaculada)	4F40563C+128:118
+5CBBCE75	Boxer (Arruinada)	C8CF3F42+128:3
+92507446	Boxer (Arruinada)	955D982A+128:71
+D604D4DC	Boxer (Arruinada)	955D982A+128:78
+02DDD71D	Boxer (Boa)	E79AAD68+128:71
+41F753A0	Boxer (Boa)	E79AAD68+128:78
+C133AD03	Boxer (Boa)	61A71CC2+128:3
+6BFD5138	Boxer (Imaculada)	4F40563C+128:71
+7AD79BBB	Boxer (Imaculada)	B6976C1C+128:3
+DAD63783	Boxer (Imaculada)	4F40563C+128:78
+902B57EA	Buldogue-francês (Arruinada)	955D982A+128:94
+B85F6772	Buldogue-francês (Arruinada)	955D982A+128:33
+D8577304	Buldogue-francês (Arruinada)	955D982A+128:75
+2B73B3DF	Buldogue-francês (Boa)	E79AAD68+128:75
+96B588F1	Buldogue-francês (Boa)	E79AAD68+128:33
+D9A47FF3	Buldogue-francês (Boa)	E79AAD68+128:94
+3F43A35B	Buldogue-francês (Imaculada)	4F40563C+128:94
+7687160B	Buldogue-francês (Imaculada)	4F40563C+128:75
+8FA8084C	Buldogue-francês (Imaculada)	4F40563C+128:33
+894F4DDC	Cabeça-seca (Arruinada)	955D982A+128:77
+28947E5F	Cabeça-seca (Boa)	E79AAD68+128:77
+2C3B15A8	Cabeça-seca (Imaculada)	4F40563C+128:77
+155AC00A	Cabra-alpina (Arruinada)	C8CF3F42+128:14
+409C1922	Cabra-alpina (Boa)	61A71CC2+128:14
+3F883751	Cabra-alpina (Imaculada)	B6976C1C+128:14
+B5C6814B	Cacatua-sulfúrea (Arruinada)	955D982A+128:28
+2A282091	Cacatua-sulfúrea (Boa)	E79AAD68+128:28
+8DF6CFBE	Cacatua-sulfúrea (Imaculada)	4F40563C+128:28
+8E3E0B4D	Caiman-de-óculos (Arruinada)	C8CF3F42+128:16
+9D46DDCD	Caiman-de-óculos (Boa)	3A399858+4:73;61A71CC2+128:16
+B9545B53	Caiman-de-óculos (Imaculada)	3A399858+4:113;B6976C1C+128:16
+0E5AADEA	Caiman-de-óculos albino (Arruinada)	0C989A10+128:30
+F1F04A01	Caiman-de-óculos albino (Boa)	3A399858+4:5;A7DDC4CC+128:30;3A399858+4b:5
+69905AD4	Caiman-de-óculos albino (Imaculada)	B3667CDD+4:35;2EC408AF+128:30
+B16797A8	Camundongo doméstico (Arruinada)	0C989A10+128:48
+A75C70B1	Camundongo doméstico (Boa)	A7DDC4CC+128:48
+0ACA4D56	Camundongo doméstico (Imaculada)	2EC408AF+128:48
+AF6CD6D2	Cangambá-pintado-oriental (Arruinada)	955D982A+128:107
+18CADCFB	Cangambá-pintado-oriental (Boa)	007E2424+4:44;E79AAD68+128:107
+0B4AD810	Cangambá-pintado-oriental (Imaculada)	007E2424+4:20;4F40563C+128:107
+ACA3CBF9	Caranguejo-de-Leonida (Arruinada)	C8CF3F42+128:13
+7B39993C	Caranguejo-de-Leonida (Boa)	61A71CC2+128:13
+F1DE6477	Caranguejo-de-Leonida (Imaculada)	B6976C1C+128:13
+E0165BCF	Carcará (Arruinada)	955D982A+128:116
+01FD3213	Carcará (Boa)	E79AAD68+128:116
+80A1F7AB	Carcará (Imaculada)	4F40563C+128:116
+09820BF0	Cardeal-do-norte (Arruinada)	955D982A+128:108
+FC2E5E5B	Cardeal-do-norte (Boa)	E79AAD68+128:108
+71890B93	Cardeal-do-norte (Imaculada)	4F40563C+128:108
+BAB4BCEB	Cariacu fêmea (Arruinada)	955D982A+128:44
+81CD863A	Cariacu fêmea (Boa)	3A399858+4:27;E79AAD68+128:44;74E81F6B+4:18
+8595D1DC	Cariacu fêmea (Imaculada)	3A399858+4:31;4F40563C+128:44
+EB66AEBD	Cariacu macho (Arruinada)	955D982A+128:74
+548A74A3	Cariacu macho (Boa)	B3667CDD+4:3;E79AAD68+128:74
+1384C816	Cariacu macho (Imaculada)	007E2424+4:32;4F40563C+128:74
+4C317B63	Cariacu malhado macho (Arruinada)	955D982A+128:64
+230CD064	Cariacu malhado macho (Boa)	007E2424+4:54;E79AAD68+128:64
+AB8E7B8F	Cariacu malhado macho (Imaculada)	3A399858+4:91;4F40563C+128:64
+ED9061E1	Cascavel-diamante-oriental (Arruinada)	0C989A10+128:25
+C94920D1	Cascavel-diamante-oriental (Boa)	3A399858+4:127;A7DDC4CC+128:25
+447E8C62	Cascavel-diamante-oriental (Imaculada)	5BACFB3D+4:3;2EC408AF+128:25
+6DB472B5	Caturrita (Arruinada)	0C989A10+128:57
+0159B8A4	Caturrita (Boa)	A7DDC4CC+128:57
+8A95548B	Caturrita (Imaculada)	2EC408AF+128:57
+5704D61A	Cavalo (Arruinada)	0C989A10+128:23
+917C77FE	Cavalo (Boa)	A7DDC4CC+128:23
+53601DC7	Cavalo (Imaculada)	2EC408AF+128:23
+837E8BF1	Cervo notável (Arruinada)	955D982A+128:105
+B7F0046F	Cervo notável (Boa)	3A399858+4:107;E79AAD68+128:105
+74E81F6B	Cervo notável (Imaculada)	3A399858+4:5;4F40563C+128:105;74E81F6B+4:0
+0261E1F8	Chapim-da-Carolina (Arruinada)	955D982A+128:101
+633A8736	Chapim-da-Carolina (Boa)	E79AAD68+128:101
+1AD93AFA	Chapim-da-Carolina (Imaculada)	4F40563C+128:101
+4B96D127	Chihuahua (Arruinada)	955D982A+128:50
+9225655B	Chihuahua (Arruinada)	C8CF3F42+128:17
+9BF3BF62	Chihuahua (Arruinada)	0C989A10+128:32
+3B4DC843	Chihuahua (Boa)	E79AAD68+128:50
+68FBE30D	Chihuahua (Boa)	A7DDC4CC+128:32
+6E3110A7	Chihuahua (Boa)	61A71CC2+128:17
+50E8A28E	Chihuahua (Imaculada)	2EC408AF+128:32
+72E844BD	Chihuahua (Imaculada)	B6976C1C+128:17
+F23E0726	Chihuahua (Imaculada)	4F40563C+128:50
+F5AE1730	Chimpanzé (Arruinada)	955D982A+128:5
+26298ADD	Chimpanzé (Boa)	E79AAD68+128:5
+5AE98B10	Chimpanzé (Imaculada)	4F40563C+128:5
+B4B6CB4A	Cisne-trombeteiro (Arruinada)	0C989A10+128:2
+F7BF525B	Cisne-trombeteiro (Boa)	A7DDC4CC+128:2
+0BD20141	Cisne-trombeteiro (Imaculada)	2EC408AF+128:2
+7E5D3074	Cobra-coral-oriental (Arruinada)	955D982A+128:2
+57E72B27	Cobra-coral-oriental (Boa)	B3667CDD+4:9;E79AAD68+128:2
+8BF0E6D7	Cobra-coral-oriental (Imaculada)	3A399858+4:45;4F40563C+128:2
+553F2157	Cobra-do-milho (Arruinada)	955D982A+128:36
+8804EF7C	Cobra-do-milho (Boa)	3A399858+4:39;E79AAD68+128:36
+41E9A07C	Cobra-do-milho (Imaculada)	2E92CFED+4:27;4F40563C+128:36
+83ED2A03	Cobra-rei-de-Leonida (Arruinada)	955D982A+128:58
+87CDB8A7	Cobra-rei-de-Leonida (Boa)	3A399858+4:37;E79AAD68+128:58
+6314B21E	Cobra-rei-de-Leonida (Imaculada)	B3667CDD+4:25;4F40563C+128:58
+6023F867	Coelho-cauda-de-algodão-manchado (Arruinada)	0C989A10+128:20
+30942078	Coelho-cauda-de-algodão-manchado (Boa)	007E2424+4:68;A7DDC4CC+128:20
+6B60B454	Coelho-cauda-de-algodão-manchado (Imaculada)	B3667CDD+4:37;2EC408AF+128:20
+6448B886	Coelho-cauda-de-algodão-oriental (Arruinada)	955D982A+128:54
+CF9F134D	Coelho-cauda-de-algodão-oriental (Boa)	3A399858+4:133;E79AAD68+128:54
+7371EDB4	Coelho-cauda-de-algodão-oriental (Imaculada)	3A399858+4:3;4F40563C+128:54
+636FB5C4	Coelho-do-brejo (Arruinada)	955D982A+128:17
+7DA7F0B3	Coelho-do-brejo (Boa)	3A399858+4:17;E79AAD68+128:17;74E81F6B+4:10
+33312427	Coelho-do-brejo (Imaculada)	2E92CFED+4:1;4F40563C+128:17
+443A8E19	Coiote notável (Arruinada)	955D982A+128:30
+2DAAD74E	Coiote notável (Boa)	007E2424+4:62;E79AAD68+128:30
+8136266C	Coiote notável (Imaculada)	3A399858+4:23;4F40563C+128:30;74E81F6B+4:14
+DA7F42BF	Coiote-do-norte (Arruinada)	955D982A+128:6
+4E1152EF	Coiote-do-norte (Boa)	5BACFB3D+4:17;E79AAD68+128:6
+E2356A5D	Coiote-do-norte (Imaculada)	3A399858+4:153;4F40563C+128:6
+E744EEB5	Coiote-do-norte prateado (Arruinada)	0C989A10+128:40
+E5AF5BBB	Coiote-do-norte prateado (Boa)	3A399858+4:159;A7DDC4CC+128:40
+92337282	Coiote-do-norte prateado (Imaculada)	3A399858+4:57;2EC408AF+128:40
+11A568E2	Coiote-do-norte preto (Arruinada)	955D982A+128:103
+E29743D5	Coiote-do-norte preto (Boa)	3A399858+4:155;E79AAD68+128:103
+F73807F3	Coiote-do-norte preto (Imaculada)	3A399858+4:7;4F40563C+128:103;3A399858+4b:7
+00014CF8	Colhereiro-americano (Arruinada)	0C989A10+128:45
+0AA3D286	Colhereiro-americano (Boa)	A7DDC4CC+128:45
+1C890878	Colhereiro-americano (Imaculada)	2EC408AF+128:45
+9951AB32	Cormorão-de-orelhas (Arruinada)	955D982A+128:90
+E161592E	Cormorão-de-orelhas (Boa)	E79AAD68+128:90
+85C60446	Cormorão-de-orelhas (Imaculada)	4F40563C+128:90
+88403760	Corrupião-de-peito-manchado (Arruinada)	0C989A10+128:51
+D34D66A4	Corrupião-de-peito-manchado (Boa)	A7DDC4CC+128:51
+B24E671E	Corrupião-de-peito-manchado (Imaculada)	2EC408AF+128:51
+F137D28A	Corrupião-dos-pomares (Arruinada)	955D982A+128:62
+60AD292B	Corrupião-dos-pomares (Boa)	E79AAD68+128:62
+9A54F91B	Corrupião-dos-pomares (Imaculada)	4F40563C+128:62
+1DE2929D	Corrupião-laranja (Arruinada)	955D982A+128:49
+D8128EE1	Corrupião-laranja (Boa)	E79AAD68+128:49
+7E4C38FB	Corrupião-laranja (Imaculada)	4F40563C+128:49
+B4CA3694	Coruja-de-igreja (Arruinada)	955D982A+128:70
+E2FBD684	Coruja-de-igreja (Boa)	E79AAD68+128:70
+BE5DA2F3	Coruja-de-igreja (Imaculada)	4F40563C+128:70
+DC4BCC11	Corujão-orelhudo-oriental (Arruinada)	955D982A+128:59
+4BE72C62	Corujão-orelhudo-oriental (Boa)	E79AAD68+128:59
+3E7F3ABD	Corujão-orelhudo-oriental (Imaculada)	4F40563C+128:59
+423263A8	Corvo-americano (Arruinada)	0C989A10+128:38
+97AC3C84	Corvo-americano (Boa)	A7DDC4CC+128:38
+764CF8E2	Corvo-americano (Imaculada)	2EC408AF+128:38
+2A103E5E	Crocodilo notável (Arruinada)	955D982A+128:66
+842DAA30	Crocodilo notável (Boa)	3A399858+4:29;E79AAD68+128:66
+8F4972F5	Crocodilo notável (Imaculada)	3A399858+4:51;4F40563C+128:66
+3636BA1F	Crocodilo-americano (Arruinada)	0C989A10+128:55
+A41DE6B6	Crocodilo-americano (Arruinada)	955D982A+128:112
+BE139BDD	Crocodilo-americano (Arruinada)	0C989A10+128:46
+05AC10CC	Crocodilo-americano (Boa)	007E2424+4:8;A7DDC4CC+128:55
+0F5AACBA	Crocodilo-americano (Boa)	007E2424+4:26;A7DDC4CC+128:46
+ECCF608E	Crocodilo-americano (Boa)	3A399858+4:169;E79AAD68+128:112
+62A1F350	Crocodilo-americano (Imaculada)	B3667CDD+4:23;2EC408AF+128:46
+9BB5491A	Crocodilo-americano (Imaculada)	3A399858+4:71;2EC408AF+128:55
+B1CFEBDC	Crocodilo-americano (Imaculada)	3A399858+4:99;4F40563C+128:112
+45767AE1	Cágado-gopher (Arruinada)	0C989A10+128:29
+FA11EE60	Cágado-gopher (Boa)	A7DDC4CC+128:29
+451D01CA	Cágado-gopher (Imaculada)	2EC408AF+128:29
+2DAE788B	Cão-leopardo-de-Catahoula (Arruinada)	955D982A+128:34
+8A9DB53B	Cão-leopardo-de-Catahoula (Arruinada)	955D982A+128:39
+8D7684DF	Cão-leopardo-de-Catahoula (Arruinada)	0C989A10+128:8
+AF6A2C20	Cão-leopardo-de-Catahoula (Boa)	E79AAD68+128:34
+BE577588	Cão-leopardo-de-Catahoula (Boa)	A7DDC4CC+128:8
+E9ECF970	Cão-leopardo-de-Catahoula (Boa)	E79AAD68+128:39
+31113C63	Cão-leopardo-de-Catahoula (Imaculada)	2EC408AF+128:8
+6D3F6AF0	Cão-leopardo-de-Catahoula (Imaculada)	4F40563C+128:39
+85D74F76	Cão-leopardo-de-Catahoula (Imaculada)	4F40563C+128:34
+0E9E176F	Dingo de Gloriana (Arruinada)	C8CF3F42+128:9
+50ED12B5	Dingo de Gloriana (Arruinada)	0C989A10+128:17
+B0262734	Dingo de Gloriana (Arruinada)	C8CF3F42+128:10
+D24AE398	Dingo de Gloriana (Arruinada)	955D982A+128:19
+69696860	Dingo de Gloriana (Boa)	61A71CC2+128:10
+853CFD5E	Dingo de Gloriana (Boa)	61A71CC2+128:9
+A85DBE6E	Dingo de Gloriana (Boa)	E79AAD68+128:19
+AC88A4E4	Dingo de Gloriana (Boa)	A7DDC4CC+128:17
+324FF6AB	Dingo de Gloriana (Imaculada)	2EC408AF+128:17
+3290AAD8	Dingo de Gloriana (Imaculada)	B6976C1C+128:10
+4581640F	Dingo de Gloriana (Imaculada)	B6976C1C+128:9
+6332B9ED	Dingo de Gloriana (Imaculada)	4F40563C+128:19
+1BE78FB6	Doberman (Arruinada)	955D982A+128:104
+3D4B7106	Doberman (Arruinada)	955D982A+128:79
+0B08A79E	Doberman (Boa)	E79AAD68+128:104
+189FAB15	Doberman (Boa)	E79AAD68+128:79
+7727497A	Doberman (Imaculada)	4F40563C+128:79
+F21D047A	Doberman (Imaculada)	4F40563C+128:104
+4ECEFD22	Esquilo-cinzento-oriental (Arruinada)	955D982A+128:8
+781B6DD0	Esquilo-cinzento-oriental (Boa)	3A399858+4:9;E79AAD68+128:8;74E81F6B+4:4
+4E24C179	Esquilo-cinzento-oriental (Imaculada)	5BACFB3D+4:19;4F40563C+128:8
+349C6E7A	Falcão-peregrino (Arruinada)	955D982A+128:55
+675F954B	Falcão-peregrino (Boa)	E79AAD68+128:55
+FA7E463F	Falcão-peregrino (Imaculada)	4F40563C+128:55
+55D584CA	Flamingo-americano (Arruinada)	955D982A+128:117
+95433E38	Flamingo-americano (Boa)	E79AAD68+128:117
+7871EA55	Flamingo-americano (Imaculada)	4F40563C+128:117
+1D2F72DF	Foxhound-americano (Arruinada)	955D982A+128:10
+652F69B0	Foxhound-americano (Arruinada)	0C989A10+128:11
+1B8C4EA3	Foxhound-americano (Boa)	A7DDC4CC+128:11
+2AFB156F	Foxhound-americano (Boa)	E79AAD68+128:10
+8FEF410D	Foxhound-americano (Imaculada)	4F40563C+128:10
+B7CBDFB3	Foxhound-americano (Imaculada)	2EC408AF+128:11
+C06D9504	Frango-de-água-azul (Arruinada)	955D982A+128:109
+F1BB0EFA	Frango-de-água-azul (Boa)	E79AAD68+128:109
+5F01EFD9	Frango-de-água-azul (Imaculada)	4F40563C+128:109
+E22320A4	Gaio (Arruinada)	955D982A+128:15
+F6CA20BE	Gaio (Boa)	E79AAD68+128:15
+C302F3EB	Gaio (Imaculada)	4F40563C+128:15
+51F3BDA4	Gaio-azul (Arruinada)	0C989A10+128:28
+5E67DC81	Gaio-azul (Boa)	A7DDC4CC+128:28
+1CF19F44	Gaio-azul (Imaculada)	2EC408AF+128:28
+CAD2D00F	Gaivota mutante (Arruinada)	955D982A+128:61
+269AF734	Gaivota mutante (Boa)	E79AAD68+128:61
+809DC0E5	Gaivota mutante (Imaculada)	4F40563C+128:61
+3246432E	Gaivota-alegre (Arruinada)	0C989A10+128:12
+182B6CB2	Gaivota-alegre (Boa)	A7DDC4CC+128:12
+AE5686E6	Gaivota-alegre (Imaculada)	2EC408AF+128:12
+B55414FF	Gaivota-prateada-americana (Arruinada)	955D982A+128:26
+2D626A88	Gaivota-prateada-americana (Boa)	E79AAD68+128:26
+EF58E7E7	Gaivota-prateada-americana (Imaculada)	4F40563C+128:26
+A90B7EAD	Galinha cubalaya (Arruinada)	0C989A10+128:18
+8ADF2F0A	Galinha cubalaya (Boa)	A7DDC4CC+128:18
+02E6BAF7	Galinha cubalaya (Imaculada)	2EC408AF+128:18
+C4C0FF32	Galinha legorne (Arruinada)	0C989A10+128:3
+C4F0BE95	Galinha legorne (Boa)	A7DDC4CC+128:3
+31C5AFF4	Galinha legorne (Imaculada)	2EC408AF+128:3
+D4653183	Galo cubalaya (Arruinada)	0C989A10+128:52
+4A9BE3B1	Galo cubalaya (Boa)	A7DDC4CC+128:52
+DA053CD0	Galo cubalaya (Imaculada)	2EC408AF+128:52
+53840943	Galo legorne (Arruinada)	0C989A10+128:60
+51C9EE0C	Galo legorne (Boa)	A7DDC4CC+128:60
+616D6B35	Galo legorne (Imaculada)	2EC408AF+128:60
+E55F43BF	Gambá-saruê-de-Gloriana (Arruinada)	0C989A10+128:39
+208149F1	Gambá-saruê-de-Gloriana (Boa)	007E2424+4:50;A7DDC4CC+128:39
+473878BB	Gambá-saruê-de-Gloriana (Imaculada)	5BACFB3D+4:7;2EC408AF+128:39
+EFD975EF	Ganso-do-Canadá (Arruinada)	0C989A10+128:36
+15DBAE83	Ganso-do-Canadá (Boa)	007E2424+4:40;A7DDC4CC+128:36
+A73CBBBA	Ganso-do-Canadá (Imaculada)	3A399858+4:83;2EC408AF+128:36
+84A54796	Ganso-patola (Arruinada)	955D982A+128:96
+A8B5319E	Ganso-patola (Boa)	E79AAD68+128:96
+30368055	Ganso-patola (Imaculada)	4F40563C+128:96
+30467D03	Garajau-grande (Arruinada)	C8CF3F42+128:7
+FFF411F2	Garajau-grande (Boa)	61A71CC2+128:7
+B61721D0	Garajau-grande (Imaculada)	B6976C1C+128:7
+13A5F2D0	Gary, o jacaré (Boa)	007E2424+4:34
+3006E604	Gary, o jacaré (Imaculada)	007E2424+4:66
+FDAE0DC6	Garça-branca-grande (Arruinada)	955D982A+128:23
+9574487E	Garça-branca-grande (Boa)	E79AAD68+128:23
+C4780311	Garça-branca-grande (Imaculada)	4F40563C+128:23
+DDA6E1B0	Garça-grande-azul (Arruinada)	955D982A+128:124
+D812B88A	Garça-grande-azul (Boa)	E79AAD68+128:124
+C752E146	Garça-grande-azul (Imaculada)	4F40563C+128:124
+C9204318	Garça-grande-tricolor (Arruinada)	0C989A10+128:9
+32B530C7	Garça-grande-tricolor (Boa)	A7DDC4CC+128:9
+BF3680C5	Garça-grande-tricolor (Imaculada)	2EC408AF+128:9
+B621215D	Gato (Arruinada)	955D982A+128:111
+77F1007C	Gato (Boa)	E79AAD68+128:111
+21F0A646	Gato (Imaculada)	4F40563C+128:111
+9E667E8F	Gato doméstico (Arruinada)	955D982A+128:114
+EC7AEFC9	Gato doméstico (Boa)	E79AAD68+128:114
+D155B507	Gato doméstico (Imaculada)	4F40563C+128:114
+29B9E837	Gavião-de-cauda-vermelha (Arruinada)	955D982A+128:69
+32FFA2E0	Gavião-de-cauda-vermelha (Boa)	E79AAD68+128:69
+892958DF	Gavião-de-cauda-vermelha (Imaculada)	4F40563C+128:69
+3391AB1E	Gavião-de-ombros-vermelhos (Arruinada)	0C989A10+128:59
+9D2E38C2	Gavião-de-ombros-vermelhos (Boa)	A7DDC4CC+128:59
+AF6D5E0A	Gavião-de-ombros-vermelhos (Imaculada)	2EC408AF+128:59
+FFF1C04B	Grou-americano (Arruinada)	955D982A+128:67
+C6265909	Grou-americano (Boa)	E79AAD68+128:67
+6FFE8280	Grou-americano (Imaculada)	4F40563C+128:67
+DC30A5F4	Guaiamu (Arruinada)	955D982A+128:82
+D02EDAF8	Guaiamu (Boa)	E79AAD68+128:82
+25079DDC	Guaiamu (Imaculada)	4F40563C+128:82
+25A6422B	Guaxinim-do-norte (Arruinada)	955D982A+128:46
+948803E3	Guaxinim-do-norte (Boa)	3A399858+4:61;E79AAD68+128:46
+D20B64E9	Guaxinim-do-norte (Imaculada)	3A399858+4:137;4F40563C+128:46
+4559B740	Guaxinim-do-norte albino (Arruinada)	955D982A+128:21
+F14B782D	Guaxinim-do-norte albino (Boa)	3A399858+4:3;E79AAD68+128:21;3A399858+4b:3
+053BD42A	Guaxinim-do-norte albino (Imaculada)	007E2424+4:6;4F40563C+128:21
+6392773C	Iguana supervermelha (Arruinada)	955D982A+128:87
+4B0FC783	Iguana supervermelha (Boa)	5BACFB3D+4:13;E79AAD68+128:87
+08F159F4	Iguana supervermelha (Imaculada)	007E2424+4:16;4F40563C+128:87
+FDDE42DF	Iguana-azul (Arruinada)	955D982A+128:80
+0BF1E8BC	Iguana-azul (Boa)	007E2424+4:24;E79AAD68+128:80
+586A4968	Iguana-azul (Imaculada)	B3667CDD+4:11;4F40563C+128:80
+4CF15671	Iguana-verde adulta (Arruinada)	0C989A10+128:53
+81A7F37E	Iguana-verde adulta (Boa)	3A399858+4:25;A7DDC4CC+128:53;74E81F6B+4:16
+194E64E7	Iguana-verde adulta (Imaculada)	007E2424+4:46;2EC408AF+128:53
+300CCFBA	Iguana-verde juvenil (Arruinada)	955D982A+128:47
+F8095E97	Iguana-verde juvenil (Boa)	3A399858+4:11;E79AAD68+128:47;3A399858+4b:11
+86669F41	Iguana-verde juvenil (Imaculada)	3A399858+4:33;4F40563C+128:47
+49E0CA79	Imitador-poliglota (Arruinada)	955D982A+128:84
+29801686	Imitador-poliglota (Boa)	E79AAD68+128:84
+CBC692DC	Imitador-poliglota (Imaculada)	4F40563C+128:84
+F8A4C121	Jacaré de campo de golfe (Arruinada)	C8CF3F42+128:4
+3E8FD52A	Jacaré de campo de golfe (Boa)	2E92CFED+4:23;61A71CC2+128:4
+FB0A3C1E	Jacaré de campo de golfe (Imaculada)	3A399858+4:15;B6976C1C+128:4;3A399858+4b:15
+069B06B6	Jacaré notável (Arruinada)	0C989A10+128:22
+440E0AD1	Jacaré notável (Boa)	5BACFB3D+4:1;A7DDC4CC+128:22
+2D531DAF	Jacaré notável (Imaculada)	007E2424+4:60;2EC408AF+128:22
+170A6B37	Jacaré-americano (Arruinada)	C8CF3F42+128:15
+B1B75288	Jacaré-americano (Arruinada)	0C989A10+128:16
+CACDDF21	Jacaré-americano (Arruinada)	0C989A10+128:4
+0B8DA305	Jacaré-americano (Boa)	007E2424+4:22;A7DDC4CC+128:16
+55C863FF	Jacaré-americano (Boa)	B3667CDD+4:7;A7DDC4CC+128:4
+AAB1BE19	Jacaré-americano (Boa)	3A399858+4:87;61A71CC2+128:15
+973BB452	Jacaré-americano (Imaculada)	3A399858+4:65;2EC408AF+128:4
+99AB5804	Jacaré-americano (Imaculada)	3A399858+4:69;B6976C1C+128:15
+B0F31710	Jacaré-americano (Imaculada)	3A399858+4:97;2EC408AF+128:16
+43CE09B9	Jacaré-americano albino (Arruinada)	955D982A+128:22
+3CEDDEA6	Jacaré-americano albino (Boa)	2E92CFED+4:21;E79AAD68+128:22
+9F42798C	Jacaré-americano albino (Imaculada)	3A399858+4:75;4F40563C+128:22
+DBD5E588	Javali notável (Arruinada)	C8CF3F42+128:2
+6E0569A3	Javali notável (Boa)	B3667CDD+4:39;61A71CC2+128:2
+B37B58CB	Javali notável (Imaculada)	3A399858+4:103;B6976C1C+128:2
+13C07312	Javali selvagem (Arruinada)	0C989A10+128:1
+538E7429	Javali selvagem (Boa)	B3667CDD+4:1;A7DDC4CC+128:1
+4C65DBE6	Javali selvagem (Imaculada)	5BACFB3D+4:15;2EC408AF+128:1
+1B136009	Javali selvagem manchado (Arruinada)	C8CF3F42+128:18
+AB6C1985	Javali selvagem manchado (Boa)	3A399858+4:89;61A71CC2+128:18
+80EA8646	Javali selvagem manchado (Imaculada)	3A399858+4:21;B6976C1C+128:18;74E81F6B+4:12
+322B3CB7	Jumbo, o jacaré (Boa)	007E2424+4:70
+D3AD4CFA	Jumbo, o jacaré (Imaculada)	3A399858+4:139
+ADECD2C7	Karkinos (Arruinada)	955D982A+128:89
+661D1D51	Karkinos (Boa)	B3667CDD+4:33;E79AAD68+128:89
+DE7184AA	Karkinos (Imaculada)	3A399858+4:151;4F40563C+128:89
+67CB02BD	Labrador retriever (Arruinada)	0C989A10+128:50
+2AD2880A	Labrador retriever (Boa)	A7DDC4CC+128:50
+0F826992	Labrador retriever (Imaculada)	4F40563C+128:52
+17730ABB	Labrador retriever (Imaculada)	4F40563C+128:51
+E2B60959	Labrador retriever (Imaculada)	2EC408AF+128:50
+9D77F66B	Labradora retriever (Arruinada)	955D982A+128:52
+CA442FC2	Labradora retriever (Arruinada)	955D982A+128:51
+FDE5B051	Labradora retriever (Arruinada)	955D982A+128:12
+6B8EB45A	Labradora retriever (Boa)	E79AAD68+128:52
+F3BEB433	Labradora retriever (Boa)	E79AAD68+128:51
+F8B1F3A6	Labradora retriever (Boa)	E79AAD68+128:12
+07EB064D	Labradora retriever (Imaculada)	4F40563C+128:12
+D2BE1EEB	Lagarto-do-Nilo (Arruinada)	0C989A10+128:7
+95006FC5	Lagarto-do-Nilo (Boa)	3A399858+4:63;A7DDC4CC+128:7
+63FA4B11	Lagarto-do-Nilo (Imaculada)	B3667CDD+4:27;2EC408AF+128:7
+8C4EEA8C	Lince-de-Leonida (Arruinada)	955D982A+128:24
+096C6EE5	Lince-de-Leonida (Boa)	007E2424+4:18;E79AAD68+128:24
+1B818486	Lince-de-Leonida (Imaculada)	007E2424+4:48;4F40563C+128:24
+CC4B456C	Lince-preto-de-Leonida (Arruinada)	955D982A+128:18
+AFA24201	Lince-preto-de-Leonida (Boa)	3A399858+4:95;E79AAD68+128:18
+BFE29971	Lince-preto-de-Leonida (Imaculada)	3A399858+4:117;4F40563C+128:18
+478C29EF	Lontra-de-rio-branca (Arruinada)	955D982A+128:27
+3CA65183	Lontra-de-rio-branca (Boa)	2E92CFED+4:19;E79AAD68+128:27
+78A0F8D9	Lontra-de-rio-branca (Imaculada)	3A399858+4:11;4F40563C+128:27;74E81F6B+4:6
+999B5F07	Lontra-de-rio-norte-americana (Arruinada)	0C989A10+128:10
+871A26E1	Lontra-de-rio-norte-americana (Boa)	3A399858+4:35;A7DDC4CC+128:10
+72A41D15	Lontra-de-rio-norte-americana (Imaculada)	B3667CDD+4:45;2EC408AF+128:10
+BF02531A	Macaco-prego (Arruinada)	C8CF3F42+128:11
+8A697AFC	Macaco-prego (Boa)	61A71CC2+128:11
+A2728436	Macaco-prego (Imaculada)	B6976C1C+128:11
+79090918	Macaco-rhesus (Arruinada)	955D982A+128:13
+ED979774	Macaco-rhesus (Boa)	E79AAD68+128:13
+D2924BE0	Macaco-rhesus (Imaculada)	4F40563C+128:13
+F2014DF6	Maltês (Arruinada)	955D982A+128:11
+F7DCAB3F	Maltês (Arruinada)	0C989A10+128:27
+68EF7C9A	Maltês (Boa)	A7DDC4CC+128:27
+A15F1C25	Maltês (Boa)	E79AAD68+128:11
+3D448996	Maltês (Imaculada)	4F40563C+128:11
+4ADA1A8A	Maltês (Imaculada)	2EC408AF+128:27
+B9CC03AC	Maçarico-branco (Arruinada)	0C989A10+128:54
+735AE34E	Maçarico-branco (Boa)	A7DDC4CC+128:54
+79F28E31	Maçarico-branco (Imaculada)	2EC408AF+128:54
+955D982A	Maçarico-maculado (Arruinada)	955D982A+128:0
+E79AAD68	Maçarico-maculado (Boa)	E79AAD68+128:0
+4F40563C	Maçarico-maculado (Imaculada)	4F40563C+128:0
+C9D13123	Mobelha-grande (Arruinada)	0C989A10+128:58
+CC630FC9	Mobelha-grande (Boa)	A7DDC4CC+128:58
+C4BE6CF4	Mobelha-grande (Imaculada)	2EC408AF+128:58
+2CBAE24A	Mocassim-do-pântano-de-Leonida (Arruinada)	955D982A+128:40
+79143356	Mocassim-do-pântano-de-Leonida (Boa)	3A399858+4:13;E79AAD68+128:40;74E81F6B+4:8
+D66C9E94	Mocassim-do-pântano-de-Leonida (Imaculada)	3A399858+4:145;4F40563C+128:40
+CE64E4B6	Morcego-marrom-grande (Arruinada)	0C989A10+128:21
+192C2905	Morcego-marrom-grande (Boa)	A7DDC4CC+128:21
+C04647F5	Morcego-marrom-grande (Imaculada)	2EC408AF+128:21
+418358A9	Nútria (Arruinada)	955D982A+128:93
+CC2DF1A9	Nútria (Boa)	3A399858+4:131;E79AAD68+128:93
+1464EC4F	Nútria (Imaculada)	007E2424+4:36;4F40563C+128:93
+C8CF3F42	Ovino-da-Costa-do-Golfo (Arruinada)	C8CF3F42+128:0
+61A71CC2	Ovino-da-Costa-do-Golfo (Boa)	61A71CC2+128:0
+B6976C1C	Ovino-da-Costa-do-Golfo (Imaculada)	B6976C1C+128:0
+6EA164AB	Pantera notável (Arruinada)	955D982A+128:43
+C424E7DA	Pantera notável (Boa)	3A399858+4:123;E79AAD68+128:43
+997B218D	Pantera notável (Imaculada)	3A399858+4:67;4F40563C+128:43
+6C304DEC	Pantera-de-Leonida (Arruinada)	955D982A+128:7
+038FB580	Pantera-de-Leonida (Boa)	007E2424+4:4;E79AAD68+128:7
+3676B702	Pantera-de-Leonida (Imaculada)	2E92CFED+4:9;4F40563C+128:7
+08093524	Pantera-negra-de-Leonida (Arruinada)	955D982A+128:42
+A570F661	Pantera-negra-de-Leonida (Boa)	3A399858+4:81;E79AAD68+128:42
+D44AFE72	Pantera-negra-de-Leonida (Imaculada)	3A399858+4:143;4F40563C+128:42
+96B97330	Pantera-negra-encoleirada (Arruinada)	955D982A+128:106
+ED78A12F	Pantera-negra-encoleirada (Boa)	3A399858+4:171;E79AAD68+128:106
+08983124	Pantera-negra-encoleirada (Imaculada)	007E2424+4:14;4F40563C+128:106
+B9F59561	Papagaio-de-coroa-vermelha (Arruinada)	955D982A+128:99
+F60165B3	Papagaio-de-coroa-vermelha (Boa)	E79AAD68+128:99
+91D15854	Papagaio-de-coroa-vermelha (Imaculada)	4F40563C+128:99
+22160BE6	Pardal-doméstico (Arruinada)	955D982A+128:81
+2FC9AE32	Pardal-doméstico (Boa)	E79AAD68+128:81
+BAD81097	Pardal-doméstico (Imaculada)	4F40563C+128:81
+2E965BB4	Pastor-alemão (Arruinada)	955D982A+128:57
+33B07E17	Pastor-alemão (Arruinada)	955D982A+128:86
+8A517244	Pastor-alemão (Arruinada)	955D982A+128:120
+7A11B40F	Pastor-alemão (Boa)	E79AAD68+128:57
+DB9A03CF	Pastor-alemão (Boa)	E79AAD68+128:86
+FE8096A3	Pastor-alemão (Boa)	E79AAD68+128:120
+80B8C5E3	Pastor-alemão (Imaculada)	4F40563C+128:120
+924216D1	Pastor-alemão (Imaculada)	4F40563C+128:57
+96BBE0E9	Pastor-alemão (Imaculada)	4F40563C+128:86
+DFAAD4C9	Pastor-australiano (Arruinada)	0C989A10+128:24
+74CF0165	Pastor-australiano (Boa)	A7DDC4CC+128:24
+2FE48455	Pastor-australiano (Imaculada)	2EC408AF+128:24
+8E1E1C2D	Pastor-belga (Arruinada)	C8CF3F42+128:19
+DAE99C3F	Pastor-belga (Arruinada)	955D982A+128:85
+29C074BB	Pastor-belga (Boa)	61A71CC2+128:19
+2BAD2CC9	Pastor-belga (Boa)	E79AAD68+128:85
+2C89127D	Pastor-belga (Imaculada)	B6976C1C+128:19
+4320094F	Pastor-belga (Imaculada)	4F40563C+128:85
+49A1A0E6	Pato malhado (Arruinada)	955D982A+128:72
+B83DD765	Pato malhado (Boa)	3A399858+4:109;E79AAD68+128:72
+BD484D48	Pato malhado (Imaculada)	3A399858+4:115;4F40563C+128:72
+DD76B36D	Pato malhado pintado (Arruinada)	0C989A10+128:13
+3380BA6B	Pato malhado pintado (Boa)	2E92CFED+4:3;A7DDC4CC+128:13
+5ED4FE5F	Pato malhado pintado (Imaculada)	B3667CDD+4:19;2EC408AF+128:13
+D4618156	Pato mutante (Arruinada)	C8CF3F42+128:5
+C9E2A79C	Pato mutante (Boa)	61A71CC2+128:5
+CE5F3BCA	Pato mutante (Imaculada)	B6976C1C+128:5
+A0551A82	Pato-de-Pequim (Arruinada)	0C989A10+128:37
+BA2CCAEA	Pato-de-Pequim (Boa)	A7DDC4CC+128:37
+1FC67D87	Pato-de-Pequim (Imaculada)	2EC408AF+128:37
+C3763A79	Pavão-azul (Arruinada)	0C989A10+128:6
+661CB1FD	Pavão-azul (Boa)	B3667CDD+4:31;A7DDC4CC+128:6
+06F9797F	Pavão-azul (Imaculada)	007E2424+4:12;2EC408AF+128:6
+CEFFD976	Pelicano mutante (Arruinada)	0C989A10+128:14
+B3694F4D	Pelicano mutante (Boa)	A7DDC4CC+128:14
+94B9F2AC	Pelicano mutante (Imaculada)	2EC408AF+128:14
+4D84504F	Pelicano-branco (Arruinada)	955D982A+128:56
+29F8A4B6	Pelicano-branco (Boa)	E79AAD68+128:56
+36790A9F	Pelicano-branco (Imaculada)	4F40563C+128:56
+9ACDBE7C	Pelicano-pardo-oriental (Arruinada)	955D982A+128:119
+5A26D323	Pelicano-pardo-oriental (Boa)	E79AAD68+128:119
+34FAF06A	Pelicano-pardo-oriental (Imaculada)	4F40563C+128:119
+89DEA2DA	Peru-branco-selvagem-de-Leonida (Arruinada)	955D982A+128:63
+4665F945	Peru-branco-selvagem-de-Leonida (Boa)	5BACFB3D+4:5;E79AAD68+128:63
+625543AF	Peru-branco-selvagem-de-Leonida (Imaculada)	B3667CDD+4:21;4F40563C+128:63
+4EF89DBF	Peru-selvagem-de-Leonida (Arruinada)	955D982A+128:110
+5C4FCAA1	Peru-selvagem-de-Leonida (Boa)	B3667CDD+4:15;E79AAD68+128:110
+A24D73CF	Peru-selvagem-de-Leonida (Imaculada)	3A399858+4:77;4F40563C+128:110
+7AE2B7E9	Perua-selvagem-de-Leonida (Arruinada)	0C989A10+128:44
+E4EC8C90	Perua-selvagem-de-Leonida (Boa)	3A399858+4:157;A7DDC4CC+128:44
+4086E9C5	Perua-selvagem-de-Leonida (Imaculada)	2E92CFED+4:25;2EC408AF+128:44
+B433A1D9	Pica-pau-de-barriga-vermelha (Arruinada)	955D982A+128:125
+0C835E5A	Pica-pau-de-barriga-vermelha (Boa)	E79AAD68+128:125
+8B1C9C35	Pica-pau-de-barriga-vermelha (Imaculada)	4F40563C+128:125
+6972EF55	Pica-pau-de-crista-vermelha (Arruinada)	955D982A+128:60
+5A160776	Pica-pau-de-crista-vermelha (Boa)	E79AAD68+128:60
+1847FA5D	Pica-pau-de-crista-vermelha (Imaculada)	4F40563C+128:60
+2BC2BFF7	Pintassilgo-americano (Arruinada)	955D982A+128:68
+36FDBB99	Pintassilgo-americano (Boa)	E79AAD68+128:68
+28658BC8	Pintassilgo-americano (Imaculada)	4F40563C+128:68
+C79EF18A	Pombo-comum (Arruinada)	C8CF3F42+128:1
+CB8CF0B7	Pombo-comum (Boa)	61A71CC2+128:1
+B4B52227	Pombo-comum (Imaculada)	B6976C1C+128:1
+4DF57D36	Poodle grande (Arruinada)	0C989A10+128:34
+C5A32AAA	Poodle grande (Arruinada)	0C989A10+128:33
+616C52C0	Poodle grande (Boa)	A7DDC4CC+128:34
+63ACBA32	Poodle grande (Boa)	A7DDC4CC+128:33
+20BA1C23	Poodle grande (Imaculada)	2EC408AF+128:34
+6DFA96F9	Poodle grande (Imaculada)	2EC408AF+128:33
+ABA9EB13	Porco Yorkshire americano (Arruinada)	955D982A+128:53
+DCB581D4	Porco Yorkshire americano (Boa)	E79AAD68+128:53
+6DE3A27A	Porco Yorkshire americano (Imaculada)	4F40563C+128:53
+6B480746	Píton-birmanesa (Arruinada)	955D982A+128:3
+ADC37EFA	Píton-birmanesa (Boa)	E79AAD68+128:3
+653AE39A	Píton-birmanesa (Imaculada)	4F40563C+128:3
+C2AC452D	Rabiforcado-magnífico (Arruinada)	C8CF3F42+128:6
+5CDD86A0	Rabiforcado-magnífico (Boa)	61A71CC2+128:6
+DDB1CFF3	Rabiforcado-magnífico (Imaculada)	B6976C1C+128:6
+16561AB5	Raposa notável (Arruinada)	955D982A+128:65
+E5FC56D3	Raposa notável (Boa)	3A399858+4:161;E79AAD68+128:65
+B4C09BBE	Raposa notável (Imaculada)	3A399858+4:105;4F40563C+128:65
+356B09E0	Raposa-cinza (Arruinada)	955D982A+128:41
+EEEFBE1E	Raposa-cinza (Boa)	3A399858+4:1;E79AAD68+128:41;3A399858+4b:1
+D94724EB	Raposa-cinza (Imaculada)	3A399858+4:147;4F40563C+128:41
+ACC8672D	Raposa-dourada (Arruinada)	0C989A10+128:49
+8F67F7ED	Raposa-dourada (Boa)	3A399858+4:53;A7DDC4CC+128:49
+21DC283C	Raposa-dourada (Imaculada)	007E2424+4:52;2EC408AF+128:49
+67D09003	Raposa-preta (Arruinada)	955D982A+128:92
+1119AA3E	Raposa-preta (Boa)	007E2424+4:28;E79AAD68+128:92
+7118259E	Raposa-preta (Imaculada)	B3667CDD+4:43;4F40563C+128:92
+E1A80411	Raposa-vermelha-americana (Arruinada)	0C989A10+128:56
+34B38765	Raposa-vermelha-americana (Boa)	2E92CFED+4:5;A7DDC4CC+128:56
+72B10959	Raposa-vermelha-americana (Imaculada)	B3667CDD+4:47;2EC408AF+128:56
+64111107	Rato-almiscarado-de-cauda-redonda (Arruinada)	955D982A+128:76
+75FBC9D2	Rato-almiscarado-de-cauda-redonda (Boa)	3A399858+4:7;E79AAD68+128:76;74E81F6B+4:2
+B8B10B61	Rato-almiscarado-de-cauda-redonda (Imaculada)	3A399858+4:111;4F40563C+128:76
+75DDABAA	Rato-castanho (Arruinada)	0C989A10+128:47
+55A6A0C5	Rato-castanho (Boa)	A7DDC4CC+128:47
+CE1DCA8B	Rato-castanho (Imaculada)	2EC408AF+128:47
+759183A7	Rottweiler (Arruinada)	955D982A+128:25
+A9CC4B87	Rottweiler (Arruinada)	955D982A+128:31
+BBED0C5A	Rottweiler (Arruinada)	955D982A+128:45
+3CF0F699	Rottweiler (Boa)	E79AAD68+128:45
+74F1C68C	Rottweiler (Boa)	E79AAD68+128:25
+B04CD4A1	Rottweiler (Boa)	E79AAD68+128:31
+3ECBFD63	Rottweiler (Imaculada)	4F40563C+128:45
+7F98D212	Rottweiler (Imaculada)	4F40563C+128:25
+BDD92939	Rottweiler (Imaculada)	4F40563C+128:31
+299674A5	Rã-arborícola-verde (Arruinada)	955D982A+128:37
+55427BA0	Rã-arborícola-verde (Boa)	E79AAD68+128:37
+32BADAB2	Rã-arborícola-verde (Imaculada)	4F40563C+128:37
+8CEEF694	Rã-leopardo meridional (Arruinada)	0C989A10+128:42
+43A0E625	Rã-leopardo meridional (Boa)	A7DDC4CC+128:42
+5BE830A7	Rã-leopardo meridional (Imaculada)	2EC408AF+128:42
+A837906C	Sapo-boi-americano (Arruinada)	955D982A+128:14
+8B6A7396	Sapo-boi-americano (Boa)	E79AAD68+128:14
+F03A6A83	Sapo-boi-americano (Imaculada)	4F40563C+128:14
+68075DD6	Sapo-cururu (Arruinada)	955D982A+128:98
+8E31FB26	Sapo-cururu (Boa)	3A399858+4:49;E79AAD68+128:98
+39FC3289	Sapo-cururu (Imaculada)	2E92CFED+4:13;4F40563C+128:98
+0CFC032F	Sapo-do-sul (Arruinada)	955D982A+128:9
+DC993929	Sapo-do-sul (Boa)	E79AAD68+128:9
+E2BE53FD	Sapo-do-sul (Imaculada)	4F40563C+128:9
+E9C6E55F	Tartaruga-caixa (Arruinada)	955D982A+128:100
+CBABAA56	Tartaruga-caixa (Boa)	3A399858+4:129;E79AAD68+128:100
+50031AF3	Tartaruga-caixa (Imaculada)	5BACFB3D+4:21;4F40563C+128:100
+8C2A4BB4	Tartaruga-caixa-da-Costa-do-Golfo (Arruinada)	955D982A+128:121
+11D67023	Tartaruga-caixa-da-Costa-do-Golfo (Boa)	007E2424+4:30;E79AAD68+128:121
+940697DD	Tartaruga-caixa-da-Costa-do-Golfo (Imaculada)	3A399858+4:59;4F40563C+128:121
+32A8C832	Tartaruga-de-casco-mole (Arruinada)	955D982A+128:88
+8A56500B	Tartaruga-de-casco-mole (Boa)	3A399858+4:43;E79AAD68+128:88
+D038A801	Tartaruga-de-casco-mole (Imaculada)	3A399858+4:135;4F40563C+128:88
+DB22ABD2	Tartaruga-mordedora (Arruinada)	955D982A+128:83
+F760A65E	Tartaruga-mordedora (Boa)	3A399858+4:9;E79AAD68+128:83;3A399858+4b:9
+3A35A301	Tartaruga-mordedora (Imaculada)	2E92CFED+4:15;4F40563C+128:83
+D9F7FD32	Tatuetê (Arruinada)	955D982A+128:38
+65F4FC6E	Tatuetê (Boa)	B3667CDD+4:29;E79AAD68+128:38
+173F20C9	Tatuetê (Imaculada)	007E2424+4:42;4F40563C+128:38
+9CC0648C	Tentilhão-doméstico (Arruinada)	955D982A+128:97
+2D7B29B9	Tentilhão-doméstico (Boa)	E79AAD68+128:97
+4501F96E	Tentilhão-doméstico (Imaculada)	4F40563C+128:97
+4D934CAF	Tigre-de-Bengala (Arruinada)	955D982A+128:35
+9D4E2B90	Tigre-de-Bengala (Arruinada)	C8CF3F42+128:12
+2AF4334B	Tigre-de-Bengala (Boa)	007E2424+4:58;61A71CC2+128:12
+EF8EBD56	Tigre-de-Bengala (Boa)	E79AAD68+128:35
+9CE9DD1D	Tigre-de-Bengala (Imaculada)	4F40563C+128:35
+E7FC0CBD	Tigre-de-Bengala (Imaculada)	3A399858+4:163;B6976C1C+128:12
+0C989A10	Tigre-de-Bengala com coleira de diamantes (Arruinada)	0C989A10+128:0
+A7DDC4CC	Tigre-de-Bengala com coleira de diamantes (Boa)	3A399858+4:85;A7DDC4CC+128:0
+2EC408AF	Tigre-de-Bengala com coleira de diamantes (Imaculada)	007E2424+4:64;2EC408AF+128:0
+C5B6ECB1	Tigre-de-Bengala-encoleirado (Arruinada)	0C989A10+128:26
+C3AF40A5	Tigre-de-Bengala-encoleirado (Boa)	3A399858+4:121;A7DDC4CC+128:26
+A47D816F	Tigre-de-Bengala-encoleirado (Imaculada)	3A399858+4:79;2EC408AF+128:26
+036EAC8E	Touro-holandês	CB49E3BE+1344:4;007E2424+4:2
+331F9D34	Touro-holandês (Arruinada)	955D982A+128:113
+842C527B	Touro-holandês (Boa)	E79AAD68+128:113
+FFF47D7F	Touro-holandês (Imaculada)	4F40563C+128:113
+E96D377B	Urso notável (Arruinada)	C8CF3F42+128:8
+05F42C33	Urso notável (Boa)	007E2424+4:10;61A71CC2+128:8
+5A01468D	Urso notável (Imaculada)	B3667CDD+4:13;B6976C1C+128:8
+62A3DF50	Urso polar (Arruinada)	955D982A+128:102
+4A760078	Urso polar (Boa)	5BACFB3D+4:11;E79AAD68+128:102
+72F5A84C	Urso polar (Imaculada)	3A399858+4:1;4F40563C+128:102
+E5C25B99	Urso-negro-americano (Arruinada)	955D982A+128:4
+ACE9D76B	Urso-negro-americano (Boa)	3A399858+4:93;E79AAD68+128:4
+D4167008	Urso-negro-americano (Imaculada)	3A399858+4:141;4F40563C+128:4
+30E48E8D	Urubu-de-cabeça-vermelha (Arruinada)	955D982A+128:29
+7F3C706F	Urubu-de-cabeça-vermelha (Boa)	E79AAD68+128:29
+D66E5693	Urubu-de-cabeça-vermelha (Imaculada)	4F40563C+128:29
+DD11FC12	Vaca-holandesa (Arruinada)	955D982A+128:115
+0EF97238	Vaca-holandesa (Boa)	E79AAD68+128:115
+6BA3323F	Vaca-holandesa (Imaculada)	4F40563C+128:115
+0E6B2292	Yorkshire terrier (Arruinada)	955D982A+128:122
+50D07D1E	Yorkshire terrier (Arruinada)	955D982A+128:123
+745BED9C	Yorkshire terrier (Boa)	E79AAD68+128:122
+8C1E8596	Yorkshire terrier (Boa)	E79AAD68+128:123
+45C2B7AE	Yorkshire terrier (Imaculada)	4F40563C+128:123
+8F8DB036	Yorkshire terrier (Imaculada)	4F40563C+128:122
+B01B907F	Águia-careca (Arruinada)	0C989A10+128:41
+DC7FC2CD	Águia-careca (Boa)	A7DDC4CC+128:41
+350326C7	Águia-careca (Imaculada)	2EC408AF+128:41
+24AEAAD1	Águia-pesqueira (Arruinada)	0C989A10+128:15
+3B65BA35	Águia-pesqueira (Boa)	A7DDC4CC+128:15
+A1CB619F	Águia-pesqueira (Imaculada)	2EC408AF+128:15
+CC3124FA	Águia-real (Arruinada)	955D982A+128:48
+766EF169	Águia-real (Boa)	E79AAD68+128:48
+78072F69	Águia-real (Imaculada)	4F40563C+128:48
+A957C528	Íbis-branco-americano (Arruinada)	955D982A+128:73
+6570E475	Íbis-branco-americano (Boa)	E79AAD68+128:73
+2AFEEEEE	Íbis-branco-americano (Imaculada)	4F40563C+128:73
+0FF0AD43	Íbis-preto (Arruinada)	0C989A10+128:35
+7BCB2FAF	Íbis-preto (Boa)	A7DDC4CC+128:35
+40D72F47	Íbis-preto (Imaculada)	2EC408AF+128:35

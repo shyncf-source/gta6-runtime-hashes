@@ -1,260 +1,257 @@
-table	index	label	text
-9F37C0DD+16	0	9F37C0DD	Tarefas opcionais concluídas
-9F37C0DD+16	1	FE548564	Operações de gangue eliminadas
-9F37C0DD+16	2	E17C6695	Assaltos a banco totalmente concluídos
-9F37C0DD+16	3	51EE8575	Roubos a agências de empréstimo totalmente concluídos
-9F37C0DD+16	4	67CB297F	Roubos rápidos totalmente concluídos
-9F37C0DD+16	5	EDA80BE7	Assaltos totalmente concluídos
-9F37C0DD+16	6	CC6184D4	Narcóticos vendidos para receptador
-9F37C0DD+16	7	8281523B	Joias vendidas para receptador
-9F37C0DD+16	8	16565BAD	Cédulas marcadas vendidas para receptador
-9F37C0DD+16	9	2E3C3BA2	Caixas-fortes roubadas
-9F37C0DD+16	10	2C5D73EB	Veículos vendidos para receptador
-9F37C0DD+16	11	1D693FFD	Coleções do Kenton concluídas
-9F37C0DD+16	12	21F83D21	Conjuntos de cartas colecionáveis encontrados
-9F37C0DD+16	13	6796EC7C	Locais de WA~case_lower~i~case_end~NK escaneados
-9F37C0DD+16	14	128808B6	Descobertas subaquáticas encontradas
-9F37C0DD+16	15	91E5EF8E	Revistas, livros e gibis encontrados
-9F37C0DD+16	16	21AF6B4E	Locais de Meditação concluídos
-9F37C0DD+16	17	5FF0718B	Flamingos de cocaína destruídos
-9F37C0DD+16	18	B2BEA9AA	Playlists notáveis concluídas
-9F37C0DD+16	19	4FD7AB00	Estilos descobertos
-9F37C0DD+16	20	F4E5D76D	Corridas notáveis vencidas
-9F37C0DD+16	21	08A1F4EE	Medalhas de ouro em desafios de corrida
-9F37C0DD+16	22	2BADD727	Medalhas de ouro em estandes de tiro
-9F37C0DD+16	23	DED2DF88	Videogames jogados
-9F37C0DD+16	24	257F31D6	Oponentes derrotados na Sinuca
-9F37C0DD+16	25	2142E060	Campos de Minigolfe jogados
-9F37C0DD+16	26	9CD5B0E3	Cestas de Basquete
-9F37C0DD+16	27	D4941AEA	Provas de tempo com drone concluídas
-9F37C0DD+16	28	FFB1DCF1	Acrobacias concluídas
-9F37C0DD+16	29	CC80F542	Desafios concluídos
-9F37C0DD+16	30	26C46EB6	Lista de alvos do Bret
-9F37C0DD+16	31	D1DCBBE0	Veículos modelo base
-9F37C0DD+16	32	7D57CB48	Armas modelo padrão
-9F37C0DD+16	33	F774B7CC	Animais
-9F37C0DD+32	0	9F37C0DD	Tarefas opcionais concluídas
-9F37C0DD+32	1	FE548564	Operações de gangue eliminadas
-9F37C0DD+32	2	E17C6695	Assaltos a banco totalmente concluídos
-9F37C0DD+32	3	51EE8575	Roubos a agências de empréstimo totalmente concluídos
-9F37C0DD+32	4	67CB297F	Roubos rápidos totalmente concluídos
-9F37C0DD+32	5	EDA80BE7	Assaltos totalmente concluídos
-9F37C0DD+32	6	CC6184D4	Narcóticos vendidos para receptador
-9F37C0DD+32	7	8281523B	Joias vendidas para receptador
-9F37C0DD+32	8	16565BAD	Cédulas marcadas vendidas para receptador
-9F37C0DD+32	9	2E3C3BA2	Caixas-fortes roubadas
-9F37C0DD+32	10	2C5D73EB	Veículos vendidos para receptador
-9F37C0DD+32	11	1D693FFD	Coleções do Kenton concluídas
-9F37C0DD+32	12	21F83D21	Conjuntos de cartas colecionáveis encontrados
-9F37C0DD+32	13	6796EC7C	Locais de WA~case_lower~i~case_end~NK escaneados
-9F37C0DD+32	14	128808B6	Descobertas subaquáticas encontradas
-9F37C0DD+32	15	91E5EF8E	Revistas, livros e gibis encontrados
-9F37C0DD+32	16	21AF6B4E	Locais de Meditação concluídos
-9F37C0DD+32	17	5FF0718B	Flamingos de cocaína destruídos
-9F37C0DD+32	18	B2BEA9AA	Playlists notáveis concluídas
-9F37C0DD+32	19	4FD7AB00	Estilos descobertos
-9F37C0DD+32	20	F4E5D76D	Corridas notáveis vencidas
-9F37C0DD+32	21	08A1F4EE	Medalhas de ouro em desafios de corrida
-9F37C0DD+32	22	2BADD727	Medalhas de ouro em estandes de tiro
-9F37C0DD+32	23	DED2DF88	Videogames jogados
-9F37C0DD+32	24	257F31D6	Oponentes derrotados na Sinuca
-9F37C0DD+32	25	2142E060	Campos de Minigolfe jogados
-9F37C0DD+32	26	9CD5B0E3	Cestas de Basquete
-9F37C0DD+32	27	D4941AEA	Provas de tempo com drone concluídas
-9F37C0DD+32	28	FFB1DCF1	Acrobacias concluídas
-9F37C0DD+32	29	CC80F542	Desafios concluídos
-9F37C0DD+32	30	26C46EB6	Lista de alvos do Bret
-9F37C0DD+32	31	D1DCBBE0	Veículos modelo base
-9F37C0DD+32	32	7D57CB48	Armas modelo padrão
-9F37C0DD+32	33	F774B7CC	Animais
-699EA5DD+72	0	699EA5DD	Ajude a equipe do Kordell
-699EA5DD+72	1	F2B554B4	Pista de Pouso Southpoint
-699EA5DD+72	2	81EA7A30	Venda as mercadorias roubadas
-699EA5DD+72	3	D31283A6	Entregue produtos da Cellerica
-699EA5DD+72	4	A9254BB3	Investigue o piloto
-699EA5DD+72	5	D390D802	Ache o local misterioso
-699EA5DD+72	6	DB6881BD	Riacho Adler
-699EA5DD+72	7	645BAD8F	Procure as três efígies
-699EA5DD+72	8	97628E9F	De volta pra casa
-699EA5DD+72	9	8EA76150	Declasse Vamos
-699EA5DD+72	10	A6883301	Roube o Crawler para o Moses
-699EA5DD+72	11	6AEBCE5C	Fale com o concierge
-699EA5DD+72	12	8026D3E1	Veja como o Jason está
-699EA5DD+72	13	7AA67D61	Nuestra Señora de la Noche
-699EA5DD+72	14	0F65B139	Brecha arquitetônica
-699EA5DD+72	15	2373D3DC	Montando o Transgressor
-75C6F564+72	0	75C6F564	Acessar cofre - Wash House abandonada
-75C6F564+72	1	3C535208	Ajude a Andrea
-75C6F564+72	2	76E512C6	Colete suas recompensas do Peewees
-75C6F564+72	3	0998AA51	Confira o protesto
-75C6F564+72	4	DE6546A8	Confira o protesto
-75C6F564+72	5	7FA6805B	Fábrica de concreto abandonada
-75C6F564+72	6	3449F4D2	Hamlet
-75C6F564+72	7	2508E837	Distrito Kelly (norte)
-75C6F564+72	8	1CA435C2	Assalte a Loja de Penhores Buck's
-75C6F564+72	9	FF9D7107	Combinado!
-75C6F564+72	10	3A50D215	Compre flores
-75C6F564+72	11	521E7862	Fim de expediente
-75C6F564+72	12	2A8BFA7C	Buckingham Jubilee
-75C6F564+72	13	549374EE	Laboratório em Salton
-75C6F564+72	14	CFABBFD3	Laboratório em La Perle
-75C6F564+72	15	0C819CF4	Roube o ácido
-B2833A15+72	0	B2833A15	Estande de reduto
-B2833A15+72	1	D33BA5DD	Fale com o Boobie
-B2833A15+72	2	B5FCBD0A	Desative o laboratório
-B2833A15+72	3	1F786862	Vá até a nova casa da Andy
-B2833A15+72	4	0AACCB38	Trabalhe para o Kenton
-B2833A15+72	5	06B37FF4	Turistas desaparecidos de Gellhorn
-B2833A15+72	6	18EF4884	Venda o Estrondo Dourado
-B2833A15+72	7	E0C41B42	Pântano Gullet
-B2833A15+72	8	95228F71	Bonanza
-B2833A15+72	9	F920D898	Aposte uma corrida com o Yago
-B2833A15+72	10	01C5D832	Economize para o futuro
-B2833A15+72	11	30E4BC96	Devolva os itens do Estreito de Belpoint
-B2833A15+72	12	3EC2313D	Bravado Gauntlet Hellfire
-B2833A15+72	13	0D9F285D	Pegassi Tempesta
-B2833A15+72	14	A92918B3	Encontre o meteorito debaixo d'água
-0D461993+72	0	0D461993	Roube um caminhão de catering
-0D461993+72	1	9193FC58	Comece o golpe do aeroporto
-0D461993+72	2	365C59FC	Ache o Felipe
-0D461993+72	3	30EBA75F	Roube o Truffade Thrax
-0D461993+72	4	0865E267	Junte-se ao Billy em um serviço
-0D461993+72	6	FE0D7BD2	Encontre-se com a Mia
-0D461993+72	7	289056C5	Participe de uma corrida de rua
-0D461993+72	8	47D57697	Pegue produtos químicos para o Kyle
-0D461993+72	9	D3661F7E	Foto da linha de denúncia
-0D461993+72	10	32C00E3A	Venda o anel da Vangelico
-0D461993+72	11	A59819B0	Entregue a caça
-0D461993+72	12	C6DC08C2	Laboratório em Vice City
-0D461993+72	13	AA41B184	Scattered Pines
-0D461993+72	14	D0B72448	Roube o ecstasy
-DCA32BD5+80	0	DCA32BD5	Presidente Russo
-DCA32BD5+80	1	0F8DC04B	Presidente Russo
-DCA32BD5+80	2	747412CC	Luta de quintal
-DCA32BD5+80	3	12E9E16D	Luta de quintal
-DCA32BD5+80	4	904D026D	Sol no períneo
-DCA32BD5+80	5	AE42791E	Sol no períneo
-DCA32BD5+80	6	B5A9D06A	Terraoquista
-DCA32BD5+80	7	B78CF56D	Terraoquista
-DCA32BD5+80	8	D73089DB	Tritão
-DCA32BD5+80	9	723F76BD	Tritão
-DCA32BD5+80	10	C4753DF3	Árvore dos amores
-DCA32BD5+80	11	382CA7C2	Árvore dos amores
-DCA32BD5+80	12	3BA3E17D	Zoológico
-DCA32BD5+80	13	51CD2EC0	Zoológico
-DCA32BD5+80	14	81297987	Bunker
-DCA32BD5+80	15	78D616FF	Bunker
-DCA32BD5+80	16	DC5DF0AE	Bungee jumper
-DCA32BD5+80	17	2CD08A9A	Bungee jumper
-DCA32BD5+80	18	4AF6B3DC	Peixe morto
-DCA32BD5+80	19	ABD6C189	Peixe morto
-DCA32BD5+80	20	18CD1EDB	Esquisitão do mercadinho
-DCA32BD5+80	21	7725AB63	Esquisitão do mercadinho
-DCA32BD5+80	22	1D5514E5	Robô
-DCA32BD5+80	23	BE0A1F3B	Robô
-DCA32BD5+80	24	5BBFAAD0	Se Borrando de Medo!
-DCA32BD5+80	25	EA283C7E	Se Borrando de Medo!
-DCA32BD5+80	26	00ADE71A	Festa
-DCA32BD5+80	27	BA4C33BC	Festa
-DCA32BD5+80	28	DF32939D	Declasse
-DCA32BD5+80	29	6F2C181B	Declasse
-DCA32BD5+80	30	D2DFDE15	Fugitivos da prisão
-DCA32BD5+80	31	F031E957	Fugitivos da prisão
-DCA32BD5+80	32	10BB1E17	Roupa íntima à prova de balas
-DCA32BD5+80	33	95258200	Roupa íntima à prova de balas
-DCA32BD5+80	34	300AFF51	Robôs sexuais
-DCA32BD5+80	35	A678F4E3	Robôs sexuais
-DCA32BD5+80	36	4939CB82	Caçador
-DCA32BD5+80	37	3595D9B9	Caçador
-DCA32BD5+80	38	D544BA94	Ajudando estranhos
-DCA32BD5+80	39	4B4AB19C	Ajudando estranhos
-DCA32BD5+80	40	6A07C6B9	Ajudando estranhos
-DCA32BD5+80	41	4FE8A295	Ajudando estranhos
-DCA32BD5+80	42	695DBE82	Desafio do porta-malas
-DCA32BD5+80	43	CF297E19	Desafio do porta-malas
-DCA32BD5+80	44	246878E8	Penetra de carro
-DCA32BD5+80	45	1D11DEA3	Penetra de carro
-DCA32BD5+80	46	8A782BA6	Carro autônomo
-DCA32BD5+80	47	6F9E0D6D	Carro autônomo
-DCA32BD5+80	48	02F9B2CE	BDSM
-DCA32BD5+80	49	7C8D5FD3	BDSM
-DCA32BD5+80	50	1E4A04E0	Furries
-DCA32BD5+80	51	D969FDC1	Furries
-DCA32BD5+80	52	34411A77	Roubo a caixa eletrônico fracassado
-DCA32BD5+80	53	75BA9FD9	Roubo a caixa eletrônico fracassado
-DCA32BD5+80	54	5FF3A485	Cachorro do Seashark
-DCA32BD5+80	55	A086F078	Cachorro do Seashark
-DCA32BD5+80	56	DDBE411B	Advogado sem-teto
-DCA32BD5+80	57	EE67AD90	Advogado sem-teto
-DCA32BD5+80	58	FED04F02	Roubo de carro
-DCA32BD5+80	59	F14B16A4	Roubo de carro
-DCA32BD5+80	60	71FB4DEF	Roubo de caixa eletrônico
-DCA32BD5+80	61	DEAC2E9A	Roubo de caixa eletrônico
-DCA32BD5+80	62	28157C99	Ataque da Kolt
-DCA32BD5+80	63	7C4D8AF7	Ataque da Kolt
-DCA32BD5+80	64	38F0FD59	Assaltos de rua
-DCA32BD5+80	65	430DD2AA	Assaltos de rua
-DCA32BD5+80	66	BB1F6E09	Surfista de carro
-DCA32BD5+80	67	DD7E8721	Surfista de carro
-DCA32BD5+80	68	42CB7AD8	Rebolar
-DCA32BD5+80	69	2872E9E9	Rebolar
-DCA32BD5+80	70	65CCFA4F	Esquisitões
-DCA32BD5+80	71	34E88D89	Esquisitões
-DCA32BD5+80	72	54D741A4	Moda pet
-DCA32BD5+80	73	922E9598	Moda pet
-DCA32BD5+80	74	87AF364E	Roubo da venda de drogas
-DCA32BD5+80	75	812C4C78	Roubo da venda de drogas
-DCA32BD5+80	76	A20E9519	Vídeo de influencer
-DCA32BD5+80	77	88FE3FB1	Vídeo de influencer
-DCA32BD5+80	78	2EA8D025	Kyle
-DCA32BD5+80	79	39C04433	Kyle
-DCA32BD5+80	80	5E4048AB	Criatura do pântano
-DCA32BD5+80	81	21E7C6F0	Criatura do pântano
-DCA32BD5+80	82	BAB3E01D	Billy
-DCA32BD5+80	83	DEF93536	Billy
-DCA32BD5+80	84	F934FF79	Billy
-DCA32BD5+80	85	69261302	Billy
-DCA32BD5+80	86	E29AF524	Billy
-DCA32BD5+80	87	99DA85D8	Billy
-DCA32BD5+80	88	AA5385EE	Gente dos Dodo Rising
-DCA32BD5+80	89	4D349C48	Gente dos Dodo Rising
-DCA32BD5+80	90	F39A200A	Sêmen de chimpanzé
-DCA32BD5+80	91	27D4A19C	Porra de chimpanzé
-DCA32BD5+80	92	E0A7E5CE	Ajudei o Yago
-DCA32BD5+80	93	9CE1FF35	Ajudei a Andy
-DCA32BD5+80	94	5E358295	Acrobacia da Audacity
-DCA32BD5+80	95	262F1BDF	Acrobacia da Audacity
-DCA32BD5+80	96	0CB6E8FF	Entreguei mercadorias
-DCA32BD5+80	97	1C4BC87F	Entreguei mercadorias
-DCA32BD5+80	100	96235313	Entreguei mercadorias
-DCA32BD5+80	101	DA08480F	Entreguei mercadorias
-DCA32BD5+80	104	5D1F5CA8	Entreguei mercadorias
-DCA32BD5+80	105	E2FE86E7	Entreguei mercadorias
-DCA32BD5+80	108	7FB20A22	Entreguei mercadorias
-DCA32BD5+80	110	CE344F7A	Entreguei mercadorias
-DCA32BD5+80	112	BBEF28C4	Entreguei um veículo
-DCA32BD5+80	113	19F637DF	Entreguei um veículo
-DCA32BD5+80	116	77AECA9C	Entreguei um veículo
-DCA32BD5+80	117	91DF76E6	Entreguei um veículo
-DCA32BD5+80	120	DF15AF12	Entreguei um veículo
-DCA32BD5+80	121	034B7DFB	Entreguei um veículo
-DCA32BD5+80	124	B45CFC4C	Assalto a banco
-DCA32BD5+80	125	59203B4B	Assalto a banco
-DCA32BD5+80	130	3A082633	Ganhei uma grana
-DCA32BD5+80	131	3982A5A9	Ganhei uma grana
-DCA32BD5+80	140	69C364B1	Problema com gangues
-DCA32BD5+80	141	8DF8204B	Problema com gangues
-DCA32BD5+80	146	C5A3D4EF	Arranjando confusão
-DCA32BD5+80	147	E0CD5ADA	Arranjando confusão
-DCA32BD5+80	152	AE227FD7	Fugindo da polícia
-DCA32BD5+80	153	A793C742	Fugindo da polícia
-DCA32BD5+80	156	A06A267D	Fugindo da polícia
-DCA32BD5+80	157	0F4D618D	Fugindo da polícia
-DCA32BD5+80	160	270D5269	Fugindo da polícia
-DCA32BD5+80	161	9FE49DF2	Fugindo da polícia
-DCA32BD5+80	164	69FFAEBB	Fugindo da polícia
-DCA32BD5+80	165	AB54AB0C	Fugindo da polícia
-DCA32BD5+80	168	6725FFED	Fugindo da polícia
-DCA32BD5+80	169	49513DA9	Fugindo da polícia
-DCA32BD5+80	172	217F9E1A	Casa das Keys
-DCA32BD5+80	173	5FF9FE76	Casa das Keys
+label	text	tables
+75C6F564	Acessar cofre - Wash House abandonada	75C6F564+72:0
+365C59FC	Ache o Felipe	0D461993+72:2
+D390D802	Ache o local misterioso	699EA5DD+72:5
+262F1BDF	Acrobacia da Audacity	DCA32BD5+80:95
+5E358295	Acrobacia da Audacity	DCA32BD5+80:94
+FFB1DCF1	Acrobacias concluídas	9F37C0DD+16:28;9F37C0DD+32:28
+DDBE411B	Advogado sem-teto	DCA32BD5+80:56
+EE67AD90	Advogado sem-teto	DCA32BD5+80:57
+4B4AB19C	Ajudando estranhos	DCA32BD5+80:39
+4FE8A295	Ajudando estranhos	DCA32BD5+80:41
+6A07C6B9	Ajudando estranhos	DCA32BD5+80:40
+D544BA94	Ajudando estranhos	DCA32BD5+80:38
+3C535208	Ajude a Andrea	75C6F564+72:1
+699EA5DD	Ajude a equipe do Kordell	699EA5DD+72:0
+9CE1FF35	Ajudei a Andy	DCA32BD5+80:93
+E0A7E5CE	Ajudei o Yago	DCA32BD5+80:92
+10752C05	Andy	BFE4288D+16:1
+5C61C5C3	Andy	8DD7CBA8+4:23
+770561BB	Andy	2CF61041+4:25;2CF61041+16:24
+F774B7CC	Animais	9F37C0DD+16:33;9F37C0DD+32:33
+F920D898	Aposte uma corrida com o Yago	B2833A15+72:9
+7D57CB48	Armas modelo padrão	9F37C0DD+16:32;9F37C0DD+32:32
+C5A3D4EF	Arranjando confusão	DCA32BD5+80:146
+E0CD5ADA	Arranjando confusão	DCA32BD5+80:147
+1CA435C2	Assalte a Loja de Penhores Buck's	75C6F564+72:8
+59203B4B	Assalto a banco	DCA32BD5+80:125
+B45CFC4C	Assalto a banco	DCA32BD5+80:124
+E17C6695	Assaltos a banco totalmente concluídos	9F37C0DD+16:2;9F37C0DD+32:2
+38F0FD59	Assaltos de rua	DCA32BD5+80:64
+430DD2AA	Assaltos de rua	DCA32BD5+80:65
+EDA80BE7	Assaltos totalmente concluídos	9F37C0DD+16:5;9F37C0DD+32:5
+28157C99	Ataque da Kolt	DCA32BD5+80:62
+7C4D8AF7	Ataque da Kolt	DCA32BD5+80:63
+02F9B2CE	BDSM	DCA32BD5+80:48
+7C8D5FD3	BDSM	DCA32BD5+80:49
+69261302	Billy	DCA32BD5+80:85
+99DA85D8	Billy	DCA32BD5+80:87
+BAB3E01D	Billy	DCA32BD5+80:82
+C4D288A5	Billy	CCE010EB+16:1
+DEF93536	Billy	DCA32BD5+80:83
+E29AF524	Billy	DCA32BD5+80:86
+F934FF79	Billy	DCA32BD5+80:84
+3EC2313D	Bravado Gauntlet Hellfire	CE6EF82C+1312:4;B2833A15+72:12
+0F65B139	Brecha arquitetônica	699EA5DD+72:14
+2A8BFA7C	Buckingham Jubilee	75C6F564+72:12
+2CD08A9A	Bungee jumper	DCA32BD5+80:17
+DC5DF0AE	Bungee jumper	DCA32BD5+80:16
+78D616FF	Bunker	DCA32BD5+80:15
+81297987	Bunker	DCA32BD5+80:14
+5FF3A485	Cachorro do Seashark	DCA32BD5+80:54
+A086F078	Cachorro do Seashark	DCA32BD5+80:55
+2E3C3BA2	Caixas-fortes roubadas	9F37C0DD+16:9;9F37C0DD+32:9
+2142E060	Campos de Minigolfe jogados	9F37C0DD+16:25;9F37C0DD+32:25
+6F9E0D6D	Carro autônomo	DCA32BD5+80:47
+8A782BA6	Carro autônomo	DCA32BD5+80:46
+217F9E1A	Casa das Keys	DCA32BD5+80:172
+5FF9FE76	Casa das Keys	DCA32BD5+80:173
+3595D9B9	Caçador	DCA32BD5+80:37
+4939CB82	Caçador	DCA32BD5+80:36
+D3D05CEA	Caçador	EB47306C+16:10
+76E512C6	Colete suas recompensas do Peewees	75C6F564+72:2
+1D693FFD	Coleções do Kenton concluídas	9F37C0DD+16:11;9F37C0DD+32:11
+FF9D7107	Combinado!	75C6F564+72:9
+9193FC58	Comece o golpe do aeroporto	0D461993+72:1
+3A50D215	Compre flores	75C6F564+72:10
+2094077E	Confira o Clube de Lama	2094077E+48:0
+0998AA51	Confira o protesto	75C6F564+72:3;0D461993+72:5
+DE6546A8	Confira o protesto	75C6F564+72:4
+21F83D21	Conjuntos de cartas colecionáveis encontrados	9F37C0DD+16:12;9F37C0DD+32:12
+F4E5D76D	Corridas notáveis vencidas	9F37C0DD+16:20;9F37C0DD+32:20
+21E7C6F0	Criatura do pântano	DCA32BD5+80:81
+5E4048AB	Criatura do pântano	DCA32BD5+80:80
+16565BAD	Cédulas marcadas vendidas para receptador	9F37C0DD+16:8;9F37C0DD+32:8
+97628E9F	De volta pra casa	699EA5DD+72:8
+8EA76150	Declasse Vamos	699EA5DD+72:9;2094077E+48:8
+695DBE82	Desafio do porta-malas	DCA32BD5+80:42
+CF297E19	Desafio do porta-malas	DCA32BD5+80:43
+CC80F542	Desafios concluídos	9F37C0DD+16:29;9F37C0DD+32:29
+B5FCBD0A	Desative o laboratório	B2833A15+72:2
+128808B6	Descobertas subaquáticas encontradas	9F37C0DD+16:14;9F37C0DD+32:14
+A19E4D2A	Destrua o laboratório de sintéticos	2DD294D5+4:5;2DD294D5+48:5;C6DC08C2+96:11
+30E4BC96	Devolva os itens do Estreito de Belpoint	B2833A15+72:11
+7C407083	Dinheiro	A6D437AF+48:14
+84B5D2CC	Dinheiro	8BFD1C07+336:3;59DE5C6C+336:11
+2508E837	Distrito Kelly (norte)	9A6B339B+40:17;75C6F564+72:7
+01C5D832	Economize para o futuro	B2833A15+72:10
+A92918B3	Encontre o meteorito debaixo d'água	B2833A15+72:14
+FE0D7BD2	Encontre-se com a Mia	0D461993+72:6
+A59819B0	Entregue a caça	0D461993+72:11
+D31283A6	Entregue produtos da Cellerica	699EA5DD+72:3
+0CB6E8FF	Entreguei mercadorias	DCA32BD5+80:96
+1C4BC87F	Entreguei mercadorias	DCA32BD5+80:97
+5D1F5CA8	Entreguei mercadorias	DCA32BD5+80:104
+7FB20A22	Entreguei mercadorias	DCA32BD5+80:108
+96235313	Entreguei mercadorias	DCA32BD5+80:100
+CE344F7A	Entreguei mercadorias	DCA32BD5+80:110
+DA08480F	Entreguei mercadorias	DCA32BD5+80:101
+E2FE86E7	Entreguei mercadorias	DCA32BD5+80:105
+034B7DFB	Entreguei um veículo	DCA32BD5+80:121
+19F637DF	Entreguei um veículo	DCA32BD5+80:113
+77AECA9C	Entreguei um veículo	DCA32BD5+80:116
+91DF76E6	Entreguei um veículo	DCA32BD5+80:117
+BBEF28C4	Entreguei um veículo	DCA32BD5+80:112
+DF15AF12	Entreguei um veículo	DCA32BD5+80:120
+18CD1EDB	Esquisitão do mercadinho	DCA32BD5+80:20
+7725AB63	Esquisitão do mercadinho	DCA32BD5+80:21
+34E88D89	Esquisitões	DCA32BD5+80:71
+65CCFA4F	Esquisitões	DCA32BD5+80:70
+32468987	Estande de reduto	F13DBBB8+4:10;7B86B5D0+24:8
+B2833A15	Estande de reduto	B2833A15+72:0
+4FD7AB00	Estilos descobertos	9F37C0DD+16:19;9F37C0DD+32:19
+D33BA5DD	Fale com o Boobie	B2833A15+72:1
+6AEBCE5C	Fale com o concierge	699EA5DD+72:11
+30D513E9	Faça compras	07134551+4:5;617A1865+16:3;AE78970F+16:17;0018A952+64:20;AE78970F+16b:17
+00ADE71A	Festa	DCA32BD5+80:26
+BA4C33BC	Festa	DCA32BD5+80:27
+521E7862	Fim de expediente	75C6F564+72:11
+5FF0718B	Flamingos de cocaína destruídos	9F37C0DD+16:17;9F37C0DD+32:17
+D3661F7E	Foto da linha de denúncia	0D461993+72:9
+0F4D618D	Fugindo da polícia	DCA32BD5+80:157
+270D5269	Fugindo da polícia	DCA32BD5+80:160
+49513DA9	Fugindo da polícia	DCA32BD5+80:169
+6725FFED	Fugindo da polícia	DCA32BD5+80:168
+69FFAEBB	Fugindo da polícia	DCA32BD5+80:164
+9FE49DF2	Fugindo da polícia	DCA32BD5+80:161
+A06A267D	Fugindo da polícia	DCA32BD5+80:156
+A793C742	Fugindo da polícia	DCA32BD5+80:153
+AB54AB0C	Fugindo da polícia	DCA32BD5+80:165
+AE227FD7	Fugindo da polícia	DCA32BD5+80:152
+D2DFDE15	Fugitivos da prisão	DCA32BD5+80:30
+F031E957	Fugitivos da prisão	DCA32BD5+80:31
+1E4A04E0	Furries	DCA32BD5+80:50
+D969FDC1	Furries	DCA32BD5+80:51
+7FA6805B	Fábrica de concreto abandonada	6324065A+4:4;75C6F564+72:5
+3982A5A9	Ganhei uma grana	DCA32BD5+80:131
+3A082633	Ganhei uma grana	DCA32BD5+80:130
+4D349C48	Gente dos Dodo Rising	DCA32BD5+80:89
+AA5385EE	Gente dos Dodo Rising	DCA32BD5+80:88
+7F237831	Hostil	2094077E+48:15
+A9254BB3	Investigue o piloto	699EA5DD+72:4
+E019C0F3	Jason	CD66BE13+4:41
+8281523B	Joias vendidas para receptador	9F37C0DD+16:7;9F37C0DD+32:7
+0865E267	Junte-se ao Billy em um serviço	0D461993+72:4
+11932D93	Kyle	11932D93+16:0
+2EA8D025	Kyle	DCA32BD5+80:78
+39C04433	Kyle	DCA32BD5+80:79
+85BD8A44	Kyle	2CF61041+4:28;2CF61041+16:28
+F60638EC	Kyle	2CF61041+4:27;2CF61041+16:29
+CFABBFD3	Laboratório em La Perle	2DD294D5+4:19;2DD294D5+48:19;C6DC08C2+96:10;75C6F564+72:14
+549374EE	Laboratório em Salton	2DD294D5+4:13;2DD294D5+48:13;C6DC08C2+96:8;75C6F564+72:13
+C6DC08C2	Laboratório em Vice City	2DD294D5+4:17;2DD294D5+48:17;C6DC08C2+96:0;0D461993+72:12
+26C46EB6	Lista de alvos do Bret	9F37C0DD+16:30;9F37C0DD+32:30
+21AF6B4E	Locais de Meditação concluídos	9F37C0DD+16:16;9F37C0DD+32:16
+6796EC7C	Locais de WA~case_lower~i~case_end~NK escaneados	9F37C0DD+16:13;9F37C0DD+32:13
+18CB2583	Lucia	18CB2583+16:0
+45B96571	Lucia	5D19C0C1+4:21
+12E9E16D	Luta de quintal	DCA32BD5+80:3
+747412CC	Luta de quintal	DCA32BD5+80:2
+1A3D59DD	Maibatsu Penumbra FF (1997)	2094077E+48:10
+08A1F4EE	Medalhas de ouro em desafios de corrida	9F37C0DD+16:21;9F37C0DD+32:21
+2BADD727	Medalhas de ouro em estandes de tiro	9F37C0DD+16:22;9F37C0DD+32:22
+54D741A4	Moda pet	DCA32BD5+80:72
+922E9598	Moda pet	DCA32BD5+80:73
+2373D3DC	Montando o Transgressor	699EA5DD+72:15
+03DCD865	Moses	2CF61041+4:9;2CF61041+16:9
+CF6B90A6	NVL ~1~/~2~ ~BLIP_STYLE_PSI_HEALTH~	2094077E+48:2
+CC6184D4	Narcóticos vendidos para receptador	9F37C0DD+16:6;9F37C0DD+32:6
+310C580B	O Clube de Lama Caipiração tem um prêmio em dinheiro se você não tiver medo de se sujar.	2094077E+48:12
+DDFBA6AB	Objetivo	F375E1F2+336:6
+FE548564	Operações de gangue eliminadas	9F37C0DD+16:1;9F37C0DD+32:1
+257F31D6	Oponentes derrotados na Sinuca	9F37C0DD+16:24;9F37C0DD+32:24
+289056C5	Participe de uma corrida de rua	0D461993+72:7
+47DC640A	Participe de uma corrida de rua	0F5C8469+24:11
+0D9F285D	Pegassi Tempesta	CE6EF82C+1312:5;B2833A15+72:13
+47D57697	Pegue produtos químicos para o Kyle	0D461993+72:8
+4AF6B3DC	Peixe morto	DCA32BD5+80:18
+ABD6C189	Peixe morto	DCA32BD5+80:19
+1D11DEA3	Penetra de carro	DCA32BD5+80:45
+246878E8	Penetra de carro	DCA32BD5+80:44
+F2B554B4	Pista de Pouso Southpoint	699EA5DD+72:1
+B2BEA9AA	Playlists notáveis concluídas	9F37C0DD+16:18;9F37C0DD+32:18
+27D4A19C	Porra de chimpanzé	DCA32BD5+80:91
+5CB7DB5C	Preparativos	07134551+4:7;617A1865+16:5;AE78970F+16:19;5CB7DB5C+24:0;F8FB7ACC+32:11;0018A952+64:22;5CB7DB5C+96:0
+AB5B5242	Preparativos	07134551+4:8;617A1865+16:6;AE78970F+16:20;5CB7DB5C+24:1;F8FB7ACC+32:10;0018A952+64:23;5CB7DB5C+96:1
+0F8DC04B	Presidente Russo	DCA32BD5+80:1
+DCA32BD5	Presidente Russo	DCA32BD5+80:0
+69C364B1	Problema com gangues	DCA32BD5+80:140
+8DF8204B	Problema com gangues	DCA32BD5+80:141
+645BAD8F	Procure as três efígies	699EA5DD+72:7
+D4941AEA	Provas de tempo com drone concluídas	9F37C0DD+16:27;9F37C0DD+32:27
+98C85F2A	Prólogo	5CB7DB5C+24:4;F8FB7ACC+32:21;5CB7DB5C+96:4
+DA78A0BA	Randy	811CE82D+4:15
+CD66BE13	Rastreador	CD66BE13+4:0
+2872E9E9	Rebolar	DCA32BD5+80:69
+42CB7AD8	Rebolar	DCA32BD5+80:68
+91E5EF8E	Revistas, livros e gibis encontrados	9F37C0DD+16:15;9F37C0DD+32:15
+1D5514E5	Robô	DCA32BD5+80:22
+BE0A1F3B	Robô	DCA32BD5+80:23
+E0273DB7	Robô	A5B82F6E+16:13;11932D93+16:13;488042A9+16:11;BCC39A82+16:14;A5B82F6E+16b:13;0B003E04+16bb:13;9E46AE42+16bb:9
+300AFF51	Robôs sexuais	DCA32BD5+80:34
+A678F4E3	Robôs sexuais	DCA32BD5+80:35
+A6883301	Roube o Crawler para o Moses	699EA5DD+72:10
+30EBA75F	Roube o Truffade Thrax	0D461993+72:3
+D0B72448	Roube o ecstasy	0D461993+72:14
+0C819CF4	Roube o ácido	75C6F564+72:15
+0D461993	Roube um caminhão de catering	0D461993+72:0
+34411A77	Roubo a caixa eletrônico fracassado	DCA32BD5+80:52
+75BA9FD9	Roubo a caixa eletrônico fracassado	DCA32BD5+80:53
+812C4C78	Roubo da venda de drogas	DCA32BD5+80:75
+87AF364E	Roubo da venda de drogas	DCA32BD5+80:74
+71FB4DEF	Roubo de caixa eletrônico	DCA32BD5+80:60
+DEAC2E9A	Roubo de caixa eletrônico	DCA32BD5+80:61
+F14B16A4	Roubo de carro	DCA32BD5+80:59
+FED04F02	Roubo de carro	DCA32BD5+80:58
+51EE8575	Roubos a agências de empréstimo totalmente concluídos	9F37C0DD+16:3;9F37C0DD+32:3
+67CB297F	Roubos rápidos totalmente concluídos	9F37C0DD+16:4;9F37C0DD+32:4
+10BB1E17	Roupa íntima à prova de balas	DCA32BD5+80:32
+95258200	Roupa íntima à prova de balas	DCA32BD5+80:33
+AA41B184	Scattered Pines	0D461993+72:13
+5BBFAAD0	Se Borrando de Medo!	DCA32BD5+80:24
+EA283C7E	Se Borrando de Medo!	DCA32BD5+80:25
+904D026D	Sol no períneo	DCA32BD5+80:4
+AE42791E	Sol no períneo	DCA32BD5+80:5
+BB1F6E09	Surfista de carro	DCA32BD5+80:66
+DD7E8721	Surfista de carro	DCA32BD5+80:67
+F39A200A	Sêmen de chimpanzé	DCA32BD5+80:90
+9F37C0DD	Tarefas opcionais concluídas	9F37C0DD+16:0;9F37C0DD+32:0
+B5A9D06A	Terraoquista	DCA32BD5+80:6
+B78CF56D	Terraoquista	DCA32BD5+80:7
+3C113127	Todos os itens valiosos encontrados	2094077E+48:9
+0AACCB38	Trabalhe para o Kenton	B2833A15+72:4
+594F27FD	Tritão	4AB35272+16:9
+723F76BD	Tritão	DCA32BD5+80:9
+D73089DB	Tritão	DCA32BD5+80:8
+06B37FF4	Turistas desaparecidos de Gellhorn	B2833A15+72:5
+9EB0C6E9	Tyrone	DEA966A7+16:2;E48C1DFD+16bbbb:3
+8026D3E1	Veja como o Jason está	699EA5DD+72:12
+81EA7A30	Venda as mercadorias roubadas	699EA5DD+72:2
+18EF4884	Venda o Estrondo Dourado	B2833A15+72:6
+32C00E3A	Venda o anel da Vangelico	0D461993+72:10
+D1DCBBE0	Veículos modelo base	9F37C0DD+16:31;9F37C0DD+32:31
+2C5D73EB	Veículos vendidos para receptador	9F37C0DD+16:10;9F37C0DD+32:10
+DED2DF88	Videogames jogados	9F37C0DD+16:23;9F37C0DD+32:23
+1F786862	Vá até a nova casa da Andy	B2833A15+72:3
+DD3CB651	Vá para casa e descanse	0018A952+64:38
+88FE3FB1	Vídeo de influencer	DCA32BD5+80:77
+A20E9519	Vídeo de influencer	DCA32BD5+80:76
+D45E1467	Yasmani	2CF61041+4:32;2CF61041+16:32
+209B0EAE	~1$~	2094077E+48:1
+D9396D3E	~1b~	2094077E+48:5
+9385C06A	~1b~~2~	2094077E+48:11
+1BF3C4BE	~1~	2094077E+48:14
+6786AF73	~1~ ~2~	2094077E+48:6
+43B55A93	~BLIP_APP_PAYMENT~ ~1$~	2094077E+48:7
+382CA7C2	Árvore dos amores	DCA32BD5+80:11
+C4753DF3	Árvore dos amores	DCA32BD5+80:10

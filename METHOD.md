@@ -181,7 +181,9 @@ The sections above each needed a known entry shape. This scan finds tables of te
 
 Single points with x == y == z are dropped too, and points are de-duplicated by (label, x/10, y/10).
 
-**Label tables** are the other tables with at least 15 labels. Entries keep the table's order (`index`).
+**Label tables** are the other tables with at least 15 labels. A table id with a `b` suffix is a different table that starts with the same label at the same stride (for example another page of the map-icon name array).
+
+In `label_tables/`, each label is one row: a label found in several tables is listed once, with every `table_id:index` in the `tables` column. Its category is the one its own text matches (for example a vehicle name inside an animal list goes to `vehicles`); otherwise the most specific category of its tables.
 
 **Left out of both:**
 - tables whose labels are mostly vehicle names (live vehicles in the world);
@@ -191,7 +193,8 @@ Single points with x == y == z are dropped too, and points are de-duplicated by 
 - **Seed tables:** some tables were read and named by hand (for example a list of fish). All their texts form the vocabulary of that category.
 - **Known sections:** texts already in `pois`, `shops`, `places`, `streets`, `radio`, `vehicles` and the item lists count for `locations`, `road_segments`, `radio_stations`, `vehicles` and `shop_items`.
 - **Patterns:** a few categories are found by the shape of the text, for example `(Imaculada)` / `(Boa)` / `(Arruinada)` for `animal_quality`, `↔` for `bus_routes`, or `Nº andar` for `building_floors`.
-- A table goes to the category that matches **at least 60% of its texts**. A few tables with mixed content were assigned by hand.
+- A table goes to the category that matches **at least 60% of its texts**, or to a family of close categories that does (for example species plus species with pelt quality). A few tables with mixed content were assigned by hand, and a `b` table the vote can't place takes the category of the table with the same first label and stride.
+- After the table vote, each name gets a second look, for mistakes found by checking samples by hand: numbered pickups ("Colchão 292 - Little Cuba") go to `scavenge_items`; tasks written as orders ("Participe de uma corrida de rua") and a short list of character names and mission words go to `missions_and_objectives`; names in road-segment tables without a ` - A`-style segment letter go to `roads_and_landmarks` (streets) or `place_names` (shops and areas along the road); a vehicle model inside a make list goes to `vehicles`.
 - Remaining label tables with a 16-byte stride hold dialogue speaker names and go to `speakers`; remaining map tables count as generic places.
 
 The categories are our reading of the content, not game data. If you find a table in the wrong file, please open an issue.
@@ -200,11 +203,19 @@ The categories are our reading of the content, not game data. If you find a tabl
 
 The game keeps the same place in several tables: named places, map POIs, the shop table and many generic map tables. They are merged:
 
-1. Rows with the same text label are grouped.
+1. Rows with the same visible name are grouped, even when the game uses several label hashes for that name. The `label` column keeps the hash of the record the position came from; the others are in `texts.tsv`.
 2. Within a group, rows closer than 60 m horizontally and 15 m in height are one location (the height check keeps stacked floors of one building apart).
 3. The position comes from the most precise source: POI, then named place, then map table, then shop.
 4. `sources` lists every table the location was found in: `place`, `poi`, `shop` and `map:<table ids>`. POI kind and flags and shop type, subtype and id are kept in their own columns.
 5. The category is, in order: the POI's category (kind, or the business split by name), the shop type, the most common category of its map tables, else `places`.
+
+Positions that are not real world positions are left out first:
+
+- a map table where 30% or more of the rows have an impossible height (below −60 m or above 700 m) or `x`/`y` exactly 0 is dropped whole; these tables are read with the wrong field order;
+- single rows with an impossible height or a zero axis lose their position;
+- a spot (rounded to 1 m) shared by 10 or more different names is a placeholder the game uses for things it hasn't placed yet, so those rows lose their position too.
+
+A name left with no position is not a location; it stays in `texts.tsv` and `label_tables/`. `meta.json` (`locations_fake_positions_removed`) counts what was removed.
 
 Label-table entries whose label already has a position here are removed from `label_tables/`; place names with no position are in `label_tables/place_names.tsv`.
 

@@ -5,25 +5,31 @@
  "hash_format": "32-bit hashes, upper-case hex, as the game stores them",
  "coordinates": "world x, y, z of the game",
  "counts": {
-  "texts": 124459,
+  "texts": 142742,
   "streets": 2206,
   "radio": 1695,
   "scenarios": 742,
-  "places": 1442,
+  "places": 1444,
   "districts": 35,
-  "district_points": 433,
+  "district_points": 434,
   "npc_outfits": 64,
   "pois": 1385,
   "item_lists": 6,
   "items": 769,
   "shops": 152,
   "vehicles": 327,
-  "map_points": 3033,
-  "label_tables": 645,
-  "label_table_entries": 20104,
-  "locations": 3535,
+  "map_points": 3766,
+  "label_tables": 841,
+  "label_table_entries": 30587,
+  "locations": 3548,
   "location_categories": 43,
-  "label_table_entries_published": 11443
+  "locations_fake_positions_removed": {
+   "impossible_positions": 16,
+   "map_rows_from_rejected_tables": 47,
+   "placeholder_positions": 60,
+   "rejected_tables": 5
+  },
+  "label_table_entries_published": 6921
  },
  "sections": {
   "texts": "hash -> game text string (text table read from memory)",
@@ -36,7 +42,7 @@
   "item_lists": "sorted item lists of the item database (list id = first item hash + length): item hash (= its text label) and text",
   "shops": "shop table: type, subtype (hash or name), name, x, y, z (from the POI with the same label, 0 if none), shop id, label hash",
   "vehicles": "vehicle model infos read from memory: 64-bit model key (murmur3 x64 128 low half of the lower-case model name, the key GET_ENTITY_MODEL returns), model name (only when a string in game memory hashes to the key), text label hashes of display name, make and class with their pt-BR text",
-  "map_points": "named map points from any game table whose records hold a text label and an x, y, z position (found by shape: labels a fixed stride apart, plus a float triple at a fixed offset in most records): name, x, y, z, label hash, table id (first label hash + stride). Includes businesses, map areas, road segments, buildings and floors. Live vehicle tables and dialogue are left out.",
+  "map_points": "named map points from any game table whose records hold a text label and an x, y, z position (found by shape: labels a fixed stride apart, plus a float triple at the offset that best matches the known places and POIs): name, x, y, z, label hash, table id (first label hash + stride). Includes businesses, map areas, road segments, buildings and floors. Live vehicle tables and dialogue are left out.",
   "label_tables": "every other game table of text labels a fixed stride apart (at least 15 entries, not dialogue): animals, fish, characters, clothing, weapons, food, loot, categories... Table id = first label hash + stride; entries in table order.",
   "npc_outfits": "outfits worn by NPCs seen in memory: outfit hash (first 4 bytes of the look) and the full look bytes"
  },

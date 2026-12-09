@@ -1,1293 +1,297 @@
-table	index	label	text
-8DAA9FE7+4	0	8DAA9FE7	Cabra-alpina
-8DAA9FE7+4	1	CABE972F	Cavalo quarto-de-milha
-8DAA9FE7+4	2	83D91EAD	Tigre-de-Bengala
-8DAA9FE7+4	3	CB49E3BE	Morcego-marrom-grande
-8DAA9FE7+4	4	404C5502	Golfinho-roaz
-8DAA9FE7+4	5	3C0A41CC	Rato-castanho
-8DAA9FE7+4	6	D0B25953	Chimpanzé-ocidental
-8DAA9FE7+4	7	B3D54F69	Ovelha-da-Costa-do-Golfo
-8DAA9FE7+4	8	3A399858	Gado holandês
-8DAA9FE7+4	9	6D1FFBE3	Camundongo doméstico
-8DAA9FE7+4	10	8951565D	Jubarte
-8DAA9FE7+4	11	90823389	Peixe-boi-de-Leonida
-8DAA9FE7+4	12	70D0E1AD	Orca
-8DAA9FE7+4	13	5A1374B0	Porco Yorkshire americano
-8DAA9FE7+4	14	EB64C942	Macaco-rhesus
-8DAA9FE7+4	15	9CDF771F	Golfinho-comum-de-bico-curto
-8DAA9FE7+4	16	9B2F2869	Cachalote
-8DAA9FE7+4	17	EF2C47E1	Macaco-prego-de-cara-branca
-C67A7AFC+4	2	F3A27289	Tartaruga-aruanã
-C67A7AFC+4	10	6DB22E99	Cabeça-de-cobra
-73FC7C74+4	0	73FC7C74	Biguatinga
-73FC7C74+4	1	F50C5205	Coruja-de-igreja
-73FC7C74+4	2	5596EC3D	Corvo-americano
-73FC7C74+4	3	250B3F7A	Flamingo-americano
-73FC7C74+4	4	29B9DFD5	Pintassilgo-americano
-73FC7C74+4	5	251BB470	Pato-de-Pequim-americano
-73FC7C74+4	6	F2913183	Tordo-norte-americano
-73FC7C74+4	8	A25587D6	Pelicano-branco-americano
-73FC7C74+4	10	CACA9025	Chapim-de-cabeça-preta
-73FC7C74+4	11	82536152	Abutre-preto
-73FC7C74+4	12	37B83A0A	Gaio-azul
-73FC7C74+4	14	E992EE83	Garajau-grande
-73FC7C74+4	15	7A8B913F	Mobelha-grande
-73FC7C74+4	17	07CEA999	Galinha cubalaya
-73FC7C74+4	19	23703141	Pelicano-pardo-oriental
-73FC7C74+4	21	4EC70A32	Íbis-preto
-73FC7C74+4	22	7C7681E7	Águia-real
-73FC7C74+4	23	C76702D8	Garça-grande-azul
-73FC7C74+4	24	1F5018C9	Garça-branca-grande
-73FC7C74+4	25	0B5AFFDA	Gaivota-prateada
-73FC7C74+4	27	8B81E831	Pardal-doméstico
-73FC7C74+4	28	31043138	Pavão-azul
-73FC7C74+4	29	7E11FCBC	Borrelho-de-dupla-coleira
-73FC7C74+4	30	4F586774	Gaivota-alegre
-73FC7C74+4	31	C412574D	Galinha-legorne
-73FC7C74+4	32	C1717516	Rabiforcado-magnífico
-73FC7C74+4	33	FBAFEB0D	Caturrita
-73FC7C74+4	34	CB9E409A	Corrupião-laranja
-73FC7C74+4	35	1543A59F	Cardeal-do-norte
-73FC7C74+4	36	A6ED44DA	Ganso-patola
-73FC7C74+4	38	D70829B9	Corrupião-dos-pomares
-73FC7C74+4	41	86E79B81	Pica-pau-de-barriga-vermelha
-73FC7C74+4	42	0032EC29	Pica-pau-de-crista-vermelha
-73FC7C74+4	43	6B0D5E1B	Papagaio-de-coroa-vermelha
-73FC7C74+4	45	9107C3C0	Gavião-de-cauda-vermelha
-73FC7C74+4	48	C0705A06	Maçarico-branco
-73FC7C74+4	50	C9216F81	Gaio
-73FC7C74+4	51	9F93FE80	Corrupião-de-peito-manchado
-73FC7C74+4	52	E054F679	Maçarico-maculado
-73FC7C74+4	53	5BF9F6CF	Garça-grande-tricolor
-73FC7C74+4	54	A32F6045	Cisne-trombeteiro
-73FC7C74+4	55	2B8CB794	Urubu-de-cabeça-vermelha
-73FC7C74+4	57	19156725	Grou-americano
-73FC7C74+4	58	5EA27276	Cabeça-seca
-5822A301+4	1	DF411A45	Jacaré-americano
-5822A301+4	3	165901F7	Urso-negro-americano
-5822A301+4	4	3627B478	Crocodilo-americano
-5822A301+4	6	71165689	Raposa-preta
-5822A301+4	7	51A7EC17	Iguana-azul
-5822A301+4	8	5587611D	Tartaruga-caixa
-5822A301+4	9	A986D6EC	Ganso-do-Canadá
-5822A301+4	10	2D7F701D	Sapo-cururu
-5822A301+4	11	4AC7E236	Cobra-do-milho
-5822A301+4	12	BDCA9B8C	Cobra-coral-oriental
-5822A301+4	14	9AD2D0C6	Cascavel-diamante-oriental
-5822A301+4	15	420ACB0E	Esquilo-cinzento-oriental
-5822A301+4	16	615B0213	Cangambá-pintado-oriental
-5822A301+4	17	AC3D0087	Gambá-saruê-de-Gloriana
-5822A301+4	18	65D7CC8D	Raposa-dourada
-5822A301+4	22	A7EFBA2B	Lince-preto-de-Leonida
-5822A301+4	23	A21653A7	Lince-de-Leonida
-5822A301+4	24	0B50CEAD	Pantera-negra-de-Leonida
-5822A301+4	25	5F35F70B	Mocassim-do-pântano-de-Leonida
-5822A301+4	27	246AEEF1	Pantera-de-Leonida
-5822A301+4	28	2E92CFED	Peru-selvagem-de-Leonida
-5822A301+4	29	3161F5BE	Peru-branco-selvagem-de-Leonida
-5822A301+4	30	3AA89429	Coelho-do-brejo
-5822A301+4	32	6D96DC11	Pato malhado
-5822A301+4	33	8F654394	Lagarto-do-Nilo
-5822A301+4	34	A99EF737	Tatuetê
-5822A301+4	36	4A86D088	Guaxinim-do-norte albino
-5822A301+4	37	EE9F2447	Coiote-do-norte preto
-5822A301+4	38	E084C821	Coiote-do-norte
-5822A301+4	40	C3EAB4FD	Coiote-do-norte prateado
-5822A301+4	42	46C560E0	Cariacu malhado macho
-5822A301+4	43	CA90372F	Rato-almiscarado-de-cauda-redonda
-5822A301+4	44	E41EA0BC	Tartaruga-mordedora
-5822A301+4	45	6C94F124	Tartaruga-de-casco-mole
-5822A301+4	49	CB57B1A2	Iguana supervermelha
-5822A301+4	50	E5764C5D	Lontra-de-rio-norte-americana-branca
-5822A301+4	51	5BACFB3D	Cariacu
-5822A301+4	52	367D1200	Javali selvagem
-5822A301+4	54	151D06A0	Urso-negro notável
-5822A301+4	55	9CFFB50A	Javali selvagem notável
-5822A301+4	56	C038CABB	Coiote notável
-5822A301+4	57	3C1DAE67	Crocodilo notável
-5822A301+4	58	6E8F7845	Cariacu macho notável
-5822A301+4	59	FDC10B19	Raposa-branca notável
-5822A301+4	60	71D3BBD3	Pantera notável
-81B93766+4	1	4AD63E19	Balinês
-81B93766+4	2	07CC8FB1	Bengala
-81B93766+4	5	6540C48F	Pelo longo de Bullworth
-81B93766+4	9	4E4BE138	Pelo longo laranja
-81B93766+4	11	D64BC5C6	Malhado de listras finas
-81B93766+4	12	FD3719C8	Persa
-81B93766+4	13	B78AFA00	Ragdoll
-81B93766+4	15	E9D5A97A	Azul russo
-81B93766+4	16	1BB6D54C	Malhado de listras grossas
-81B93766+4	17	0AB89353	American pit bull terrier
-81B93766+4	18	66DEBA3E	Foxhound-americano
-81B93766+4	19	462E72D1	Pastor-australiano
-81B93766+4	20	951A7CCF	Pastor-belga
-81B93766+4	21	A05D2912	Border collie
-81B93766+4	23	0724CBB5	Cão-leopardo-de-Catahoula
-81B93766+4	24	777B2590	Chihuahua
-81B93766+4	25	F314AD72	Doberman
-81B93766+4	26	10EC6EED	Buldogue-francês
-81B93766+4	28	2CC8014B	Dingo de Gloriana
-81B93766+4	30	EEB34A87	Maltês
-81B93766+4	31	2E21307C	Rottweiler
-81B93766+4	32	1C9B6A91	Poodle grande
-21E97BC5+4	0	21E97BC5	Gato patriota
-21E97BC5+4	1	E3A5015B	Chihuahua "Monta aí"
-21E97BC5+4	2	E409B818	Píton-birmanesa
-21E97BC5+4	3	C5FBFCAF	Buldogue francês alienígena
-21E97BC5+4	4	1DA0F549	Labrador rabiscado
-21E97BC5+4	5	FD510874	Poodle diva
-21E97BC5+4	7	DE1AF919	Poodle arco-íris
-21E97BC5+4	9	9D60CDCB	Karkinos
-21E97BC5+4	10	C28C0D30	Guaxinim turista
-21E97BC5+4	11	79F5BF4A	Porco bonito
-21E97BC5+4	13	FB4DF66C	Gato com touca de bebê
-21E97BC5+4	14	D54DBAD6	Crocodilo-americano mutante
-21E97BC5+4	16	AABFB011	Gaivota-prateada-americana mutante
-21E97BC5+4	17	DE6B234D	Pato malhado mutante
-21E97BC5+4	18	DF47F33B	Urso polar
-21E97BC5+4	20	F0C99C40	Poodle da polícia
-21E97BC5+4	21	E279A358	Maltês de corte chanel
-21E97BC5+4	22	2CA149B5	Guaxinim estrelado
-CABE972F+4	34	413E3AF9	Sapo-boi-americano
-CABE972F+4	62	9FA41C79	Karkinos
-CABE972F+4	100	C491966E	Dodô
-CABE972F+4	103	857C0438	Jacaré de duas cabeças
-CABE972F+4	116	F0C86A2B	Rã-leopardo meridional
-CABE972F+4	173	CF5FB808	Cágado-gopher
-CABE972F+4	190	D44D8182	Gato malhado
-CABE972F+4	196	44F307A3	Sapo-do-sul
-61747F94+4	13	BF2B065A	Peaches
-6540C48F+8	0	6540C48F	Pelo longo de Bullworth
-6540C48F+8	1	8491D7E5	Calico
-6540C48F+8	2	8E62CB7B	Pelo longo chocolate
-6540C48F+8	3	85E2C0E2	Pelo longo creme
-6540C48F+8	4	4E4BE138	Pelo longo laranja
-6540C48F+8	5	00D46BCB	Malhado laranja
-6540C48F+8	6	D64BC5C6	Malhado de listras finas
-6540C48F+8	7	FD3719C8	Persa
-6540C48F+8	8	B78AFA00	Ragdoll
-6540C48F+8	9	CDA001F1	Malhado vermelho
-6540C48F+8	10	E9D5A97A	Azul russo
-6540C48F+8	11	1BB6D54C	Malhado de listras grossas
-6540C48F+8	12	0AB89353	American pit bull terrier
-6540C48F+8	13	66DEBA3E	Foxhound-americano
-6540C48F+8	14	462E72D1	Pastor-australiano
-6540C48F+8	15	951A7CCF	Pastor-belga
-6540C48F+8	16	A05D2912	Border collie
-6540C48F+8	17	70A85A94	Boxer
-6540C48F+8	18	0724CBB5	Cão-leopardo-de-Catahoula
-6540C48F+8	19	777B2590	Chihuahua
-6540C48F+8	20	F314AD72	Doberman
-6540C48F+8	21	10EC6EED	Buldogue-francês
-6540C48F+8	22	87C6B9BB	Pastor-alemão
-6540C48F+8	23	2CC8014B	Dingo de Gloriana
-355331FA+8	0	355331FA	Coelho-cauda-de-algodão-oriental
-355331FA+8	1	9AD2D0C6	Cascavel-diamante-oriental
-355331FA+8	2	420ACB0E	Esquilo-cinzento-oriental
-355331FA+8	3	615B0213	Cangambá-pintado-oriental
-355331FA+8	4	AC3D0087	Gambá-saruê-de-Gloriana
-355331FA+8	5	65D7CC8D	Raposa-dourada
-355331FA+8	6	8431EF2C	Raposa-cinza
-355331FA+8	7	B3667CDD	Iguana-verde
-355331FA+8	8	F744C689	Tartaruga-caixa-da-Costa-do-Golfo
-355331FA+8	9	A7EFBA2B	Lince-preto-de-Leonida
-355331FA+8	10	A21653A7	Lince-de-Leonida
-355331FA+8	11	0B50CEAD	Pantera-negra-de-Leonida
-355331FA+8	12	5F35F70B	Mocassim-do-pântano-de-Leonida
-355331FA+8	13	8A1F42BF	Cobra-rei-de-Leonida
-355331FA+8	14	246AEEF1	Pantera-de-Leonida
-355331FA+8	15	2E92CFED	Peru-selvagem-de-Leonida
-CB49E3BE+8	0	CB49E3BE	Morcego-marrom-grande
-CB49E3BE+8	1	404C5502	Golfinho-roaz
-CB49E3BE+8	2	3C0A41CC	Rato-castanho
-CB49E3BE+8	3	D0B25953	Chimpanzé-ocidental
-CB49E3BE+8	4	B3D54F69	Ovelha-da-Costa-do-Golfo
-CB49E3BE+8	5	3A399858	Gado holandês
-CB49E3BE+8	6	6D1FFBE3	Camundongo doméstico
-CB49E3BE+8	7	8951565D	Jubarte
-CB49E3BE+8	8	90823389	Peixe-boi-de-Leonida
-CB49E3BE+8	9	70D0E1AD	Orca
-CB49E3BE+8	10	5A1374B0	Porco Yorkshire americano
-CB49E3BE+8	11	EB64C942	Macaco-rhesus
-CB49E3BE+8	12	9CDF771F	Golfinho-comum-de-bico-curto
-CB49E3BE+8	13	9B2F2869	Cachalote
-CB49E3BE+8	14	EF2C47E1	Macaco-prego-de-cara-branca
-00B907D4+8	0	00B907D4	Caiman-de-óculos albino
-00B907D4+8	2	07CC8FB1	Bengala
-00B907D4+8	5	27D25E3A	Malhado manchado
-00B907D4+8	6	3161F5BE	Peru-branco-selvagem-de-Leonida
-00B907D4+8	7	33BCC265	Bombaim
-00B907D4+8	8	3583DD57	Javali selvagem manchado
-00B907D4+8	9	46C560E0	Cariacu malhado macho
-00B907D4+8	10	4A86D088	Guaxinim-do-norte albino
-00B907D4+8	11	4AD63E19	Balinês
-00B907D4+8	13	51A7EC17	Iguana-azul
-00B907D4+8	14	5822A301	Jacaré-americano albino
-00B907D4+8	17	71165689	Raposa-preta
-00B907D4+8	18	81B93766	Gato americano
-00B907D4+8	21	88AF0C2E	Coelho-cauda-de-algodão manchado
-00B907D4+8	23	9D60CDCB	Karkinos
-00B907D4+8	26	C3EAB4FD	Coiote-do-norte prateado
-00B907D4+8	27	CB57B1A2	Iguana supervermelha
-00B907D4+8	30	E5764C5D	Lontra-de-rio-norte-americana-branca
-00B907D4+8	31	E8227060	Pato malhado pintado
-00B907D4+8	33	EE9F2447	Coiote-do-norte preto
-CB57B1A2+8	3	79F5BF4A	Porco bonito
-CB57B1A2+8	7	C1E1E145	Cachorro maneiro
-CB57B1A2+8	8	C5FBFCAF	Buldogue francês alienígena
-CB57B1A2+8	9	E3A5015B	Chihuahua "Monta aí"
-CB57B1A2+8	10	D19AAC7F	Clive, o chimpanzé
-CB57B1A2+8	11	DABD068C	Cheddar Biscuit
-CB57B1A2+8	12	BF2B065A	Peaches
-CB57B1A2+8	13	E6220F54	Gomez
-CB57B1A2+8	16	21E97BC5	Gato patriota
-CB57B1A2+8	22	39EC6D4A	Gertrude
-CB57B1A2+8	24	3510B1CF	Gato policial
-CB57B1A2+8	25	FB4DF66C	Gato com touca de bebê
-CB57B1A2+8	28	BCD77190	Dolores
-CB57B1A2+8	33	E279A358	Maltês de corte chanel
-CB57B1A2+8	36	C28C0D30	Guaxinim turista
-CB57B1A2+8	37	34D1110D	Poodle festivo
-CB57B1A2+8	38	F0C99C40	Poodle da polícia
-CB57B1A2+8	47	1DA0F549	Labrador rabiscado
-CB57B1A2+8	49	14A7B0C8	Jacaré de campo de golfe
-CB57B1A2+8	50	2CA149B5	Guaxinim estrelado
-CB57B1A2+8	51	177B0CC2	Srta. Mojo
-CB57B1A2+8	59	DE1AF919	Poodle arco-íris
-CB57B1A2+8	61	DE2A7A6F	Jumbo
-CB57B1A2+8	63	C66BF56F	Manga
-CB57B1A2+8	68	FD510874	Poodle diva
-9F978075+8	0	9F978075	Lagarto
-9F978075+8	1	58EF5CA6	Raposa
-9F978075+8	3	E14622F8	Símio
-9F978075+8	5	702C617C	Pantera
-9F978075+8	6	6F89AD90	Dolores
-9F978075+8	7	3A8999DD	Cervo
-9F978075+8	8	95311E55	Jacaré
-9F978075+8	9	8CFB57FF	Javali
-9F978075+8	10	7988C295	Lontra
-9F978075+8	11	F137A400	Pato
-9F978075+8	12	A2DDE5DE	Tartaruga
-9F978075+8	13	0591E91D	Coelho
-9F978075+8	14	14BB6707	Peru
-9F978075+8	15	659634B8	Coiote
-9F978075+8	18	E3CC0822	Caiman
-9F978075+8	19	CD9FCB5E	Gato-selvagem
-9F978075+8	20	8ADC8148	Guaxinim
-CABE972F+12	0	CABE972F	Cavalo quarto-de-milha
-CABE972F+12	1	540498DD	Cioba-amarela
-CABE972F+12	2	1F5018C9	Garça-branca-grande
-CABE972F+12	3	15E797B3	Pirapema
-CABE972F+12	4	B79B226B	Robalo-das-rochas
-CABE972F+12	5	71D3BBD3	Pantera notável
-CABE972F+12	6	46C560E0	Cariacu malhado macho
-CABE972F+12	7	C67A7AFC	Tubarão-galha-preta
-CABE972F+12	8	B739BA37	Sernambiguara
-CABE972F+12	9	D191726A	Gavião-de-ombros-vermelhos
-CABE972F+12	10	165901F7	Urso-negro-americano
-CABE972F+12	11	31043138	Pavão-azul
-CABE972F+12	12	B53BA1CF	Atum-albacora
-CABE972F+12	13	E992EE83	Garajau-grande
-CABE972F+12	14	0266FDF6	Carcará
-CABE972F+12	15	940B96F3	Caravela-portuguesa
-CABE972F+12	16	51A7EC17	Iguana-azul
-CABE972F+12	17	F3A27289	Tartaruga-aruanã
-CABE972F+12	18	35837F52	Cormorão-de-orelhas
-CABE972F+12	19	0B50CEAD	Pantera-negra-de-Leonida
-CABE972F+12	20	B862BACB	Mahi-mahi
-CABE972F+12	21	C412574D	Galinha-legorne
-CABE972F+12	22	CA90372F	Rato-almiscarado-de-cauda-redonda
-CABE972F+12	23	07CEA999	Galinha cubalaya
-CABE972F+12	24	E4DC33CA	Raia-do-atlântico
-CABE972F+12	25	8951565D	Jubarte
-CABE972F+12	26	EB64C942	Macaco-rhesus
-CABE972F+12	27	29B9DFD5	Pintassilgo-americano
-CABE972F+12	28	2E21307C	Rottweiler
-CABE972F+12	29	A4F1CFF2	Peixe-sol-vermelho
-CABE972F+12	30	9D60CDCB	Karkinos
-CABE972F+12	31	21D94D34	Nútria
-CABE972F+12	32	73FC7C74	Biguatinga
-CABE972F+12	33	6C94F124	Tartaruga-de-casco-mole
-CABE972F+12	34	413E3AF9	Sapo-boi-americano
-CABE972F+12	35	005C83F5	Badejo-tigre
-CABE972F+12	36	615B0213	Cangambá-pintado-oriental
-CABE972F+12	37	23703141	Pelicano-pardo-oriental
-CABE972F+12	38	8A1F42BF	Cobra-rei-de-Leonida
-CABE972F+12	39	9C1FD4CC	Tentilhão-doméstico
-CABE972F+12	40	A241D267	Bodião-comum
-CABE972F+12	41	00D46BCB	Malhado laranja
-CABE972F+12	42	D64BC5C6	Malhado de listras finas
-CABE972F+12	43	C9216F81	Gaio
-CABE972F+12	44	A25587D6	Pelicano-branco-americano
-CABE972F+12	45	10EC6EED	Buldogue-francês
-CABE972F+12	46	0B5AFFDA	Gaivota-prateada
-CABE972F+12	47	BD605CC5	Pargo-cabecinha
-CABE972F+12	48	1543A59F	Cardeal-do-norte
-CABE972F+12	49	DBC7D34D	Peixe-bala
-CABE972F+12	50	3C1DAE67	Crocodilo notável
-CABE972F+12	51	420ACB0E	Esquilo-cinzento-oriental
-CABE972F+12	52	F714EC29	Olho-de-boi-grande
-CABE972F+12	53	F9630B59	Lúcio-colorado
-CABE972F+12	54	7E11FCBC	Borrelho-de-dupla-coleira
-CABE972F+12	55	71165689	Raposa-preta
-CABE972F+12	56	3AA89429	Coelho-do-brejo
-CABE972F+12	57	56AAA2A6	Barracuda-gigante
-CABE972F+12	58	7A8B913F	Mobelha-grande
-CABE972F+12	59	0AB89353	American pit bull terrier
-CABE972F+12	60	33BCC265	Bombaim
-CABE972F+12	61	FBAFEB0D	Caturrita
-CABE972F+12	62	9FA41C79	Karkinos
-CABE972F+12	63	FD3719C8	Persa
-CABE972F+12	64	00B907D4	Caiman-de-óculos albino
-CABE972F+12	65	A7EFBA2B	Lince-preto-de-Leonida
-CABE972F+12	66	F2913183	Tordo-norte-americano
-CABE972F+12	67	DF411A45	Jacaré-americano
-CABE972F+12	68	835084A5	Moreia-pintada
-CABE972F+12	69	A6ED44DA	Ganso-patola
-CABE972F+12	70	951A7CCF	Pastor-belga
-CABE972F+12	71	CEE70E5D	Raia-pintada
-CABE972F+12	72	04F5C87C	Robalo-listrado
-CABE972F+12	73	C58FBA09	Moreia-verde
-CABE972F+12	74	86E79B81	Pica-pau-de-barriga-vermelha
-CABE972F+12	75	EF2C47E1	Macaco-prego-de-cara-branca
-CABE972F+12	76	37B83A0A	Gaio-azul
-CABE972F+12	77	367D1200	Javali selvagem
-CABE972F+12	78	4F586774	Gaivota-alegre
-CABE972F+12	79	333AD4E7	Pombo-comum
-CABE972F+12	80	C3EAB4FD	Coiote-do-norte prateado
-CABE972F+12	81	6B0D5E1B	Papagaio-de-coroa-vermelha
-CABE972F+12	82	CC618A71	Achigã
-CABE972F+12	83	65D7CC8D	Raposa-dourada
-CABE972F+12	84	CB9E409A	Corrupião-laranja
-CABE972F+12	85	34AC23DA	Robalo-branco
-CABE972F+12	86	BA294A22	Rã-arborícola-verde
-CABE972F+12	87	CD829785	Corujão-orelhudo-oriental
-CABE972F+12	88	8DAA9FE7	Cabra-alpina
-CABE972F+12	89	E409B818	Píton-birmanesa
-CABE972F+12	90	BDCA9B8C	Cobra-coral-oriental
-CABE972F+12	91	4B6E5B0D	Bagre-americano
-CABE972F+12	92	CACA9025	Chapim-de-cabeça-preta
-CABE972F+12	93	3A230028	Labrador retriever
-CABE972F+12	94	5A1374B0	Porco Yorkshire americano
-CABE972F+12	95	78C24538	Peixe-enxada
-CABE972F+12	96	355331FA	Coelho-cauda-de-algodão-oriental
-CABE972F+12	97	5F35F70B	Mocassim-do-pântano-de-Leonida
-CABE972F+12	98	07CC8FB1	Bengala
-CABE972F+12	99	4E4BE138	Pelo longo laranja
-CABE972F+12	100	C491966E	Dodô
-CABE972F+12	101	90823389	Peixe-boi-de-Leonida
-CABE972F+12	102	E7B0E759	Cioba-vermelha
-CABE972F+12	103	857C0438	Jacaré de duas cabeças
-CABE972F+12	104	81B93766	Gato americano
-CABE972F+12	105	B3D54F69	Ovelha-da-Costa-do-Golfo
-CABE972F+12	106	2E92CFED	Peru-selvagem-de-Leonida
-CABE972F+12	107	CB57B1A2	Iguana supervermelha
-CABE972F+12	108	C76702D8	Garça-grande-azul
-CABE972F+12	109	9C7FC79A	Raia-diabo
-CABE972F+12	110	85E2C0E2	Pelo longo creme
-CABE972F+12	111	4A86D088	Guaxinim-do-norte albino
-CABE972F+12	112	46F4D7CF	Donzela-azul-de-cauda-amarela
-CABE972F+12	113	4F2851C2	Tubarão-martelo-panã
-CABE972F+12	114	FDC10B19	Raposa-branca notável
-CABE972F+12	115	9AD2D0C6	Cascavel-diamante-oriental
-CABE972F+12	116	F0C86A2B	Rã-leopardo meridional
-CABE972F+12	117	DAA2F025	Frango-de-água-azul
-CABE972F+12	118	D00869FD	Enguia-americana
-CABE972F+12	119	6E8F7845	Cariacu macho notável
-CABE972F+12	120	6D1FFBE3	Camundongo doméstico
-CABE972F+12	121	251BB470	Pato-de-Pequim-americano
-CABE972F+12	122	DF47F33B	Urso polar
-CABE972F+12	123	C0705A06	Maçarico-branco
-CABE972F+12	124	6DB22E99	Cabeça-de-cobra
-CABE972F+12	125	8ED6592C	Bijupirá
-CABE972F+12	126	6D96DC11	Pato malhado
-CABE972F+12	127	1C9B6A91	Poodle grande
-CABE972F+12	128	CB49E3BE	Morcego-marrom-grande
-CABE972F+12	129	2B8CB794	Urubu-de-cabeça-vermelha
-CABE972F+12	130	0032EC29	Pica-pau-de-crista-vermelha
-CABE972F+12	131	5596EC3D	Corvo-americano
-CABE972F+12	132	250B3F7A	Flamingo-americano
-CABE972F+12	133	0724CBB5	Cão-leopardo-de-Catahoula
-CABE972F+12	134	BAED459C	Peixe-leão-vermelho
-CABE972F+12	135	1532CFAC	Tubarão-cabeça-chata
-CABE972F+12	136	D168511D	Caiman-de-óculos
-CABE972F+12	137	E9D5A97A	Azul russo
-CABE972F+12	138	FED1B338	Peixe-espada-do-Atlântico-Norte
-CABE972F+12	139	8F654394	Lagarto-do-Nilo
-CABE972F+12	140	E799F1CE	Garoupa-preta
-CABE972F+12	141	B38B403F	Colhereiro-americano
-CABE972F+12	142	ECA84D50	Cocoroca
-CABE972F+12	143	1BB6D54C	Malhado de listras grossas
-CABE972F+12	144	246AEEF1	Pantera-de-Leonida
-CABE972F+12	145	87C6B9BB	Pastor-alemão
-CABE972F+12	146	EEB34A87	Maltês
-CABE972F+12	147	4AD63E19	Balinês
-CABE972F+12	148	A05D2912	Border collie
-CABE972F+12	149	61747F94	Sororoca
-CABE972F+12	150	D2BB603F	Íbis-branco-americano
-CABE972F+12	151	B0CD019E	Araracanga
-CABE972F+12	152	2CC8014B	Dingo de Gloriana
-CABE972F+12	153	70032674	Águia-careca
-CABE972F+12	154	9CDF771F	Golfinho-comum-de-bico-curto
-CABE972F+12	155	5BACFB3D	Cariacu
-CABE972F+12	156	A32F6045	Cisne-trombeteiro
-CABE972F+12	157	9C02E9F5	Imitador-poliglota
-CABE972F+12	158	F314AD72	Doberman
-CABE972F+12	159	E5764C5D	Lontra-de-rio-norte-americana-branca
-CABE972F+12	160	66DEBA3E	Foxhound-americano
-CABE972F+12	161	B07A757B	Peixe-sal
-CABE972F+12	162	83D91EAD	Tigre-de-Bengala
-CABE972F+12	163	88AF0C2E	Coelho-cauda-de-algodão manchado
-CABE972F+12	164	50E64DB9	Tubarão-tigre
-CABE972F+12	165	C8120FBC	Medusa-da-lua
-CABE972F+12	166	404C5502	Golfinho-roaz
-CABE972F+12	167	1DFC64A1	Bodião-porco
-CABE972F+12	168	19156725	Grou-americano
-CABE972F+12	169	A99EF737	Tatuetê
-CABE972F+12	170	27D25E3A	Malhado manchado
-CABE972F+12	171	8D4EC948	Águia-pesqueira
-CABE972F+12	172	E054F679	Maçarico-maculado
-CABE972F+12	173	CF5FB808	Cágado-gopher
-CABE972F+12	174	1D0911A5	Caranguejo-de-Leonida
-CABE972F+12	175	E41EA0BC	Tartaruga-mordedora
-CABE972F+12	176	2AD85B94	Perca-sol de guelras azuis
-CABE972F+12	177	F50C5205	Coruja-de-igreja
-CABE972F+12	178	3F3ADEF9	Badejo-ferro
-CABE972F+12	179	83FDEC2B	Guaxinim-do-norte
-CABE972F+12	180	E8227060	Pato malhado pintado
-CABE972F+12	181	DE6B234D	Pato malhado mutante
-CABE972F+12	182	5822A301	Jacaré-americano albino
-CABE972F+12	183	62AC7C3D	Lontra-de-rio-norte-americana
-CABE972F+12	184	2DEB48EC	Guaiamu
-CABE972F+12	185	D54DBAD6	Crocodilo-americano mutante
-CABE972F+12	186	45635700	Sardinha-laje
-CABE972F+12	187	A21653A7	Lince-de-Leonida
-CABE972F+12	188	8491D7E5	Calico
-CABE972F+12	189	AC3D0087	Gambá-saruê-de-Gloriana
-CABE972F+12	190	D44D8182	Gato malhado
-CABE972F+12	191	9F93FE80	Corrupião-de-peito-manchado
-CABE972F+12	192	C1717516	Rabiforcado-magnífico
-CABE972F+12	193	CDE64DEA	Raposa-vermelha
-CABE972F+12	194	444188B1	Cacatua-sulfúrea
-CABE972F+12	195	C6195BDF	Corvina-preta
-CABE972F+12	196	44F307A3	Sapo-do-sul
-CABE972F+12	197	151D06A0	Urso-negro notável
-CABE972F+12	198	7EAA62C0	Chubsucker-do-lago
-CABE972F+12	199	4AC7E236	Cobra-do-milho
-CABE972F+12	200	3C0A41CC	Rato-castanho
-CABE972F+12	201	CDA001F1	Malhado vermelho
-CABE972F+12	202	8431EF2C	Raposa-cinza
-CABE972F+12	203	462E72D1	Pastor-australiano
-CABE972F+12	204	62C90B38	Jacaré pantanoso notável
-CABE972F+12	205	5974DDB3	Yorkshire terrier
-CABE972F+12	206	3A399858	Gado holandês
-CABE972F+12	207	82536152	Abutre-preto
-CABE972F+12	208	8B81E831	Pardal-doméstico
-CABE972F+12	209	5B723672	Falcão-peregrino
-CABE972F+12	210	B3667CDD	Iguana-verde
-CABE972F+12	211	A986D6EC	Ganso-do-Canadá
-CABE972F+12	212	777B2590	Chihuahua
-CABE972F+12	213	8E62CB7B	Pelo longo chocolate
-CABE972F+12	214	3627B478	Crocodilo-americano
-CABE972F+12	215	D2281996	Pelicano-pardo-oriental mutante
-CABE972F+12	216	3161F5BE	Peru-branco-selvagem-de-Leonida
-CABE972F+12	217	9CFFB50A	Javali selvagem notável
-CABE972F+12	218	D70829B9	Corrupião-dos-pomares
-CABE972F+12	219	7C7681E7	Águia-real
-CABE972F+12	220	C4E9B61A	Atum-rabilho
-CABE972F+12	221	9107C3C0	Gavião-de-cauda-vermelha
-CABE972F+12	222	70D0E1AD	Orca
-CABE972F+12	223	C038CABB	Coiote notável
-CABE972F+12	224	5BF9F6CF	Garça-grande-tricolor
-CABE972F+12	225	6540C48F	Pelo longo de Bullworth
-CABE972F+12	226	5EA27276	Cabeça-seca
-CABE972F+12	227	2D7F701D	Sapo-cururu
-CABE972F+12	228	E8B31A63	Gar-de-Leonida
-CABE972F+12	229	5587611D	Tartaruga-caixa
-CABE972F+12	230	3583DD57	Javali selvagem manchado
-CABE972F+12	231	4EC70A32	Íbis-preto
-CABE972F+12	232	574144C5	Arara-canindé
-CABE972F+12	233	E084C821	Coiote-do-norte
-CABE972F+12	234	F744C689	Tartaruga-caixa-da-Costa-do-Golfo
-CABE972F+12	235	9B2F2869	Cachalote
-CABE972F+12	236	26E9EC5B	Tubarão-lixa
-CABE972F+12	237	6949E56C	Agulhão-bandeira
-CABE972F+12	238	EE9F2447	Coiote-do-norte preto
-CABE972F+12	239	B78AFA00	Ragdoll
-CABE972F+12	240	BCB3FEB3	Carpa koi
-CABE972F+12	241	70A85A94	Boxer
-CABE972F+12	242	AABFB011	Gaivota-prateada-americana mutante
-CABE972F+12	243	D0B25953	Chimpanzé-ocidental
-CABE972F+12	40	C8B62BDA	Gato doméstico
-2D7F701D+16	0	2D7F701D	Sapo-cururu
-2D7F701D+16	1	44F307A3	Sapo-do-sul
-2D7F701D+16	2	73FC7C74	Biguatinga
-2D7F701D+16	3	0266FDF6	Carcará
-2D7F701D+16	4	1543A59F	Cardeal-do-norte
-2D7F701D+16	5	CACA9025	Chapim-de-cabeça-preta
-2D7F701D+16	6	07CEA999	Galinha cubalaya
-2D7F701D+16	7	C412574D	Galinha-legorne
-2D7F701D+16	8	444188B1	Cacatua-sulfúrea
-2D7F701D+16	9	35837F52	Cormorão-de-orelhas
-2D7F701D+16	10	19156725	Grou-americano
-2D7F701D+16	11	5596EC3D	Corvo-americano
-2D7F701D+16	12	C491966E	Dodô
-2D7F701D+16	13	6D96DC11	Pato malhado
-2D7F701D+16	14	E8227060	Pato malhado pintado
-2D7F701D+16	15	DE6B234D	Pato malhado mutante
-2D7F701D+16	16	251BB470	Pato-de-Pequim-americano
-70032674+16	0	70032674	Águia-careca
-70032674+16	1	7C7681E7	Águia-real
-70032674+16	2	1F5018C9	Garça-branca-grande
-70032674+16	3	5B723672	Falcão-peregrino
-70032674+16	4	29B9DFD5	Pintassilgo-americano
-70032674+16	5	9C1FD4CC	Tentilhão-doméstico
-70032674+16	6	250B3F7A	Flamingo-americano
-70032674+16	7	C1717516	Rabiforcado-magnífico
-70032674+16	8	DAA2F025	Frango-de-água-azul
-70032674+16	9	A6ED44DA	Ganso-patola
-70032674+16	10	A986D6EC	Ganso-do-Canadá
-70032674+16	11	0B5AFFDA	Gaivota-prateada
-70032674+16	12	4F586774	Gaivota-alegre
-70032674+16	13	AABFB011	Gaivota-prateada-americana mutante
-70032674+16	14	D191726A	Gavião-de-ombros-vermelhos
-70032674+16	15	9107C3C0	Gavião-de-cauda-vermelha
-70032674+16	16	C76702D8	Garça-grande-azul
-70032674+16	17	5BF9F6CF	Garça-grande-tricolor
-70032674+16	18	4EC70A32	Íbis-preto
-70032674+16	19	D2BB603F	Íbis-branco-americano
-70032674+16	20	37B83A0A	Gaio-azul
-70032674+16	21	C9216F81	Gaio
-70032674+16	22	7E11FCBC	Borrelho-de-dupla-coleira
-70032674+16	23	7A8B913F	Mobelha-grande
-70032674+16	24	9C02E9F5	Imitador-poliglota
-70032674+16	25	CB9E409A	Corrupião-laranja
-70032674+16	26	9F93FE80	Corrupião-de-peito-manchado
-70032674+16	27	D70829B9	Corrupião-dos-pomares
-70032674+16	28	8D4EC948	Águia-pesqueira
-70032674+16	29	F50C5205	Coruja-de-igreja
-70032674+16	30	CD829785	Corujão-orelhudo-oriental
-70032674+16	31	FBAFEB0D	Caturrita
-70032674+16	32	6B0D5E1B	Papagaio-de-coroa-vermelha
-70032674+16	33	574144C5	Arara-canindé
-70032674+16	34	B0CD019E	Araracanga
-70032674+16	35	31043138	Pavão-azul
-70032674+16	36	23703141	Pelicano-pardo-oriental
-70032674+16	37	D2281996	Pelicano-pardo-oriental mutante
-70032674+16	38	A25587D6	Pelicano-branco-americano
-70032674+16	39	333AD4E7	Pombo-comum
-70032674+16	40	F2913183	Tordo-norte-americano
-70032674+16	41	C0705A06	Maçarico-branco
-70032674+16	42	E054F679	Maçarico-maculado
-70032674+16	43	8B81E831	Pardal-doméstico
-70032674+16	44	B38B403F	Colhereiro-americano
-70032674+16	45	5EA27276	Cabeça-seca
-70032674+16	46	A32F6045	Cisne-trombeteiro
-70032674+16	47	E992EE83	Garajau-grande
-70032674+16	48	2E92CFED	Peru-selvagem-de-Leonida
-70032674+16	49	3161F5BE	Peru-branco-selvagem-de-Leonida
-70032674+16	50	82536152	Abutre-preto
-70032674+16	51	2B8CB794	Urubu-de-cabeça-vermelha
-70032674+16	52	0032EC29	Pica-pau-de-crista-vermelha
-70032674+16	53	86E79B81	Pica-pau-de-barriga-vermelha
-70032674+16	54	2DEB48EC	Guaiamu
-70032674+16	55	9D60CDCB	Karkinos
-70032674+16	56	9FA41C79	Karkinos
-70032674+16	57	1D0911A5	Caranguejo-de-Leonida
-70032674+16	58	56AAA2A6	Barracuda-gigante
-70032674+16	59	CC618A71	Achigã
-70032674+16	60	B79B226B	Robalo-das-rochas
-70032674+16	61	04F5C87C	Robalo-listrado
-70032674+16	62	2AD85B94	Perca-sol de guelras azuis
-70032674+16	63	BCB3FEB3	Carpa koi
-70032674+16	64	4B6E5B0D	Bagre-americano
-70032674+16	65	7EAA62C0	Chubsucker-do-lago
-70032674+16	66	8ED6592C	Bijupirá
-70032674+16	67	46F4D7CF	Donzela-azul-de-cauda-amarela
-70032674+16	68	B862BACB	Mahi-mahi
-70032674+16	69	C6195BDF	Corvina-preta
-70032674+16	70	D00869FD	Enguia-americana
-70032674+16	71	C58FBA09	Moreia-verde
-70032674+16	72	835084A5	Moreia-pintada
-70032674+16	73	B07A757B	Peixe-sal
-70032674+16	74	DBC7D34D	Peixe-bala
-70032674+16	75	6DB22E99	Cabeça-de-cobra
-70032674+16	76	E8B31A63	Gar-de-Leonida
-70032674+16	77	3F3ADEF9	Badejo-ferro
-70032674+16	78	E799F1CE	Garoupa-preta
-70032674+16	79	005C83F5	Badejo-tigre
-70032674+16	80	ECA84D50	Cocoroca
-70032674+16	81	45635700	Sardinha-laje
-70032674+16	82	1DFC64A1	Bodião-porco
-70032674+16	83	F714EC29	Olho-de-boi-grande
-70032674+16	84	940B96F3	Caravela-portuguesa
-70032674+16	85	C8120FBC	Medusa-da-lua
-70032674+16	86	BAED459C	Peixe-leão-vermelho
-70032674+16	87	61747F94	Sororoca
-70032674+16	88	A241D267	Bodião-comum
-70032674+16	89	B739BA37	Sernambiguara
-70032674+16	90	F9630B59	Lúcio-colorado
-70032674+16	91	BD605CC5	Pargo-cabecinha
-70032674+16	92	CEE70E5D	Raia-pintada
-70032674+16	93	9C7FC79A	Raia-diabo
-70032674+16	94	6949E56C	Agulhão-bandeira
-70032674+16	95	C67A7AFC	Tubarão-galha-preta
-70032674+16	96	1532CFAC	Tubarão-cabeça-chata
-70032674+16	97	4F2851C2	Tubarão-martelo-panã
-70032674+16	98	26E9EC5B	Tubarão-lixa
-70032674+16	99	50E64DB9	Tubarão-tigre
-70032674+16	100	E7B0E759	Cioba-vermelha
-70032674+16	101	540498DD	Cioba-amarela
-70032674+16	102	34AC23DA	Robalo-branco
-70032674+16	103	78C24538	Peixe-enxada
-70032674+16	104	E4DC33CA	Raia-do-atlântico
-70032674+16	105	A4F1CFF2	Peixe-sol-vermelho
-70032674+16	106	FED1B338	Peixe-espada-do-Atlântico-Norte
-70032674+16	107	15E797B3	Pirapema
-70032674+16	108	C4E9B61A	Atum-rabilho
-70032674+16	109	B53BA1CF	Atum-albacora
-70032674+16	110	A99EF737	Tatuetê
-70032674+16	111	CB49E3BE	Morcego-marrom-grande
-70032674+16	112	165901F7	Urso-negro-americano
-70032674+16	113	151D06A0	Urso-negro notável
-70032674+16	114	DF47F33B	Urso polar
-70032674+16	115	9CFFB50A	Javali selvagem notável
-70032674+16	116	367D1200	Javali selvagem
-70032674+16	117	3583DD57	Javali selvagem manchado
-70032674+16	118	A21653A7	Lince-de-Leonida
-70032674+16	119	A7EFBA2B	Lince-preto-de-Leonida
-70032674+16	120	3A399858	Gado holandês
-70032674+16	121	D44D8182	Gato malhado
-70032674+16	122	00D46BCB	Malhado laranja
-70032674+16	123	07CC8FB1	Bengala
-70032674+16	124	1BB6D54C	Malhado de listras grossas
-70032674+16	125	27D25E3A	Malhado manchado
-70032674+16	126	33BCC265	Bombaim
-70032674+16	127	4AD63E19	Balinês
-70032674+16	128	4E4BE138	Pelo longo laranja
-70032674+16	129	6540C48F	Pelo longo de Bullworth
-70032674+16	130	81B93766	Gato americano
-70032674+16	131	8491D7E5	Calico
-70032674+16	132	85E2C0E2	Pelo longo creme
-70032674+16	133	8E62CB7B	Pelo longo chocolate
-70032674+16	134	B78AFA00	Ragdoll
-70032674+16	135	CDA001F1	Malhado vermelho
-70032674+16	136	D64BC5C6	Malhado de listras finas
-70032674+16	137	E9D5A97A	Azul russo
-70032674+16	138	FD3719C8	Persa
-70032674+16	139	D0B25953	Chimpanzé-ocidental
-70032674+16	140	C038CABB	Coiote notável
-70032674+16	141	E084C821	Coiote-do-norte
-70032674+16	142	C3EAB4FD	Coiote-do-norte prateado
-70032674+16	143	EE9F2447	Coiote-do-norte preto
-70032674+16	144	6E8F7845	Cariacu macho notável
-70032674+16	145	5BACFB3D	Cariacu
-70032674+16	146	46C560E0	Cariacu malhado macho
-70032674+16	147	70A85A94	Boxer
-70032674+16	148	10EC6EED	Buldogue-francês
-70032674+16	149	2CC8014B	Dingo de Gloriana
-70032674+16	150	0724CBB5	Cão-leopardo-de-Catahoula
-70032674+16	151	777B2590	Chihuahua
-70032674+16	152	A05D2912	Border collie
-70032674+16	153	66DEBA3E	Foxhound-americano
-70032674+16	154	951A7CCF	Pastor-belga
-70032674+16	155	EEB34A87	Maltês
-70032674+16	156	F314AD72	Doberman
-70032674+16	157	1C9B6A91	Poodle grande
-70032674+16	158	3A230028	Labrador retriever
-70032674+16	159	2E21307C	Rottweiler
-70032674+16	160	462E72D1	Pastor-australiano
-70032674+16	161	87C6B9BB	Pastor-alemão
-70032674+16	162	0AB89353	American pit bull terrier
-70032674+16	163	5974DDB3	Yorkshire terrier
-70032674+16	164	404C5502	Golfinho-roaz
-70032674+16	165	9CDF771F	Golfinho-comum-de-bico-curto
-70032674+16	166	8431EF2C	Raposa-cinza
-70032674+16	167	65D7CC8D	Raposa-dourada
-70032674+16	168	71165689	Raposa-preta
-70032674+16	169	FDC10B19	Raposa-branca notável
-70032674+16	170	CDE64DEA	Raposa-vermelha
-70032674+16	171	8DAA9FE7	Cabra-alpina
-70032674+16	172	CABE972F	Cavalo quarto-de-milha
-70032674+16	173	EB64C942	Macaco-rhesus
-70032674+16	174	90823389	Peixe-boi-de-Leonida
-70032674+16	175	EF2C47E1	Macaco-prego-de-cara-branca
-70032674+16	176	6D1FFBE3	Camundongo doméstico
-70032674+16	177	CA90372F	Rato-almiscarado-de-cauda-redonda
-70032674+16	178	21D94D34	Nútria
-70032674+16	179	AC3D0087	Gambá-saruê-de-Gloriana
-70032674+16	180	62AC7C3D	Lontra-de-rio-norte-americana
-70032674+16	181	E5764C5D	Lontra-de-rio-norte-americana-branca
-70032674+16	182	0B50CEAD	Pantera-negra-de-Leonida
-70032674+16	183	246AEEF1	Pantera-de-Leonida
-70032674+16	184	71D3BBD3	Pantera notável
-70032674+16	185	5A1374B0	Porco Yorkshire americano
-70032674+16	186	355331FA	Coelho-cauda-de-algodão-oriental
-70032674+16	187	88AF0C2E	Coelho-cauda-de-algodão manchado
-70032674+16	188	3AA89429	Coelho-do-brejo
-70032674+16	189	83FDEC2B	Guaxinim-do-norte
-70032674+16	190	4A86D088	Guaxinim-do-norte albino
-70032674+16	191	3C0A41CC	Rato-castanho
-70032674+16	192	B3D54F69	Ovelha-da-Costa-do-Golfo
-70032674+16	193	615B0213	Cangambá-pintado-oriental
-70032674+16	194	420ACB0E	Esquilo-cinzento-oriental
-70032674+16	195	83D91EAD	Tigre-de-Bengala
-70032674+16	196	8951565D	Jubarte
-70032674+16	197	70D0E1AD	Orca
-70032674+16	198	9B2F2869	Cachalote
-70032674+16	199	DF411A45	Jacaré-americano
-70032674+16	200	5822A301	Jacaré-americano albino
-70032674+16	201	00B907D4	Caiman-de-óculos albino
-70032674+16	202	62C90B38	Jacaré pantanoso notável
-70032674+16	203	857C0438	Jacaré de duas cabeças
-70032674+16	204	D168511D	Caiman-de-óculos
-70032674+16	205	3627B478	Crocodilo-americano
-70032674+16	206	3C1DAE67	Crocodilo notável
-70032674+16	207	D54DBAD6	Crocodilo-americano mutante
-70032674+16	208	B3667CDD	Iguana-verde
-70032674+16	209	51A7EC17	Iguana-azul
-70032674+16	210	CB57B1A2	Iguana supervermelha
-70032674+16	211	8F654394	Lagarto-do-Nilo
-70032674+16	212	BDCA9B8C	Cobra-coral-oriental
-70032674+16	213	4AC7E236	Cobra-do-milho
-70032674+16	214	5F35F70B	Mocassim-do-pântano-de-Leonida
-70032674+16	215	8A1F42BF	Cobra-rei-de-Leonida
-70032674+16	216	E409B818	Píton-birmanesa
-70032674+16	217	9AD2D0C6	Cascavel-diamante-oriental
-70032674+16	218	CF5FB808	Cágado-gopher
-70032674+16	219	5587611D	Tartaruga-caixa
-70032674+16	220	F3A27289	Tartaruga-aruanã
-70032674+16	221	E41EA0BC	Tartaruga-mordedora
-70032674+16	222	F744C689	Tartaruga-caixa-da-Costa-do-Golfo
-70032674+16	223	6C94F124	Tartaruga-de-casco-mole
-165901F7+32	0	165901F7	Urso-negro-americano
-165901F7+32	1	1D1EABBB	Taco de golfe
-165901F7+32	2	21D94D34	Nútria
-165901F7+32	3	246AEEF1	Pantera-de-Leonida
-165901F7+32	4	2A11E41C	Crocodilo-americano jovem-adulto
-165901F7+32	5	2ADA4BA0	Chave de grifo
-165901F7+32	6	2B14D923	Taco de golfe
-165901F7+32	7	2BD3B846	Stanier (1955)
-165901F7+32	8	2D7F701D	Sapo-cururu
-165901F7+32	9	2EDAFB4B	Cano
-165901F7+32	10	31043138	Pavão-azul
-165901F7+32	11	3161F5BE	Peru-branco-selvagem-de-Leonida
-165901F7+32	12	31FF82BB	Transgressor (1967)
-165901F7+32	13	3510B1CF	Gato policial
-165901F7+32	14	355331FA	Coelho-cauda-de-algodão-oriental
-165901F7+32	15	3583DD57	Javali selvagem manchado
-165901F7+32	16	35BE9C27	Pantera-negra-de-Leonida
-165901F7+32	17	3627B478	Crocodilo-americano
-165901F7+32	18	367D1200	Javali selvagem
-165901F7+32	19	39F29F10	Cariacu fêmea
-165901F7+32	20	3AA89429	Coelho-do-brejo
-165901F7+32	21	3C1DAE67	Crocodilo notável
-165901F7+32	22	3C910496	Jacaré-americano adulto
-165901F7+32	23	420ACB0E	Esquilo-cinzento-oriental
-165901F7+32	24	457926D1	Riata (1970)
-165901F7+32	25	46C560E0	Cariacu malhado macho
-165901F7+32	26	4800420D	Iguana-verde adulta
-165901F7+32	27	4969611C	Faca de combate
-615B0213+32	0	615B0213	Cangambá-pintado-oriental
-615B0213+32	1	62AC7C3D	Lontra-de-rio-norte-americana
-615B0213+32	2	62C90B38	Jacaré pantanoso notável
-615B0213+32	3	6531E559	Chave inglesa
-615B0213+32	4	65D7CC8D	Raposa-dourada
-615B0213+32	5	6C94F124	Tartaruga-de-casco-mole
-615B0213+32	6	6D3C24F6	Taco de golfe
-615B0213+32	7	6D96DC11	Pato malhado
-615B0213+32	8	6E8F7845	Cariacu macho notável
-615B0213+32	9	6FB0ADE9	Galinha cubalaya
-615B0213+32	10	71165689	Raposa-preta
-615B0213+32	11	71D3BBD3	Pantera notável
-615B0213+32	12	72E7B75C	Malho
-615B0213+32	13	74FBF8D2	Taco de golfe
-615B0213+32	14	796A1F2A	Hawk & Little Morgan
-615B0213+32	15	7A6FCDAB	Vaca-holandesa
-615B0213+32	16	7F371B8D	Iguana-verde juvenil
-615B0213+32	17	7FC98542	Lowline policial
-615B0213+32	18	818F19BC	K17 Signature da Caminos
-615B0213+32	19	83D91EAD	Tigre-de-Bengala
-615B0213+32	20	83FDEC2B	Guaxinim-do-norte
-615B0213+32	21	8431EF2C	Raposa-cinza
-615B0213+32	22	857C0438	Jacaré de duas cabeças
-615B0213+32	23	88AF0C2E	Coelho-cauda-de-algodão manchado
-615B0213+32	24	8A1F42BF	Cobra-rei-de-Leonida
-615B0213+32	25	8C58FBC2	Crocodilo-americano adulto
-615B0213+32	26	8D6185FC	Faca de bushcraft
-615B0213+32	27	8F654394	Lagarto-do-Nilo
-615B0213+32	28	910BD0A3	Jacaré-americano juvenil
-615B0213+32	29	92B24A47	Marreta curta
-615B0213+32	30	9AD2D0C6	Cascavel-diamante-oriental
-615B0213+32	31	9CFFB50A	Javali selvagem notável
-615B0213+32	32	9D60CDCB	Karkinos
-615B0213+32	33	A17B7528	Faca de sobrevivência
-615B0213+32	34	A21653A7	Lince-de-Leonida
-615B0213+32	35	A5BE6C3C	Bison (1995)
-CABE972F+32	0	CABE972F	Cavalo quarto-de-milha
-CABE972F+32	1	540498DD	Cioba-amarela
-CABE972F+32	2	1F5018C9	Garça-branca-grande
-CABE972F+32	3	15E797B3	Pirapema
-CABE972F+32	4	B79B226B	Robalo-das-rochas
-CABE972F+32	7	C67A7AFC	Tubarão-galha-preta
-CABE972F+32	8	B739BA37	Sernambiguara
-CABE972F+32	9	D191726A	Gavião-de-ombros-vermelhos
-CABE972F+32	12	B53BA1CF	Atum-albacora
-CABE972F+32	13	E992EE83	Garajau-grande
-CABE972F+32	14	0266FDF6	Carcará
-CABE972F+32	15	940B96F3	Caravela-portuguesa
-CABE972F+32	16	51A7EC17	Iguana-azul
-CABE972F+32	17	F3A27289	Tartaruga-aruanã
-CABE972F+32	18	35837F52	Cormorão-de-orelhas
-CABE972F+32	19	0B50CEAD	Pantera-negra-de-Leonida
-CABE972F+32	20	B862BACB	Mahi-mahi
-CABE972F+32	21	C412574D	Galinha-legorne
-CABE972F+32	22	CA90372F	Rato-almiscarado-de-cauda-redonda
-CABE972F+32	23	07CEA999	Galinha cubalaya
-CABE972F+32	24	E4DC33CA	Raia-do-atlântico
-CABE972F+32	25	8951565D	Jubarte
-CABE972F+32	26	EB64C942	Macaco-rhesus
-CABE972F+32	27	29B9DFD5	Pintassilgo-americano
-CABE972F+32	28	2E21307C	Rottweiler
-CABE972F+32	29	A4F1CFF2	Peixe-sol-vermelho
-CABE972F+32	32	73FC7C74	Biguatinga
-CABE972F+32	34	413E3AF9	Sapo-boi-americano
-CABE972F+32	35	005C83F5	Badejo-tigre
-CABE972F+32	37	23703141	Pelicano-pardo-oriental
-CABE972F+32	39	9C1FD4CC	Tentilhão-doméstico
-CABE972F+32	40	A241D267	Bodião-comum
-CABE972F+32	41	00D46BCB	Malhado laranja
-CABE972F+32	42	D64BC5C6	Malhado de listras finas
-CABE972F+32	43	C9216F81	Gaio
-CABE972F+32	44	A25587D6	Pelicano-branco-americano
-CABE972F+32	45	10EC6EED	Buldogue-francês
-CABE972F+32	46	0B5AFFDA	Gaivota-prateada
-CABE972F+32	47	BD605CC5	Pargo-cabecinha
-CABE972F+32	48	1543A59F	Cardeal-do-norte
-CABE972F+32	49	DBC7D34D	Peixe-bala
-CABE972F+32	52	F714EC29	Olho-de-boi-grande
-CABE972F+32	53	F9630B59	Lúcio-colorado
-CABE972F+32	54	7E11FCBC	Borrelho-de-dupla-coleira
-CABE972F+32	57	56AAA2A6	Barracuda-gigante
-CABE972F+32	58	7A8B913F	Mobelha-grande
-CABE972F+32	59	0AB89353	American pit bull terrier
-CABE972F+32	60	33BCC265	Bombaim
-CABE972F+32	61	FBAFEB0D	Caturrita
-CABE972F+32	62	9FA41C79	Karkinos
-CABE972F+32	63	FD3719C8	Persa
-CABE972F+32	64	00B907D4	Caiman-de-óculos albino
-CABE972F+32	65	A7EFBA2B	Lince-preto-de-Leonida
-CABE972F+32	66	F2913183	Tordo-norte-americano
-CABE972F+32	67	DF411A45	Jacaré-americano
-CABE972F+32	68	835084A5	Moreia-pintada
-CABE972F+32	69	A6ED44DA	Ganso-patola
-CABE972F+32	70	951A7CCF	Pastor-belga
-CABE972F+32	71	CEE70E5D	Raia-pintada
-CABE972F+32	72	04F5C87C	Robalo-listrado
-CABE972F+32	73	C58FBA09	Moreia-verde
-CABE972F+32	74	86E79B81	Pica-pau-de-barriga-vermelha
-CABE972F+32	75	EF2C47E1	Macaco-prego-de-cara-branca
-CABE972F+32	76	37B83A0A	Gaio-azul
-CABE972F+32	78	4F586774	Gaivota-alegre
-CABE972F+32	79	333AD4E7	Pombo-comum
-CABE972F+32	80	C3EAB4FD	Coiote-do-norte prateado
-CABE972F+32	81	6B0D5E1B	Papagaio-de-coroa-vermelha
-CABE972F+32	82	CC618A71	Achigã
-CABE972F+32	84	CB9E409A	Corrupião-laranja
-CABE972F+32	85	34AC23DA	Robalo-branco
-CABE972F+32	86	BA294A22	Rã-arborícola-verde
-CABE972F+32	87	CD829785	Corujão-orelhudo-oriental
-CABE972F+32	88	8DAA9FE7	Cabra-alpina
-CABE972F+32	89	E409B818	Píton-birmanesa
-CABE972F+32	90	BDCA9B8C	Cobra-coral-oriental
-CABE972F+32	91	4B6E5B0D	Bagre-americano
-CABE972F+32	92	CACA9025	Chapim-de-cabeça-preta
-CABE972F+32	93	3A230028	Labrador retriever
-CABE972F+32	94	5A1374B0	Porco Yorkshire americano
-CABE972F+32	95	78C24538	Peixe-enxada
-CABE972F+32	97	5F35F70B	Mocassim-do-pântano-de-Leonida
-CABE972F+32	98	07CC8FB1	Bengala
-CABE972F+32	99	4E4BE138	Pelo longo laranja
-CABE972F+32	100	C491966E	Dodô
-CABE972F+32	101	90823389	Peixe-boi-de-Leonida
-CABE972F+32	102	E7B0E759	Cioba-vermelha
-CABE972F+32	104	81B93766	Gato americano
-CABE972F+32	105	B3D54F69	Ovelha-da-Costa-do-Golfo
-CABE972F+32	106	2E92CFED	Peru-selvagem-de-Leonida
-CABE972F+32	107	CB57B1A2	Iguana supervermelha
-CABE972F+32	108	C76702D8	Garça-grande-azul
-CABE972F+32	109	9C7FC79A	Raia-diabo
-CABE972F+32	110	85E2C0E2	Pelo longo creme
-CABE972F+32	111	4A86D088	Guaxinim-do-norte albino
-CABE972F+32	112	46F4D7CF	Donzela-azul-de-cauda-amarela
-CABE972F+32	113	4F2851C2	Tubarão-martelo-panã
-CABE972F+32	114	FDC10B19	Raposa-branca notável
-CABE972F+32	116	F0C86A2B	Rã-leopardo meridional
-CABE972F+32	117	DAA2F025	Frango-de-água-azul
-CABE972F+32	118	D00869FD	Enguia-americana
-CABE972F+32	120	6D1FFBE3	Camundongo doméstico
-CABE972F+32	121	251BB470	Pato-de-Pequim-americano
-CABE972F+32	122	DF47F33B	Urso polar
-CABE972F+32	123	C0705A06	Maçarico-branco
-CABE972F+32	124	6DB22E99	Cabeça-de-cobra
-CABE972F+32	125	8ED6592C	Bijupirá
-CABE972F+32	127	1C9B6A91	Poodle grande
-CABE972F+32	128	CB49E3BE	Morcego-marrom-grande
-CABE972F+32	129	2B8CB794	Urubu-de-cabeça-vermelha
-CABE972F+32	130	0032EC29	Pica-pau-de-crista-vermelha
-CABE972F+32	131	5596EC3D	Corvo-americano
-CABE972F+32	132	250B3F7A	Flamingo-americano
-CABE972F+32	133	0724CBB5	Cão-leopardo-de-Catahoula
-CABE972F+32	134	BAED459C	Peixe-leão-vermelho
-CABE972F+32	135	1532CFAC	Tubarão-cabeça-chata
-CABE972F+32	136	D168511D	Caiman-de-óculos
-CABE972F+32	137	E9D5A97A	Azul russo
-CABE972F+32	138	FED1B338	Peixe-espada-do-Atlântico-Norte
-CABE972F+32	140	E799F1CE	Garoupa-preta
-CABE972F+32	141	B38B403F	Colhereiro-americano
-CABE972F+32	142	ECA84D50	Cocoroca
-CABE972F+32	143	1BB6D54C	Malhado de listras grossas
-CABE972F+32	145	87C6B9BB	Pastor-alemão
-CABE972F+32	146	EEB34A87	Maltês
-CABE972F+32	147	4AD63E19	Balinês
-CABE972F+32	148	A05D2912	Border collie
-CABE972F+32	149	61747F94	Sororoca
-CABE972F+32	150	D2BB603F	Íbis-branco-americano
-CABE972F+32	151	B0CD019E	Araracanga
-CABE972F+32	152	2CC8014B	Dingo de Gloriana
-CABE972F+32	153	70032674	Águia-careca
-CABE972F+32	154	9CDF771F	Golfinho-comum-de-bico-curto
-CABE972F+32	155	5BACFB3D	Cariacu
-CABE972F+32	156	A32F6045	Cisne-trombeteiro
-CABE972F+32	157	9C02E9F5	Imitador-poliglota
-CABE972F+32	158	F314AD72	Doberman
-CABE972F+32	159	E5764C5D	Lontra-de-rio-norte-americana-branca
-CABE972F+32	160	66DEBA3E	Foxhound-americano
-CABE972F+32	161	B07A757B	Peixe-sal
-CABE972F+32	164	50E64DB9	Tubarão-tigre
-CABE972F+32	165	C8120FBC	Medusa-da-lua
-CABE972F+32	166	404C5502	Golfinho-roaz
-CABE972F+32	167	1DFC64A1	Bodião-porco
-CABE972F+32	168	19156725	Grou-americano
-CABE972F+32	169	A99EF737	Tatuetê
-CABE972F+32	170	27D25E3A	Malhado manchado
-CABE972F+32	171	8D4EC948	Águia-pesqueira
-CABE972F+32	172	E054F679	Maçarico-maculado
-CABE972F+32	173	CF5FB808	Cágado-gopher
-CABE972F+32	174	1D0911A5	Caranguejo-de-Leonida
-CABE972F+32	175	E41EA0BC	Tartaruga-mordedora
-CABE972F+32	176	2AD85B94	Perca-sol de guelras azuis
-CABE972F+32	177	F50C5205	Coruja-de-igreja
-CABE972F+32	178	3F3ADEF9	Badejo-ferro
-CABE972F+32	180	E8227060	Pato malhado pintado
-CABE972F+32	181	DE6B234D	Pato malhado mutante
-CABE972F+32	182	5822A301	Jacaré-americano albino
-CABE972F+32	184	2DEB48EC	Guaiamu
-CABE972F+32	185	D54DBAD6	Crocodilo-americano mutante
-CABE972F+32	186	45635700	Sardinha-laje
-CABE972F+32	188	8491D7E5	Calico
-CABE972F+32	189	AC3D0087	Gambá-saruê-de-Gloriana
-CABE972F+32	190	D44D8182	Gato malhado
-CABE972F+32	191	9F93FE80	Corrupião-de-peito-manchado
-CABE972F+32	192	C1717516	Rabiforcado-magnífico
-CABE972F+32	193	CDE64DEA	Raposa-vermelha
-CABE972F+32	194	444188B1	Cacatua-sulfúrea
-CABE972F+32	195	C6195BDF	Corvina-preta
-CABE972F+32	196	44F307A3	Sapo-do-sul
-CABE972F+32	197	151D06A0	Urso-negro notável
-CABE972F+32	198	7EAA62C0	Chubsucker-do-lago
-CABE972F+32	199	4AC7E236	Cobra-do-milho
-CABE972F+32	200	3C0A41CC	Rato-castanho
-CABE972F+32	201	CDA001F1	Malhado vermelho
-CABE972F+32	203	462E72D1	Pastor-australiano
-CABE972F+32	205	5974DDB3	Yorkshire terrier
-CABE972F+32	206	3A399858	Gado holandês
-CABE972F+32	207	82536152	Abutre-preto
-CABE972F+32	208	8B81E831	Pardal-doméstico
-CABE972F+32	209	5B723672	Falcão-peregrino
-CABE972F+32	210	B3667CDD	Iguana-verde
-CABE972F+32	211	A986D6EC	Ganso-do-Canadá
-CABE972F+32	212	777B2590	Chihuahua
-CABE972F+32	213	8E62CB7B	Pelo longo chocolate
-CABE972F+32	215	D2281996	Pelicano-pardo-oriental mutante
-CABE972F+32	218	D70829B9	Corrupião-dos-pomares
-CABE972F+32	219	7C7681E7	Águia-real
-CABE972F+32	220	C4E9B61A	Atum-rabilho
-CABE972F+32	221	9107C3C0	Gavião-de-cauda-vermelha
-CABE972F+32	222	70D0E1AD	Orca
-CABE972F+32	223	C038CABB	Coiote notável
-CABE972F+32	224	5BF9F6CF	Garça-grande-tricolor
-CABE972F+32	225	6540C48F	Pelo longo de Bullworth
-CABE972F+32	226	5EA27276	Cabeça-seca
-CABE972F+32	228	E8B31A63	Gar-de-Leonida
-CABE972F+32	229	5587611D	Tartaruga-caixa
-CABE972F+32	231	4EC70A32	Íbis-preto
-CABE972F+32	232	574144C5	Arara-canindé
-CABE972F+32	233	E084C821	Coiote-do-norte
-CABE972F+32	234	F744C689	Tartaruga-caixa-da-Costa-do-Golfo
-CABE972F+32	235	9B2F2869	Cachalote
-CABE972F+32	236	26E9EC5B	Tubarão-lixa
-CABE972F+32	237	6949E56C	Agulhão-bandeira
-CABE972F+32	238	EE9F2447	Coiote-do-norte preto
-CABE972F+32	239	B78AFA00	Ragdoll
-CABE972F+32	240	BCB3FEB3	Carpa koi
-CABE972F+32	241	70A85A94	Boxer
-CABE972F+32	242	AABFB011	Gaivota-prateada-americana mutante
-CABE972F+32	243	D0B25953	Chimpanzé-ocidental
-CABE972F+32	40	C8B62BDA	Gato doméstico
-E7B837DB+672	0	E7B837DB	Trabalhador
-E7B837DB+672	1	413E3AF9	Sapo-boi-americano
-E7B837DB+672	3	F0C86A2B	Rã-leopardo meridional
-E7B837DB+672	4	BA294A22	Rã-arborícola-verde
-E7B837DB+672	5	2D7F701D	Sapo-cururu
-E7B837DB+672	6	44F307A3	Sapo-do-sul
-E7B837DB+672	7	73FC7C74	Biguatinga
-E7B837DB+672	8	0266FDF6	Carcará
-E7B837DB+672	9	1543A59F	Cardeal-do-norte
-E7B837DB+672	10	CACA9025	Chapim-de-cabeça-preta
-E7B837DB+672	11	6FB0ADE9	Galinha cubalaya
-E7B837DB+672	12	FC21C64E	Galo cubalaya
-E7B837DB+672	13	C2EA22EC	Galinha legorne
-E7B837DB+672	14	F9BD37B0	Galo legorne
-E7B837DB+672	15	444188B1	Cacatua-sulfúrea
-E7B837DB+672	16	35837F52	Cormorão-de-orelhas
-E7B837DB+672	17	19156725	Grou-americano
-E7B837DB+672	18	5596EC3D	Corvo-americano
-E7B837DB+672	19	C491966E	Dodô
-E7B837DB+672	22	6D96DC11	Pato malhado
-E7B837DB+672	23	DE6B234D	Pato malhado mutante
-E7B837DB+672	24	251BB470	Pato-de-Pequim-americano
-E7B837DB+672	25	70032674	Águia-careca
-E7B837DB+672	26	7C7681E7	Águia-real
-E7B837DB+672	27	1F5018C9	Garça-branca-grande
-E7B837DB+672	28	5B723672	Falcão-peregrino
-E7B837DB+672	29	29B9DFD5	Pintassilgo-americano
-E7B837DB+672	30	9C1FD4CC	Tentilhão-doméstico
-E7B837DB+672	31	250B3F7A	Flamingo-americano
-E7B837DB+672	32	C1717516	Rabiforcado-magnífico
-E7B837DB+672	33	DAA2F025	Frango-de-água-azul
-E7B837DB+672	34	A6ED44DA	Ganso-patola
-E7B837DB+672	35	A986D6EC	Ganso-do-Canadá
-E7B837DB+672	36	0B5AFFDA	Gaivota-prateada
-E7B837DB+672	37	4F586774	Gaivota-alegre
-E7B837DB+672	38	AABFB011	Gaivota-prateada-americana mutante
-E7B837DB+672	39	D191726A	Gavião-de-ombros-vermelhos
-E7B837DB+672	40	9107C3C0	Gavião-de-cauda-vermelha
-E7B837DB+672	41	C76702D8	Garça-grande-azul
-E7B837DB+672	42	5BF9F6CF	Garça-grande-tricolor
-E7B837DB+672	43	4EC70A32	Íbis-preto
-E7B837DB+672	44	D2BB603F	Íbis-branco-americano
-E7B837DB+672	45	37B83A0A	Gaio-azul
-E7B837DB+672	46	C9216F81	Gaio
-E7B837DB+672	47	7E11FCBC	Borrelho-de-dupla-coleira
-E7B837DB+672	48	7A8B913F	Mobelha-grande
-E7B837DB+672	49	9C02E9F5	Imitador-poliglota
-E7B837DB+672	50	CB9E409A	Corrupião-laranja
-E7B837DB+672	51	9F93FE80	Corrupião-de-peito-manchado
-E7B837DB+672	52	D70829B9	Corrupião-dos-pomares
-E7B837DB+672	53	8D4EC948	Águia-pesqueira
-E7B837DB+672	54	F50C5205	Coruja-de-igreja
-E7B837DB+672	55	CD829785	Corujão-orelhudo-oriental
-E7B837DB+672	56	FBAFEB0D	Caturrita
-E7B837DB+672	57	6B0D5E1B	Papagaio-de-coroa-vermelha
-E7B837DB+672	58	574144C5	Arara-canindé
-E7B837DB+672	59	B0CD019E	Araracanga
-E7B837DB+672	60	31043138	Pavão-azul
-E7B837DB+672	61	23703141	Pelicano-pardo-oriental
-E7B837DB+672	62	D2281996	Pelicano-pardo-oriental mutante
-E7B837DB+672	63	A25587D6	Pelicano-branco-americano
-E7B837DB+672	64	333AD4E7	Pombo-comum
-E7B837DB+672	65	F2913183	Tordo-norte-americano
-E7B837DB+672	66	C0705A06	Maçarico-branco
-E7B837DB+672	67	E054F679	Maçarico-maculado
-E7B837DB+672	68	8B81E831	Pardal-doméstico
-E7B837DB+672	69	B38B403F	Colhereiro-americano
-E7B837DB+672	70	5EA27276	Cabeça-seca
-E7B837DB+672	71	A32F6045	Cisne-trombeteiro
-E7B837DB+672	72	E992EE83	Garajau-grande
-E7B837DB+672	73	E9712689	Perua-selvagem-de-Leonida
-E7B837DB+672	74	55734002	Peru-selvagem-de-Leonida
-E7B837DB+672	75	82536152	Abutre-preto
-E7B837DB+672	76	2B8CB794	Urubu-de-cabeça-vermelha
-E7B837DB+672	77	0032EC29	Pica-pau-de-crista-vermelha
-E7B837DB+672	78	86E79B81	Pica-pau-de-barriga-vermelha
-E7B837DB+672	79	2DEB48EC	Guaiamu
-E7B837DB+672	80	9FA41C79	Karkinos
-E7B837DB+672	81	1D0911A5	Caranguejo-de-Leonida
-E7B837DB+672	82	56AAA2A6	Barracuda-gigante
-E7B837DB+672	83	CC618A71	Achigã
-E7B837DB+672	84	B79B226B	Robalo-das-rochas
-E7B837DB+672	85	04F5C87C	Robalo-listrado
-E7B837DB+672	86	2AD85B94	Perca-sol de guelras azuis
-E7B837DB+672	87	BCB3FEB3	Carpa koi
-E7B837DB+672	88	4B6E5B0D	Bagre-americano
-E7B837DB+672	89	7EAA62C0	Chubsucker-do-lago
-E7B837DB+672	90	8ED6592C	Bijupirá
-E7B837DB+672	91	46F4D7CF	Donzela-azul-de-cauda-amarela
-E7B837DB+672	92	B862BACB	Mahi-mahi
-E7B837DB+672	93	C6195BDF	Corvina-preta
-E7B837DB+672	94	D00869FD	Enguia-americana
-E7B837DB+672	95	C58FBA09	Moreia-verde
-E7B837DB+672	96	835084A5	Moreia-pintada
-E7B837DB+672	97	B07A757B	Peixe-sal
-E7B837DB+672	98	DBC7D34D	Peixe-bala
-E7B837DB+672	99	6DB22E99	Cabeça-de-cobra
-E7B837DB+672	100	E8B31A63	Gar-de-Leonida
-E7B837DB+672	101	3F3ADEF9	Badejo-ferro
-E7B837DB+672	102	E799F1CE	Garoupa-preta
-E7B837DB+672	103	005C83F5	Badejo-tigre
-E7B837DB+672	104	ECA84D50	Cocoroca
-E7B837DB+672	105	45635700	Sardinha-laje
-E7B837DB+672	106	1DFC64A1	Bodião-porco
-E7B837DB+672	107	F714EC29	Olho-de-boi-grande
-E7B837DB+672	108	940B96F3	Caravela-portuguesa
-E7B837DB+672	109	C8120FBC	Medusa-da-lua
-E7B837DB+672	110	BAED459C	Peixe-leão-vermelho
-E7B837DB+672	111	61747F94	Sororoca
-EF2C47E1+672	0	EF2C47E1	Macaco-prego-de-cara-branca
-EF2C47E1+672	1	6D1FFBE3	Camundongo doméstico
-EF2C47E1+672	2	CA90372F	Rato-almiscarado-de-cauda-redonda
-EF2C47E1+672	3	21D94D34	Nútria
-EF2C47E1+672	4	AC3D0087	Gambá-saruê-de-Gloriana
-EF2C47E1+672	5	62AC7C3D	Lontra-de-rio-norte-americana
-EF2C47E1+672	6	35BE9C27	Pantera-negra-de-Leonida
-EF2C47E1+672	7	246AEEF1	Pantera-de-Leonida
-EF2C47E1+672	8	71D3BBD3	Pantera notável
-EF2C47E1+672	9	5A1374B0	Porco Yorkshire americano
-EF2C47E1+672	10	355331FA	Coelho-cauda-de-algodão-oriental
-EF2C47E1+672	11	3AA89429	Coelho-do-brejo
-EF2C47E1+672	12	83FDEC2B	Guaxinim-do-norte
-EF2C47E1+672	13	3C0A41CC	Rato-castanho
-EF2C47E1+672	14	B3D54F69	Ovelha-da-Costa-do-Golfo
-EF2C47E1+672	15	615B0213	Cangambá-pintado-oriental
-EF2C47E1+672	16	420ACB0E	Esquilo-cinzento-oriental
-EF2C47E1+672	17	83D91EAD	Tigre-de-Bengala
-EF2C47E1+672	18	8951565D	Jubarte
-EF2C47E1+672	19	70D0E1AD	Orca
-EF2C47E1+672	21	9B2F2869	Cachalote
-EF2C47E1+672	22	3C910496	Jacaré-americano adulto
-EF2C47E1+672	23	910BD0A3	Jacaré-americano juvenil
-EF2C47E1+672	24	C73975FE	Jacaré-americano jovem-adulto
-EF2C47E1+672	25	62C90B38	Jacaré pantanoso notável
-EF2C47E1+672	26	857C0438	Jacaré de duas cabeças
-EF2C47E1+672	27	D168511D	Caiman-de-óculos
-EF2C47E1+672	28	8C58FBC2	Crocodilo-americano adulto
-EF2C47E1+672	29	EAA5DEC2	Crocodilo-americano juvenil
-EF2C47E1+672	30	2A11E41C	Crocodilo-americano jovem-adulto
-EF2C47E1+672	31	3C1DAE67	Crocodilo notável
-EF2C47E1+672	32	D54DBAD6	Crocodilo-americano mutante
-EF2C47E1+672	33	4800420D	Iguana-verde adulta
-EF2C47E1+672	34	7F371B8D	Iguana-verde juvenil
-EF2C47E1+672	35	B3667CDD	Iguana-verde
-EF2C47E1+672	36	8F654394	Lagarto-do-Nilo
-EF2C47E1+672	37	BDCA9B8C	Cobra-coral-oriental
-EF2C47E1+672	38	4AC7E236	Cobra-do-milho
-EF2C47E1+672	39	5F35F70B	Mocassim-do-pântano-de-Leonida
-EF2C47E1+672	40	8A1F42BF	Cobra-rei-de-Leonida
-EF2C47E1+672	41	E409B818	Píton-birmanesa
-EF2C47E1+672	43	9AD2D0C6	Cascavel-diamante-oriental
-EF2C47E1+672	44	CF5FB808	Cágado-gopher
-EF2C47E1+672	46	5587611D	Tartaruga-caixa
-EF2C47E1+672	47	F3A27289	Tartaruga-aruanã
-EF2C47E1+672	48	E41EA0BC	Tartaruga-mordedora
-EF2C47E1+672	49	6C94F124	Tartaruga-de-casco-mole
-A99EF737+1344	0	A99EF737	Tatuetê
-A99EF737+1344	1	165901F7	Urso-negro-americano
-A99EF737+1344	2	DF47F33B	Urso polar
-A99EF737+1344	3	367D1200	Javali selvagem
-A99EF737+1344	4	7A6FCDAB	Vaca-holandesa
-A99EF737+1344	6	D44D8182	Gato malhado
-A99EF737+1344	7	D0B25953	Chimpanzé-ocidental
-A99EF737+1344	8	E084C821	Coiote-do-norte
-A99EF737+1344	9	39F29F10	Cariacu fêmea
-A99EF737+1344	10	6E8F7845	Cariacu macho notável
-A99EF737+1344	11	007E2424	Cariacu macho
-A99EF737+1344	12	70A85A94	Boxer
-A99EF737+1344	13	10EC6EED	Buldogue-francês
-A99EF737+1344	15	2CC8014B	Dingo de Gloriana
-A99EF737+1344	16	0724CBB5	Cão-leopardo-de-Catahoula
-A99EF737+1344	18	777B2590	Chihuahua
-A99EF737+1344	19	A05D2912	Border collie
-A99EF737+1344	21	66DEBA3E	Foxhound-americano
-A99EF737+1344	22	951A7CCF	Pastor-belga
-A99EF737+1344	23	EEB34A87	Maltês
-A99EF737+1344	24	F314AD72	Doberman
-A99EF737+1344	25	1C9B6A91	Poodle grande
-A99EF737+1344	26	3A230028	Labrador retriever
-A99EF737+1344	27	2E21307C	Rottweiler
-A99EF737+1344	29	87C6B9BB	Pastor-alemão
-A99EF737+1344	31	0AB89353	American pit bull terrier
-A99EF737+1344	32	5974DDB3	Yorkshire terrier
-A99EF737+1344	33	404C5502	Golfinho-roaz
-A99EF737+1344	34	8431EF2C	Raposa-cinza
-A99EF737+1344	35	CDE64DEA	Raposa-vermelha
-A99EF737+1344	36	CABE972F	Cavalo quarto-de-milha
-A99EF737+1344	37	90823389	Peixe-boi-de-Leonida
-A99EF737+1344	38	EF2C47E1	Macaco-prego-de-cara-branca
-CB49E3BE+1344	0	CB49E3BE	Morcego-marrom-grande
-CB49E3BE+1344	1	151D06A0	Urso-negro notável
-CB49E3BE+1344	2	9CFFB50A	Javali selvagem notável
-CB49E3BE+1344	3	A21653A7	Lince-de-Leonida
-CB49E3BE+1344	4	036EAC8E	Touro-holandês
-CB49E3BE+1344	6	81B93766	Gato americano
-CB49E3BE+1344	7	C038CABB	Coiote notável
-CB49E3BE+1344	28	462E72D1	Pastor-australiano
-CB49E3BE+1344	33	9CDF771F	Golfinho-comum-de-bico-curto
-CB49E3BE+1344	34	FDC10B19	Raposa-branca notável
-CB49E3BE+1344	35	8DAA9FE7	Cabra-alpina
-CB49E3BE+1344	36	EB64C942	Macaco-rhesus
-2E81CCA1+1344	0	2E81CCA1	Camundongo
-2E81CCA1+1344	1	E9B8184F	Roedor
-2E81CCA1+1344	2	7988C295	Lontra
-2E81CCA1+1344	3	702C617C	Pantera
-2E81CCA1+1344	4	58DD4735	Porco
-2E81CCA1+1344	5	0591E91D	Coelho
-2E81CCA1+1344	6	7E000C2A	Rato
-2E81CCA1+1344	7	4D943A08	Cangambá
-2E81CCA1+1344	8	AE7F383D	Tigre
-2E81CCA1+1344	9	BE92E84A	Baleia-assassina
-2E81CCA1+1344	10	94CF228B	Baleia
-2E81CCA1+1344	11	95311E55	Jacaré
-2E81CCA1+1344	13	E3CC0822	Caiman
-2E81CCA1+1344	14	39584F4B	Crocodilo
-2E81CCA1+1344	16	9F978075	Lagarto
-2E81CCA1+1344	18	42C41ECA	Cobra
-2E81CCA1+1344	22	E4E6D820	Cágado
-2E81CCA1+1344	23	A2DDE5DE	Tartaruga
-9C84C9F8+2688	0	9C84C9F8	Peixe
-9C84C9F8+2688	1	82928465	Tubarão
-9C84C9F8+2688	5	55F87D11	Tatu
-9C84C9F8+2688	6	F2B316C7	Urso
-9C84C9F8+2688	7	D368606B	Vaca
-9C84C9F8+2688	8	9111EB9F	Gato
-9C84C9F8+2688	9	659634B8	Coiote
-9C84C9F8+2688	10	3A8999DD	Cervo
-9C84C9F8+2688	11	27D254CF	Cachorro
-9C84C9F8+2688	22	58EF5CA6	Raposa
-9C84C9F8+2688	23	3E53977D	Cavalo
-9C84C9F8+2688	24	79FA498C	Macaco
-9C84C9F8+2688	25	76B0BE45	Gambá
-9C84C9F8+2688	26	702C617C	Pantera
-9C84C9F8+2688	27	8ADC8148	Guaxinim
-9C84C9F8+2688	28	F89A87BE	Esquilo
-9C84C9F8+2688	29	BE92E84A	Baleia-assassina
-9C84C9F8+2688	30	95311E55	Jacaré
-9C84C9F8+2688	31	39584F4B	Crocodilo
-9C84C9F8+2688	32	C0507163	Crocodilo mutante
-9C84C9F8+2688	33	9F978075	Lagarto
-9C84C9F8+2688	34	42C41ECA	Cobra
-9C84C9F8+2688	35	E4E6D820	Cágado
-9C84C9F8+2688	36	A2DDE5DE	Tartaruga
-FED1B338+8	0	FED1B338	Peixe-espada-do-Atlântico-Norte
-FED1B338+8	1	2D7F701D	Sapo-cururu
-FED1B338+8	2	21D94D34	Nútria
-FED1B338+8	3	444188B1	Cacatua-sulfúrea
-FED1B338+8	5	DF411A45	Jacaré-americano
-FED1B338+8	6	9107C3C0	Gavião-de-cauda-vermelha
-FED1B338+8	7	6D96DC11	Pato malhado
-FED1B338+8	8	4F586774	Gaivota-alegre
-FED1B338+8	9	BDCA9B8C	Cobra-coral-oriental
-FED1B338+8	11	29B9DFD5	Pintassilgo-americano
-FED1B338+8	12	71D3BBD3	Pantera notável
-FED1B338+8	14	A32F6045	Cisne-trombeteiro
-FED1B338+8	16	3627B478	Crocodilo-americano
+label	text	tables
+82536152	Abutre-preto	EC436D7D+4:17;73FC7C74+4:11;5822A301+4:207;CABE972F+12:207;70032674+16:50;CABE972F+32:207;E7B837DB+672:75
+0AB89353	American pit bull terrier	5822A301+4:59;81B93766+4:17;6540C48F+8:12;CABE972F+12:59;70032674+16:162;CABE972F+32:59;A99EF737+1344:31;CB49E3BE+1344:30;CABE972F+12b:5;CABE972F+32b:5;CABE972F+32bb:59;C4269A87+4:33
+574144C5	Arara-canindé	8944D625+4:5;73FC7C74+4:13;5822A301+4:232;CABE972F+12:232;70032674+16:33;CABE972F+32:232;E7B837DB+672:58
+B0CD019E	Araracanga	4EE55DC8+4:11;73FC7C74+4:49;5822A301+4:151;CABE972F+12:151;70032674+16:34;CABE972F+32:151;E7B837DB+672:59;4EE55DC8+4bb:11
+E9D5A97A	Azul russo	5822A301+4:137;81B93766+4:15;6540C48F+8:10;00B907D4+8:32;CABE972F+12:137;70032674+16:137;CABE972F+32:137;583CFAD5+4bb:43;CABE972F+12b:19;CABE972F+32b:19
+94CF228B	Baleia	2E81CCA1+1344:10
+BE92E84A	Baleia-assassina	2E81CCA1+1344:9;9C84C9F8+2688:29
+4AD63E19	Balinês	5822A301+4:147;81B93766+4:1;00B907D4+8:11;CABE972F+12:147;70032674+16:127;CABE972F+32:147;CABE972F+12b:23;CABE972F+32b:23;EC436D7D+4b:13
+07CC8FB1	Bengala	5822A301+4:98;81B93766+4:2;00B907D4+8:2;CABE972F+12:98;70032674+16:123;CABE972F+32:98;CABE972F+12b:12;CABE972F+32b:12;CABE972F+32bb:98;C4269A87+4:13
+73FC7C74	Biguatinga	73FC7C74+4:0;5822A301+4:32;CABE972F+12:32;2D7F701D+16:2;CABE972F+32:32;E7B837DB+672:7;CABE972F+32bb:32
+8F56A9B6	Bison (1995)	42015956+64:7
+A5BE6C3C	Bison (1995)	615B0213+32:35
+33BCC265	Bombaim	538CA0B1+4:7;5822A301+4:60;81B93766+4:4;61747F94+4:2;00B907D4+8:7;CABE972F+12:60;70032674+16:126;2CF61041+16:47;CABE972F+32:60;CABE972F+12b:6;CABE972F+32b:6;CABE972F+32bb:60
+A05D2912	Border collie	5822A301+4:148;81B93766+4:21;6540C48F+8:16;CABE972F+12:148;70032674+16:152;CABE972F+32:148;A99EF737+1344:19;CB49E3BE+1344:19;CABE972F+12b:24;CABE972F+32b:24;A690AF34+4b:11
+7E11FCBC	Borrelho-de-dupla-coleira	73FC7C74+4:29;5822A301+4:54;CABE972F+12:54;70032674+16:22;CABE972F+32:54;E7B837DB+672:47;CABE972F+32bb:54;ADA488A5+4:9
+70A85A94	Boxer	686D11A1+4:9;5822A301+4:241;81B93766+4:22;6540C48F+8:17;CABE972F+12:241;70032674+16:147;CABE972F+32:241;A99EF737+1344:12;CB49E3BE+1344:11;686D11A1+4b:9;CABE972F+12b:39;CABE972F+32b:39
+C5FBFCAF	Buldogue francês alienígena	21E97BC5+4:3;00B907D4+8:8;CB57B1A2+8:8;C4269A87+4b:7
+10EC6EED	Buldogue-francês	5822A301+4:45;81B93766+4:26;6540C48F+8:21;CABE972F+12:45;70032674+16:148;CABE972F+32:45;A99EF737+1344:13;CB49E3BE+1344:13;CABE972F+12b:4;CABE972F+32b:4;CABE972F+32bb:45
+5EA27276	Cabeça-seca	73FC7C74+4:58;5822A301+4:226;CABE972F+12:226;70032674+16:45;CABE972F+32:226;E7B837DB+672:70
+8DAA9FE7	Cabra-alpina	8DAA9FE7+4:0;13C8F3EB+4:47;A690AF34+4:9;5822A301+4:88;81B93766+4:9;CABE972F+12:88;70032674+16:171;CABE972F+32:88;CB49E3BE+1344:35;CABE972F+12b:9;CABE972F+32b:9;CABE972F+32bb:88
+444188B1	Cacatua-sulfúrea	2921EA26+4:11;D937FCE8+4:65;73FC7C74+4:59;5822A301+4:194;CABE972F+12:194;2D7F701D+16:8;CABE972F+32:194;E7B837DB+672:15;FED1B338+8:3;2921EA26+4bb:11;FED1B338+4:3
+27D254CF	Cachorro	9C84C9F8+2688:11
+C1E1E145	Cachorro maneiro	00B907D4+8:7;CB57B1A2+8:7;ABD89E4C+408:31;ABD89E4C+432:31
+E3CC0822	Caiman	9F978075+8:18;2E81CCA1+1344:13
+D168511D	Caiman-de-óculos	10DA8E50+4:5;5822A301+4:47;3A399858+4:74;CABE972F+12:136;70032674+16:204;CABE972F+32:136;EF2C47E1+672:27;5822A301+4b:47;D168511D+32:0
+00B907D4	Caiman-de-óculos albino	6AE45D85+4:5;5822A301+4:2;B3667CDD+4:36;00B907D4+8:0;CABE972F+12:64;70032674+16:201;CABE972F+32:64;5822A301+4b:2;3A399858+4b:6;CABE972F+32bb:64
+8491D7E5	Calico	A447BE65+4:13;5822A301+4:188;81B93766+4:6;61747F94+4:12;6540C48F+8:1;00B907D4+8:19;CABE972F+12:188;70032674+16:131;2CF61041+16:59;CABE972F+32:188;A447BE65+4b:13;CABE972F+12b:29;CABE972F+32b:29
+2E81CCA1	Camundongo	2E81CCA1+1344:0
+6D1FFBE3	Camundongo doméstico	8DAA9FE7+4:9;5822A301+4:120;CB49E3BE+8:6;CABE972F+12:120;70032674+16:176;CABE972F+32:120;EF2C47E1+672:1;CABE972F+32bb:120;BCD8B5EB+4:15
+4D943A08	Cangambá	2E81CCA1+1344:7
+615B0213	Cangambá-pintado-oriental	5822A301+4:16;007E2424+4:21;355331FA+8:3;CABE972F+12:36;70032674+16:193;615B0213+32:0;CABE972F+32:36;EF2C47E1+672:15;5822A301+4b:16;CABE972F+32bb:36;2921EA26+4bbbb:5
+0266FDF6	Carcará	6AE45D85+4:21;8944D625+4:3;73FC7C74+4:16;5822A301+4:14;CABE972F+12:14;2D7F701D+16:3;CABE972F+32:14;E7B837DB+672:8;8944D625+4b:3;CABE972F+32bb:14
+1543A59F	Cardeal-do-norte	73FC7C74+4:35;5822A301+4:48;CABE972F+12:48;2D7F701D+16:4;CABE972F+32:48;E7B837DB+672:9;CABE972F+32bb:48;D937FCE8+4b:11
+5BACFB3D	Cariacu	8944D625+4:121;5822A301+4:51;007E2424+4:1;2E92CFED+4:12;5BACFB3D+4:0;B3667CDD+4:4;3A399858+4:28;61747F94+4:13;CABE972F+12:155;70032674+16:145;2CF61041+16:58;CABE972F+32:155;5822A301+4b:51;74E81F6B+4:19
+39F29F10	Cariacu fêmea	2E92CFED+4:11;165901F7+32:19;A99EF737+1344:9;CB49E3BE+1344:10
+007E2424	Cariacu macho	007E2424+4:0;61747F94+4:11;2CF61041+16:56;A99EF737+1344:11;CB49E3BE+1344:9
+6E8F7845	Cariacu macho notável	5822A301+4:58;3A399858+4:6;CABE972F+12:119;70032674+16:144;615B0213+32:8;CABE972F+32:119;540498DD+64:38;A99EF737+1344:10;CB49E3BE+1344:8;5822A301+4b:58;74E81F6B+4:1;CABE972F+32bb:119;BCD8B5EB+4:29
+46C560E0	Cariacu malhado macho	5822A301+4:42;007E2424+4:55;3A399858+4:92;00B907D4+8:9;CABE972F+12:6;70032674+16:146;165901F7+32:25;CABE972F+32:6;5822A301+4b:42;CABE972F+32bb:6
+9AD2D0C6	Cascavel-diamante-oriental	5822A301+4:14;5BACFB3D+4:4;3A399858+4:128;355331FA+8:1;CABE972F+12:115;70032674+16:217;615B0213+32:30;CABE972F+32:115;EF2C47E1+672:43;FED1B338+8:4;5822A301+4b:14;FED1B338+4:4;D168511D+32:13;CABE972F+32bb:115
+FBAFEB0D	Caturrita	95DE1872+4:37;73FC7C74+4:33;5822A301+4:61;CABE972F+12:61;70032674+16:31;CABE972F+32:61;E7B837DB+672:56;CABE972F+32bb:61
+3E53977D	Cavalo	9C84C9F8+2688:23
+CABE972F	Cavalo quarto-de-milha	8DAA9FE7+4:1;5822A301+4:0;81B93766+4:0;CABE972F+12:0;70032674+16:172;CABE972F+32:0;A99EF737+1344:36;CABE972F+12b:0;CABE972F+32b:0;CABE972F+32bb:0;C4269A87+4bb:11
+3A8999DD	Cervo	9F978075+8:7;9C84C9F8+2688:10
+CACA9025	Chapim-de-cabeça-preta	73FC7C74+4:10;5822A301+4:92;CABE972F+12:92;2D7F701D+16:5;CABE972F+32:92;E7B837DB+672:10;CABE972F+32bb:92;C4269A87+4bb:13
+535741A4	Chave inglesa	8A545EC9+4:15;0208AC5F+4:14;165901F7+32:33
+6531E559	Chave inglesa	8A545EC9+4:17;615B0213+32:3
+DABD068C	Cheddar Biscuit	3A399858+4:149;61747F94+4:0;00B907D4+8:11;CB57B1A2+8:11;2CF61041+16:45
+777B2590	Chihuahua	5822A301+4:212;81B93766+4:24;6540C48F+8:19;CABE972F+12:212;70032674+16:151;CABE972F+32:212;A99EF737+1344:18;CB49E3BE+1344:17;CABE972F+12b:35;CABE972F+32b:35
+E3A5015B	Chihuahua "Monta aí"	21E97BC5+4:1;00B907D4+8:9;CB57B1A2+8:9;94BA1507+4:21
+D0B25953	Chimpanzé-ocidental	8DAA9FE7+4:6;10DA8E50+4:1;5822A301+4:243;CB49E3BE+8:3;CABE972F+12:243;70032674+16:139;CABE972F+32:243;A99EF737+1344:7
+A32F6045	Cisne-trombeteiro	73FC7C74+4:54;5822A301+4:156;CABE972F+12:156;70032674+16:46;CABE972F+32:156;E7B837DB+672:71;FED1B338+8:14;FED1B338+4:14
+D19AAC7F	Clive, o chimpanzé	00B907D4+8:10;CB57B1A2+8:10
+42C41ECA	Cobra	2E81CCA1+1344:18;9C84C9F8+2688:34
+BDCA9B8C	Cobra-coral-oriental	5822A301+4:12;B3667CDD+4:10;3A399858+4:46;CABE972F+12:90;70032674+16:212;CABE972F+32:90;EF2C47E1+672:37;FED1B338+8:9;5822A301+4b:12;FED1B338+4:9;D168511D+32:8;CABE972F+32bb:90;710CFC13+4:5
+4AC7E236	Cobra-do-milho	5822A301+4:11;2E92CFED+4:28;3A399858+4:40;CABE972F+12:199;70032674+16:213;165901F7+32:30;CABE972F+32:199;EF2C47E1+672:38;5822A301+4b:11;D168511D+32:9;EC436D7D+4b:11
+8A1F42BF	Cobra-rei-de-Leonida	13C8F3EB+4:15;5822A301+4:26;B3667CDD+4:26;3A399858+4:38;355331FA+8:13;CABE972F+12:38;70032674+16:215;615B0213+32:24;CABE972F+32:38;EF2C47E1+672:40;5822A301+4b:26;D168511D+32:11;CABE972F+32bb:38
+0591E91D	Coelho	9F978075+8:13;2E81CCA1+1344:5
+88AF0C2E	Coelho-cauda-de-algodão manchado	13C8F3EB+4:9;5822A301+4:46;007E2424+4:69;B3667CDD+4:38;00B907D4+8:21;CABE972F+12:163;70032674+16:187;615B0213+32:23;CABE972F+32:163;5822A301+4b:46
+355331FA	Coelho-cauda-de-algodão-oriental	538CA0B1+4:21;5822A301+4:13;3A399858+4:4;355331FA+8:0;CABE972F+12:96;70032674+16:186;165901F7+32:14;CABE972F+32:96;EF2C47E1+672:10;5822A301+4b:13;CABE972F+32bb:96
+3AA89429	Coelho-do-brejo	5822A301+4:30;2E92CFED+4:2;3A399858+4:18;CABE972F+12:56;70032674+16:188;165901F7+32:20;CABE972F+32:56;EF2C47E1+672:11;5822A301+4b:30;74E81F6B+4:11;CABE972F+32bb:56
+659634B8	Coiote	9F978075+8:15;9C84C9F8+2688:9
+C038CABB	Coiote notável	5822A301+4:56;007E2424+4:63;3A399858+4:24;CABE972F+12:223;70032674+16:140;CABE972F+32:223;540498DD+64:37;CB49E3BE+1344:7;5822A301+4b:56;74E81F6B+4:15;710CFC13+4:11
+E084C821	Coiote-do-norte	5822A301+4:38;5BACFB3D+4:18;3A399858+4:154;CABE972F+12:233;70032674+16:141;CABE972F+32:233;A99EF737+1344:8;5822A301+4b:38;DE2A7A6F+32:3
+C3EAB4FD	Coiote-do-norte prateado	5822A301+4:40;3A399858+4:58;00B907D4+8:26;CABE972F+12:80;70032674+16:142;CABE972F+32:80;5822A301+4b:40;CABE972F+32bb:80;0B45A7F5+4bb:1
+EE9F2447	Coiote-do-norte preto	5822A301+4:37;3A399858+4:156;00B907D4+8:33;CABE972F+12:238;70032674+16:143;CABE972F+32:238;5822A301+4b:37;3A399858+4b:8;D937FCE8+4bb:19;DE2A7A6F+32:10
+B38B403F	Colhereiro-americano	0B45A7F5+4:7;73FC7C74+4:47;5822A301+4:141;CABE972F+12:141;70032674+16:44;CABE972F+32:141;E7B837DB+672:69
+35837F52	Cormorão-de-orelhas	538CA0B1+4:23;73FC7C74+4:18;5822A301+4:18;CABE972F+12:18;2D7F701D+16:9;CABE972F+32:18;E7B837DB+672:16;CABE972F+32bb:18
+9F93FE80	Corrupião-de-peito-manchado	73FC7C74+4:51;5822A301+4:191;CABE972F+12:191;70032674+16:26;CABE972F+32:191;E7B837DB+672:51;A690AF34+4b:3
+D70829B9	Corrupião-dos-pomares	10DA8E50+4:57;73FC7C74+4:38;5822A301+4:218;CABE972F+12:218;70032674+16:27;CABE972F+32:218;E7B837DB+672:52
+CB9E409A	Corrupião-laranja	73FC7C74+4:34;5822A301+4:84;CABE972F+12:84;70032674+16:25;CABE972F+32:84;E7B837DB+672:50;CABE972F+32bb:84;C4269A87+4bb:23
+F50C5205	Coruja-de-igreja	73FC7C74+4:1;5822A301+4:177;CABE972F+12:177;70032674+16:29;CABE972F+32:177;E7B837DB+672:54;6B7E61E9+4:11
+CD829785	Corujão-orelhudo-oriental	4EE55DC8+4:1;73FC7C74+4:20;5822A301+4:87;CABE972F+12:87;70032674+16:30;CABE972F+32:87;E7B837DB+672:55;4EE55DC8+4bbb:1;CABE972F+32bb:87
+5596EC3D	Corvo-americano	8944D625+4:73;73FC7C74+4:2;5822A301+4:131;61747F94+4:5;CABE972F+12:131;2D7F701D+16:11;2CF61041+16:50;CABE972F+32:131;E7B837DB+672:18
+39584F4B	Crocodilo	2E81CCA1+1344:14;9C84C9F8+2688:31
+C0507163	Crocodilo mutante	9C84C9F8+2688:32
+3C1DAE67	Crocodilo notável	D937FCE8+4:3;5822A301+4:57;3A399858+4:30;CABE972F+12:50;70032674+16:206;165901F7+32:21;CABE972F+32:50;540498DD+64:41;EF2C47E1+672:31;5822A301+4b:57;D168511D+32:2;CABE972F+32bb:50
+3627B478	Crocodilo-americano	5822A301+4:4;007E2424+4:9;B3667CDD+4:24;3A399858+4:48;CABE972F+12:214;70032674+16:205;165901F7+32:17;CABE972F+32:214;FED1B338+8:16;5822A301+4b:4;FED1B338+4:16;D168511D+32:1;D9CEA805+4:3
+8C58FBC2	Crocodilo-americano adulto	3A399858+4:47;615B0213+32:25;EF2C47E1+672:28
+2A11E41C	Crocodilo-americano jovem-adulto	007E2424+4:56;165901F7+32:4;EF2C47E1+672:30
+EAA5DEC2	Crocodilo-americano juvenil	3A399858+4:167;EF2C47E1+672:29;DE2A7A6F+32:8
+D54DBAD6	Crocodilo-americano mutante	10DA8E50+4:47;5822A301+4:185;21E97BC5+4:14;CABE972F+12:185;70032674+16:207;CABE972F+32:185;EF2C47E1+672:32;D168511D+32:3
+E4E6D820	Cágado	2E81CCA1+1344:22;9C84C9F8+2688:35
+CF5FB808	Cágado-gopher	10DA8E50+4:1;5822A301+4:173;CABE972F+4:173;CABE972F+12:173;70032674+16:218;CABE972F+32:173;EF2C47E1+672:44;D168511D+32:14
+0724CBB5	Cão-leopardo-de-Catahoula	5822A301+4:133;81B93766+4:23;6540C48F+8:18;CABE972F+12:133;70032674+16:150;CABE972F+32:133;A99EF737+1344:16;CB49E3BE+1344:16;CABE972F+12b:18;CABE972F+32b:18;C4269A87+4:11
+2CC8014B	Dingo de Gloriana	5822A301+4:152;81B93766+4:28;6540C48F+8:23;CABE972F+12:152;70032674+16:149;CABE972F+32:152;A99EF737+1344:15;CB49E3BE+1344:14;CABE972F+12b:25;CABE972F+32b:25
+F314AD72	Doberman	5822A301+4:158;81B93766+4:25;6540C48F+8:20;CABE972F+12:158;70032674+16:156;CABE972F+32:158;A99EF737+1344:24;CB49E3BE+1344:23;CABE972F+12b:26;CABE972F+32b:26
+C491966E	Dodô	5822A301+4:100;CABE972F+4:100;CABE972F+12:100;2D7F701D+16:12;CABE972F+32:100;E7B837DB+672:19;CABE972F+32bb:100
+6F89AD90	Dolores	9F978075+8:6
+BCD77190	Dolores	00B907D4+8:28;CB57B1A2+8:28
+FDC63D86	Elegy Venturas BLVD	DE2A7A6F+32:17;A690AF34+4bb:9
+F89A87BE	Esquilo	9C84C9F8+2688:28
+420ACB0E	Esquilo-cinzento-oriental	D937FCE8+4:51;5822A301+4:15;5BACFB3D+4:20;3A399858+4:10;355331FA+8:2;CABE972F+12:51;70032674+16:194;165901F7+32:23;CABE972F+32:51;EF2C47E1+672:16;5822A301+4b:15;74E81F6B+4:5;CABE972F+32bb:51
+8D6185FC	Faca de bushcraft	8A545EC9+4:6;615B0213+32:26;743D4F54+32:10
+A17B7528	Faca de sobrevivência	8A545EC9+4:3;01B42DD9+4:11;615B0213+32:33;743D4F54+32:9;EBA4BBDE+40:9;5595784F+80:8;01B42DD9+8:5;13A8DC79+8:14
+5B723672	Falcão-peregrino	8944D625+4:31;73FC7C74+4:39;5822A301+4:209;CABE972F+12:209;70032674+16:3;CABE972F+32:209;E7B837DB+672:28
+250B3F7A	Flamingo-americano	73FC7C74+4:3;5822A301+4:132;CABE972F+12:132;70032674+16:6;CABE972F+32:132;E7B837DB+672:31;2921EA26+4b:43
+66DEBA3E	Foxhound-americano	14C59A69+4:43;5822A301+4:160;81B93766+4:18;6540C48F+8:13;CABE972F+12:160;70032674+16:153;CABE972F+32:160;A99EF737+1344:21;CB49E3BE+1344:20;CABE972F+12b:27;CABE972F+32b:27
+DAA2F025	Frango-de-água-azul	686D11A1+4:5;73FC7C74+4:40;5822A301+4:117;CABE972F+12:117;70032674+16:8;CABE972F+32:117;E7B837DB+672:33;686D11A1+4bb:5;CABE972F+32bb:117
+3A399858	Gado holandês	8DAA9FE7+4:8;5822A301+4:206;81B93766+4:34;007E2424+4:3;3A399858+4:0;CB49E3BE+8:5;CABE972F+12:206;70032674+16:120;CABE972F+32:206;4EE55DC8+4b:13;3A399858+4b:0;CABE972F+12b:34;CABE972F+32b:34
+C9216F81	Gaio	73FC7C74+4:50;5822A301+4:43;CABE972F+12:43;70032674+16:21;CABE972F+32:43;E7B837DB+672:46;CABE972F+32bb:43;C4269A87+4bb:1
+37B83A0A	Gaio-azul	73FC7C74+4:12;5822A301+4:76;CABE972F+12:76;70032674+16:20;CABE972F+32:76;E7B837DB+672:45;CABE972F+32bb:76;D9CEA805+4:23
+4F586774	Gaivota-alegre	8944D625+4:27;73FC7C74+4:30;5822A301+4:78;CABE972F+12:78;70032674+16:12;CABE972F+32:78;E7B837DB+672:37;FED1B338+8:8;FED1B338+4:8;CABE972F+32bb:78
+0B5AFFDA	Gaivota-prateada	73FC7C74+4:25;5822A301+4:46;CABE972F+12:46;70032674+16:11;CABE972F+32:46;E7B837DB+672:36;CABE972F+32bb:46;C4269A87+4:39
+AABFB011	Gaivota-prateada-americana mutante	5822A301+4:242;21E97BC5+4:16;CABE972F+12:242;70032674+16:13;CABE972F+32:242;E7B837DB+672:38;686D11A1+4bbbb:19
+07CEA999	Galinha cubalaya	73FC7C74+4:17;5822A301+4:23;B3667CDD+4:42;CABE972F+12:23;2D7F701D+16:6;CABE972F+32:23;3A399858+4b:18;CABE972F+32bb:23;C4269A87+4:15
+6FB0ADE9	Galinha cubalaya	B3667CDD+4:41;615B0213+32:9;E7B837DB+672:11
+C2EA22EC	Galinha legorne	3A399858+4:119;E7B837DB+672:13
+C412574D	Galinha-legorne	73FC7C74+4:31;5822A301+4:21;3A399858+4:120;CABE972F+12:21;2D7F701D+16:7;CABE972F+32:21;3A399858+4b:14;CABE972F+32bb:21;0B45A7F5+4bb:5
+FC21C64E	Galo cubalaya	3A399858+4:17;E7B837DB+672:12;3A399858+4b:17;DE2A7A6F+32:15
+F9BD37B0	Galo legorne	3A399858+4:13;E7B837DB+672:14;3A399858+4b:13;DE2A7A6F+32:13
+76B0BE45	Gambá	9C84C9F8+2688:25
+AC3D0087	Gambá-saruê-de-Gloriana	5822A301+4:17;007E2424+4:51;5BACFB3D+4:8;355331FA+8:4;CABE972F+12:189;70032674+16:179;CABE972F+32:189;EF2C47E1+672:4;5822A301+4b:17;686D11A1+4bbbb:31
+A986D6EC	Ganso-do-Canadá	5822A301+4:9;007E2424+4:41;3A399858+4:84;CABE972F+12:211;70032674+16:10;CABE972F+32:211;E7B837DB+672:35;5822A301+4b:9;686D11A1+4bbbb:7
+A6ED44DA	Ganso-patola	73FC7C74+4:36;5822A301+4:69;CABE972F+12:69;70032674+16:9;CABE972F+32:69;E7B837DB+672:34;CABE972F+32bb:69
+E992EE83	Garajau-grande	73FC7C74+4:14;5822A301+4:13;CABE972F+12:13;70032674+16:47;CABE972F+32:13;E7B837DB+672:72;583CFAD5+4bb:41;CABE972F+32bb:13
+5D9F1F52	Gary, o Jacaré	B3667CDD+4:17
+1F5018C9	Garça-branca-grande	73FC7C74+4:24;5822A301+4:2;CABE972F+12:2;70032674+16:2;CABE972F+32:2;E7B837DB+672:27;CABE972F+32bb:2;0B02E1A1+4b:33
+C76702D8	Garça-grande-azul	73FC7C74+4:23;5822A301+4:108;CABE972F+12:108;70032674+16:16;CABE972F+32:108;E7B837DB+672:41;CABE972F+32bb:108;C4269A87+4b:19
+5BF9F6CF	Garça-grande-tricolor	8944D625+4:123;73FC7C74+4:53;5822A301+4:224;CABE972F+12:224;70032674+16:17;CABE972F+32:224;E7B837DB+672:42
+9111EB9F	Gato	9C84C9F8+2688:8
+81B93766	Gato americano	EC436D7D+4:11;5822A301+4:104;81B93766+4:0;00B907D4+8:18;CABE972F+12:104;70032674+16:130;CABE972F+32:104;CB49E3BE+1344:6;CABE972F+12b:14;CABE972F+32b:14;CABE972F+32bb:104
+FB4DF66C	Gato com touca de bebê	95DE1872+4:33;21E97BC5+4:13;00B907D4+8:25;CB57B1A2+8:25
+C8B62BDA	Gato doméstico	CABE972F+12:40;CABE972F+32:40;CABE972F+12b:40;CABE972F+32b:40
+D44D8182	Gato malhado	5822A301+4:190;81B93766+4:27;CABE972F+4:190;CABE972F+12:190;70032674+16:121;CABE972F+32:190;A99EF737+1344:6;CABE972F+12b:30;CABE972F+32b:30
+21E97BC5	Gato patriota	21E97BC5+4:0;00B907D4+8:16;CB57B1A2+8:16;2921EA26+4b:21
+3510B1CF	Gato policial	00B907D4+8:24;CB57B1A2+8:24;165901F7+32:13
+CD9FCB5E	Gato-selvagem	9F978075+8:19
+9107C3C0	Gavião-de-cauda-vermelha	73FC7C74+4:45;5822A301+4:221;CABE972F+12:221;70032674+16:15;CABE972F+32:221;E7B837DB+672:40;FED1B338+8:6;FED1B338+4:6
+D191726A	Gavião-de-ombros-vermelhos	10DA8E50+4:11;73FC7C74+4:44;5822A301+4:9;CABE972F+12:9;70032674+16:14;CABE972F+32:9;E7B837DB+672:39;CABE972F+32bb:9
+39EC6D4A	Gertrude	4EE55DC8+4:7;21E97BC5+4:8;00B907D4+8:22;CB57B1A2+8:22;4EE55DC8+4b:7
+E6220F54	Gomez	583CFAD5+4:3;21E97BC5+4:12;00B907D4+8:13;CB57B1A2+8:13;583CFAD5+4bb:3
+19156725	Grou-americano	73FC7C74+4:57;5822A301+4:168;CABE972F+12:168;2D7F701D+16:10;CABE972F+32:168;E7B837DB+672:17;0B02E1A1+4:13
+8ADC8148	Guaxinim	9F978075+8:20;9C84C9F8+2688:27
+2CA149B5	Guaxinim estrelado	21E97BC5+4:22;00B907D4+8:50;CB57B1A2+8:50
+C28C0D30	Guaxinim turista	21E97BC5+4:10;00B907D4+8:36;CB57B1A2+8:36
+83FDEC2B	Guaxinim-do-norte	A447BE65+4:5;5822A301+4:39;3A399858+4:62;CABE972F+12:179;70032674+16:189;615B0213+32:20;CABE972F+32:179;EF2C47E1+672:12;A447BE65+4b:5;5822A301+4b:39
+4A86D088	Guaxinim-do-norte albino	5822A301+4:36;007E2424+4:7;00B907D4+8:10;CABE972F+12:111;70032674+16:190;165901F7+32:29;CABE972F+32:111;5822A301+4b:36;3A399858+4b:4;CABE972F+32bb:111;EC436D7D+4b:9
+FA34B644	Hamlet Traders	21E97BC5+4:1
+796A1F2A	Hawk & Little Morgan	A0F6D6A7+4:52;5DD5E66D+12:38;F6F083A9+12:38;F6F083A9+24:57;615B0213+32:14;78F78BAD+32:1;F6F083A9+32:38;F6F083A9+64:38;F6F083A9+128:57;C4E9D4ED+128:23;5DD5E66D+64:13
+CB57B1A2	Iguana supervermelha	5822A301+4:49;007E2424+4:17;5BACFB3D+4:14;00B907D4+8:27;CABE972F+12:107;70032674+16:210;CABE972F+32:107;5822A301+4b:49;D168511D+32:6;CABE972F+32bb:107;C4269A87+4bb:19
+51A7EC17	Iguana-azul	8944D625+4:45;5822A301+4:7;007E2424+4:25;B3667CDD+4:12;61747F94+4:15;00B907D4+8:13;CABE972F+12:16;70032674+16:209;2CF61041+16:60;165901F7+32:32;CABE972F+32:16;5822A301+4b:7;D168511D+32:5;CABE972F+32bb:16
+B3667CDD	Iguana-verde	0B45A7F5+4:3;5822A301+4:20;007E2424+4:47;5BACFB3D+4:10;B3667CDD+4:0;3A399858+4:20;355331FA+8:7;CABE972F+12:210;70032674+16:208;CABE972F+32:210;EF2C47E1+672:35;5822A301+4b:20;3A399858+4b:12;74E81F6B+4:17;D168511D+32:4
+4800420D	Iguana-verde adulta	5BACFB3D+4:9;165901F7+32:26;EF2C47E1+672:33
+7F371B8D	Iguana-verde juvenil	3A399858+4:19;615B0213+32:16;EF2C47E1+672:34
+9C02E9F5	Imitador-poliglota	583CFAD5+4:1;73FC7C74+4:37;5822A301+4:157;CABE972F+12:157;70032674+16:24;CABE972F+32:157;E7B837DB+672:49;583CFAD5+4b:1
+95311E55	Jacaré	9F978075+8:8;2E81CCA1+1344:11;9C84C9F8+2688:30
+14A7B0C8	Jacaré de campo de golfe	007E2424+4:38;00B907D4+8:49;CB57B1A2+8:49
+857C0438	Jacaré de duas cabeças	5822A301+4:103;CABE972F+4:103;CABE972F+12:103;70032674+16:203;615B0213+32:22;CABE972F+32:103;EF2C47E1+672:26;CABE972F+32bb:103
+62C90B38	Jacaré pantanoso notável	14C59A69+4:7;5822A301+4:53;007E2424+4:61;5BACFB3D+4:2;CABE972F+12:204;70032674+16:202;615B0213+32:2;CABE972F+32:204;540498DD+64:35;EF2C47E1+672:25;5822A301+4b:53
+DF411A45	Jacaré-americano	5822A301+4:1;007E2424+4:23;2E92CFED+4:18;B3667CDD+4:8;3A399858+4:42;CABE972F+12:67;70032674+16:199;CABE972F+32:67;FED1B338+8:5;5822A301+4b:1;FED1B338+4:5;CABE972F+32bb:67;DE2A7A6F+32:1
+3C910496	Jacaré-americano adulto	2E92CFED+4:17;165901F7+32:22;EF2C47E1+672:22
+5822A301	Jacaré-americano albino	8944D625+4:9;5822A301+4:0;007E2424+4:39;2E92CFED+4:22;3A399858+4:76;00B907D4+8:14;CABE972F+12:182;70032674+16:200;165901F7+32:37;CABE972F+32:182;5822A301+4b:0;3A399858+4b:16
+C73975FE	Jacaré-americano jovem-adulto	3A399858+4:125;EF2C47E1+672:24
+910BD0A3	Jacaré-americano juvenil	3A399858+4:55;615B0213+32:28;EF2C47E1+672:23
+8CFB57FF	Javali	9F978075+8:9
+367D1200	Javali selvagem	5822A301+4:52;5BACFB3D+4:16;B3667CDD+4:2;CABE972F+12:77;70032674+16:116;165901F7+32:18;CABE972F+32:77;A99EF737+1344:3;5822A301+4b:52;CABE972F+32bb:77;D9CEA805+4:7
+3583DD57	Javali selvagem manchado	538CA0B1+4:25;5822A301+4:48;3A399858+4:22;00B907D4+8:8;CABE972F+12:230;70032674+16:117;165901F7+32:15;CABE972F+32:230;5822A301+4b:48;74E81F6B+4:13
+9CFFB50A	Javali selvagem notável	5822A301+4:55;B3667CDD+4:40;3A399858+4:104;CABE972F+12:217;70032674+16:115;615B0213+32:31;CABE972F+32:217;540498DD+64:40;CB49E3BE+1344:2;583CFAD5+4b:19;5822A301+4b:55
+DE2A7A6F	Jumbo	00B907D4+8:61;CB57B1A2+8:61;DE2A7A6F+32:0
+818F19BC	K17 Signature da Caminos	EC436D7D+4:9;3A6BBCFC+4:128;E2E00556+4:12;0094BE96+12:67;C29F8F4E+16:13;615B0213+32:18;0094BE96+32:67;80CDCB78+12:2
+9D60CDCB	Karkinos	5822A301+4:30;21E97BC5+4:9;00B907D4+8:23;CABE972F+12:30;70032674+16:55;615B0213+32:32;CABE972F+32:30;583CFAD5+4b:29;CABE972F+32bb:30
+9FA41C79	Karkinos	5822A301+4:62;CABE972F+4:62;B3667CDD+4:34;3A399858+4:152;CABE972F+12:62;70032674+16:56;CABE972F+32:62;E7B837DB+672:80;CABE972F+32bb:62
+1DA0F549	Labrador rabiscado	21E97BC5+4:4;00B907D4+8:47;CB57B1A2+8:47;0B02E1A1+4b:17
+3A230028	Labrador retriever	4EE55DC8+4:11;5822A301+4:93;81B93766+4:29;CABE972F+12:93;70032674+16:158;CABE972F+32:93;A99EF737+1344:26;CB49E3BE+1344:25;4EE55DC8+4b:11;CABE972F+12b:10;CABE972F+32b:10;CABE972F+32bb:93
+9F978075	Lagarto	9F978075+8:0;2E81CCA1+1344:16;9C84C9F8+2688:33
+8F654394	Lagarto-do-Nilo	5822A301+4:33;B3667CDD+4:28;3A399858+4:64;CABE972F+12:139;70032674+16:211;615B0213+32:27;CABE972F+32:139;EF2C47E1+672:36;5822A301+4b:33;D168511D+32:7
+A21653A7	Lince-de-Leonida	5822A301+4:23;007E2424+4:19;355331FA+8:10;CABE972F+12:187;70032674+16:118;615B0213+32:34;CABE972F+32:187;CB49E3BE+1344:3;5822A301+4b:23
+A7EFBA2B	Lince-preto-de-Leonida	5822A301+4:22;3A399858+4:96;355331FA+8:9;00B907D4+8:24;CABE972F+12:65;70032674+16:119;CABE972F+32:65;5822A301+4b:22;CABE972F+32bb:65
+7988C295	Lontra	9F978075+8:10;2E81CCA1+1344:2
+62AC7C3D	Lontra-de-rio-norte-americana	14C59A69+4:5;5822A301+4:35;B3667CDD+4:46;3A399858+4:36;CABE972F+12:183;70032674+16:180;615B0213+32:1;CABE972F+32:183;EF2C47E1+672:5;5822A301+4b:35
+E5764C5D	Lontra-de-rio-norte-americana-branca	5822A301+4:50;2E92CFED+4:20;3A399858+4:12;00B907D4+8:30;CABE972F+12:159;70032674+16:181;CABE972F+32:159;583CFAD5+4bb:1;5822A301+4b:50;74E81F6B+4:7;DE2A7A6F+32:5
+739C0710	Lowline policial	E4CBF4DE+64:6
+7FC98542	Lowline policial	615B0213+32:17
+79FA498C	Macaco	9C84C9F8+2688:24
+EF2C47E1	Macaco-prego-de-cara-branca	8DAA9FE7+4:17;5822A301+4:75;CB49E3BE+8:14;CABE972F+12:75;70032674+16:175;CABE972F+32:75;EF2C47E1+672:0;A99EF737+1344:38;CABE972F+32bb:75
+EB64C942	Macaco-rhesus	8DAA9FE7+4:14;5822A301+4:26;CB49E3BE+8:11;CABE972F+12:26;70032674+16:173;CABE972F+32:26;CB49E3BE+1344:36;CABE972F+32bb:26
+D64BC5C6	Malhado de listras finas	10DA8E50+4:49;5822A301+4:42;81B93766+4:11;6540C48F+8:6;00B907D4+8:29;CABE972F+12:42;70032674+16:136;CABE972F+32:42;CABE972F+12b:3;CABE972F+32b:3;CABE972F+32bb:42
+1BB6D54C	Malhado de listras grossas	5822A301+4:143;81B93766+4:16;61747F94+4:7;6540C48F+8:11;00B907D4+8:4;CABE972F+12:143;70032674+16:124;2CF61041+16:52;CABE972F+32:143;CABE972F+12b:20;CABE972F+32b:20;0B02E1A1+4b:1
+00D46BCB	Malhado laranja	6AE45D85+4:7;5822A301+4:41;81B93766+4:10;6540C48F+8:5;00B907D4+8:1;CABE972F+12:41;70032674+16:122;CABE972F+32:41;CABE972F+12b:2;CABE972F+32b:2;CABE972F+32bb:41
+27D25E3A	Malhado manchado	2921EA26+4:17;5822A301+4:170;81B93766+4:3;00B907D4+8:5;CABE972F+12:170;70032674+16:125;CABE972F+32:170;2921EA26+4b:17;CABE972F+12b:28;CABE972F+32b:28
+CDA001F1	Malhado vermelho	4EE55DC8+4:5;5822A301+4:201;81B93766+4:14;61747F94+4:9;6540C48F+8:9;00B907D4+8:28;CABE972F+12:201;70032674+16:135;2CF61041+16:54;CABE972F+32:201;4EE55DC8+4bbb:5;CABE972F+12b:31;CABE972F+32b:31
+72E7B75C	Malho	8A545EC9+4:10;615B0213+32:12
+EEB34A87	Maltês	5822A301+4:146;81B93766+4:30;CABE972F+12:146;70032674+16:155;CABE972F+32:146;A99EF737+1344:23;CB49E3BE+1344:22;CABE972F+12b:22;CABE972F+32b:22
+E279A358	Maltês de corte chanel	21E97BC5+4:21;00B907D4+8:33;CB57B1A2+8:33;94BA1507+4:9
+32A80A8C	Manga	306775F6+4:3;AA9A3D95+4:12;306775F6+24:5;306775F6+64:5;AA9A3D95+8:12
+C66BF56F	Manga	00B907D4+8:63;CB57B1A2+8:63
+92B24A47	Marreta curta	8A545EC9+4:14;615B0213+32:29
+C0705A06	Maçarico-branco	73FC7C74+4:48;5822A301+4:123;CABE972F+12:123;70032674+16:41;CABE972F+32:123;E7B837DB+672:66;710CFC13+4:13
+E054F679	Maçarico-maculado	73FC7C74+4:52;5822A301+4:172;CABE972F+12:172;70032674+16:42;CABE972F+32:172;E7B837DB+672:67
+7A8B913F	Mobelha-grande	73FC7C74+4:15;5822A301+4:58;CABE972F+12:58;70032674+16:23;CABE972F+32:58;E7B837DB+672:48;CABE972F+32bb:58;0B45A7F5+4b:9
+5F35F70B	Mocassim-do-pântano-de-Leonida	5822A301+4:25;3A399858+4:14;355331FA+8:12;CABE972F+12:97;70032674+16:214;CABE972F+32:97;EF2C47E1+672:39;5822A301+4b:25;74E81F6B+4:9;D168511D+32:10;CABE972F+32bb:97
+CB49E3BE	Morcego-marrom-grande	8DAA9FE7+4:3;5822A301+4:128;CB49E3BE+8:0;CABE972F+12:128;70032674+16:111;CABE972F+32:128;CB49E3BE+1344:0;C4269A87+4bb:17
+21D94D34	Nútria	A447BE65+4:17;5822A301+4:41;007E2424+4:37;3A399858+4:132;CABE972F+12:31;70032674+16:178;165901F7+32:2;CABE972F+32:31;EF2C47E1+672:3;FED1B338+8:2;2921EA26+4b:17;5822A301+4b:41;FED1B338+4:2;CABE972F+32bb:31
+B3D54F69	Ovelha-da-Costa-do-Golfo	8DAA9FE7+4:7;0B45A7F5+4:11;5822A301+4:105;81B93766+4:15;CB49E3BE+8:4;CABE972F+12:105;70032674+16:192;CABE972F+32:105;EF2C47E1+672:14;CABE972F+12b:15;CABE972F+32b:15;CABE972F+32bb:105
+702C617C	Pantera	9F978075+8:5;2E81CCA1+1344:3;9C84C9F8+2688:26
+71D3BBD3	Pantera notável	5822A301+4:60;3A399858+4:68;CABE972F+12:5;70032674+16:184;615B0213+32:11;CABE972F+32:5;540498DD+64:39;EF2C47E1+672:8;FED1B338+8:12;5822A301+4b:60;FED1B338+4:12;CABE972F+32bb:5;583CFAD5+4bbb:7
+246AEEF1	Pantera-de-Leonida	5822A301+4:27;007E2424+4:5;2E92CFED+4:10;355331FA+8:14;CABE972F+12:144;70032674+16:183;165901F7+32:3;CABE972F+32:144;EF2C47E1+672:7;2921EA26+4b:37;5822A301+4b:27
+0B50CEAD	Pantera-negra-de-Leonida	5822A301+4:24;007E2424+4:15;2E92CFED+4:8;3A399858+4:82;355331FA+8:11;00B907D4+8:3;CABE972F+12:19;70032674+16:182;CABE972F+32:19;5822A301+4b:24;CABE972F+32bb:19;C4269A87+4:37
+35BE9C27	Pantera-negra-de-Leonida	2E92CFED+4:7;165901F7+32:16;EF2C47E1+672:6
+6B0D5E1B	Papagaio-de-coroa-vermelha	73FC7C74+4:43;5822A301+4:81;CABE972F+12:81;70032674+16:32;CABE972F+32:81;E7B837DB+672:57;CABE972F+32bb:81;BCD8B5EB+4:9
+8B81E831	Pardal-doméstico	13C8F3EB+4:31;73FC7C74+4:27;5822A301+4:208;CABE972F+12:208;70032674+16:43;CABE972F+32:208;E7B837DB+672:68
+87C6B9BB	Pastor-alemão	13C8F3EB+4:5;5822A301+4:145;81B93766+4:27;61747F94+4:4;6540C48F+8:22;CABE972F+12:145;70032674+16:161;2CF61041+16:49;CABE972F+32:145;A99EF737+1344:29;CB49E3BE+1344:29;CABE972F+12b:21;CABE972F+32b:21
+462E72D1	Pastor-australiano	5822A301+4:203;81B93766+4:19;6540C48F+8:14;CABE972F+12:203;70032674+16:160;CABE972F+32:203;CB49E3BE+1344:28;CABE972F+12b:32;CABE972F+32b:32;D9CEA805+4b:15
+951A7CCF	Pastor-belga	5822A301+4:70;81B93766+4:20;6540C48F+8:15;CABE972F+12:70;70032674+16:154;CABE972F+32:70;A99EF737+1344:22;CB49E3BE+1344:21;CABE972F+12b:8;CABE972F+32b:8;CABE972F+32bb:70
+F137A400	Pato	9F978075+8:11
+6D96DC11	Pato malhado	5822A301+4:32;3A399858+4:110;CABE972F+12:126;2D7F701D+16:13;615B0213+32:7;CABE972F+32:126;E7B837DB+672:22;FED1B338+8:7;5822A301+4b:32;FED1B338+4:7;BCD8B5EB+4:21
+DE6B234D	Pato malhado mutante	5822A301+4:181;21E97BC5+4:17;CABE972F+12:181;2D7F701D+16:15;CABE972F+32:181;E7B837DB+672:23
+E8227060	Pato malhado pintado	583CFAD5+4:15;5822A301+4:31;2E92CFED+4:4;B3667CDD+4:20;00B907D4+8:31;CABE972F+12:180;2D7F701D+16:14;CABE972F+32:180;583CFAD5+4bb:15;5822A301+4b:31;DE2A7A6F+32:6
+251BB470	Pato-de-Pequim-americano	73FC7C74+4:5;5822A301+4:121;CABE972F+12:121;2D7F701D+16:16;CABE972F+32:121;E7B837DB+672:24;2921EA26+4b:45
+31043138	Pavão-azul	73FC7C74+4:28;5822A301+4:11;007E2424+4:13;B3667CDD+4:32;CABE972F+12:11;70032674+16:35;165901F7+32:10;CABE972F+32:11;E7B837DB+672:60;CABE972F+32bb:11;686D11A1+4bbb:25
+685C3489	Pawn & Gun - Port Gellhorn	21E97BC5+4:0;654E08FC+16:9
+BF2B065A	Peaches	61747F94+4:13;00B907D4+8:12;CB57B1A2+8:12;2CF61041+16:57
+9C84C9F8	Peixe	9C84C9F8+2688:0
+A25587D6	Pelicano-branco-americano	73FC7C74+4:8;5822A301+4:44;CABE972F+12:44;70032674+16:38;CABE972F+32:44;E7B837DB+672:63;CABE972F+32bb:44
+23703141	Pelicano-pardo-oriental	73FC7C74+4:19;5822A301+4:37;CABE972F+12:37;70032674+16:36;CABE972F+32:37;E7B837DB+672:61;2921EA26+4b:31;CABE972F+32bb:37
+D2281996	Pelicano-pardo-oriental mutante	10DA8E50+4:17;5822A301+4:215;21E97BC5+4:15;CABE972F+12:215;70032674+16:37;CABE972F+32:215;E7B837DB+672:62
+8E62CB7B	Pelo longo chocolate	13C8F3EB+4:51;A690AF34+4:13;5822A301+4:213;81B93766+4:7;6540C48F+8:2;00B907D4+8:22;CABE972F+12:213;70032674+16:133;CABE972F+32:213;CABE972F+12b:36;CABE972F+32b:36
+85E2C0E2	Pelo longo creme	A447BE65+4:15;5822A301+4:110;81B93766+4:8;6540C48F+8:3;00B907D4+8:20;CABE972F+12:110;70032674+16:132;CABE972F+32:110;A447BE65+4b:15;CABE972F+12b:16;CABE972F+32b:16;CABE972F+32bb:110
+6540C48F	Pelo longo de Bullworth	14C59A69+4:29;5822A301+4:225;81B93766+4:5;6540C48F+8:0;00B907D4+8:15;CABE972F+12:225;70032674+16:129;CABE972F+32:225;CABE972F+12b:37;CABE972F+32b:37
+4E4BE138	Pelo longo laranja	8944D625+4:13;5822A301+4:99;81B93766+4:9;3A399858+4:150;61747F94+4:10;6540C48F+8:4;00B907D4+8:12;CABE972F+12:99;70032674+16:128;2CF61041+16:55;CABE972F+32:99;CABE972F+12b:13;CABE972F+32b:13;CABE972F+32bb:99
+FD3719C8	Persa	5822A301+4:63;81B93766+4:12;6540C48F+8:7;00B907D4+8:35;CABE972F+12:63;70032674+16:138;CABE972F+32:63;CABE972F+12b:7;CABE972F+32b:7;CABE972F+32bb:63;A690AF34+4bb:1
+14BB6707	Peru	9F978075+8:14
+3161F5BE	Peru-branco-selvagem-de-Leonida	5822A301+4:29;5BACFB3D+4:6;B3667CDD+4:22;00B907D4+8:6;CABE972F+12:216;70032674+16:49;165901F7+32:11;CABE972F+32:216;5822A301+4b:29;686D11A1+4bbb:31
+2E92CFED	Peru-selvagem-de-Leonida	5822A301+4:28;2E92CFED+4:0;B3667CDD+4:6;3A399858+4:78;355331FA+8:15;CABE972F+12:106;70032674+16:48;CABE972F+32:106;5822A301+4b:28;CABE972F+32bb:106;686D11A1+4bbb:5
+55734002	Peru-selvagem-de-Leonida	B3667CDD+4:5;165901F7+32:34;E7B837DB+672:74
+E9712689	Perua-selvagem-de-Leonida	3A399858+4:165;E7B837DB+672:73;DE2A7A6F+32:7
+86E79B81	Pica-pau-de-barriga-vermelha	73FC7C74+4:41;5822A301+4:74;CABE972F+12:74;70032674+16:53;CABE972F+32:74;E7B837DB+672:78;CABE972F+32bb:74
+0032EC29	Pica-pau-de-crista-vermelha	73FC7C74+4:42;5822A301+4:130;CABE972F+12:130;70032674+16:52;CABE972F+32:130;E7B837DB+672:77
+29B9DFD5	Pintassilgo-americano	73FC7C74+4:4;5822A301+4:27;CABE972F+12:27;70032674+16:4;CABE972F+32:27;E7B837DB+672:29;FED1B338+8:11;2921EA26+4b:77;FED1B338+4:11;CABE972F+32bb:27
+333AD4E7	Pombo-comum	538CA0B1+4:5;73FC7C74+4:46;5822A301+4:79;CABE972F+12:79;70032674+16:39;CABE972F+32:79;E7B837DB+672:64;CABE972F+32bb:79
+DE1AF919	Poodle arco-íris	21E97BC5+4:7;00B907D4+8:59;CB57B1A2+8:59
+F0C99C40	Poodle da polícia	21E97BC5+4:20;00B907D4+8:38;CB57B1A2+8:38
+FD510874	Poodle diva	21E97BC5+4:5;00B907D4+8:68;CB57B1A2+8:68;A690AF34+4bb:3
+34D1110D	Poodle festivo	538CA0B1+4:17;21E97BC5+4:19;00B907D4+8:37;CB57B1A2+8:37
+1C9B6A91	Poodle grande	5822A301+4:127;81B93766+4:32;CABE972F+12:127;70032674+16:157;CABE972F+32:127;A99EF737+1344:25;CB49E3BE+1344:24;CABE972F+12b:17;CABE972F+32b:17;0B02E1A1+4b:5
+58DD4735	Porco	2E81CCA1+1344:4
+5A1374B0	Porco Yorkshire americano	8DAA9FE7+4:13;8944D625+4:23;5822A301+4:94;81B93766+4:11;CB49E3BE+8:10;CABE972F+12:94;70032674+16:185;CABE972F+32:94;EF2C47E1+672:9;CABE972F+12b:11;CABE972F+32b:11;CABE972F+32bb:94
+79F5BF4A	Porco bonito	21E97BC5+4:11;00B907D4+8:3;CB57B1A2+8:3;0B45A7F5+4b:3
+E409B818	Píton-birmanesa	5822A301+4:89;21E97BC5+4:2;CABE972F+12:89;70032674+16:216;CABE972F+32:89;EF2C47E1+672:41;D168511D+32:12;CABE972F+32bb:89;94BA1507+4:23
+C1717516	Rabiforcado-magnífico	73FC7C74+4:32;5822A301+4:192;CABE972F+12:192;70032674+16:7;CABE972F+32:192;E7B837DB+672:32;710CFC13+4:17
+B78AFA00	Ragdoll	5822A301+4:239;81B93766+4:13;6540C48F+8:8;00B907D4+8:25;CABE972F+12:239;70032674+16:134;CABE972F+32:239;CABE972F+12b:38;CABE972F+32b:38;686D11A1+4bbbbb:7
+58EF5CA6	Raposa	9F978075+8:1;9C84C9F8+2688:22
+FDC10B19	Raposa-branca notável	5822A301+4:59;3A399858+4:106;CABE972F+12:114;70032674+16:169;CABE972F+32:114;540498DD+64:42;CB49E3BE+1344:34;5822A301+4b:59;CABE972F+32bb:114;A690AF34+4bb:7;DE2A7A6F+32:16
+8431EF2C	Raposa-cinza	A447BE65+4:7;5822A301+4:19;3A399858+4:148;355331FA+8:6;CABE972F+12:202;70032674+16:166;615B0213+32:21;CABE972F+32:202;A99EF737+1344:34;A447BE65+4b:7;5822A301+4b:19;3A399858+4b:2
+65D7CC8D	Raposa-dourada	14C59A69+4:37;5822A301+4:18;007E2424+4:53;3A399858+4:54;355331FA+8:5;00B907D4+8:16;CABE972F+12:83;70032674+16:167;615B0213+32:4;CABE972F+32:83;5822A301+4b:18;CABE972F+32bb:83
+71165689	Raposa-preta	5822A301+4:6;007E2424+4:29;B3667CDD+4:44;00B907D4+8:17;CABE972F+12:55;70032674+16:168;615B0213+32:10;CABE972F+32:55;686D11A1+4b:21;5822A301+4b:6;CABE972F+32bb:55
+CDE64DEA	Raposa-vermelha	4EE55DC8+4:7;5822A301+4:5;2E92CFED+4:6;B3667CDD+4:48;CABE972F+12:193;70032674+16:170;CABE972F+32:193;A99EF737+1344:35;4EE55DC8+4bbb:7;5822A301+4b:5
+7E000C2A	Rato	2E81CCA1+1344:6
+CA90372F	Rato-almiscarado-de-cauda-redonda	5822A301+4:43;3A399858+4:8;CABE972F+12:22;70032674+16:177;CABE972F+32:22;EF2C47E1+672:2;5822A301+4b:43;74E81F6B+4:3;CABE972F+32bb:22;C4269A87+4bb:9
+3C0A41CC	Rato-castanho	8DAA9FE7+4:5;D937FCE8+4:1;5822A301+4:200;CB49E3BE+8:2;CABE972F+12:200;70032674+16:191;CABE972F+32:200;EF2C47E1+672:13;FED1B338+8:15;FED1B338+4:15
+4A48C34C	Riata sobrevivente	165901F7+32:28;EC436D7D+4b:7
+E9B8184F	Roedor	2E81CCA1+1344:1
+2E21307C	Rottweiler	5822A301+4:28;81B93766+4:31;CABE972F+12:28;70032674+16:159;CABE972F+32:28;A99EF737+1344:27;CB49E3BE+1344:27;CABE972F+12b:1;CABE972F+32b:1;CABE972F+32bb:28;686D11A1+4bbb:1
+BA294A22	Rã-arborícola-verde	0BFB3549+4:13;5822A301+4:86;CABE972F+12:86;CABE972F+32:86;E7B837DB+672:4;CABE972F+32bb:86
+F0C86A2B	Rã-leopardo meridional	5822A301+4:116;CABE972F+4:116;CABE972F+12:116;CABE972F+32:116;E7B837DB+672:3;CABE972F+32bb:116
+413E3AF9	Sapo-boi-americano	D937FCE8+4:47;5822A301+4:34;CABE972F+4:34;CABE972F+12:34;CABE972F+32:34;E7B837DB+672:1;CABE972F+32bb:34
+2D7F701D	Sapo-cururu	5822A301+4:10;2E92CFED+4:14;3A399858+4:50;CABE972F+12:227;2D7F701D+16:0;165901F7+32:8;CABE972F+32:227;E7B837DB+672:5;FED1B338+8:1;5822A301+4b:10;FED1B338+4:1
+44F307A3	Sapo-do-sul	5822A301+4:196;CABE972F+4:196;CABE972F+12:196;2D7F701D+16:1;CABE972F+32:196;E7B837DB+672:6;D9CEA805+4b:1
+177B0CC2	Srta. Mojo	00B907D4+8:51;CB57B1A2+8:51
+6093DB03	Srta. Mojo	DEA966A7+16:12
+E14622F8	Símio	9F978075+8:3
+0208AC5F	Taco de golfe	0208AC5F+4:0
+1D1EABBB	Taco de golfe	0208AC5F+4:2;165901F7+32:1
+2B14D923	Taco de golfe	0208AC5F+4:7;165901F7+32:6
+6D3C24F6	Taco de golfe	615B0213+32:6
+74FBF8D2	Taco de golfe	615B0213+32:13
+A2DDE5DE	Tartaruga	9F978075+8:12;2E81CCA1+1344:23;9C84C9F8+2688:36
+5587611D	Tartaruga-caixa	8944D625+4:71;5822A301+4:8;5BACFB3D+4:22;3A399858+4:130;CABE972F+12:229;70032674+16:219;165901F7+32:35;CABE972F+32:229;EF2C47E1+672:46;5822A301+4b:8;D168511D+32:15
+F744C689	Tartaruga-caixa-da-Costa-do-Golfo	95DE1872+4:7;5822A301+4:21;007E2424+4:31;3A399858+4:60;355331FA+8:8;00B907D4+8:34;CABE972F+12:234;70032674+16:222;CABE972F+32:234;FED1B338+8:10;5822A301+4b:21;FED1B338+4:10;D168511D+32:18;DE2A7A6F+32:12
+6C94F124	Tartaruga-de-casco-mole	5822A301+4:45;3A399858+4:44;CABE972F+12:33;70032674+16:223;615B0213+32:5;CABE972F+32:33;EF2C47E1+672:49;5822A301+4b:45;D168511D+32:19;CABE972F+32bb:33;BCD8B5EB+4:13
+E41EA0BC	Tartaruga-mordedora	5822A301+4:44;2E92CFED+4:16;CABE972F+12:175;70032674+16:221;CABE972F+32:175;EF2C47E1+672:48;5822A301+4b:44;3A399858+4b:10;D168511D+32:17;94BA1507+4:25;DE2A7A6F+32:4
+55F87D11	Tatu	9C84C9F8+2688:5
+A99EF737	Tatuetê	5822A301+4:34;007E2424+4:43;B3667CDD+4:30;CABE972F+12:169;70032674+16:110;CABE972F+32:169;A99EF737+1344:0;5822A301+4b:34;686D11A1+4bbbb:9
+9C1FD4CC	Tentilhão-doméstico	583CFAD5+4:5;73FC7C74+4:26;5822A301+4:39;CABE972F+12:39;70032674+16:5;CABE972F+32:39;E7B837DB+672:30;583CFAD5+4b:5;CABE972F+32bb:39
+AE7F383D	Tigre	2E81CCA1+1344:8
+83D91EAD	Tigre-de-Bengala	8DAA9FE7+4:2;5822A301+4:162;007E2424+4:59;3A399858+4:80;CABE972F+12:162;70032674+16:195;615B0213+32:19;CABE972F+32:162;EF2C47E1+672:17;A447BE65+4b:3
+F2913183	Tordo-norte-americano	73FC7C74+4:6;5822A301+4:66;CABE972F+12:66;70032674+16:40;CABE972F+32:66;E7B837DB+672:65;CABE972F+32bb:66
+9FF7D36C	Trabalhador	9E46AE42+16:6;259CE024+16:4;7A515814+16:3;44711514+16:2;6377C157+16:14;DDCA54A0+16:13;5BBBAF27+16:7;0D49DA7E+16:5;8662C055+16:7;608849FB+16:6;C36138FB+16:6;63FFE4E6+16:3;CCE010EB+16:2;11932D93+16:10;C8FFDC4A+16b:13;E48C1DFD+16bb:7
+A8D9A9BB	Trabalhador	FC671722+80:29
+E7B837DB	Trabalhador	E7B837DB+672:0
+82928465	Tubarão	9C84C9F8+2688:1
+F2B316C7	Urso	9C84C9F8+2688:6
+DF47F33B	Urso polar	5822A301+4:122;21E97BC5+4:18;5BACFB3D+4:12;3A399858+4:2;CABE972F+12:122;70032674+16:114;CABE972F+32:122;A99EF737+1344:2;DE2A7A6F+32:2
+151D06A0	Urso-negro notável	5822A301+4:54;007E2424+4:11;B3667CDD+4:14;CABE972F+12:197;70032674+16:113;CABE972F+32:197;540498DD+64:36;CB49E3BE+1344:1;5822A301+4b:54;D937FCE8+4b:7
+165901F7	Urso-negro-americano	5822A301+4:3;3A399858+4:94;CABE972F+12:10;70032674+16:112;165901F7+32:0;CABE972F+32:10;A99EF737+1344:1;5822A301+4b:3;CABE972F+32bb:10
+2B8CB794	Urubu-de-cabeça-vermelha	73FC7C74+4:55;5822A301+4:129;CABE972F+12:129;70032674+16:51;CABE972F+32:129;E7B837DB+672:76
+D368606B	Vaca	9C84C9F8+2688:7
+7A6FCDAB	Vaca-holandesa	3A399858+4:15;615B0213+32:15;A99EF737+1344:4;CB49E3BE+1344:5
+FBC312FD	Vapid Dominator Buggy	DE2A7A6F+32:14;95DE1872+4:39;7074F39D+4:11
+42C1FE07	Voa, Dodo!	D937FCE8+4:57;21E97BC5+4:6;2921EA26+4bb:3
+5974DDB3	Yorkshire terrier	8944D625+4:17;5822A301+4:205;81B93766+4:33;61747F94+4:8;CABE972F+12:205;70032674+16:163;2CF61041+16:53;CABE972F+32:205;A99EF737+1344:32;CB49E3BE+1344:32;CABE972F+12b:33;CABE972F+32b:33
+70032674	Águia-careca	686D11A1+4:5;73FC7C74+4:9;5822A301+4:153;CABE972F+12:153;70032674+16:0;CABE972F+32:153;E7B837DB+672:25;686D11A1+4b:5
+8D4EC948	Águia-pesqueira	13C8F3EB+4:43;A690AF34+4:5;73FC7C74+4:56;5822A301+4:171;CABE972F+12:171;70032674+16:28;CABE972F+32:171;E7B837DB+672:53
+7C7681E7	Águia-real	73FC7C74+4:22;5822A301+4:219;CABE972F+12:219;70032674+16:1;CABE972F+32:219;E7B837DB+672:26;ADA488A5+4:5
+D2BB603F	Íbis-branco-americano	10DA8E50+4:21;73FC7C74+4:7;5822A301+4:150;CABE972F+12:150;70032674+16:19;CABE972F+32:150;E7B837DB+672:44
+4EC70A32	Íbis-preto	8944D625+4:21;73FC7C74+4:21;5822A301+4:231;CABE972F+12:231;70032674+16:18;CABE972F+32:231;E7B837DB+672:43

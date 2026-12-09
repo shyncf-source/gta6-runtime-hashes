@@ -1,53 +1,36 @@
-table	index	label	text
-5B32E7A5+1632	0	5B32E7A5	Circular das Keys
-5B32E7A5+1632	1	28F93AE4	69: Salton ↔ Porto de Vice City
-5B32E7A5+1632	2	71C215CF	1024: Salton ↔ Distrito Decor
-5B32E7A5+1632	3	65AEAE0D	Circular Estadual
-5B32E7A5+1632	5	F082F0A4	1024: Salton ↔ Distrito Decor~n~1071: Rockridge ↔ Virginia Key~n~1050: Balsero ↔ Washington Beach
-5B32E7A5+1632	6	2B790D99	A55: Centro ↔ Balsero
-5B32E7A5+1632	7	86F9A653	N02: Aeroporto de Vice City ↔ Washington Beach
-5B32E7A5+1632	8	4FFA4C90	1032: Balsero ↔ Lado Sul
-5B32E7A5+1632	10	4B7E0B41	1032: Balsero ↔ Lado Sul~n~1029: Lado Sul ↔ Washington Beach
-5B32E7A5+1632	11	B7982129	1029: Lado Sul ↔ Washington Beach~n~N02: Aeroporto de Vice City ↔ Washington Beach
-5B32E7A5+1632	12	C3E6F460	1050: Balsero ↔ Washington Beach
-5B32E7A5+1632	13	BDA24620	1024: Salton ↔ Distrito Decor~n~LC: Transversal ↔ Little Cuba
-5B32E7A5+1632	14	061E9455	420: Rockridge ↔ Peacock Bay
-5B32E7A5+1632	15	50BB041B	1618: Distrito Decor ↔ Washington Beach
-5B32E7A5+1632	18	11FB64FB	1071: Rockridge ↔ Virginia Key~n~1050: Balsero ↔ Washington Beach
-65AEAE0D+1632	2	04B8DA56	Circular das Keys~n~Circular Estadual
-65AEAE0D+1632	3	00FFC160	Circular Estadual~n~Circular das Keys
-65AEAE0D+1632	7	ADE48E13	1029: Lado Sul ↔ Washington Beach
-65AEAE0D+1632	13	C84861E4	1024: Salton ↔ Distrito Decor~n~1029: Lado Sul ↔ Washington Beach
-65AEAE0D+1632	14	535A57F4	1071: Rockridge ↔ Virginia Key
-65AEAE0D+1632	18	EDEFAC4A	1024: Salton ↔ Distrito Decor~n~1032: Balsero ↔ Lado Sul
-65AEAE0D+1632	20	8084537C	1071: Rockridge ↔ Virginia Key~n~N02: Aeroporto de Vice City ↔ Washington Beach
-65AEAE0D+1632	21	0B54D4A2	1071: Rockridge ↔ Virginia Key~n~1029: Lado Sul ↔ Washington Beach
-AAE6302E+1632	0	AAE6302E	LC: Transversal ↔ Little Cuba
-AAE6302E+1632	2	C4E95984	1618: Distrito Decor ↔ Washington Beach~n~N02: Aeroporto de Vice City ↔ Washington Beach
-AAE6302E+1632	6	BB4E78F6	1071: Rockridge ↔ Virginia Key~n~420: Rockridge ↔ Peacock Bay
-AAE6302E+1632	9	5857524C	A55: Centro ↔ Balsero~n~69: Salton ↔ Porto de Vice City
-AAE6302E+1632	12	287EFE38	A55: Centro ↔ Balsero~n~N02: Aeroporto de Vice City ↔ Washington Beach
-AAE6302E+1632	14	4FD01DAA	1071: Rockridge ↔ Virginia Key~n~A55: Centro ↔ Balsero
-5B32E7A5+2448	0	5B32E7A5	Circular das Keys
-5B32E7A5+2448	1	65AEAE0D	Circular Estadual
-5B32E7A5+2448	3	C3E6F460	1050: Balsero ↔ Washington Beach
-5B32E7A5+2448	4	ADE48E13	1029: Lado Sul ↔ Washington Beach
-5B32E7A5+2448	5	535A57F4	1071: Rockridge ↔ Virginia Key
-5B32E7A5+2448	6	061E9455	420: Rockridge ↔ Peacock Bay
-5B32E7A5+2448	7	86F9A653	N02: Aeroporto de Vice City ↔ Washington Beach
-5B32E7A5+2448	10	71C215CF	1024: Salton ↔ Distrito Decor
-5B32E7A5+2448	13	11FB64FB	1071: Rockridge ↔ Virginia Key~n~1050: Balsero ↔ Washington Beach
-65AEAE0D+2448	4	4FFA4C90	1032: Balsero ↔ Lado Sul
-65AEAE0D+2448	6	AAE6302E	LC: Transversal ↔ Little Cuba
-65AEAE0D+2448	12	C4E95984	1618: Distrito Decor ↔ Washington Beach~n~N02: Aeroporto de Vice City ↔ Washington Beach
-65AEAE0D+2448	13	50BB041B	1618: Distrito Decor ↔ Washington Beach
-50BB041B+2448	2	71AADA2F	A55: Centro ↔ Balsero~n~1050: Balsero ↔ Washington Beach
-50BB041B+2448	3	2B790D99	A55: Centro ↔ Balsero
-50BB041B+2448	4	0B54D4A2	1071: Rockridge ↔ Virginia Key~n~1029: Lado Sul ↔ Washington Beach
-50BB041B+2448	5	AF95C036	1029: Lado Sul ↔ Washington Beach~n~420: Rockridge ↔ Peacock Bay
-50BB041B+2448	6	28F93AE4	69: Salton ↔ Porto de Vice City
-2B790D99+2448	3	BB4E78F6	1071: Rockridge ↔ Virginia Key~n~420: Rockridge ↔ Peacock Bay
-2B790D99+2448	4	EDEFAC4A	1024: Salton ↔ Distrito Decor~n~1032: Balsero ↔ Lado Sul
-2B790D99+2448	12	250B1789	1029: Lado Sul ↔ Washington Beach~n~1618: Distrito Decor ↔ Washington Beach~n~A55: Centro ↔ Balsero~n~N02: Aeroporto de Vice City ↔ Washington Beach
-BDA24620+2448	0	BDA24620	1024: Salton ↔ Distrito Decor~n~LC: Transversal ↔ Little Cuba
-BDA24620+2448	6	BC36006E	1024: Salton ↔ Distrito Decor~n~420: Rockridge ↔ Peacock Bay
+label	text	tables
+71C215CF	1024: Salton ↔ Distrito Decor	5B32E7A5+1632:2;65AEAE0D+1632:6;AAE6302E+1632:5;5B32E7A5+2448:10;65AEAE0D+2448:1
+C84861E4	1024: Salton ↔ Distrito Decor~n~1029: Lado Sul ↔ Washington Beach	65AEAE0D+1632:13
+EDEFAC4A	1024: Salton ↔ Distrito Decor~n~1032: Balsero ↔ Lado Sul	65AEAE0D+1632:18;AAE6302E+1632:17;50BB041B+2448:4;2B790D99+2448:4
+F082F0A4	1024: Salton ↔ Distrito Decor~n~1071: Rockridge ↔ Virginia Key~n~1050: Balsero ↔ Washington Beach	5B32E7A5+1632:5
+BC36006E	1024: Salton ↔ Distrito Decor~n~420: Rockridge ↔ Peacock Bay	BDA24620+2448:6
+BDA24620	1024: Salton ↔ Distrito Decor~n~LC: Transversal ↔ Little Cuba	5B32E7A5+1632:13;BDA24620+2448:0
+ADE48E13	1029: Lado Sul ↔ Washington Beach	65AEAE0D+1632:7;AAE6302E+1632:10;5B32E7A5+2448:4;65AEAE0D+2448:3;50BB041B+2448:8;BDA24620+2448:8
+250B1789	1029: Lado Sul ↔ Washington Beach~n~1618: Distrito Decor ↔ Washington Beach~n~A55: Centro ↔ Balsero~n~N02: Aeroporto de Vice City ↔ Washington Beach	50BB041B+2448:12;2B790D99+2448:12
+AF95C036	1029: Lado Sul ↔ Washington Beach~n~420: Rockridge ↔ Peacock Bay	50BB041B+2448:5;BDA24620+2448:14
+B7982129	1029: Lado Sul ↔ Washington Beach~n~N02: Aeroporto de Vice City ↔ Washington Beach	5B32E7A5+1632:11
+4FFA4C90	1032: Balsero ↔ Lado Sul	5B32E7A5+1632:8;65AEAE0D+1632:10;AAE6302E+1632:16;65AEAE0D+2448:4;50BB041B+2448:10;BDA24620+2448:2
+4B7E0B41	1032: Balsero ↔ Lado Sul~n~1029: Lado Sul ↔ Washington Beach	5B32E7A5+1632:10
+C3E6F460	1050: Balsero ↔ Washington Beach	5B32E7A5+1632:12;65AEAE0D+1632:9;AAE6302E+1632:20;5B32E7A5+2448:3;65AEAE0D+2448:8;50BB041B+2448:9;BDA24620+2448:13
+535A57F4	1071: Rockridge ↔ Virginia Key	65AEAE0D+1632:14;AAE6302E+1632:21;5B32E7A5+2448:5;65AEAE0D+2448:14;50BB041B+2448:15
+0B54D4A2	1071: Rockridge ↔ Virginia Key~n~1029: Lado Sul ↔ Washington Beach	65AEAE0D+1632:21;50BB041B+2448:4
+11FB64FB	1071: Rockridge ↔ Virginia Key~n~1050: Balsero ↔ Washington Beach	5B32E7A5+1632:18;5B32E7A5+2448:13;50BB041B+2448:6
+BB4E78F6	1071: Rockridge ↔ Virginia Key~n~420: Rockridge ↔ Peacock Bay	AAE6302E+1632:6;50BB041B+2448:3;2B790D99+2448:3
+4FD01DAA	1071: Rockridge ↔ Virginia Key~n~A55: Centro ↔ Balsero	AAE6302E+1632:14
+8084537C	1071: Rockridge ↔ Virginia Key~n~N02: Aeroporto de Vice City ↔ Washington Beach	65AEAE0D+1632:20
+50BB041B	1618: Distrito Decor ↔ Washington Beach	5B32E7A5+1632:15;65AEAE0D+1632:5;AAE6302E+1632:1;65AEAE0D+2448:13;50BB041B+2448:0;BDA24620+2448:1
+C4E95984	1618: Distrito Decor ↔ Washington Beach~n~N02: Aeroporto de Vice City ↔ Washington Beach	AAE6302E+1632:2;65AEAE0D+2448:12
+061E9455	420: Rockridge ↔ Peacock Bay	5B32E7A5+1632:14;65AEAE0D+1632:19;AAE6302E+1632:15;5B32E7A5+2448:6;50BB041B+2448:16;BDA24620+2448:9
+28F93AE4	69: Salton ↔ Porto de Vice City	5B32E7A5+1632:1;50BB041B+2448:6
+2B790D99	A55: Centro ↔ Balsero	5B32E7A5+1632:6;65AEAE0D+1632:8;AAE6302E+1632:4;50BB041B+2448:3;BDA24620+2448:10
+71AADA2F	A55: Centro ↔ Balsero~n~1050: Balsero ↔ Washington Beach	50BB041B+2448:2
+5857524C	A55: Centro ↔ Balsero~n~69: Salton ↔ Porto de Vice City	AAE6302E+1632:9
+287EFE38	A55: Centro ↔ Balsero~n~N02: Aeroporto de Vice City ↔ Washington Beach	AAE6302E+1632:12
+65AEAE0D	Circular Estadual	5B32E7A5+1632:3;65AEAE0D+1632:0;5B32E7A5+2448:1;65AEAE0D+2448:0
+00FFC160	Circular Estadual~n~Circular das Keys	65AEAE0D+1632:3
+180FAF87	Circular VCIA - A	9AC032E7+64:286
+971D2DA0	Circular VCIA - B	9AC032E7+64:285
+5B32E7A5	Circular das Keys	5B32E7A5+1632:0;5B32E7A5+2448:0
+04B8DA56	Circular das Keys~n~Circular Estadual	65AEAE0D+1632:2
+AAE6302E	LC: Transversal ↔ Little Cuba	AAE6302E+1632:0;65AEAE0D+2448:6;BDA24620+2448:3
+86F9A653	N02: Aeroporto de Vice City ↔ Washington Beach	5B32E7A5+1632:7;65AEAE0D+1632:15;AAE6302E+1632:3;5B32E7A5+2448:7;65AEAE0D+2448:7;50BB041B+2448:1;BDA24620+2448:5

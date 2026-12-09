@@ -46,7 +46,7 @@ Desafio da pista	-2971.0	4668.6	23.8	6FFF74B8	poi	18	05050500
 Desafio da pista	-6725.2	2209.0	17.6	47138630	poi	18	05050510			
 Desafio de ciclismo	-3292.3	6427.2	345.0	EE369C24	poi	18	05050510			
 Desafio de pista de terra	-4242.3	4356.0	59.4	ED11F1E5	poi;map:ED11F1E5+24	18	05050513			
-Desafio de via de arrancada	-6698.2	2773.4	13.6	CFFA0472	poi	18	05050510			
+Desafio de via de arrancada	-6698.2	2773.4	13.6	CFFA0472	poi;map:6E46AB3B+336bb	18	05050510			
 Desafio do circuito	-3086.5	-3365.1	3.3	FBC2FC24	poi	18	05050510			
 Disparada no lodo	-4121.0	4473.7	56.0	7775C99E	poi;map:F9A64E09+24	18	0A0A0A02			
 Disputa aterrada	-4116.1	4476.9	56.7	F9A64E09	poi;map:F9A64E09+24	18	0A0A0A02			
@@ -92,7 +92,7 @@ Meditação no pântano	-3803.2	1638.9	2.2	D47C7BC2	poi	18	06060612
 Meditação à beira-mar	402.1	4887.5	1.6	2FFF33F2	poi	18	0A0A0A00			
 Millport	-735.4	6163.7	21.7	7363D940	poi;map:C6B06619+24	18	05050512			
 Minigolfe Dino	-4510.3	3830.3	20.2	5B2F2226	poi	18	05050500			
-Minigolfe Frontier	-278.9	3735.6	8.7	A89E2559	poi	18	06060612			
+Minigolfe Frontier	-278.9	3735.6	8.7	A89E2559	poi;map:B57115FE+24	18	06060612			
 O túnel	-443.4	755.4	2.3	000F1BCE	poi;map:F9A64E09+24	18	0A0A0A02			
 Ocean Beach	1419.7	1321.0	7.6	56B5FE57	poi;map:ED11F1E5+24	18	05050512			
 Oval	-3014.3	4680.7	24.4	042F3891	poi;map:90BB8F51+24	18	0A0A0A02			

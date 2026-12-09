@@ -1,8 +1,6 @@
 name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id
 Acordo de confidencialidade	-2653.3	-4165.7	-8.0	C9B60901	poi;map:C6B06619+24	8	05050512			
-Aplicação aérea	-4041.6	4083.5	36.9	45376922	place;poi	8	06060600			
-Aplicação aérea	-4041.6	4083.5	36.9	EB3334DB	poi	8	06060614			
-Aplicação aérea	-4059.4	4086.1	37.7	82C3E446	poi;map:B36C8845+2464	8	06060600			
+Aplicação aérea	-4059.4	4086.1	37.7	82C3E446	poi;map:461C3E5C+336,B36C8845+2464	8	06060600			
 DIGA SIM PRO LUCRO	305.2	1127.1	4.0	8078614C	poi	8	05050500			
 Descarga derradeira	-1206.6	-1214.2	3.0	D4F31CF4	poi	8	06060600			
 Flores para a senhora	-2928.8	-6367.1	3.7	F51EF13E	poi;map:C6B06619+24	8	05050502			

@@ -16,11 +16,11 @@ The `.tsv` files are UTF-8 with a header row, one entry per line and tab-separat
 
 | File | Entries | Columns |
 |---|---|---|
-| [`data/texts.tsv`](data/texts.tsv) | 124,459 | `hash`, `text` (the game's text table) |
+| [`data/texts.tsv`](data/texts.tsv) | 142,742 | `hash`, `text` (the game's text table) |
 | [`data/streets.tsv`](data/streets.tsv) | 2,206 | `hash`, `street` |
 | [`data/radio.tsv`](data/radio.tsv) | 1,695 | `hash`, `name` (song, artist or station) |
 | [`data/scenarios.tsv`](data/scenarios.tsv) | 742 | `hash`, `scenario` (NPC scenario names, each checked against the game's own scenario table) |
-| [`data/districts.tsv`](data/districts.tsv) | 433 points, 35 districts | `district`, `x`, `y`, `nearest_place`. The district of any position is the district of its nearest points. |
+| [`data/districts.tsv`](data/districts.tsv) | 434 points, 35 districts | `district`, `x`, `y`, `nearest_place`. The district of any position is the district of its nearest points. |
 | [`data/vehicles.tsv`](data/vehicles.tsv) | 327 | `model_hash` (64-bit), `model_name`, `model_name_guessed`, `label`, `text`, `make_label`, `make`, `class_label`, `class` |
 | [`data/npc_outfits.json`](data/npc_outfits.json) | 64 | outfit hash (first 4 bytes of the look) and the full look bytes |
 | [`data/meta.json`](data/meta.json) | — | counts, section descriptions, overlap check |
@@ -31,11 +31,16 @@ Each of these folders has one file per category. All files in a folder have the 
 
 | Folder | Entries | Columns | Categories |
 |---|---|---|---|
-| [`data/locations/`](data/locations) | 3,535 locations | `name`, `x`, `y`, `z`, `label`, `sources`, `poi_kind`, `poi_flags`, `shop_type`, `shop_subtype`, `shop_id` | `places` (named places with no more specific type), `food`, `restaurants_and_bars`, `clothing_stores`, `convenience_stores`, `liquor_stores`, `gun_stores`, `pawn_shops`, `electronics_stores`, `sports_stores`, `souvenir_shops`, `jewelry_stores`, `tattoo_parlors`, `gyms`, `banks`, `loans`, `gas_stations`, `ev_chargers`, `pay_n_spray`, `vehicle_workshops`, `impound_lots`, `shooting_ranges`, `boats`, `building_floors`, `districts`, `areas`, `road_segments`, `venues`, `properties`, `pool_tables`, `story_missions`, `missions`, `side_jobs`, `challenges`, `activities`, `contacts`, `pickups`, `collectibles`, `criminal_businesses`, `meditation_and_vehicles`, `interactables`, `map_filters`, `other_businesses` |
-| [`data/label_tables/`](data/label_tables) | 11,443 names | `table`, `index`, `label`, `text` | `animals`, `animal_quality` (pelts as Imaculada / Boa / Arruinada), `fish`, `treasures`, `weapons`, `inventory_items`, `shop_items`, `scavenge_items`, `clothing`, `liveries_and_patterns`, `skin_tones`, `vehicles`, `vehicle_makes`, `vehicle_classes`, `photo_collections`, `card_variants`, `radio_stations`, `water_bodies`, `roads_and_landmarks`, `road_segments`, `road_signs`, `bus_routes`, `place_names` (places with no position), `speakers`, `npc_roles`, `missions_and_objectives`, `races_and_activities`, `phone_and_social`, `map_filters`, `ui_menus` |
+| [`data/locations/`](data/locations) | 3,548 locations | `name`, `x`, `y`, `z`, `label`, `sources`, `poi_kind`, `poi_flags`, `shop_type`, `shop_subtype`, `shop_id` | `places` (named places with no more specific type), `food`, `restaurants_and_bars`, `clothing_stores`, `convenience_stores`, `liquor_stores`, `gun_stores`, `pawn_shops`, `electronics_stores`, `sports_stores`, `souvenir_shops`, `jewelry_stores`, `tattoo_parlors`, `gyms`, `banks`, `loans`, `gas_stations`, `ev_chargers`, `pay_n_spray`, `vehicle_workshops`, `impound_lots`, `shooting_ranges`, `boats`, `building_floors`, `districts`, `areas`, `road_segments`, `venues`, `properties`, `pool_tables`, `story_missions`, `missions`, `side_jobs`, `challenges`, `activities`, `contacts`, `pickups`, `collectibles`, `criminal_businesses`, `meditation_and_vehicles`, `interactables`, `map_filters`, `other_businesses` |
+| [`data/label_tables/`](data/label_tables) | 6,921 names | `label`, `text`, `tables` (every `table_id:index` where it was found) | `animals`, `animal_quality` (pelts as Imaculada / Boa / Arruinada), `fish`, `treasures`, `weapons`, `inventory_items`, `shop_items`, `scavenge_items`, `clothing`, `liveries_and_patterns`, `skin_tones`, `vehicles`, `vehicle_makes`, `vehicle_classes`, `photo_collections`, `card_variants`, `radio_stations`, `water_bodies`, `roads_and_landmarks`, `road_segments`, `road_signs`, `bus_routes`, `place_names` (places with no position), `speakers`, `npc_roles`, `missions_and_objectives`, `races_and_activities`, `phone_and_social`, `map_filters`, `ui_menus`, `player_stats` |
 | [`data/items/`](data/items) | 769 in 6 lists | `list`, `item`, `text` | `food_and_drink`, `food_and_drink_2`, `weapons`, `weapons_and_variants`, `weapons_and_variants_2`, `melee_weapons` |
 
 **Changed in v5:** `places.tsv`, `pois/`, `shops/` and `map_points/` are merged into `locations/`. The game keeps the same place in several tables (named places, map POIs, the shop table and other map tables); each real location is now **one row**, and `sources` says where it was found: `place`, `poi`, `shop` and `map:<table ids>`. POI and shop fields are kept in their own columns. Place names that already have a position were removed from `label_tables/`; the rest are in `label_tables/place_names.tsv`.
+
+**Changed in v5.1:**
+- `label_tables/` has new columns: each name is **one row** (`label`, `text`, `tables`) in one category, even when the game repeats it in many tables; `tables` lists every `table_id:index`. In v5 each table entry was its own row (`table`, `index`, `label`, `text`).
+- A full check of the data found names split across several label hashes at the same spot, a few map tables read with the wrong field order (impossible heights), and placeholder spots shared by many unrelated names. Same-name rows in `locations/` are now merged and those positions are left out (METHOD.md); `meta.json` counts what was removed.
+- Each name gets a second look after the table vote, so characters, tasks, numbered pickups and shops along roads land in the right `label_tables/` file. New category: `player_stats`.
 
 **Fixed in v5:** the map-point coordinates in v4 and v4.1 were shifted by one record (most points had the position of their neighbour). The scanner now picks the coordinate offset that matches known positions; 99% of the points that can be checked sit within 60 m of the game's own POI or place position.
 

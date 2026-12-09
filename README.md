@@ -22,6 +22,7 @@ The `.tsv` files are UTF-8 with a header row, one entry per line and tab-separat
 | [`data/scenarios.tsv`](data/scenarios.tsv) | 742 | `hash`, `scenario` (NPC scenario names, each checked against the game's own scenario table; every hash is also in the game's scenario definition files) |
 | [`data/districts.tsv`](data/districts.tsv) | 443 points, 35 districts | `district`, `x`, `y`, `nearest_place`. The district of any position is the district of its nearest points. |
 | [`data/vehicles.tsv`](data/vehicles.tsv) | 327 | `model_hash` (64-bit), `model_name`, `model_name_guessed`, `label`, `text`, `make_label`, `make`, `class_label`, `class` |
+| [`data/police_speech.tsv`](data/police_speech.tsv) | 6,937 (537 speech names, 36 voices) | `hash`, `speech`, `voice`: police and dispatch speech clips with a known name (see below) |
 | [`data/npc_outfits.json`](data/npc_outfits.json) | 64 | outfit hash (first 4 bytes of the look) and the full look bytes |
 | [`data/meta.json`](data/meta.json) | — | counts, section descriptions, overlap check |
 
@@ -51,6 +52,8 @@ The other lists were checked the same way: every `vehicles.tsv` model hash is th
 | `scenarios.tsv` | the hashes (not the names) in `data.rpf\data\scenario\info\*.zmt`; all 742 are there |
 | Shop and location positions | `script.rpf\levels\americas\script\parseddata_final.rpf` (see `position_check` = `game_file`) |
 | Interior positions | `levels.rpf\levels\americas\map\environment\...\<area>_metadata.rpf`, files `*_milo_.zmap` (map placements; see METHOD.md) |
+
+**Police speech (`police_speech.tsv`).** Read from the game files only, not from memory. The 36 police and dispatch voices each have a speech bank, `audio.rpf\sfx\Core.Speech.Ped.rpf\<voice>.awc`; the voice name is the same as the name of that voice's subtitle table in the language files. A bank stores each clip under a 32-bit hash. `speech` is the clip's name, `<CONTEXT>_<NN>` (for example `SHOTS_FIRED_02`), and `hash` is `joaat` of it, the hash the clip is stored under in that voice's bank (the same name has the same hash in every voice). 206 contexts are named, among them `DISPATCH_COPY`, `UNIT_READY`, `BACK_UP`, `OFFICER_DOWN`, `I_HAVE_VISUAL`, `LOST_VISUAL`, `SUSPECT_WENT_THAT_WAY` and `INITIATE_CONTACT_WITH_SUSPECT_ARMED`. The numbering of every context has no gaps. These are about a quarter of the 29,086 clips of these voices; the names of the rest, and of the central radio banks (`Core.Dispatch.Dispatch_central`, `Core.Dispatch.Dispatch_heli`), are not known. The bank does not say which subtitle a clip has.
 
 What the files do not give is how the hashes connect at run time: which label a POI, shop, map point or item list uses, its position and category, and the vehicle, make and class links. That is what this repository adds.
 

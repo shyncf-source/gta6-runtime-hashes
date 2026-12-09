@@ -10,7 +10,7 @@ Alderney Joe's - Centro	-301.9	163.2	8.3	0560EC1B	place;poi;map:2A51293D+24	21	0
 Alderney Joe's - Salton	-1980.2	157.3	3.3	E265A47D	poi;map:2A51293D+24,AF3BC026+336	21	04040400				game_table
 Aletha's Panadería y Cafetería	-2839.2	763.3	4.4	6A4CC90A	place;map:A644F59E+32,FB988362+224						game_table
 Aletha's Panadería y Cafetería	-5558.1	-1453.5	40.3	6A4CC90A	poi;map:69F52D9E+24	21	04040400				game_table
-Alpha Sports - Ocean Beach	1587.2	239.7	15.0	F588CCE5	poi;map:69F52D9E+24	24	04040400				game_file
+Alpha Sports - Ocean Beach	1587.2	239.7	15.0	F588CCE5	poi;map:69F52D9E+24,E5CA5FC6+224	24	04040400				game_file
 Alto-falante de drive-thru	-1.0	4217.8	4.8	7CE8F9D7	poi;map:69F52D9E+24,CF647986+224	24	04040400				game_file
 Alto-falante de drive-thru	-1327.9	511.5	2.9	AA9256B4	poi;map:69F52D9E+24,6F238BCF+224,9EB155FE+336bbb	24	04040400				game_file
 Alto-falante de drive-thru	-1382.4	6443.7	39.3	EBC89332	poi;map:69F52D9E+24,9EB155FE+336bbb	24	04040400				game_file
@@ -23,7 +23,7 @@ Anakala Sam's	-2462.0	4174.0	23.9	BB32540E	place;poi;map:4D228969+32,69F52D9E+24
 Armazém Cane	-2800.1	4369.8	23.2	22A6E5A1	place;poi;map:2A51293D+24,C1D4E895+64	21	04040400				game_file
 Asian Fusion	-6331.1	3292.3	5.8	9DA91DEA	place;poi;map:69F52D9E+24,F836F261+224	21	04040400				game_file
 Balcão de comida cubana	-2785.6	735.5	3.8	B2F0C63C	place;poi;map:69F52D9E+24,A644F59E+32,B3A16E35+224	21	04040400				game_table
-Banca de Bebidas Barra Rosa	2045.5	-262.6	4.8	C4C3656A	poi;map:69F52D9E+24	21	04040400				game_table
+Banca de Bebidas Barra Rosa	2045.5	-262.6	4.8	C4C3656A	poi;map:69F52D9E+24,E5CA5FC6+224	21	04040400				game_table
 Banca de amendoim cozido	-2748.7	784.0	4.5	04DDDF2C	poi;map:4B893432+24	21	04040400				game_table
 Banca de amendoim cozido	-2774.1	7324.8	71.0	48A95112	poi;map:48A95112+224,4B893432+24	21	04040400				game_table
 Banca de amendoim cozido	-2958.9	-3254.9	9.9	E12D0F68	poi;map:DEE02FFE+224	21	04040400				game_table
@@ -117,7 +117,7 @@ Endzone - Ocean Beach	1580.7	220.6	15.0	03506874	poi;map:69F52D9E+24	24	04040400
 Eris	-187.1	379.6	27.0	DBDEFD6C	poi;map:69F52D9E+24	21	04040400				game_file
 Famosa Hamburgueria Cody's - Ambrosia	-2320.3	3796.9	26.0	D3E7F1E2	poi;map:C121CF0B+224	21	04040400				game_table
 Famosa Hamburgueria Cody's - Gellhorn	-7389.1	2202.5	5.0	FE3961F6	poi	21	04040400				game_table
-Fate's Brew	1730.6	-144.6	4.1	FD706141	place;poi;map:69F52D9E+24	21	04040400				game_file
+Fate's Brew	1730.6	-144.6	4.1	FD706141	place;poi;map:69F52D9E+24,E5CA5FC6+224	21	04040400				game_file
 Ferruccio Tucci - Areias Poentes	-181.1	4047.6	6.7	59907ECE	poi;map:69F52D9E+24,CF647986+224	21	04040400				game_file
 Ferruccio Tucci - Capri	-6934.0	368.6	12.1	B9696E72	place;poi;map:217F8B1A+224,403E50E9+32,69F52D9E+24	21	04040400				game_file
 Ferruccio Tucci - Distrito Decor	-252.7	2211.6	3.0	9717E189	place;poi;map:69F52D9E+24	21	04040400				game_file
@@ -128,7 +128,7 @@ Fresco	-335.4	1734.6	3.0	CC31DDA4	place;poi;map:130F4605+64,69F52D9E+24,DD118BDA
 Gator Shack	-5558.1	-1453.5	40.3	00BE4C69	place;poi;map:69F52D9E+24,71600328+224,C1D4E895+64	21	04040400				game_file
 Gelato Soy Boy	-257.5	1820.2	3.4	8BD907E9	poi	21	04040400				game_table
 Grill e Bar Grill Seekers	-6573.9	3759.6	7.4	8AB42149	poi;map:2A51293D+24	21	04040400				game_table
-Grubbies	1742.8	-144.8	4.2	11D46A89	place;poi;map:69F52D9E+24	21	04040400				game_file
+Grubbies	1742.8	-144.8	4.2	11D46A89	place;poi;map:69F52D9E+24,E5CA5FC6+224	21	04040400				game_file
 Hambúrguer Vegano Plantfaced	1497.3	856.0	4.9	863D1E71	poi;map:2A51293D+24,9DB8DBD4+224	21	04040400				game_table
 Hank's Waffles	-6190.0	4527.5	15.5	04CEDA3C	place;poi;map:298940EA+1600,4CB2501F+32,F836F261+224	21	04040400				game_file
 Health, Self & Happiness	-1320.7	2895.3	11.4	2187C7D1	place;poi;map:69F52D9E+24,A65D934F+224	21	04040400				game_file
@@ -159,7 +159,7 @@ Loja de Conveniência Poppers	-4931.3	-3426.8	1.2	7F6F79AD	place;poi;map:2A51293
 Los Bollos - Peacock Bay	-1221.4	-1812.4	3.9	89319FD0	place;poi;map:01066C5A+224,69F52D9E+24	21	04040400				game_file
 Los Bollos - Tequesta	-1162.2	-1192.5	3.0	0EC3D8A4	place;poi;map:01066C5A+224,2A51293D+24	21	04040400				game_file
 Lovemunch	-222.7	-71.4	3.3	38971A44	place;poi;map:2A51293D+24,DB047B4E+224	21	04040400				game_file
-Lucciano's	1548.0	-183.1	3.7	97470E64	poi;map:69F52D9E+24	21	04040400				game_table
+Lucciano's	1548.0	-183.1	3.7	97470E64	poi;map:69F52D9E+24,E5CA5FC6+224	21	04040400				game_table
 Lucky Longhorn	-1604.0	-1947.5	4.0	FC6EE4FE	poi;map:2A51293D+24	21	04040400				game_table
 Marbles - Ambrosia	-3087.3	4307.5	25.6	3F25A897	poi;map:4CB2501F+32,C121CF0B+224	21	04040400				game_file
 Marbles - Centro	-282.7	94.1	3.8	08891D21	poi;map:2A51293D+24,DB047B4E+224	21	04040400				game_file
@@ -176,7 +176,7 @@ Mercado Xero - Ambrosia	-2659.5	4158.6	24.3	59E0DB98	place;poi;map:2A51293D+24,C
 Mercado Xero - Capri	-6536.3	-183.8	8.4	1BBCB6F3	place;poi;map:217F8B1A+224,2A51293D+24,B1B87B00+32	21	04040400				game_file
 Mercado de Frutas Elena's	-2883.3	758.7	3.7	A33A92A7	poi;map:4B893432+24,B3A16E35+224	21	04040400				game_table
 Mercearia Vortex & Percy's	-3267.1	4253.5	31.1	972082E9	place;poi;map:2A51293D+24,FABAD491+224	21	04040400				game_table
-Merry Berry	1916.7	-499.7	4.6	1C76F73B	poi;map:2A51293D+24	21	04040400				game_table
+Merry Berry	1916.7	-499.7	4.6	1C76F73B	poi;map:2A51293D+24,E5CA5FC6+224	21	04040400				game_table
 Mezzasega Espresso - Areias Poentes	-204.9	3975.6	6.2	35998955	poi;map:69F52D9E+24,CF647986+224	21	04040400				game_file
 Mezzasega Espresso - Capri	-6798.5	371.9	9.5	039255CF	place;poi;map:217F8B1A+224,69F52D9E+24,A644F59E+32	21	04040400				game_file
 Mezzasega Espresso - Distrito Decor	-344.7	2086.4	3.0	420D80EE	place;poi;map:2D6A1FB6+224,69F52D9E+24	21	04040400				game_file
@@ -184,15 +184,15 @@ Mezzasega Espresso - Ocean Beach	1592.9	1314.3	3.0	20C6C798	place;poi;map:69F52D
 Mezzasega Espresso - Tequesta	-899.0	-1087.4	7.7	3BC24496	place;poi;map:01066C5A+224,2A51293D+24	21	04040400				game_file
 Milk King - Areias Poentes	-180.7	4007.2	5.7	4464A6EB	poi;map:69F52D9E+24,CF647986+224	21	04040400				game_file
 Milk King - Centro	-203.5	-86.0	8.3	A644F59E	place;poi;map:14D08AFA+224,69F52D9E+24	21	04040400				game_file
-Milk King - Ocean Beach	1630.1	302.8	3.0	818A8FB6	place;poi;map:69F52D9E+24	24	04040400				game_file
+Milk King - Ocean Beach	1630.1	302.8	3.0	818A8FB6	place;poi;map:49D570EE+224,69F52D9E+24	24	04040400				game_file
 Milk King - Ocean Beach	1821.9	1348.6	4.0	7DC408C9	place;poi;map:69F52D9E+24	21	04040400				game_file
-Milk King - Ocean Beach	1922.3	-175.1	2.5	AC47FDC5	poi;map:69F52D9E+24	21	04040400				game_file
+Milk King - Ocean Beach	1922.3	-175.1	2.5	AC47FDC5	poi;map:49D570EE+224,69F52D9E+24	21	04040400				game_file
 Milk King - Peacock Bay	-1265.3	-1653.7	8.1	DF99360C	place;poi;map:01066C5A+224,69F52D9E+24	21	04040400				game_file
-Mojito Mae's	421.1	-1959.1	5.6	4833FB7D	poi;map:69F52D9E+24	21	04040400				game_table
+Mojito Mae's	421.1	-1959.1	5.6	4833FB7D	place;poi;map:4D228969+32,69F52D9E+24	21	04040400				game_table
 Nola - Capri	-6892.0	273.0	17.6	044C3C63	place;poi;map:217F8B1A+224,69F52D9E+24	21	04040400				game_file
 Nola - Distrito Decor	-243.8	2176.3	3.0	13C92460	poi;map:69F52D9E+24,7EB6A348+224	21	04040400				game_file
 Nola - Ocean Beach	1666.9	1321.6	6.0	F1133594	place;poi;map:69F52D9E+24	21	04040400				game_file
-Nola - Ocean Beach	1752.9	-143.6	4.0	15A46DC3	poi;map:69F52D9E+24	21	04040400				game_file
+Nola - Ocean Beach	1752.9	-143.6	4.0	15A46DC3	poi;map:49D570EE+224,69F52D9E+24	21	04040400				game_file
 Nola - Peacock Bay	-1303.4	-1634.4	8.2	403E50E9	poi;map:01066C5A+224,403E50E9+32,69F52D9E+24	21	04040400				game_file
 Padaria Janet's	-6829.6	255.8	12.3	F3FF6219	poi;map:217F8B1A+224,2A51293D+24	21	04040400				game_table
 Padaria Robinson's	-300.2	2298.9	3.5	7EB6A348	place;poi;map:69F52D9E+24,7EB6A348+224	21	04040400				game_file
@@ -211,7 +211,7 @@ Pollo Diablo - Areias Poentes	-2769.8	4130.1	24.0	973C2C49	poi	21	04040400				ga
 Pollo Diablo - Centro	-217.0	-39.8	4.0	3A127545	poi;map:2A51293D+24,3A127545+80,DB047B4E+224	21	04040400				game_file
 Pollo Diablo - Hamlet	-2349.0	-3264.9	11.5	69F05D99	place;poi;map:4CB2501F+32,DEE02FFE+224	21	04040400				game_file
 Pollo Diablo - Millport	-1388.4	6437.4	43.0	09A89ABC	poi;map:4CB2501F+32	21	04040400				game_table
-Pollo Diablo - Ocean Beach	1641.4	275.7	3.7	B11F8471	place;poi;map:4CB2501F+32	24	04040400				game_file
+Pollo Diablo - Ocean Beach	1641.4	275.7	3.7	B11F8471	place;poi;map:49D570EE+224,4CB2501F+32	24	04040400				game_file
 Posto de gasolina da Loja Rural de Emerald Springs	-5765.9	6619.7	16.1	6D8766A4	poi;map:2A51293D+24	21	04040400				game_table
 Posto de gasolina do Centro Automotivo Emilio's	-1090.5	721.1	5.3	C9790135	place;poi;map:2A51293D+24	21	04040400				game_table
 Produtos Agrícolas Antonio	-2762.1	769.1	3.8	57D2FD51	poi;map:4B893432+24	21	04040400				game_table
@@ -220,10 +220,10 @@ Pães Torreri - Centro	-340.1	231.5	3.3	F01BC191	place;poi;map:2A51293D+24	21	04
 Pães Torreri - Centro	-897.1	97.9	2.9	077428A0	place;poi;map:2A51293D+24	21	04040400				game_file
 Pães Torreri - Ocean Beach	1413.7	1272.6	3.0	9DB8DBD4	place;poi;map:69F52D9E+24,A644F59E+32	21	04040400				game_file
 Queen's Cream	-5223.8	-3453.3	5.0	2F3FC0D5	poi;map:2A51293D+24	21	04040400				game_table
-Quiosque de Coquetéis Romeo Cole	2018.4	-70.7	2.7	FF37176B	poi;map:69F52D9E+24	21	04040400				game_table
+Quiosque de Coquetéis Romeo Cole	2018.4	-70.7	2.7	FF37176B	poi;map:49D570EE+224,69F52D9E+24	21	04040400				game_table
 Quiosque de Pranchas Knick Knack	-268.7	-49.3	3.0	8A812FB9	poi;map:594426CA+224,B57115FE+24	21	04040400				game_file
 Quiosque de merchandise do Clube de Lama Caipiração	-4774.5	4433.3	14.9	6A4C2D08	poi;map:4B893432+24	21	04040400				game_file
-Quiosque de sucos - Ocean Beach	2134.2	-35.2	2.9	BDB2B6BE	poi	21	04040400				game_table
+Quiosque de sucos - Ocean Beach	2134.2	-35.2	2.9	BDB2B6BE	poi;map:E5CA5FC6+224	21	04040400				game_table
 RON Stop'n'Snack - Bayside	-69.1	1919.1	3.2	DA987E69	place;poi;shop;map:47056B70+24,69F52D9E+24,B1B87B00+32	24	04040400	convenience		09CBD760	game_file
 Restaurante Chez Lovelie	-1246.0	1185.5	4.9	0993B464	place;poi;map:155ACC78+224,69F52D9E+24	21	04040400				game_file
 Restaurante El Rincón Notorio	-1181.6	11.2	1.2	C4CF404B	place;poi;map:4D228969+32,69F52D9E+24,D4764CC9+224	21	04040400				game_table
@@ -255,7 +255,7 @@ Taco Bomb - Gellhorn	-5248.1	3513.3	65.2	4CB2501F	poi;map:4CB2501F+32	21	0404040
 Taco Bomb - West Kalaga	-4241.9	7171.4	65.8	D6237945	poi;map:48A95112+224,4CB2501F+32	21	04040400				game_table
 Taco Jonudo	1734.7	1054.1	4.7	192F1295	place;poi;map:69F52D9E+24,AB63E500+64	21	04040400				game_file
 Tasty Temaki - Areias Poentes	-205.1	3998.7	5.9	B98B913F	poi;map:69F52D9E+24	21	04040400				game_file
-Tasty Temaki - Ocean Beach	1637.4	300.6	3.0	0A1D014E	place;poi;map:69F52D9E+24	24	04040400				game_file
+Tasty Temaki - Ocean Beach	1637.4	300.6	3.0	0A1D014E	place;poi;map:69F52D9E+24,E5CA5FC6+224	24	04040400				game_file
 Tasty Temaki - Tequesta	-911.7	-1074.5	2.7	71129BD7	place;poi;map:01066C5A+224,2A51293D+24	21	04040400				game_file
 Tenda de grelhados do Clube de Lama Caipiração	-3769.7	4909.1	18.6	3B777688	poi;map:1F7B4C0C+336,2A51293D+24	21	04040400				game_table
 Tenda de grelhados do Clube de Lama Caipiração	-4092.1	4710.9	32.6	536A517B	poi;map:1F7B4C0C+336,2A51293D+24	21	04040400				game_table

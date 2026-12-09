@@ -8,7 +8,7 @@ CBH - Rota 2	-3133.8	-3431.6	9.2	1D4B5FA2	poi;map:90BB8F51+24	18	0A0A0A02				gam
 Campo de golfe Leaf Links	763.9	2308.8	8.5	51002680	poi	18	05050500				game_table
 Campo de golfe Monte Hailes	-1137.4	5274.2	35.0	7D5DBFF4	poi	18	05050503				game_table
 Capri	-4377.8	-1893.2	22.7	10BB0886	map:84A80D87+96						unchecked
-Capri	-6477.0	489.9	9.6	0112749F	poi;map:C6B06619+24	18	05050512				game_table
+Capri	-6477.0	489.9	9.6	0112749F	place;poi;map:C6B06619+24	18	05050512				game_table
 Center	-1585.4	-167.4	16.7	31F4AE82	map:31F4AE82+96						unchecked
 Center	-2146.2	-776.7	18.1	31F4AE82	map:31F4AE82+96						near_game_location
 Central	-2208.1	149.9	15.1	9A82F920	map:31F4AE82+96						unchecked
@@ -52,7 +52,7 @@ Disparada no lodo	-4121.0	4473.7	56.0	7775C99E	poi;map:F9A64E09+24	18	0A0A0A02		
 Disputa aterrada	-4116.1	4476.9	56.7	F9A64E09	poi;map:F9A64E09+24	18	0A0A0A02				game_table
 Draper Island	-7412.7	5068.4	6.3	AA003741	poi;map:C6B06619+24	18	05050512				game_table
 Encosta da montanha	-3137.5	6953.7	141.5	87F8C287	poi;map:90BB8F51+24	18	0A0A0A02				game_table
-Estádio Manatees	-1545.3	-209.5	21.9	E5DC6721	map:84A80D87+96						near_game_location
+Estádio Manatees	-1545.3	-209.5	21.9	E5DC6721	map:10BB0886+48,84A80D87+96						near_game_location
 Forma de 8	-3021.3	4713.1	23.2	90BB8F51	poi;map:90BB8F51+24	18	0A0A0A00				game_table
 Ganhe dinheiro no Circuito Boone	-3133.0	-3430.2	9.1	1E90622C	poi;map:90BB8F51+24	18	0A0A0A02				game_table
 Gellhorn	-1540.5	1195.4	19.7	327F87FA	map:31F4AE82+96						unchecked
@@ -80,7 +80,7 @@ Griffin - Estande de vila - Intermediário	-2503.7	1457.0	5.5	93B277A0	poi	18	04
 Hamlet	-2237.9	-3328.7	11.5	A412BAA1	poi;map:C6B06619+24	18	05050512				game_table
 La Perle	-637.0	1944.5	2.4	2B7C98DD	poi;map:ED11F1E5+24	18	05050512				game_table
 Lama até o pescoço	-4239.8	4356.4	59.1	ED3BB534	poi;map:90BB8F51+24	18	0A0A0A02				game_table
-Manatees	-1545.3	-209.5	21.9	9CB35E85	map:31F4AE82+96						near_game_location
+Manatees	-1545.3	-209.5	21.9	9CB35E85	map:10BB0886+48b,31F4AE82+96						near_game_location
 Meditação da areia suave	-8691.6	1085.7	1.4	801FD042	poi	18	0A0A0A00				game_table
 Meditação da pedra desgastada	-4354.1	1978.2	7.4	1FF61108	poi	18	0A0A0A00				game_table
 Meditação do cânion	-5179.4	5097.2	67.2	15187901	poi	18	0A0A0A00				game_table
@@ -135,7 +135,7 @@ Tour da fazenda	-3898.9	2831.6	33.4	F1D3963F	poi;map:90BB8F51+24	18	0A0A0A02				
 Tour do golfe	-6145.0	4509.2	14.7	5425FBEC	poi;map:90BB8F51+24	18	0A0A0A02				game_table
 Tour do mural	-562.7	670.2	2.3	FAF1118A	poi;map:F9A64E09+24	18	0A0A0A02				game_table
 Troncos e toras	-1310.3	7021.6	27.6	5F0711B2	poi;map:90BB8F51+24	18	0A0A0A02				game_table
-Vice Beach	1352.7	2245.7	6.0	99CB7E2C	poi;map:C6B06619+24,D593DC9E+336	18	05050512				game_table
+Vice Beach	1352.7	2245.7	6.0	99CB7E2C	place;poi;map:C6B06619+24,D593DC9E+336	18	05050512				game_table
 Vice City Airport Central	-2208.1	149.9	15.1	C32264BB	map:84A80D87+96						unchecked
 Vice Civic Center	-1585.4	-167.4	16.7	84A80D87	map:84A80D87+96						unchecked
 Vice Civic Center	-2146.2	-776.7	18.1	84A80D87	map:84A80D87+96						near_game_location

@@ -15,7 +15,6 @@ name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id	posit
 Academia	-1018.2	-996.2	36.8	7AE756E4	map:66DB6F9D+4032b						near_game_location
 Academia	-1039.1	-1260.2	41.6	7AE756E4	map:647E18D2+2688						near_game_location
 Academia	-1435.6	-1346.0	15.0	7AE756E4	map:6A1DF6AB+336b						near_game_location
-Academia	-2005.6	-5708.4	2.9	7AE756E4	map:122055A2+336						near_game_location
 Academia	-4003.5	5715.5	90.7	7AE756E4	map:F375E1F2+336						near_game_location
 Academia	-4042.2	7178.5	65.8	7AE756E4	map:944E8C34+1008b						near_game_location
 Academia	-4113.0	-2473.4	22.9	7AE756E4	map:F375E1F2+336						near_game_location
@@ -42,6 +41,8 @@ Aeroporto Internacional de Vice City	-2218.3	-772.0	21.0	6E063C74	place						gam
 Aeroporto de Vice City, 2853	-1715.8	-1020.1	2.8	B52A7CEA	place;map:B52A7CEA+64						game_table
 Afiliação da Academia Vice Seven	-1018.4	-996.0	36.5	BBFFDDFA	map:6E3AFEA0+3584						near_game_location
 Aichi	1470.9	2609.4	4.6	2D565CC1	place;map:2D565CC1+64						game_table
+Airport	-1563.5	-194.2	16.7	C8E42E65	map:10BB0886+48b						near_game_location
+Airport	-7298.3	4858.5	8.0	C8E42E65	map:10BB0886+48b						unchecked
 Ajude o Jason no hotel antigo	-6808.9	3962.1	4.7	B0DBC094	map:B86E5F9B+4032						near_game_location
 Albany	-2638.2	855.4	2.5	82F99CAA	map:C3FC38E7+2016						near_game_location
 Albany	-2768.9	785.2	4.6	82F99CAA	map:849B1D6F+2016						near_game_location
@@ -68,9 +69,11 @@ Alto-falante	-2768.9	785.2	4.6	CAA8A322	map:647E18D2+1008						near_game_locatio
 Alto-falante	-3382.0	2816.4	13.5	CAA8A322	map:647E18D2+2688						near_game_location
 Alto-falante	-3993.8	2124.1	6.4	CAA8A322	map:6A226E4E+4032						near_game_location
 Alto-falante	-4184.7	-3271.1	5.4	CAA8A322	map:93B89D7C+1680						unchecked
-Alto-falante	-4394.2	227.9	11.2	CAA8A322	map:647E18D2+1008						near_game_location
+Alto-falante	-4193.2	-3612.6	-7.5	CAA8A322	map:3B82B0C7+3696						near_game_location
+Alto-falante	-4394.2	227.9	11.2	CAA8A322	map:849B1D6F+4032						near_game_location
 Alto-falante	-483.8	-5260.0	0.0	CAA8A322	map:6A226E4E+672						unchecked
 Alto-falante	-4980.0	-3442.7	3.9	CAA8A322	map:F33EC03A+3024						near_game_location
+Alto-falante	-67.3	1917.5	3.7	CAA8A322	map:647E18D2+3360						near_game_location
 Alto-falante	-6860.2	543.3	4.0	CAA8A322	map:40523E2E+672						near_game_location
 Alto-falante	-712.6	1146.7	5.0	CAA8A322	map:0EA44FED+2352b						near_game_location
 Alto-falante	1590.1	298.5	3.2	CAA8A322	map:6A1DF6AB+336						near_game_location
@@ -120,6 +123,7 @@ Assalte a Casa de Empeño	1773.6	1020.8	4.5	03FBDED1	map:B36C8845+2464						near
 August Lamar	-6852.6	113.6	12.2	1D3BED0C	place						game_table
 Aunt Zola's	-941.2	1307.3	4.0	E6CC5DC4	place;map:AB63E500+64						game_table
 Autolocadora	-1610.9	385.4	4.1	9FB3E473	map:40523E2E+672						near_game_location
+Autolocadora	-416.8	1771.6	3.1	0605EE31	map:7FF8CC47+336						near_game_location
 Autolocadora	635.9	3782.9	5.4	0605EE31	map:849B1D6F+2016						unchecked
 Autopeças FUPO	-1374.3	-1230.8	3.7	52487483	place;map:FA6AFE13+64						game_table
 Autopeças Superior	-1132.7	730.6	4.7	D71DB5E7	place;map:036739CC+128						game_table
@@ -164,9 +168,12 @@ Bar	-1081.1	-896.5	3.8	7602FCD1	map:C3FC38E7+1344						near_game_location
 Bar	-1091.3	-1385.4	4.5	7602FCD1	map:6A1DF6AB+2688						near_game_location
 Bar	-1179.8	15.5	2.0	944EC65D	map:40523E2E+672,6A226E4E+1344						near_game_location
 Bar	-1215.8	-124.3	3.5	7602FCD1	map:6A1DF6AB+2688						near_game_location
+Bar	-1251.1	1185.8	4.9	DA590E4C	map:E5981006+336b						near_game_location
 Bar	-1273.1	-1630.6	8.8	7602FCD1	map:66DB6F9D+4032b						near_game_location
 Bar	-1388.3	2872.6	11.4	7602FCD1	map:F375E1F2+336						near_game_location
 Bar	-169.5	615.0	3.8	7602FCD1	map:66DB6F9D+4032						near_game_location
+Bar	-1750.0	16.2	3.6	DA590E4C	map:9EB155FE+336bbbb						unchecked
+Bar	-1882.2	7995.7	3.4	7602FCD1	map:6A226E4E+3024bbb						near_game_location
 Bar	-204.0	-87.5	8.5	944EC65D	map:B1CF5B6C+1344						near_game_location
 Bar	-209.4	449.1	15.0	7602FCD1	map:647E18D2+2688,66DB6F9D+4032						near_game_location
 Bar	-2296.4	394.9	3.6	7602FCD1	map:6A226E4E+3360b						near_game_location
@@ -177,6 +184,7 @@ Bar	-2530.1	-5715.6	3.5	7602FCD1	map:647E18D2+2688						near_game_location
 Bar	-2559.4	-3367.5	9.4	944EC65D	map:6A226E4E+672						near_game_location
 Bar	-2601.8	-3889.0	3.0	7602FCD1	map:647E18D2+2688						near_game_location
 Bar	-267.0	-528.9	23.3	7602FCD1	map:C3FC38E7+2016						near_game_location
+Bar	-2677.4	3248.9	14.0	DA590E4C	map:59DE5C6C+336						near_game_location
 Bar	-3311.7	-6593.4	4.1	7602FCD1	map:66DB6F9D+4032						near_game_location
 Bar	-363.5	1736.9	3.9	7602FCD1	map:647E18D2+2688						near_game_location
 Bar	-3986.7	2123.4	7.2	7602FCD1	map:6A1DF6AB+4032						near_game_location
@@ -196,19 +204,27 @@ Bar	1466.9	1338.8	44.1	7602FCD1	map:647E18D2+2688						near_game_location
 Bar	1939.7	489.9	6.2	7602FCD1	map:66DB6F9D+4032b						near_game_location
 Bar	1942.5	642.2	4.7	7602FCD1	map:C3FC38E7+2016						near_game_location
 Bar	1958.2	667.7	21.4	7602FCD1	map:66DB6F9D+4032						near_game_location
-Bar	1965.3	1858.0	6.8	7602FCD1	map:647E18D2+2688						near_game_location
+Bar	1965.3	1858.0	6.8	7602FCD1	map:647E18D2+2688,647E18D2+3360						near_game_location
 Bar	1978.8	807.5	5.8	7602FCD1	map:647E18D2+2688,6A1DF6AB+4032						near_game_location
 Bar	2012.4	-86.2	3.5	7602FCD1	map:647E18D2+2688						near_game_location
 Bar	2089.1	1151.6	7.0	7602FCD1	map:6A1DF6AB+2688						near_game_location
+Bar	402.0	-1938.1	4.6	7602FCD1	map:E5981006+336b						near_game_location
 Bar	466.3	219.5	3.1	7602FCD1	map:66DB6F9D+4032						near_game_location
+Bar	676.5	-476.7	5.1	DA590E4C	map:7FF8CC47+336						unchecked
+Bar Arcadian	-828.2	-801.8	22.2	1A59FBD7	map:9EB155FE+336bbbbb						near_game_location
+Bar Interno Açaí Dreams	1971.5	-305.4	130.6	A686A8F1	map:49D570EE+224						game_file
+Bar Tamarro	-452.0	1773.4	3.6	FEDE7F1D	place						game_table
 Bar de Champanhe Condomínio Aurum	-706.9	-840.5	121.9	CD5729CB	map:01066C5A+224						checked_table
 Bar de Champanhe Crimson Palms	1636.6	2562.6	15.5	A9E96B59	map:94CF4125+224						checked_table
+Bar de Champanhe Crystal Beach Club	2024.2	50.5	3.1	B1A6A67C	map:E5CA5FC6+224						checked_table
 Bar de Champanhe Grand Majestic	-1033.6	-1240.9	39.6	C9F639BB	map:01066C5A+224						checked_table
 Bar de Champanhe Haymarket	1245.6	510.8	14.1	E1182C5A	map:9DB8DBD4+224						checked_table
+Bar de Champanhe Hotel Anabelle	1741.5	-224.1	11.8	FAF10E3F	map:49D570EE+224						checked_table
 Bar de Champanhe Hotel Bello	-6740.4	261.5	15.8	287D8848	map:217F8B1A+224						checked_table
 Bar de Champanhe Hotel X	-1794.3	-501.3	2.9	EEF7289E	map:FC6EE4FE+224						checked_table
 Bar de Champanhe Leonida Point	-483.1	-248.5	24.9	FBBCC305	map:DB047B4E+224						checked_table
 Bar de Champanhe Maison Estaque	1736.0	2393.1	7.5	94CF4125	map:94CF4125+224						checked_table
+Bar de Champanhe Positano Towers	1783.9	-238.0	10.8	49D570EE	map:49D570EE+224						checked_table
 Bar de Champanhe Tequesta Tides	-490.4	-815.7	41.5	2CD1559D	map:01066C5A+224						checked_table
 Bar e Piscina Apartamentos Beach Rose	1264.4	703.4	4.0	6E3AFEA0	map:9263F619+224						checked_table
 Bar e Piscina Apartamentos Beach Rose	1319.9	733.7	6.6	44EBFCF3	map:90F7D04D+224						checked_table
@@ -222,7 +238,10 @@ Bar no Terraço The Emerald	1691.4	1049.9	24.7	B1AED06B	map:90F7D04D+224						ch
 Bar no Terraço Vesper	-765.1	-1065.6	44.8	6AB105D5	map:01066C5A+224						checked_table
 Barbearia	-1058.5	150.7	3.4	93B89D7C	map:66DB6F9D+4032b						near_game_location
 Barbearia	-1214.1	1129.7	5.4	93B89D7C	map:93B89D7C+1344						near_game_location
+Barbearia	-1235.9	2896.5	11.7	93B89D7C	map:3B82B0C7+3696						near_game_location
+Barbearia	-1305.6	814.1	6.8	93B89D7C	map:881D1193+4032bbbb						near_game_location
 Barbearia	-2005.0	-5333.0	6.4	93B89D7C	map:944E8C34+2016						near_game_location
+Barbearia	-2062.4	-2107.2	6.0	93B89D7C	map:881D1193+4032bbb						near_game_location
 Barbearia	-2577.4	-3552.1	9.5	93B89D7C	map:647E18D2+2688						near_game_location
 Barbearia	-2775.7	4334.5	23.5	93B89D7C	map:66DB6F9D+4032						near_game_location
 Barbearia	-2798.7	-6295.1	5.7	93B89D7C	map:122055A2+336						near_game_location
@@ -256,6 +275,7 @@ Basic Beach - Washington Beach	2130.5	1830.4	2.2	AD999AFF	map:94CF4125+224						
 Bayou	-1195.2	-1715.1	4.6	00577593	place						game_table
 Baú do tesouro	-1015.0	164.4	1.5	B1CF5B6C	map:F375E1F2+336						near_game_location
 Baú do tesouro	-1125.1	1318.7	6.5	B1CF5B6C	map:6A226E4E+672						near_game_location
+Baú do tesouro	-1157.9	-134.5	2.5	B1CF5B6C	map:C3FC38E7+672						near_game_location
 Baú do tesouro	-2620.0	-7158.8	0.0	B1CF5B6C	map:40523E2E+672						unchecked
 Baú do tesouro	-2662.4	-6094.1	5.2	B1CF5B6C	map:31E11456+2016						near_game_location
 Baú do tesouro	-3246.8	-7491.2	0.0	B1CF5B6C	map:657D1C6D+336						unchecked
@@ -316,14 +336,19 @@ Caixa eletrônico	-1304.8	2537.2	11.4	B3A91E6D	map:84B5D2CC+672						near_game_l
 Caixa eletrônico	-1339.4	538.6	3.0	B3A91E6D	map:B3A91E6D+3024						near_game_location
 Caixa eletrônico	-1584.6	-2278.2	4.9	B3A91E6D	map:9717E189+336						unchecked
 Caixa eletrônico	-1706.7	-1782.3	6.6	B3A91E6D	map:C21698B4+336						near_game_location
+Caixa eletrônico	-1764.1	-2217.3	8.5	B3A91E6D	map:849B1D6F+3360						near_game_location
 Caixa eletrônico	-1956.2	-2461.2	4.8	B3A91E6D	map:6E46AB3B+336bbb						checked_table
 Caixa eletrônico	-1977.0	187.2	3.4	B3A91E6D	map:1F7B4C0C+336						near_game_location
 Caixa eletrônico	-2766.2	4376.3	23.2	B3A91E6D	map:505C423A+336b						near_game_location
+Caixa eletrônico	-2768.9	785.2	4.6	B3A91E6D	map:9EB155FE+336bbbb						near_game_location
 Caixa eletrônico	-2802.2	8060.8	5.8	B3A91E6D	map:944E8C34+1008b						near_game_location
 Caixa eletrônico	-3222.2	1437.3	4.5	B3A91E6D	map:2ED3E69D+336						checked_table
 Caixa eletrônico	-366.3	1723.0	3.0	B3A91E6D	map:647E18D2+2688						near_game_location
+Caixa eletrônico	-3759.9	2948.3	30.0	B3A91E6D	map:403E50E9+336b						near_game_location
 Caixa eletrônico	-396.9	1264.1	3.0	B3A91E6D	map:B3A91E6D+336b						near_game_location
+Caixa eletrônico	-3993.8	2124.1	6.4	B3A91E6D	map:881D1193+4032bbb						near_game_location
 Caixa eletrônico	-4048.4	-3130.5	7.3	B3A91E6D	map:6039C5EC+1008						near_game_location
+Caixa eletrônico	-4245.9	7192.3	66.0	B3A91E6D	map:9EB155FE+336bbbb						near_game_location
 Caixa eletrônico	-4836.8	-3373.9	3.2	B3A91E6D	map:9EB155FE+336bbbb						near_game_location
 Caixa eletrônico	-5305.5	3500.1	70.2	B3A91E6D	map:944E8C34+1008b						near_game_location
 Caixa eletrônico	-6356.5	3522.6	6.8	B3A91E6D	map:AF3BC026+336						checked_table
@@ -333,7 +358,9 @@ Caixa eletrônico	-6931.7	291.6	13.4	B3A91E6D	map:8F0B7B84+336						near_game_lo
 Caixa eletrônico	-7011.4	247.3	11.7	B3A91E6D	map:B5191682+336bbb						near_game_location
 Caixa eletrônico	-712.0	1161.5	3.2	B3A91E6D	map:45BB24F9+336						near_game_location
 Caixa eletrônico	-854.8	88.0	3.4	B3A91E6D	map:8F0B7B84+336b						near_game_location
+Caixa eletrônico	-916.3	-1219.6	13.0	B3A91E6D	map:B3A91E6D+3024						near_game_location
 Caixa eletrônico	1376.9	2462.8	3.2	B3A91E6D	map:505C423A+336b						unchecked
+Caixa eletrônico	689.8	-546.0	5.7	B3A91E6D	map:CAB5885E+336b						near_game_location
 Caixa eletrônico	935.9	2898.4	7.4	B3A91E6D	map:9717E189+336						near_game_location
 Calique	1903.0	811.1	4.1	4BE71B7E	place;map:198FC37A+64						game_table
 Callus	-212.8	2240.1	3.3	F92B0358	place						game_table
@@ -357,9 +384,10 @@ Capítulo Final	-821.3	-972.0	3.0	41E65AA9	map:6A1DF6AB+2016						near_game_loca
 Carcaça de animal	-2691.1	7683.8	57.2	A9B46BF6	map:505C423A+336b						unchecked
 Caribbean Cuisine	-1376.3	439.4	2.4	592B6396	place;map:592B6396+64						game_table
 Carpintaria Samuel's	-960.0	1126.5	4.6	C16509E7	place;map:A5164F77+64bb						game_table
-Carregador de veículo elétrico	-1212.5	132.3	1.4	9E25E68D	map:B1CF5B6C+1344						near_game_location
+Carregador de veículo elétrico	-1165.2	219.4	2.9	CE6DDD82	map:CAB5885E+336						near_game_location
 Carregador de veículo elétrico	-4048.4	-3130.5	7.3	9E25E68D	map:CAA8A322+2352						near_game_location
 Carregador de veículo elétrico	-4083.5	7191.3	65.7	9E25E68D	map:944E8C34+1008b						near_game_location
+Carregador de veículo elétrico	-6436.5	3059.5	11.5	9E25E68D	map:51B0943E+3024						near_game_location
 Carregador de veículo elétrico	-6593.1	3577.3	5.5	CF03A89D	map:814F47AF+336						checked_table
 Carregador de veículo elétrico	-6846.7	166.2	13.2	7708214C	map:8F0B7B84+336						near_game_location
 Carregador de veículo elétrico	-793.9	2938.0	8.6	9E25E68D	map:84B5D2CC+672						near_game_location
@@ -377,6 +405,7 @@ Casa suspensa dos Kingfishers	79.0	-3049.0	2.4	16D9B47B	place;map:70BC3BF3+64			
 Cassino de Vice City	-107.5	3136.7	3.0	7591B8FF	place						game_table
 Catalan Boulevard - N	-425.4	1309.8	2.8	439DD858	map:45BB24F9+336						near_game_location
 Celeiro abandonado	-2206.0	6019.7	71.5	E1FAFED9	place						game_table
+Center	-6527.0	505.8	15.7	31F4AE82	map:10BB0886+48b						near_game_location
 Central de Vale Pelican	-3815.3	-2650.4	14.0	EA0800A8	place;map:8122C3B6+64						game_table
 Central do Aeroporto de Vice City	-1576.7	-277.4	18.7	C21698B4	map:C21698B4+336						unchecked
 Central dos Grassrivers	-2531.3	-4598.6	2.7	2A178AAA	place;map:8122C3B6+64						game_table
@@ -424,11 +453,14 @@ Clube de Lama: desafio de corrida no pântano	-1977.0	187.2	3.4	AE979184	map:7FE
 Clube de Lama: desafio de corrida no pântano	-2677.4	3248.9	14.0	AE979184	map:4FDC4A20+336						near_game_location
 Clube de Lama: desafio de prova de tempo	-1133.0	395.1	8.0	65AC0C8E	map:7FEC961B+336						near_game_location
 Clube de Lama: desafio de prova de tempo	-2676.3	3248.9	12.8	65AC0C8E	map:7FEC961B+336						near_game_location
+Clube de Lama: desafio de prova de tempo	-2820.4	719.5	5.1	65AC0C8E	map:849B1D6F+3024b,93B89D7C+1344b						near_game_location
 Clube de Lama: desafio de prova de tempo	-3634.8	750.0	5.1	65AC0C8E	map:647E18D2+2688						near_game_location
 Clube de Lama: desafio de prova de tempo	-3724.5	4967.2	15.4	65AC0C8E	map:4FDC4A20+336						unchecked
 Clube de Lama: desafio de prova de tempo	-3752.2	4873.1	15.3	65AC0C8E	map:4FDC4A20+336						near_game_location
+Clube de Lama: desafio de prova de tempo	-3880.6	705.8	5.1	65AC0C8E	map:3B82B0C7+3696						near_game_location
 Clube de Lama: desafio de prova de tempo	-4041.6	4083.5	36.9	65AC0C8E	map:B1CF5B6C+336						near_game_location
 Clube de Lama: desafio de prova de tempo	-435.0	5037.5	20.5	65AC0C8E	map:6A1DF6AB+3024						near_game_location
+Clube de Lama: desafio de subida de colina	-252.9	1947.7	4.0	EA1316FD	map:59DE5C6C+336						near_game_location
 Clube de Lama: desafio de subida de colina	-3724.5	4967.2	15.4	EA1316FD	map:E5981006+672						unchecked
 Clube de Lama: desafio de subida de colina	-3883.5	5007.0	17.8	EA1316FD	map:8FA3C7FF+3696						near_game_location
 Clube de Lama: desafio de subida de colina	-4242.3	4356.0	59.4	EA1316FD	map:7FEC961B+336						near_game_location
@@ -447,9 +479,11 @@ Comida para viagem	-1329.2	4473.3	30.5	849B1D6F	map:84B5D2CC+672						unchecked
 Comida para viagem	-1339.4	538.6	3.0	849B1D6F	map:66DB6F9D+4032						near_game_location
 Comida para viagem	-1388.1	6437.8	39.7	849B1D6F	map:93B89D7C+3024b						near_game_location
 Comida para viagem	-1388.3	2872.6	11.4	849B1D6F	map:93B89D7C+3024b						near_game_location
+Comida para viagem	-1404.2	1111.4	4.2	849B1D6F	map:E5981006+336b						near_game_location
 Comida para viagem	-1435.6	-1346.0	15.0	849B1D6F	map:849B1D6F+336						near_game_location
 Comida para viagem	-1620.1	-483.1	3.2	849B1D6F	map:59DE5C6C+3024						near_game_location
 Comida para viagem	-1649.4	-2362.0	5.1	849B1D6F	map:647E18D2+2688						near_game_location
+Comida para viagem	-167.5	-99.6	3.6	849B1D6F	map:6A1DF6AB+3360						near_game_location
 Comida para viagem	-1768.3	-2494.2	5.1	849B1D6F	map:6A226E4E+2016						near_game_location
 Comida para viagem	-2005.0	-5333.0	6.4	849B1D6F	map:6A1DF6AB+4032						near_game_location
 Comida para viagem	-2296.4	394.9	3.6	849B1D6F	map:647E18D2+2688						near_game_location
@@ -457,6 +491,7 @@ Comida para viagem	-2318.3	168.9	3.6	849B1D6F	map:6A1DF6AB+2688						near_game_l
 Comida para viagem	-2353.9	-3256.8	10.9	849B1D6F	map:647E18D2+2688						near_game_location
 Comida para viagem	-297.9	1805.6	3.8	849B1D6F	map:849B1D6F+2016						near_game_location
 Comida para viagem	-30.8	4215.1	5.1	849B1D6F	map:647E18D2+2688						near_game_location
+Comida para viagem	-3026.1	-4132.0	3.5	849B1D6F	map:59DE5C6C+3024						near_game_location
 Comida para viagem	-3086.7	4316.3	25.4	849B1D6F	map:66DB6F9D+4032b						near_game_location
 Comida para viagem	-318.4	243.9	8.7	849B1D6F	map:6A1DF6AB+2688						near_game_location
 Comida para viagem	-3222.2	1437.3	4.5	849B1D6F	map:647E18D2+2688						unchecked
@@ -466,7 +501,7 @@ Comida para viagem	-5249.6	3516.4	65.5	849B1D6F	map:D78F60F5+3024b						near_gam
 Comida para viagem	-6186.0	4518.2	15.1	849B1D6F	map:6A226E4E+2016						near_game_location
 Comida para viagem	-671.8	1176.2	5.4	849B1D6F	map:C3FC38E7+1344						near_game_location
 Comida para viagem	-6855.6	293.2	13.5	849B1D6F	map:66DB6F9D+4032						near_game_location
-Comida para viagem	-6861.1	146.1	13.1	849B1D6F	map:6A226E4E+3360						near_game_location
+Comida para viagem	-6861.1	146.1	13.1	849B1D6F	map:6A226E4E+3360,849B1D6F+3360						near_game_location
 Comida para viagem	-859.8	88.1	3.6	849B1D6F	map:B74E5B88+1008						near_game_location
 Comida para viagem	1714.8	179.2	3.2	849B1D6F	map:647E18D2+2688						near_game_location
 Comida para viagem	1892.4	1600.5	5.7	849B1D6F	map:F375E1F2+336						near_game_location
@@ -537,10 +572,13 @@ Corrida de Drones	-1997.7	175.5	5.1	56798970	map:B634C66C+2352b						near_game_l
 Corrida de Drones	-2237.9	-3328.7	11.5	56798970	map:4FDC4A20+336						near_game_location
 Corrida de Drones	-24.2	2219.7	4.3	56798970	map:6A1DF6AB+2352						near_game_location
 Corrida de Drones	-2660.9	7620.9	65.8	56798970	map:4FDC4A20+336						unchecked
+Corrida de Drones	-366.3	1723.0	3.0	56798970	map:3B82B0C7+3024						near_game_location
 Corrida de Drones	-3724.5	4967.2	15.4	56798970	map:7FEC961B+336						unchecked
 Corrida de Drones	-4076.8	-2517.8	20.1	56798970	map:F375E1F2+336						near_game_location
 Corrida de Drones	-4225.3	923.3	7.1	56798970	map:4FDC4A20+336						near_game_location
-Corrida de Drones	-4394.2	227.9	11.2	56798970	map:6A1DF6AB+336						near_game_location
+Corrida de Drones	-435.0	5037.5	20.5	56798970	map:59DE5C6C+336						near_game_location
+Corrida de Drones	-6406.5	2787.9	11.0	56798970	map:881D1193+4032b						near_game_location
+Corrida de Drones	-6477.0	489.9	9.6	56798970	map:59DE5C6C+336						near_game_location
 Corrida de Drones	-7413.8	5068.8	5.0	56798970	map:7FEC961B+336						near_game_location
 Corrida de Drones	1590.1	298.5	3.2	56798970	map:48B01986+4032						near_game_location
 Corrida de Drones	1939.7	489.9	6.2	56798970	map:8BFD1C07+2688						near_game_location
@@ -549,7 +587,7 @@ Corrida de rua	-3160.0	-3480.1	10.0	B74E5B88	map:7FEC961B+336						near_game_loc
 Corrida de rua	-6303.1	-666.2	8.5	B74E5B88	map:B634C66C+2352						near_game_location
 Corrida na terra	-1.9	4217.8	5.0	05EAE21E	map:647E18D2+2688						near_game_location
 Corrida na terra	-3704.4	4998.4	16.2	05EAE21E	map:7FEC961B+336						unchecked
-Corrida na terra	1593.9	292.1	3.7	05EAE21E	map:66DB6F9D+1344						near_game_location
+Corrida off-road	-3752.2	4873.1	15.3	9F8843E2	map:59DE5C6C+336						near_game_location
 Cospace	-759.1	-178.0	3.1	CA9F9470	place;map:EC59B12F+64						game_table
 Cougar's Cave	-3344.6	856.5	7.0	72A6261C	place;map:72A6261C+256						game_table
 Country Club Capri	-7228.5	165.6	6.8	367F0B93	place;map:BCDA90EC+64						game_table
@@ -571,6 +609,7 @@ Deli Xero - Big Pine	-4095.5	-2357.9	25.0	8FE1827D	map:71600328+224						checked
 Deli Xero - Hamlet	-3283.5	-2947.8	7.8	4F24E461	map:DEE02FFE+224						checked_table
 Deli do Mercadinho Ramon's	-2596.6	-3289.2	7.9	DEE02FFE	map:DEE02FFE+224						checked_table
 Deli do Minimercado Vetiver	-1010.3	1533.0	3.5	DEB26799	map:6F238BCF+224						checked_table
+Deli/Café Academia Ajax	-1.9	4217.8	5.0	AF3BC026	map:9EB155FE+336bbbbbb						near_game_location
 Delights	-5281.3	3580.4	65.5	E23EAEDC	map:122055A2+336						near_game_location
 Dep. penitenciário	-2775.4	-2902.2	13.1	615D6676	place						game_table
 Departamento de Esgoto de Vice-Dale	-1408.1	-2822.9	4.8	99A1EBF1	place						game_table
@@ -617,6 +656,7 @@ Depósito de Hamlet	-2507.0	-3600.9	7.8	C0242F4D	place;map:FA6AFE13+64						game
 Depósito destruído	-3521.1	-4502.1	2.9	23568E5D	place;map:7E8D817D+320						game_table
 Desafio de Corrida	-1888.7	-948.8	3.0	7FEC961B	map:B1CF5B6C+336						unchecked
 Desafio de Corrida	-2029.1	3909.9	27.5	7FEC961B	map:66DB6F9D+4032						near_game_location
+Desafio de Corrida	-2237.9	-3328.7	11.5	7FEC961B	map:3B82B0C7+3024						near_game_location
 Desafio de Corrida	-2315.4	-3403.4	9.5	7FEC961B	map:8FA3C7FF+3696						near_game_location
 Desafio de Corrida	-24.2	2219.7	4.3	7FEC961B	map:59DE5C6C+3024b						near_game_location
 Desafio de Corrida	-2581.0	-3097.8	8.3	7FEC961B	map:41E65AA9+3024						near_game_location
@@ -670,10 +710,13 @@ Esconderijo de gangue	-1972.2	160.9	4.5	944E8C34	map:944E8C34+1008						near_gam
 Esconderijo de gangue	-2058.8	1133.7	8.0	944E8C34	map:849B1D6F+336						near_game_location
 Esconderijo de gangue	-2275.1	7634.4	16.8	944E8C34	map:66DB6F9D+4032						near_game_location
 Esconderijo de gangue	-2332.5	700.1	3.4	944E8C34	map:C3FC38E7+2688						near_game_location
+Esconderijo de gangue	-2346.2	-5527.3	4.9	944E8C34	map:51B0943E+4032						near_game_location
 Esconderijo de gangue	-2348.3	-3481.9	10.1	944E8C34	map:944E8C34+2016						near_game_location
 Esconderijo de gangue	-2460.4	-5981.4	4.4	944E8C34	map:59DE5C6C+3024						near_game_location
+Esconderijo de gangue	-2592.5	-3168.4	9.5	944E8C34	map:881D1193+4032bbb						near_game_location
 Esconderijo de gangue	-2820.4	719.5	5.1	944E8C34	map:647E18D2+2688						near_game_location
 Esconderijo de gangue	-3382.0	2816.4	13.5	944E8C34	map:59DE5C6C+3024						near_game_location
+Esconderijo de gangue	-6341.5	3365.3	6.1	944E8C34	map:C3FC38E7+672						near_game_location
 Esconderijo de gangue	-6361.5	3588.9	8.0	944E8C34	map:122055A2+336						near_game_location
 Esconderijo de gangue	-6422.9	2604.5	19.3	944E8C34	map:657D1C6D+336						near_game_location
 Esconderijo de gangue	-6538.5	3603.2	4.8	944E8C34	map:59DE5C6C+3024						near_game_location
@@ -698,6 +741,7 @@ Estaleiro Breakwater	-5245.9	-3005.7	3.3	9A2E74E1	place;map:60C7C649+64						gam
 Estaleiro Overkeel	-1166.2	7614.0	4.0	0863CC44	place						game_table
 Estande de tiro	-2028.2	-804.2	1.8	018AF01D	map:93B89D7C+1344						unchecked
 Estande de tiro	-2331.1	698.5	4.4	018AF01D	map:93B89D7C+1344						near_game_location
+Estande de tiro	-3883.5	5007.0	17.8	018AF01D	map:881D1193+4032bbbb						near_game_location
 Estande de tiro	-5922.0	4551.7	9.7	018AF01D	map:93B89D7C+3024						near_game_location
 Estande de tiro	1939.7	489.9	6.2	018AF01D	map:51B0943E+4032						near_game_location
 Estande de tiro livre	-2296.8	1234.6	6.3	6DE7F4B9	map:6DE7F4B9+2688						near_game_location
@@ -711,7 +755,7 @@ Estação de Tratamento de Água	533.0	-1406.3	5.7	0959EE48	place;map:A5164F77+6
 Estação de Tratamento de Água	571.5	-1194.4	5.2	0959EE48	place;map:130F4605+128,80D2B65A+192						game_table
 Estação de Tratamento de Água	728.0	-1363.1	5.1	0959EE48	place						game_table
 Estação de rádio	-7499.5	3260.3	37.0	86514167	place;map:FA5C8B95+384						game_table
-Estação de trem	-167.5	-99.6	3.6	C55BD936	map:40523E2E+1680						near_game_location
+Estação de trem	-1715.5	-461.4	3.8	C55BD936	map:9EB155FE+336bbbb						near_game_location
 Estilo	-4115.8	4701.8	32.6	8D48FD33	map:E7A4B1F5+2688						near_game_location
 Estilo	-4175.6	4767.5	25.9	1C9DD6FE	map:8D48FD33+2688						unchecked
 Estribo lateral	-4168.0	4723.1	26.6	47F5FA25	map:47F5FA25+1344,8D48FD33+2688,E7A4B1F5+2688						unchecked
@@ -722,6 +766,7 @@ Estúdio de tatuagem	-1368.8	403.6	2.6	B634C66C	map:66DB6F9D+4032b						near_gam
 Estúdio de tatuagem	-2116.0	-5481.1	5.4	B634C66C	map:66DB6F9D+4032						near_game_location
 Estúdio de tatuagem	-2555.5	-3448.0	9.7	B634C66C	map:66DB6F9D+4032						near_game_location
 Estúdio de tatuagem	-2743.9	4363.4	23.8	B634C66C	map:6A1DF6AB+2688						near_game_location
+Estúdio de tatuagem	-3819.7	-3404.7	1.3	B634C66C	map:6A226E4E+3024bbb						near_game_location
 Estúdio de tatuagem	-5080.8	7065.9	30.0	B634C66C	map:51B0943E+4032b						unchecked
 Estúdio de tatuagem	-6396.4	3627.5	8.9	B634C66C	map:647E18D2+2688						near_game_location
 Estúdio de tatuagem	-679.5	470.7	8.0	B634C66C	map:C3FC38E7+2016						near_game_location
@@ -771,6 +816,7 @@ Garagem	-4978.8	2402.0	27.5	9767B791	place						game_table
 Garagem abandonada	-2947.1	-1695.6	3.1	4D6ECAA0	place						game_table
 Garagem da pista	-6786.2	2331.2	18.8	E9700D66	place;map:AA2D040D+64						game_table
 Geladeira	-468.6	1235.6	8.1	C3E41AFA	map:B3A91E6D+336b						near_game_location
+Gellhorn	-6526.6	510.4	15.7	327F87FA	map:10BB0886+48b						near_game_location
 Gemini Tower	-344.5	945.0	3.0	F5C4FAB2	place;map:A979D46E+64						game_table
 Genoa Cargo	-1719.8	765.4	4.8	F86CA4E4	place;map:0D687432+64						game_table
 Globe Oil	-2817.2	-3421.6	4.0	140688C1	place;map:6BED4AD0+64						game_table
@@ -783,6 +829,7 @@ Going Spare	-632.9	1478.2	3.1	89077403	place;map:34D1FA2B+64						game_table
 Golfe	-1997.7	175.5	5.1	2466D4D8	map:6A1DF6AB+2688						near_game_location
 Golfe	-3174.5	-6666.0	4.9	2466D4D8	map:8BFD1C07+2688						near_game_location
 Golfe	-6508.6	3564.7	14.3	2466D4D8	map:C3FC38E7+2016						near_game_location
+Golfe	-6690.1	2328.1	18.7	2466D4D8	map:3B82B0C7+3024b						near_game_location
 Golfe	1899.6	1619.9	5.9	2466D4D8	map:F375E1F2+336						near_game_location
 Goliath Global	-3758.7	-993.6	4.0	691642C9	place;map:3BCF471F+256						game_table
 Goliath Global	-3760.6	-911.4	4.2	691642C9	place;map:0D687432+64						game_table
@@ -843,7 +890,6 @@ International	-966.2	-1370.9	3.5	B0632F65	place;map:C0F302CD+64						game_table
 Introdução de pista	-6333.1	2736.3	12.5	A14A79CA	map:B5191682+336						near_game_location
 Introdução de pista	-6690.1	2328.1	18.7	A14A79CA	map:6E46AB3B+336bbb						checked_table
 Irmãos Guardia	-2237.9	-3328.7	11.5	F31B2A2A	map:7FEC961B+336						near_game_location
-Irmãos Guardia	-3880.6	705.8	5.1	F31B2A2A	map:6A226E4E+3024bb						near_game_location
 JDM International	-4590.3	3439.8	31.2	DC4EA709	place;map:DC4EA709+64						game_table
 Jack of Hearts	-2246.5	-5273.8	4.2	E8780CB6	map:122055A2+336						near_game_location
 Joalheria	-1205.6	-1712.8	9.7	EEF0A246	map:48627A12+336						near_game_location
@@ -860,7 +906,7 @@ Joalheria	-4113.0	-2473.4	22.9	9AF6BE37	map:31E11456+2016						near_game_locatio
 Joalheria	-474.7	1235.7	7.3	9AF6BE37	map:D78F60F5+4032						near_game_location
 Joalheria	-621.7	-164.4	10.1	EEF0A246	map:48627A12+336,6A226E4E+2016						near_game_location
 Joalheria	-6432.3	3699.0	9.0	9AF6BE37	map:647E18D2+2688						near_game_location
-Joalheria	-6848.7	227.7	15.4	EEF0A246	map:48627A12+336						near_game_location
+Joalheria	-6848.7	227.7	15.4	EEF0A246	map:48627A12+336,B3A91E6D+3024						near_game_location
 Joalheria	-694.7	-99.5	6.7	EEF0A246	map:48627A12+336,647E18D2+2688						near_game_location
 Joalheria	-918.1	-1041.1	12.8	EEF0A246	map:48627A12+336,6A1DF6AB+2688						near_game_location
 Joalheria	1483.7	2146.7	6.5	9AF6BE37	map:B74E5B88+1008						near_game_location
@@ -883,7 +929,7 @@ Joalheria de alto padrão	1988.5	-87.6	3.6	B3BC59B5	map:F375E1F2+336						near_g
 Juice Loose	-1999.7	463.3	5.7	CE64D77F	place;map:9CF85F76+64						game_table
 June Importação e Exportação	-6510.2	3555.0	5.3	FEEF35C9	place;map:BAD613B1+64						game_table
 Kahuna de Key Lento	-2177.7	-5768.5	5.0	871347B2	place;map:9CF85F76+64						game_table
-Kenton	-2005.6	-5708.4	2.9	9DBBD941	map:461C3E5C+336						game_file
+Kenton	-2005.6	-5708.4	2.9	9DBBD941	map:D593DC9E+336b						game_file
 Keyline Painters	-2245.2	-5640.1	4.4	E1D112A6	place;map:9CF85F76+64						game_table
 Killtelligence	-2785.9	7376.0	70.4	C295F24A	place;map:036739CC+64						game_table
 Kingfishers	-1435.6	-1346.0	15.0	647E18D2	map:647E18D2+2688						near_game_location
@@ -891,10 +937,12 @@ Kingfishers	-1997.7	175.5	5.1	647E18D2	map:7602FCD1+2688						near_game_location
 Kingfishers	-2315.4	-3403.4	9.5	647E18D2	map:647E18D2+2688						near_game_location
 Kingfishers	-2567.9	1373.6	9.3	647E18D2	map:849B1D6F+336						near_game_location
 Kingfishers	-268.4	-49.8	3.9	647E18D2	map:6A226E4E+1680						near_game_location
-Kingfishers	-3880.6	705.8	5.1	647E18D2	map:D78F60F5+3024						near_game_location
+Kingfishers	-4242.3	4356.0	59.4	647E18D2	map:6A226E4E+3360b						near_game_location
 Kingfishers	-4494.5	-4434.7	9.3	647E18D2	map:D78F60F5+3024						near_game_location
+Kingfishers	-6362.9	3890.2	17.9	647E18D2	map:B3A91E6D+3024						near_game_location
 Kingfishers	-6698.2	2773.4	13.6	647E18D2	map:3B82B0C7+3024						near_game_location
 Kingfishers	-813.0	1420.5	7.1	647E18D2	map:6A226E4E+2016						near_game_location
+Kolt e Associados	-1678.5	-2191.1	6.1	E6AEA634	map:3B82B0C7+3696						near_game_location
 Kolt e Associados	-2807.0	-3423.4	5.6	E6AEA634	map:647E18D2+2688						near_game_location
 Kolt e Associados	-3020.6	3958.0	25.4	E6AEA634	map:C3FC38E7+2688						near_game_location
 Kolt e Associados	-4494.5	-4434.7	9.3	E6AEA634	map:647E18D2+2688						near_game_location
@@ -934,6 +982,7 @@ Laboratório de sintéticos	-909.7	912.7	5.1	FB4B3F1C	place						game_table
 Laboratório em Balsero	-1976.6	834.9	3.1	A1B259C1	map:6DE7F4B9+2688						near_game_location
 Lago Tortoise	297.0	64.7	0.3	4A0F7AD0	map:8783F075+56						unchecked
 Lagoon	1889.5	1054.2	4.8	B6710E15	place;map:A3FD5742+64						game_table
+Lanches Ocean Beach	2126.7	47.2	1.9	7F25D954	map:E5CA5FC6+224						checked_table
 Lanches Ocean Beach	2184.1	1101.1	1.9	B63A02B9	map:90F7D04D+224						checked_table
 Lanchonete Brodies - Areias Poentes	-94.2	3975.5	10.3	4694FACC	map:CF647986+224						checked_table
 Lanchonete Brodies - Centro	-313.6	8.8	2.0	AF4B186D	map:DB047B4E+224						checked_table
@@ -970,16 +1019,19 @@ Loja de Roupas Lisandra's	-2592.9	-3367.9	9.6	071B7171	place;map:071B7171+512			
 Loja de armas	-1125.1	1318.7	6.5	66DB6F9D	map:657D1C6D+336						near_game_location
 Loja de armas	-1177.2	-1198.4	3.8	66DB6F9D	map:66DB6F9D+4032						near_game_location
 Loja de armas	-1179.8	15.5	2.0	66DB6F9D	map:6A226E4E+672						near_game_location
-Loja de armas	-1212.5	132.3	1.4	66DB6F9D	map:6A226E4E+672						near_game_location
 Loja de armas	-1251.9	647.5	3.9	66DB6F9D	map:657D1C6D+336						near_game_location
 Loja de armas	-1359.3	-598.4	4.2	66DB6F9D	map:C3FC38E7+2016						near_game_location
+Loja de armas	-1385.3	6441.6	39.4	66DB6F9D	map:C3FC38E7+672						near_game_location
+Loja de armas	-1485.2	-162.4	3.3	66DB6F9D	map:9EB155FE+336bbbb						near_game_location
 Loja de armas	-1610.9	385.4	4.1	66DB6F9D	map:657D1C6D+336						near_game_location
+Loja de armas	-1665.3	-2370.4	5.4	66DB6F9D	map:CAA8A322+1344						near_game_location
 Loja de armas	-1712.3	420.1	4.8	66DB6F9D	map:6A1DF6AB+2688						near_game_location
 Loja de armas	-1789.3	-2473.2	5.7	66DB6F9D	map:66DB6F9D+4032						near_game_location
 Loja de armas	-2015.8	2811.2	23.5	66DB6F9D	map:6A1DF6AB+4032						near_game_location
 Loja de armas	-2029.1	3909.9	27.5	66DB6F9D	map:849B1D6F+336						near_game_location
 Loja de armas	-214.6	397.0	11.8	66DB6F9D	map:41E65AA9+3024						near_game_location
 Loja de armas	-2215.8	152.2	13.3	66DB6F9D	map:06A194F4+2016						unchecked
+Loja de armas	-2306.1	154.4	3.6	66DB6F9D	map:CAA8A322+1344						near_game_location
 Loja de armas	-2567.9	1373.6	9.3	66DB6F9D	map:41E65AA9+3024						near_game_location
 Loja de armas	-2573.4	-3047.6	11.3	66DB6F9D	map:6A226E4E+672						near_game_location
 Loja de armas	-2638.0	-4667.1	3.6	66DB6F9D	map:06A194F4+2016b						near_game_location
@@ -989,7 +1041,6 @@ Loja de armas	-2843.7	840.5	4.3	66DB6F9D	map:B1CF5B6C+1344						near_game_locati
 Loja de armas	-3205.1	-6681.6	3.5	66DB6F9D	map:122055A2+336						near_game_location
 Loja de armas	-3298.3	4247.3	32.0	66DB6F9D	map:647E18D2+2688						near_game_location
 Loja de armas	-366.5	1509.7	3.4	66DB6F9D	map:122055A2+336						near_game_location
-Loja de armas	-4394.2	227.9	11.2	66DB6F9D	map:849B1D6F+2016						near_game_location
 Loja de armas	-5564.1	-1443.6	40.7	66DB6F9D	map:647E18D2+2688						near_game_location
 Loja de armas	-6301.8	1256.1	35.6	66DB6F9D	map:E5981006+672						unchecked
 Loja de armas	-6341.5	3365.3	6.1	66DB6F9D	map:6A226E4E+1344						near_game_location
@@ -1037,19 +1088,29 @@ Loja de calçados	1572.8	1226.2	3.6	65FAEDAD	map:6A1DF6AB+2688						near_game_lo
 Loja de calçados	1619.4	212.6	9.7	65FAEDAD	map:647E18D2+2688						near_game_location
 Loja de calçados	1764.6	633.7	4.4	65FAEDAD	map:6A1DF6AB+4032						near_game_location
 Loja de conveniência	-1053.2	213.5	3.4	48B01986	map:8FA3C7FF+3696						near_game_location
+Loja de conveniência	-1094.0	1205.8	5.5	48B01986	map:881D1193+4032bbb						near_game_location
 Loja de conveniência	-1224.5	2902.9	15.2	48B01986	map:F375E1F2+336						near_game_location
 Loja de conveniência	-1275.2	6351.3	40.3	48B01986	map:F375E1F2+336						near_game_location
 Loja de conveniência	-1293.4	1004.8	5.0	48B01986	map:6A226E4E+4032						near_game_location
 Loja de conveniência	-1670.7	-2184.2	5.6	48B01986	map:48B01986+4032						near_game_location
+Loja de conveniência	-1977.5	177.5	3.8	48B01986	map:3B82B0C7+3696						near_game_location
+Loja de conveniência	-2003.6	-5353.0	6.5	48B01986	map:3B82B0C7+3696						near_game_location
+Loja de conveniência	-2232.3	-3185.7	10.2	48B01986	map:3B82B0C7+3696						near_game_location
 Loja de conveniência	-2583.8	-3293.1	9.8	48B01986	map:8FA3C7FF+3696						near_game_location
 Loja de conveniência	-2661.6	4155.6	24.1	48B01986	map:48B01986+4032						near_game_location
 Loja de conveniência	-2675.1	-6113.7	4.9	48B01986	map:6A226E4E+2016						near_game_location
 Loja de conveniência	-2766.2	4376.3	23.2	48B01986	map:944E8C34+1008b						near_game_location
+Loja de conveniência	-3559.9	831.3	3.9	48B01986	map:3B82B0C7+3696						near_game_location
+Loja de conveniência	-3627.4	737.1	4.4	48B01986	map:3B82B0C7+3696						near_game_location
+Loja de conveniência	-4003.5	5715.5	90.7	48B01986	map:3B82B0C7+3696						near_game_location
+Loja de conveniência	-4846.3	-3380.9	3.5	48B01986	map:3B82B0C7+3696						near_game_location
 Loja de conveniência	-4925.6	-3425.0	3.4	48B01986	map:6A226E4E+4032						near_game_location
 Loja de conveniência	-5231.5	3528.5	65.2	48B01986	map:41E65AA9+1008						near_game_location
-Loja de conveniência	-6324.2	3284.6	5.7	48B01986	map:122055A2+336						near_game_location
+Loja de conveniência	-6324.2	3284.6	5.7	48B01986	map:122055A2+336,881D1193+4032bbb						near_game_location
 Loja de conveniência	-6357.2	3531.6	7.1	48B01986	map:6A226E4E+4032						near_game_location
+Loja de conveniência	-6534.1	-189.0	9.7	48B01986	map:881D1193+4032bbb						near_game_location
 Loja de conveniência	-676.8	1231.5	2.9	48B01986	map:122055A2+336						near_game_location
+Loja de conveniência	-763.1	663.2	3.3	48B01986	map:3B82B0C7+3696						near_game_location
 Loja de conveniência	-897.0	99.3	3.3	48B01986	map:8FA3C7FF+3696						near_game_location
 Loja de conveniência	160.1	4035.2	4.7	48B01986	map:6A226E4E+4032						near_game_location
 Loja de conveniência	1793.8	46.2	3.8	48B01986	map:48B01986+4032						near_game_location
@@ -1058,10 +1119,14 @@ Loja de conveniência	2001.2	1886.2	8.4	48B01986	map:F375E1F2+336						near_game
 Loja de eletrônicos	-1241.5	286.7	1.3	51B0943E	map:93B89D7C+1680						near_game_location
 Loja de eletrônicos	-1311.4	2896.5	11.5	51B0943E	map:41E65AA9+3024						near_game_location
 Loja de eletrônicos	-1327.8	-423.7	3.6	51B0943E	map:84B5D2CC+672						near_game_location
+Loja de eletrônicos	-1874.4	-125.8	3.1	E5981006	map:9EB155FE+336bbbb						unchecked
+Loja de eletrônicos	-2766.0	701.1	4.4	E5981006	map:9EB155FE+336bbbb						near_game_location
+Loja de eletrônicos	-2768.9	785.2	4.6	E5981006	map:E5981006+336b						near_game_location
 Loja de eletrônicos	-2843.1	769.4	4.4	E5981006	map:E5981006+672						near_game_location
 Loja de eletrônicos	-3020.6	3958.0	25.4	51B0943E	map:8BFD1C07+2688						near_game_location
 Loja de eletrônicos	-3488.9	-4487.2	8.4	51B0943E	map:66DB6F9D+4032						near_game_location
 Loja de eletrônicos	-377.4	1560.6	3.3	51B0943E	map:93B89D7C+2352						near_game_location
+Loja de eletrônicos	-4225.3	923.3	7.1	51B0943E	map:881D1193+4032bb						near_game_location
 Loja de eletrônicos	-6362.9	3878.6	17.9	51B0943E	map:0EA44FED+2352b						near_game_location
 Loja de eletrônicos	-6829.8	255.5	13.5	51B0943E	map:51B0943E+4032						near_game_location
 Loja de eletrônicos	-686.5	-837.3	3.5	51B0943E	map:66DB6F9D+1344						near_game_location
@@ -1082,13 +1147,16 @@ Loja de penhores	-1764.1	-2217.3	8.5	B5191682	map:3B82B0C7+3696,814F47AF+336				
 Loja de penhores	-2541.4	-3623.8	11.7	B5191682	map:647E18D2+2688,814F47AF+336						checked_table
 Loja de penhores	-3244.3	4371.8	29.0	6A1DF6AB	map:F375E1F2+336						near_game_location
 Loja de penhores	-366.5	1509.7	3.4	6A1DF6AB	map:6A1DF6AB+336b						near_game_location
+Loja de penhores	-4245.9	7192.3	66.0	6A1DF6AB	map:647E18D2+3360						near_game_location
 Loja de penhores	-4874.1	-3420.8	11.5	B5191682	map:814F47AF+336,C3FC38E7+2016						checked_table
+Loja de penhores	-5518.4	6948.7	5.5	6A1DF6AB	map:59DE5C6C+336						near_game_location
 Loja de penhores	-624.7	1661.7	8.4	B5191682	map:647E18D2+2688,814F47AF+336						checked_table
 Loja de penhores	-6375.0	3844.6	20.5	B5191682	map:66DB6F9D+4032,814F47AF+336						checked_table
 Loja de penhores	-6436.5	3059.5	11.5	B5191682	map:647E18D2+2688,814F47AF+336						checked_table
 Loja de penhores	-6547.9	3122.2	4.9	6A1DF6AB	map:93B89D7C+1680						near_game_location
 Loja de penhores	-660.1	216.7	3.7	6A1DF6AB	map:647E18D2+2688						near_game_location
 Loja de penhores	-671.8	1176.2	5.4	B5191682	map:814F47AF+336,93B89D7C+1680						checked_table
+Loja de penhores	-6850.5	162.4	13.2	6A1DF6AB	map:51B0943E+3024						near_game_location
 Loja de penhores	-791.2	899.3	5.3	B5191682	map:647E18D2+2688,814F47AF+336						checked_table
 Loja de penhores	1778.6	1018.8	7.1	B5191682	map:66DB6F9D+4032,814F47AF+336						checked_table
 Loja de roupas	-1013.3	1492.0	4.7	3B82B0C7	map:93B89D7C+1680						near_game_location
@@ -1108,19 +1176,26 @@ Loja de roupas	1672.7	1344.1	3.4	3B82B0C7	map:3B82B0C7+3696						near_game_locat
 Loja de roupas	1702.6	-148.9	3.8	3B82B0C7	map:93B89D7C+1008						near_game_location
 Loja de roupas	1734.7	580.4	3.5	3B82B0C7	map:48B01986+4032						near_game_location
 Loja de roupas	1780.7	1351.9	4.1	3B82B0C7	map:93B89D7C+1344						near_game_location
+Loja de roupas e lembrancinhas	-1212.9	17.6	1.3	B6F0D362	map:3B82B0C7+3696						near_game_location
 Loja de roupas e lembrancinhas	-2173.8	-5766.8	5.1	B6F0D362	map:8FA3C7FF+3696						near_game_location
+Loja de roupas e lembrancinhas	-2387.6	-5858.5	4.1	B6F0D362	map:881D1193+4032bbb						near_game_location
 Loja de roupas e lembrancinhas	-2937.9	-6406.2	4.7	B6F0D362	map:48B01986+4032						near_game_location
+Loja de roupas e lembrancinhas	-3170.4	-6656.0	3.4	B6F0D362	map:51B0943E+4032						near_game_location
+Loja de roupas e lembrancinhas	-6252.1	-692.6	8.1	B6F0D362	map:881D1193+4032b						near_game_location
+Loja de roupas e lembrancinhas	1569.9	1307.1	3.4	B6F0D362	map:881D1193+4032						near_game_location
 Loja de roupas e lembrancinhas	1732.7	434.1	3.9	B6F0D362	map:66DB6F9D+4032						near_game_location
 Loja de roupas e lembrancinhas	1806.8	508.7	3.8	B6F0D362	map:6A226E4E+4032						near_game_location
+Loja de roupas e lembrancinhas	1843.4	1350.9	4.3	B6F0D362	map:3B82B0C7+3696						near_game_location
 Loja de roupas esportivas	-1165.2	219.4	2.9	F33EC03A	map:7FEC961B+336						near_game_location
-Loja de roupas esportivas	-167.5	-99.6	3.6	F33EC03A	map:6A1DF6AB+2688						near_game_location
 Loja de roupas esportivas	-665.6	-281.6	3.1	F33EC03A	map:C3FC38E7+2016						near_game_location
 Loja de roupas esportivas	-818.0	-566.0	3.2	F33EC03A	map:6A1DF6AB+2688						near_game_location
+Loja de roupas esportivas	1177.7	-1499.5	2.9	F33EC03A	map:7FF8CC47+336						near_game_location
 Loja de roupas esportivas	1588.3	241.1	15.5	F33EC03A	map:647E18D2+2688,6A1DF6AB+4032						near_game_location
 Loja de roupas esportivas	1725.4	1182.0	5.2	F33EC03A	map:647E18D2+2688						near_game_location
 Loja de roupas esportivas	1815.8	1314.0	4.3	F33EC03A	map:C3FC38E7+2016						near_game_location
 Loja de roupas esportivas	1875.5	853.5	4.7	F33EC03A	map:647E18D2+2688						near_game_location
 Loja de roupas formais	-6538.5	3603.2	4.8	8FA3C7FF	map:D78F60F5+2016						near_game_location
+Loja de roupas formais	-896.9	101.6	12.0	8FA3C7FF	map:3B82B0C7+3696						near_game_location
 Loja de roupas formais	1510.8	2053.2	5.9	8FA3C7FF	map:6A226E4E+672						near_game_location
 Loja de roupas formais	1668.3	1318.9	3.3	8FA3C7FF	map:6A226E4E+4032						near_game_location
 Loja de roupas formais	1856.0	689.3	5.0	8FA3C7FF	map:8FA3C7FF+3696						near_game_location
@@ -1171,6 +1246,7 @@ Marina Cpt. O'Malley	-2300.5	3911.4	23.5	7524F036	place;map:242BD978+512						ga
 Marina Cpt. O'Malley	-2390.4	3957.0	23.5	7524F036	place;map:036739CC+64						game_table
 Marina Royal Bay	-4582.9	-3290.2	2.7	D2CEBCAD	place;map:3841A01B+64						game_table
 Marina do Brian	-2519.2	-5888.1	3.7	5F1D57A4	place;map:DCAC365E+64						game_table
+Mariner's Highway - B	-386.7	-561.3	27.3	BA8B8D21	map:D593DC9E+336b						near_game_location
 Mariscos Seven Seas	1941.5	582.3	2.1	9F1D1F99	map:58CF004B+224						checked_table
 Maritime Court	1304.9	1263.9	5.3	736FC30C	place;map:736FC30C+256						game_table
 Marlin Motors	-1646.2	-1745.4	5.5	74E5EFF6	place;map:461AB57D+64						game_table
@@ -1206,7 +1282,7 @@ Milk King	1921.9	-172.0	2.7	6817471B	place						game_table
 Miller Designs	-6850.6	162.1	11.0	41E30A47	map:217F8B1A+224						checked_table
 Millport	250.1	88.5	0.3	3A23E5F9	map:8783F075+56						unchecked
 Mineradora Carter Co.	-3875.4	8589.9	6.2	08E37276	place						game_table
-Minigolfe King Gator	-3886.6	698.7	5.2	C176F4D6	place;map:461C3E5C+336,8122C3B6+64						game_table
+Minigolfe King Gator	-3886.6	698.7	5.2	C176F4D6	place;map:8122C3B6+64,CAB5885E+336						game_table
 Minigolfe King Gator	-6805.5	250.5	12.1	79FD92F9	map:6E46AB3B+336b						near_game_location
 Motel Big Day	-2806.3	4514.1	24.3	E407B875	place;map:A5164F77+64b						game_table
 Motel Grayson	-4238.5	7337.8	51.9	60BCCB4D	place;map:60BCCB4D+64						game_table
@@ -1239,10 +1315,12 @@ Nola	1666.9	1321.6	3.2	9EED3908	place						game_table
 Nola	1753.3	-144.1	4.1	9EED3908	place						game_table
 Northside Avenue - B	1414.1	2621.6	3.4	D2C7230F	map:AF3BC026+336						checked_table
 Objetivo	-1180.5	228.1	4.1	DDFBA6AB	map:93B89D7C+1008						near_game_location
+Objetivo	-1601.0	-149.9	3.6	DDFBA6AB	map:9EB155FE+336bbbb						unchecked
 Objetivo	-2021.1	177.1	3.4	DDFBA6AB	map:C3FC38E7+2016						near_game_location
 Objetivo	-2331.1	698.5	4.4	DDFBA6AB	map:06A194F4+2016						near_game_location
 Objetivo	-2633.5	-3124.4	20.0	2496EF5F	map:8F0B7B84+336b,CAA8A322+2352						unchecked
 Objetivo	-2704.5	4012.1	25.1	DDFBA6AB	map:647E18D2+1008						near_game_location
+Objetivo	-2795.8	750.6	3.8	DDFBA6AB	map:9EB155FE+336bbbb						near_game_location
 Objetivo	-2981.2	824.2	13.1	DDFBA6AB	map:C3FC38E7+2016						unchecked
 Objetivo	-435.0	5037.5	20.5	DDFBA6AB	map:CAA8A322+2352						near_game_location
 Objetivo	-6538.5	3603.2	4.8	DDFBA6AB	map:944E8C34+3024						near_game_location
@@ -1255,23 +1333,29 @@ Oficina Qwick-Fix	-6745.8	2511.6	14.7	116DBD25	place;map:9CF85F76+64						game_t
 Oficina Ziggy's	-1028.2	1283.2	4.8	8227B871	place;map:F25C3D7D+64						game_table
 Oficina de choppers	-6427.5	-6280.6	3.5	0C5C458B	map:3B82B0C7+3696						near_game_location
 Oficina de choppers	935.9	2898.4	7.4	0C5C458B	map:4FDC4A20+336						near_game_location
+Oficina de hot rods	-2781.3	4566.2	25.1	EC0FFCD0	map:59DE5C6C+336						near_game_location
 Oficina de hot rods	-2787.9	7371.3	70.3	EC0FFCD0	map:4FDC4A20+336						near_game_location
 Oficina de lowriders	-2620.0	-7158.8	0.0	C5CA9293	map:6A226E4E+672						unchecked
 Oficina de lowriders	-391.0	1693.1	4.1	C5CA9293	map:6A226E4E+672						near_game_location
 Oficina de lowriders	-6622.4	-127.7	8.7	C5CA9293	map:657D1C6D+336						near_game_location
 Oficina de motos de trilha	-252.9	1947.7	4.0	4FDC4A20	map:4FDC4A20+336						near_game_location
 Oficina de motos esportivas	-1180.5	228.1	4.1	122055A2	map:0EA44FED+2352						near_game_location
+Oficina de motos esportivas	-1444.2	2988.0	15.8	122055A2	map:881D1193+4032bb						near_game_location
 Oficina de motos esportivas	-366.5	1509.7	3.4	122055A2	map:122055A2+336						near_game_location
+Oficina de off-roads	-1689.4	-1953.3	13.6	0F7779E7	map:C3FC38E7+672						near_game_location
 Oficina de off-roads	-2460.4	-5981.4	4.4	0F7779E7	map:40523E2E+672						near_game_location
 Oficina de off-roads	-3020.6	3958.0	25.4	0F7779E7	map:40523E2E+672						near_game_location
 Oficina de veículos corrida	-1157.9	-134.5	2.5	483BBFAB	map:6A226E4E+1344						near_game_location
 Oficina de veículos corrida	-2248.0	296.7	5.0	483BBFAB	map:6A226E4E+672						near_game_location
 Oficina de veículos de luxo	-2248.0	296.7	5.0	19352B37	map:40523E2E+672						near_game_location
+Oficina de veículos de luxo	-6622.4	-127.7	8.7	19352B37	map:C3FC38E7+672						near_game_location
 Oficina de veículos potentes	-391.0	1693.1	4.1	7AC08618	map:6A226E4E+1344						near_game_location
 Oficina de veículos potentes	-755.8	654.9	3.9	7AC08618	map:6A226E4E+672						near_game_location
-Oficina de veículos tunados	-1212.5	132.3	1.4	BE6BE285	map:6A226E4E+672						near_game_location
 Oficina de veículos tunados	-1259.2	-805.5	3.5	BE6BE285	map:6A226E4E+1344						near_game_location
+Oficina de veículos tunados	-1385.3	6441.6	39.4	BE6BE285	map:657D1C6D+672b						near_game_location
 Oficina de veículos tunados	-1639.0	-1816.9	5.6	BE6BE285	map:657D1C6D+672b						near_game_location
+Oficina de veículos tunados	-1665.3	-2370.4	5.4	BE6BE285	map:657D1C6D+672b						near_game_location
+Oficina de veículos tunados	-2306.1	154.4	3.6	BE6BE285	map:657D1C6D+672b						near_game_location
 Oficina de veículos tunados	-2357.8	-3254.8	10.9	BE6BE285	map:6A226E4E+1344						near_game_location
 Oficina de veículos tunados	-2781.6	734.4	4.3	BE6BE285	map:6A226E4E+1344						near_game_location
 Oficina de veículos tunados	-6860.2	543.3	4.0	BE6BE285	map:6A226E4E+672						near_game_location
@@ -1293,6 +1377,8 @@ PTT Youngin$	-423.8	1779.5	3.4	8FD33D86	map:B1CF5B6C+1344						near_game_locatio
 Pacote perdido	-3311.0	-4089.0	1.4	B88D5AED	map:B86E5F9B+4032						unchecked
 Panos Plaza	323.8	72.7	0.6	E8493038	map:78CA6A16+56						unchecked
 Paper Boys	-1017.1	2918.0	11.0	3D41B6F1	place;map:B39A4641+64						game_table
+Parceiros no crime	-1347.6	505.6	3.3	14616EF7	map:3B82B0C7+3696						near_game_location
+Parceiros no crime	-5231.5	3528.5	65.2	14616EF7	map:59DE5C6C+336						near_game_location
 Parque Estadual de Abismo Key	-4804.9	-7302.8	4.0	8122C3B6	place;map:8122C3B6+64						game_table
 Parque Nacional do Monte Kalaga	802.0	72.7	0.3	A190AD96	map:8783F075+56						unchecked
 Parque de Trailers Paradise	-4043.7	-3123.8	7.5	C4DEF33F	place;map:CB7BFC2A+1344						game_table
@@ -1314,6 +1400,7 @@ Pay 'n' Spray	-2704.5	4012.1	25.1	40523E2E	map:41E65AA9+3024						near_game_loca
 Pay 'n' Spray	-2962.3	-3442.2	9.9	40523E2E	map:41E65AA9+3024						near_game_location
 Pay 'n' Spray	-3736.7	2955.1	30.7	40523E2E	map:93B89D7C+2352						near_game_location
 Pay 'n' Spray	-4085.0	-2374.8	27.7	40523E2E	map:647E18D2+2688						near_game_location
+Pay 'n' Spray	-4204.6	-262.6	13.0	40523E2E	map:E5981006+336b						near_game_location
 Pay 'n' Spray	-4226.3	922.8	5.9	40523E2E	map:40523E2E+672						near_game_location
 Pay 'n' Spray	-443.8	1744.8	3.9	40523E2E	map:41E65AA9+3024						near_game_location
 Pay 'n' Spray	-4980.0	-3442.7	3.9	40523E2E	map:41E65AA9+3024						near_game_location
@@ -1336,6 +1423,7 @@ Pay 'n' Spray - Estaleiro	-478.1	1708.7	-1.9	92D27CA9	map:DD118BDA+224						game
 Peewees	-1340.2	540.5	3.0	CC93B279	place;map:AB63E500+64						game_table
 Peewees	-1388.6	2871.4	11.1	CC93B279	place;map:AB63E500+64						game_table
 Peewees	-1662.6	-2362.4	5.1	CC93B279	place;map:5C94B9C1+64						game_table
+Peewees - Belville	689.8	-546.0	5.7	91475D35	map:CAB5885E+336bbb						near_game_location
 Pegassi Residences	-11.6	-913.9	185.4	8C349C3D	place;map:130F4605+128						game_table
 Pegassi Residences	46.5	-1057.8	13.7	8C349C3D	place;map:8C349C3D+128b						game_table
 Peito de aço quebra-mato	-4168.0	4723.1	26.6	731D1927	map:47F5FA25+1344,8D48FD33+2688,E7A4B1F5+2688						unchecked
@@ -1348,6 +1436,7 @@ Percurso de manobras de tempo aéreo	-1977.0	187.2	3.4	FF0CA0E9	map:373EEA2D+336
 Percurso de manobras de tempo aéreo	-4005.7	4906.2	24.6	FF0CA0E9	map:AF3BC026+336						checked_table
 Permit Keys	294.6	72.7	0.3	5C0A908D	map:8783F075+56						unchecked
 Pesca	-1426.6	6360.0	41.3	59DE5C6C	map:F375E1F2+336						near_game_location
+Pesca	-2306.1	154.4	3.6	59DE5C6C	map:3B82B0C7+3696						near_game_location
 Pesca	-24.2	2219.7	4.3	59DE5C6C	map:C3FC38E7+2016						near_game_location
 Pesca	-3634.8	750.0	5.1	59DE5C6C	map:647E18D2+2688						near_game_location
 Pesca	-3752.2	4873.1	15.3	59DE5C6C	map:7FEC961B+336						near_game_location
@@ -1375,10 +1464,15 @@ Ponta do snorkel	-4111.4	4702.1	33.5	661831AD	map:E7A4B1F5+2688						near_game_l
 Ponte Aérea	-2638.0	-4667.1	3.6	0EA44FED	map:F375E1F2+336						near_game_location
 Ponte Aérea	-306.0	5.2	3.9	0EA44FED	map:6A226E4E+1680						near_game_location
 Ponte Aérea	-343.5	2096.5	3.5	0EA44FED	map:8BFD1C07+2688						near_game_location
+Ponte Aérea	-3704.4	4998.4	16.2	0EA44FED	map:682549AA+2688						unchecked
 Ponte Aérea	-5231.5	3528.5	65.2	0EA44FED	map:6A1DF6AB+336						near_game_location
 Ponte Aérea	-67.3	1917.5	3.7	0EA44FED	map:93B89D7C+1344						near_game_location
 Ponte Key Lento (leste)	-3650.7	-6962.7	7.2	4B4FD0C2	map:6039C5EC+1008						unchecked
+Ponto de ônibus	-1296.8	2525.8	11.5	99514BBE	map:682549AA+2688						near_game_location
+Ponto de ônibus	-1874.4	-125.8	3.1	99514BBE	map:9EB155FE+336bbbb						unchecked
+Pontuação de corrida	-4694.1	-2462.1	1.4	97FA8EE1	map:59DE5C6C+336						near_game_location
 Pontuação de corrida	-6690.1	2328.1	18.7	97FA8EE1	map:93B89D7C+3024						near_game_location
+Port Gellhorn	-6526.6	510.4	15.7	6862CAF4	map:10BB0886+48						near_game_location
 Portuário Kingfishers	-3474.0	-4553.0	3.0	8C9DA1BD	place						game_table
 Posto Xero 247	936.4	2907.6	6.0	C3BCDAE3	place;map:C3BCDAE3+192						game_table
 Posto da Guarda	-4746.7	5979.1	229.6	4F05F321	place						game_table
@@ -1412,27 +1506,35 @@ Posto de Gasolina Xero	-625.8	1913.6	3.3	3F29AE8C	place;map:F660884F+64						gam
 Posto de Gasolina Xero	-6533.4	-188.4	9.8	3F29AE8C	place;map:C0F302CD+64						game_table
 Posto de Gasolina Xero	-8378.7	2287.3	2.7	3F29AE8C	place						game_table
 Posto de Gasolina Xero	160.5	4033.9	4.7	3F29AE8C	place;map:3F29AE8C+512						game_table
-Posto de gasolina	-1042.2	1633.3	5.0	6A226E4E	map:6A1DF6AB+2688						near_game_location
 Posto de gasolina	-1056.3	203.9	4.6	6A226E4E	map:647E18D2+2688,6A226E4E+2688						near_game_location
 Posto de gasolina	-1090.5	721.2	6.7	6A226E4E	map:59DE5C6C+3024						near_game_location
 Posto de gasolina	-1134.4	1209.2	6.0	6A226E4E	map:66DB6F9D+4032						near_game_location
 Posto de gasolina	-1213.7	84.1	1.4	6A226E4E	map:6A1DF6AB+2688						near_game_location
+Posto de gasolina	-1295.6	6358.1	42.0	6A226E4E	map:6A226E4E+3696						near_game_location
+Posto de gasolina	-1306.0	995.9	5.6	6A226E4E	map:682549AA+2688						near_game_location
 Posto de gasolina	-1336.2	-421.8	7.7	6A226E4E	map:6A226E4E+672						near_game_location
 Posto de gasolina	-1388.1	6437.8	39.7	6A226E4E	map:B74E5B88+1008						near_game_location
+Posto de gasolina	-1403.1	6347.5	43.0	6A226E4E	map:682549AA+2688						near_game_location
 Posto de gasolina	-1426.9	2496.7	15.9	6A226E4E	map:647E18D2+2688						near_game_location
 Posto de gasolina	-1572.0	-1631.7	4.5	6A226E4E	map:647E18D2+2688						near_game_location
 Posto de gasolina	-1678.5	-2191.1	6.1	6A226E4E	map:647E18D2+2688						near_game_location
 Posto de gasolina	-1779.2	-2519.4	5.1	6A226E4E	map:E0A3A8AA+1344						near_game_location
 Posto de gasolina	-1825.8	2707.3	20.5	6A226E4E	map:66DB6F9D+4032b						near_game_location
 Posto de gasolina	-1828.3	358.4	4.0	6A226E4E	map:647E18D2+2688,7602FCD1+2688						near_game_location
+Posto de gasolina	-1997.7	175.5	5.1	6A226E4E	map:7602FCD1+3696b						near_game_location
 Posto de gasolina	-2015.0	-5346.8	6.1	6A226E4E	map:0EA44FED+2352						near_game_location
+Posto de gasolina	-2058.8	1133.7	8.0	6A226E4E	map:59DE5C6C+3024						near_game_location
+Posto de gasolina	-212.4	-67.8	3.6	6A226E4E	map:3B82B0C7+3696						near_game_location
 Posto de gasolina	-2209.1	-840.2	150.0	6A226E4E	map:8BFD1C07+2688						unchecked
 Posto de gasolina	-2345.5	700.7	2.4	6A226E4E	map:48B01986+4032						near_game_location
 Posto de gasolina	-2348.3	-3481.9	10.1	6A226E4E	map:66DB6F9D+4032						near_game_location
+Posto de gasolina	-24.2	2219.7	4.3	6A226E4E	map:6A226E4E+3360bb						near_game_location
 Posto de gasolina	-252.9	1947.7	4.0	6A226E4E	map:6A226E4E+4032						near_game_location
+Posto de gasolina	-2584.1	-3037.6	11.7	6A226E4E	map:6A226E4E+3696						near_game_location
 Posto de gasolina	-2671.6	4151.4	25.2	6A226E4E	map:66DB6F9D+4032						near_game_location
 Posto de gasolina	-2676.3	3248.9	12.8	6A226E4E	map:E0A3A8AA+1344						near_game_location
 Posto de gasolina	-2715.1	822.8	4.2	6A226E4E	map:59DE5C6C+3024						near_game_location
+Posto de gasolina	-2746.1	917.3	5.0	6A226E4E	map:6A1DF6AB+3360						near_game_location
 Posto de gasolina	-2781.5	785.8	4.2	6A226E4E	map:6A226E4E+2016						near_game_location
 Posto de gasolina	-2807.0	-3423.4	5.6	6A226E4E	map:0EA44FED+2352						near_game_location
 Posto de gasolina	-2818.0	4487.0	24.8	6A226E4E	map:6A1DF6AB+2688						near_game_location
@@ -1445,14 +1547,13 @@ Posto de gasolina	-3558.3	818.6	5.0	6A226E4E	map:66DB6F9D+4032						near_game_lo
 Posto de gasolina	-3634.8	750.0	5.1	6A226E4E	map:6A1DF6AB+2352						near_game_location
 Posto de gasolina	-3803.2	1638.9	2.2	6A226E4E	map:9AF6BE37+2016						near_game_location
 Posto de gasolina	-3819.7	-3404.7	1.3	6A226E4E	map:E0A3A8AA+1344						near_game_location
-Posto de gasolina	-3880.6	705.8	5.1	6A226E4E	map:6A226E4E+2016						near_game_location
 Posto de gasolina	-3986.7	2123.4	7.2	6A226E4E	map:6A1DF6AB+2352						near_game_location
 Posto de gasolina	-4005.7	4906.2	24.6	6A226E4E	map:4FDC4A20+336						unchecked
 Posto de gasolina	-4076.8	-2517.8	20.1	6A226E4E	map:8BFD1C07+2688						near_game_location
+Posto de gasolina	-4085.0	-2374.8	27.7	6A226E4E	map:682549AA+2688						near_game_location
 Posto de gasolina	-4092.6	4710.8	33.0	6A226E4E	map:9AF6BE37+1680						near_game_location
 Posto de gasolina	-4193.2	-3612.6	-7.5	6A226E4E	map:647E18D2+2688						near_game_location
 Posto de gasolina	-4226.3	922.8	5.9	6A226E4E	map:6A226E4E+672						near_game_location
-Posto de gasolina	-4394.2	227.9	11.2	6A226E4E	map:C3FC38E7+2016						near_game_location
 Posto de gasolina	-443.8	1744.8	3.9	6A226E4E	map:6A226E4E+2016						near_game_location
 Posto de gasolina	-4486.1	241.5	10.5	6A226E4E	map:0EA44FED+2352						near_game_location
 Posto de gasolina	-4494.5	-4434.7	9.3	6A226E4E	map:6A1DF6AB+2016						near_game_location
@@ -1461,6 +1562,7 @@ Posto de gasolina	-487.2	1212.2	3.0	6A226E4E	map:6A1DF6AB+4032						near_game_lo
 Posto de gasolina	-5224.1	-3454.4	5.0	6A226E4E	map:6A226E4E+2016						near_game_location
 Posto de gasolina	-5231.5	3528.5	65.2	6A226E4E	map:3B82B0C7+3696						near_game_location
 Posto de gasolina	-5294.7	3565.4	65.9	6A226E4E	map:66DB6F9D+4032b						near_game_location
+Posto de gasolina	-5319.5	1114.4	58.3	6A226E4E	map:7602FCD1+3696						near_game_location
 Posto de gasolina	-5518.4	6948.7	5.5	6A226E4E	map:6A1DF6AB+336						near_game_location
 Posto de gasolina	-6229.5	-761.2	8.5	6A226E4E	map:B634C66C+2352						near_game_location
 Posto de gasolina	-6303.1	-666.2	8.5	6A226E4E	map:6A1DF6AB+2688						near_game_location
@@ -1484,13 +1586,17 @@ Posto de gasolina	-6975.4	276.2	17.2	6A226E4E	map:6A226E4E+4032						near_game_l
 Posto de gasolina	-7118.7	-6.5	6.9	6A226E4E	map:6A1DF6AB+2688						near_game_location
 Posto de gasolina	-7633.3	4682.5	7.0	6A226E4E	map:48B01986+4032						near_game_location
 Posto de gasolina	-7667.1	3214.8	2.9	6A226E4E	map:647E18D2+2688						unchecked
+Posto de gasolina	-778.7	2926.9	10.4	6A226E4E	map:6A226E4E+3696						near_game_location
+Posto de gasolina	-784.4	2831.3	10.0	6A226E4E	map:7602FCD1+3696b						near_game_location
 Posto de gasolina	-881.9	884.4	3.3	6A226E4E	map:647E18D2+2688						near_game_location
+Posto de gasolina	-985.0	1598.7	3.7	6A226E4E	map:6A226E4E+3360b						near_game_location
 Posto de gasolina	1416.5	1747.3	14.1	6A226E4E	map:6A226E4E+2016						near_game_location
 Posto de gasolina	1466.9	1338.8	44.1	6A226E4E	map:7602FCD1+2688						near_game_location
-Posto de gasolina	1593.9	292.1	3.7	6A226E4E	map:59DE5C6C+3024						near_game_location
 Posto de gasolina	162.5	4024.5	6.5	6A226E4E	map:8BFD1C07+2688						near_game_location
 Posto de gasolina	1626.3	132.7	2.2	6A226E4E	map:647E18D2+2688						near_game_location
+Posto de gasolina	1647.0	1745.5	4.8	6A226E4E	map:6A226E4E+3360b						near_game_location
 Posto de gasolina	312.3	3756.9	3.4	6A226E4E	map:6A226E4E+1344						near_game_location
+Posto de gasolina	935.9	2898.4	7.4	6A226E4E	map:66DB6F9D+3696						near_game_location
 Posto de guarda	1164.9	2414.1	5.9	9A9B067C	place;map:25E39CF5+832						game_table
 Powell's Construções	-6249.0	3475.3	8.6	7BA9EB6A	place;map:12F2DC74+64						game_table
 Prairie Court	-6500.7	3792.1	17.0	EB4A400C	map:2F3FC0D5+336						unchecked
@@ -1542,7 +1648,7 @@ Reduto da San4San	-1277.9	1208.4	6.5	783DD8DE	map:461C3E5C+336						checked_tabl
 Reduto do Capítulo Final	-2029.1	3909.9	27.5	760B8E0D	map:461C3E5C+336						checked_table
 Reduto do Capítulo Final	-3020.6	3958.0	25.4	760B8E0D	map:F95106E5+336						near_game_location
 Reduto dos Irmãos Guardia	-1133.0	395.1	8.0	0EB14096	map:461C3E5C+336						checked_table
-Reduto dos Kingfishers	-3026.1	-4132.0	3.5	69B9722D	map:461C3E5C+336						checked_table
+Reduto dos Kingfishers	-3026.1	-4132.0	3.5	69B9722D	map:CAB5885E+336bb						near_game_location
 Reduto dos Kingfishers	-3488.9	-4487.2	8.4	69B9722D	map:B5191682+336bb						checked_table
 Reduto dos Kingfishers	-4494.5	-4434.7	9.3	69B9722D	map:461C3E5C+336						checked_table
 Refinaria A. C.	-2994.9	3407.5	15.9	94D75802	place;map:3F29AE8C+64						game_table
@@ -1558,30 +1664,48 @@ Residência	-2612.0	-3218.3	9.3	B1817B42	place						game_table
 Residência	-2799.8	-3328.7	4.6	B1817B42	place;map:60BCCB4D+64						game_table
 Residência	1563.2	1191.1	4.8	B1817B42	place						game_table
 Residência Privada	-773.9	1138.6	3.1	C18D44F6	place						game_table
+Restaurante	-1058.4	144.7	3.5	881D1193	map:881D1193+4032						near_game_location
 Restaurante	-1065.8	-1241.1	3.4	881D1193	map:48B01986+4032						near_game_location
 Restaurante	-1081.1	-896.5	3.8	8BFD1C07	map:C3FC38E7+672						near_game_location
 Restaurante	-1210.3	692.1	4.7	881D1193	map:8FA3C7FF+3696						near_game_location
+Restaurante	-1219.4	-1813.0	4.3	881D1193	map:881D1193+4032bbb						near_game_location
 Restaurante	-1229.2	218.2	1.4	881D1193	map:6A226E4E+4032						near_game_location
 Restaurante	-1250.4	1187.0	5.1	881D1193	map:48B01986+4032						near_game_location
+Restaurante	-1289.6	401.3	2.5	881D1193	map:881D1193+4032bb						near_game_location
+Restaurante	-1378.4	799.3	4.9	881D1193	map:3B82B0C7+3696						near_game_location
+Restaurante	-255.7	1787.7	3.5	881D1193	map:3B82B0C7+3696						near_game_location
 Restaurante	-2735.4	4389.3	23.9	881D1193	map:48B01986+4032						near_game_location
-Restaurante	-2792.1	730.6	4.7	881D1193	map:6A226E4E+4032						near_game_location
 Restaurante	-2812.4	-6320.6	4.7	881D1193	map:8FA3C7FF+3696						near_game_location
+Restaurante	-2839.2	763.3	4.4	881D1193	map:3B82B0C7+3696,6A226E4E+4032						near_game_location
+Restaurante	-3198.3	4273.4	28.7	881D1193	map:3B82B0C7+3696						near_game_location
 Restaurante	-331.7	2312.9	3.3	881D1193	map:48B01986+4032						near_game_location
+Restaurante	-337.0	1727.9	3.3	881D1193	map:3B82B0C7+3696						near_game_location
 Restaurante	-3384.7	2816.4	11.8	8BFD1C07	map:48B01986+4032b,6A226E4E+4032						near_game_location
 Restaurante	-3736.7	2955.1	30.7	8BFD1C07	map:6A226E4E+3360						near_game_location
 Restaurante	-388.2	1538.5	3.2	881D1193	map:6A226E4E+4032						near_game_location
 Restaurante	-4042.2	7178.5	65.8	881D1193	map:B74E5B88+1008						near_game_location
+Restaurante	-425.1	865.1	3.7	881D1193	map:881D1193+4032						near_game_location
+Restaurante	-483.8	-5260.0	0.0	8BFD1C07	map:C3FC38E7+672						unchecked
 Restaurante	-4980.0	-3442.7	3.9	8BFD1C07	map:6A226E4E+2016						near_game_location
+Restaurante	-500.6	-209.1	3.4	881D1193	map:3B82B0C7+3696						near_game_location
 Restaurante	-5224.1	-3454.4	5.0	8BFD1C07	map:6A1DF6AB+2688						near_game_location
 Restaurante	-531.6	-447.1	4.6	881D1193	map:8FA3C7FF+3696						near_game_location
+Restaurante	-546.5	50.2	3.3	881D1193	map:881D1193+4032bbb						near_game_location
+Restaurante	-6436.5	3059.5	11.5	8BFD1C07	map:647E18D2+3360						near_game_location
+Restaurante	-6701.5	-120.2	8.0	881D1193	map:881D1193+4032						near_game_location
+Restaurante	-6794.7	376.8	10.1	881D1193	map:881D1193+4032bbb						near_game_location
+Restaurante	-6806.7	197.9	12.6	881D1193	map:881D1193+4032bb						near_game_location
 Restaurante	-6936.1	178.6	14.3	8BFD1C07	map:6A226E4E+4032,93B89D7C+1008						near_game_location
 Restaurante	-6959.8	467.8	7.4	881D1193	map:8FA3C7FF+3696						near_game_location
 Restaurante	-712.6	1146.7	5.0	8BFD1C07	map:66DB6F9D+4032						near_game_location
 Restaurante	-719.7	-206.8	3.3	881D1193	map:6A226E4E+4032						near_game_location
+Restaurante	-828.2	-801.8	22.2	8BFD1C07	map:59DE5C6C+336						near_game_location
 Restaurante	-985.0	1598.7	3.7	881D1193	map:C3FC38E7+1344						near_game_location
 Restaurante	1416.5	1747.3	14.1	8BFD1C07	map:F31B2A2A+1680						near_game_location
 Restaurante	1592.8	1313.2	3.1	881D1193	map:48B01986+4032						near_game_location
-Restaurante	1649.0	1341.2	3.2	881D1193	map:6A226E4E+4032,8FA3C7FF+3696						near_game_location
+Restaurante	1682.8	1345.3	3.5	881D1193	map:3B82B0C7+3696,6A226E4E+4032,8FA3C7FF+3696						near_game_location
+Restaurante	1704.5	1246.0	4.9	881D1193	map:3B82B0C7+3696						near_game_location
+Restaurante	1739.3	548.6	4.5	881D1193	map:881D1193+4032						near_game_location
 Restaurante	659.0	14.1	2.4	8BFD1C07	map:06A194F4+2016b						unchecked
 Restaurante Las Palomas	-1015.0	164.4	1.5	23637061	map:AF3BC026+336,D4764CC9+224						checked_table
 Rickie's Tires Co.	-2722.1	4376.5	24.0	4CD78DE2	place;map:C0F302CD+64						game_table
@@ -1598,11 +1722,10 @@ Saideira	-6374.9	3523.0	5.8	91F85DC6	map:6E3AFEA0+3584						near_game_location
 Saiu para entrega	-2546.6	-3019.0	11.3	D98C040D	map:C9FF9C99+1120						checked_table
 Salto Acrobático	-1514.9	-600.0	4.2	E0269791	map:F375E1F2+336						near_game_location
 Salto Acrobático	-2569.0	-3096.9	9.2	E0269791	map:CAA8A322+2352						near_game_location
-Salto Acrobático	-3026.1	-4132.0	3.5	E0269791	map:8BFD1C07+2688						near_game_location
+Salto Acrobático	-3993.8	2124.1	6.4	E0269791	map:881D1193+4032bbb						near_game_location
 Salto Acrobático	-6820.0	249.1	13.3	E0269791	map:84B5D2CC+672						near_game_location
 Salão Pearl	-6324.4	3283.0	5.4	F660884F	place;map:F660884F+64						game_table
 San4San	-1203.1	-1749.3	4.4	2E52CD0F	map:59DE5C6C+3024						near_game_location
-San4San	-3026.1	-4132.0	3.5	2E52CD0F	map:6A226E4E+2016						near_game_location
 Sands of Time	295.8	4474.8	8.5	37E01CA5	place						game_table
 Sanduíche de waffle de frango	-3020.6	3958.2	26.0	CE64984F	map:1DB7DCA8+80						near_game_location
 Schlott Construções	-2031.2	-2040.1	5.3	C94BBEB3	place;map:60C7C649+64						game_table
@@ -1639,6 +1762,7 @@ Snoozing Manatee	1814.2	108.8	7.1	8CA86051	place						game_table
 Sojourn	-5225.9	-3435.7	0.3	ED7EADA4	map:9A5B1DCC+3696						near_game_location
 Sorvete Gino's	-989.8	-1019.0	2.6	F707F125	place						game_table
 Sorvetes e Shakes Ice City	2137.3	469.7	1.9	BC4980E2	map:9263F619+224						checked_table
+Sorvetes e Shakes Ice City	2158.7	-352.5	7.5	3DE16FF3	map:49D570EE+224						checked_table
 Sorvetes e Shakes Ice City	2171.1	1410.4	2.0	9B8576D7	map:94CF4125+224						checked_table
 Sound4Sound	-408.8	1914.9	3.6	48756ACF	place;map:CB7BFC2A+704						game_table
 Spin-itch!	-1067.2	-1239.9	3.2	F7D07048	place						game_table
@@ -1666,6 +1790,7 @@ Taco Bomb	-17.8	4201.5	5.0	468A966B	place						game_table
 Taco Bomb	-4245.8	7170.8	65.9	468A966B	place						game_table
 Taco Bomb	-5248.2	3515.2	65.4	468A966B	place						game_table
 Tallaloko	244.6	72.7	0.3	F591CD16	map:78CA6A16+56						unchecked
+Tamarro - Ocean Beach	2154.5	-90.4	6.1	F661D672	map:49D570EE+224						checked_table
 Tamarro - Washington Beach	1721.3	2516.9	1.4	35E32A31	map:94CF4125+224						checked_table
 Tasty Temaki	-205.1	3998.7	6.8	38C00F30	place						game_table
 Tasty Temaki	-911.3	-1073.9	2.7	38C00F30	place						game_table
@@ -1676,6 +1801,7 @@ TechPoint	-686.4	-837.2	5.1	82848D99	place;map:93C44793+64b						game_table
 TechPoint	1450.4	1316.1	3.1	82848D99	place						game_table
 Temner Tecnologias	-6621.2	486.2	13.0	004477E3	place;map:94C853A8+128						game_table
 Tempo bom	-6329.2	-6592.0	1.7	FE5BFE97	place						game_table
+Tequesta (norte)	-828.2	-801.8	22.2	EC26578A	map:403E50E9+336b						near_game_location
 Tequesta Tides	-520.0	-798.6	4.3	B94A5C97	place;map:B94A5C97+64						game_table
 Terminal Aéreo Mile Zero	-6976.9	-6599.2	3.9	EF13DB66	place						game_table
 Terminal Aéreo Mile Zero	-7143.0	-7174.4	4.7	EF13DB66	place;map:DC4EA709+64						game_table
@@ -1691,6 +1817,7 @@ Terminal S. do Aeroporto de Vice City	-2280.1	-871.8	10.1	DD0607E5	place;map:045
 Terminal do Porto de Vice City	236.5	-348.0	5.0	D20435D5	place;map:DE3612FF+64						game_table
 Terminal do Porto de Vice City	337.5	-402.3	5.1	D20435D5	place;map:D07135D8+128						game_table
 The Fitz-Gerald	1889.6	1406.0	6.0	8E8B0C5D	place;map:8C349C3D+128						game_table
+The Fitz-Gerald	1961.8	62.8	2.9	4096E371	map:E5CA5FC6+224						checked_table
 The Grain of Truth	1344.9	505.6	4.4	DE3612FF	place;map:0094CF91+256,DE3612FF+64						game_table
 The Rusty Anchor	-215.4	445.6	11.2	5EB74940	map:122055A2+336						near_game_location
 The Rusty Anchor	-217.3	-42.1	3.7	5EB74940	map:122055A2+336						near_game_location
@@ -1710,10 +1837,10 @@ Torre Litoral Sul	-654.0	-1290.4	2.8	20C74B00	place;map:13FDB2E7+64						game_ta
 Torre Seville	1874.7	1679.1	8.6	524B81B8	place;map:2D565CC1+64						game_table
 Torre de bombeiros	-4253.1	6546.5	279.9	F8678E0E	place						game_table
 Torre de celular	-5244.7	5572.0	204.2	E9595819	place;map:11236880+448						game_table
-Trailer do Donnie	-1042.2	1633.3	5.0	2ACF9578	map:48B01986+4032						near_game_location
 Trailer do Donnie	-1213.7	84.1	1.4	2ACF9578	map:02357CFA+336						near_game_location
 Trailer do Donnie	-1622.7	-479.5	3.4	2ACF9578	map:6A226E4E+1344						near_game_location
 Trailer do Donnie	-1665.3	-2370.4	5.4	2ACF9578	map:6A226E4E+1344						near_game_location
+Trailer do Donnie	-6432.3	3699.0	9.0	2ACF9578	map:849B1D6F+4032						near_game_location
 Trailer do Donnie	-647.6	1913.8	3.3	2ACF9578	map:6A226E4E+2016						near_game_location
 Trailer do Dunk	-6432.3	3699.0	9.0	F2202F3C	map:48627A12+336						near_game_location
 Trailer dos Kingfishers	-3494.4	-4513.6	4.0	7E8D817D	place;map:7E8D817D+320						game_table
@@ -1726,11 +1853,13 @@ Tratamento St. Vitus	1194.0	2139.0	2.9	BC05F071	place;map:461AB57D+64						game_
 Trawls Deep	-3251.1	-6562.2	3.1	3FAC26DD	place						game_table
 Tribunal Anglin	-709.0	800.6	101.9	A263A183	place;map:49BA09AE+64						game_table
 Trotman's	-1124.6	6470.7	31.7	379E7272	place;map:94C853A8+128						game_table
+Tráfego em Transversal	-1042.2	1633.3	5.0	8D56C37D	map:D593DC9E+336b						near_game_location
 Tráfego em Transversal	-1076.3	1579.1	3.6	8D56C37D	place						game_table
 Tráfego em Transversal	-366.3	1723.0	3.0	D30CF4AE	map:414C3872+2240						near_game_location
 Tureaud Block Company	-5525.5	-589.2	3.8	3BE0EFC2	place						game_table
 Turistas desaparecidos de Gellhorn	-6421.8	3355.5	4.4	06B37FF4	map:25B4B9EC+896						unchecked
 Táxi Paradise	-2375.6	493.2	3.5	C09D6FF2	place;map:C8FB6867+64						game_table
+US-35	-2782.4	4160.5	24.0	F5F7F738	map:505C423A+336bb						near_game_location
 US-628 - B	-4164.2	7142.5	65.9	0F7CDA90	map:2ED3E69D+336						checked_table
 US-9 - A	-6614.0	3559.6	5.4	054F7A4E	map:AF3BC026+336						checked_table
 UTI St. Vitus	942.6	2180.8	2.8	25B687B6	place						game_table
@@ -1743,7 +1872,9 @@ Utensílios Cappo	-648.6	1311.2	2.8	DA7577C8	place;map:4A017B2E+64b						game_ta
 Valdemar	-1116.7	-284.5	4.2	9472F86E	place;map:B39A4641+64						game_table
 Versal Marine	743.9	-1771.0	3.0	246F1478	place;map:3F29AE8C+512						game_table
 Veterinária Pet Pep	-6873.4	-9.0	10.0	9CBDAA25	place;map:461AB57D+64						game_table
+Veículo	-1277.9	1208.4	6.5	682549AA	map:59DE5C6C+3024						near_game_location
 Veículo	-1296.8	2525.8	11.5	682549AA	map:849B1D6F+336						near_game_location
+Veículo	-1744.7	-2506.7	4.5	682549AA	map:647E18D2+2688						near_game_location
 Veículo	-2746.1	917.3	5.0	682549AA	map:647E18D2+2688						near_game_location
 Veículo	-278.4	-43.9	3.9	682549AA	map:02357CFA+336						near_game_location
 Veículo	-3558.3	818.6	5.0	682549AA	map:9AF6BE37+2016						near_game_location
@@ -1751,11 +1882,15 @@ Veículo	-6229.5	-761.2	8.5	682549AA	map:E6AEA634+672						near_game_location
 Veículo	-6409.7	3217.5	26.5	682549AA	map:06A194F4+2016						near_game_location
 Veículo	-67.3	1917.5	3.7	682549AA	map:D78F60F5+3360						near_game_location
 Veículo	-6861.1	146.1	13.1	682549AA	map:647E18D2+2688						near_game_location
+Veículo alugado	-437.4	1774.7	2.8	382C4D5B	map:403E50E9+336bb						near_game_location
 Veículo da Lucia	-487.2	1212.2	3.0	AB092973	map:48627A12+336						near_game_location
 Veículo do Jason	-485.4	1209.0	3.1	897B6658	map:B2D46CFC+336						near_game_location
 Veículo sugerido	-2570.2	-3097.8	9.2	D76782EF	map:8F0B7B84+336b						near_game_location
 Veículos Exóticos Dolos	-766.9	882.2	3.6	373CAD3A	place;map:34D1FA2B+64						game_table
+Vice City Airport Central	-1563.5	-194.2	16.7	C32264BB	map:10BB0886+48						near_game_location
+Vice City Airport Central	-7298.3	4858.5	8.0	C32264BB	map:10BB0886+48						unchecked
 Vice City Pawn	-673.7	1166.4	4.4	566EF7FB	place;map:566EF7FB+256						game_table
+Vice Civic Center	-6527.0	505.8	15.7	84A80D87	map:10BB0886+48						near_game_location
 Vice Civic Center	-915.0	90.0	2.9	D10F48F7	place;map:C0F302CD+64						game_table
 Vice Noveltease	-201.7	2040.8	3.2	2CCE7D6B	place;map:2CCE7D6B+192						game_table
 Vice Print	-2014.2	356.6	3.5	051BE495	place;map:93C44793+64b						game_table
@@ -1776,6 +1911,7 @@ We Have Shoes	-318.2	243.9	8.3	5A5404DB	place						game_table
 We Have Shoes	-563.8	-63.8	4.3	5A5404DB	place						game_table
 We Have Shoes	-6362.7	3890.2	17.8	5A5404DB	place						game_table
 We Have Shoes	1572.8	1224.9	3.7	5A5404DB	place						game_table
+Westbrook Drive - C	-20.2	4206.1	5.3	55CCC19A	map:CAB5885E+336bb						near_game_location
 Western	-5145.0	-3186.4	4.3	705F9089	map:1DB7DCA8+80						near_game_location
 Willie Caolho	-1850.2	5649.4	28.7	493880F9	place;map:3F29AE8C+512						game_table
 Windsor escaravelho de ouro	-2127.8	-5476.2	5.8	A8AFBECF	map:3A127545+80						near_game_location
@@ -1788,20 +1924,23 @@ eCola	-2341.4	691.0	4.5	1DB7DCA8	map:1DB7DCA8+80						near_game_location
 Área abandonada	-2652.1	-4174.6	2.6	8A2E68B2	place;map:8A797B91+256						game_table
 Áudio Beta	1789.3	1317.8	4.0	AA2D040D	place;map:AA2D040D+64						game_table
 Ícone de missão: Andy	-1203.1	-1749.3	4.4	DFD37BEC	map:6A1DF6AB+2688						near_game_location
+Ícone de missão: Andy	1352.7	2245.7	6.0	DFD37BEC	map:682549AA+2688						near_game_location
 Ícone de missão: Bret	-2020.9	176.8	3.5	338A29B8	map:647E18D2+2688						near_game_location
 Ícone de missão: Bret	-2983.3	828.4	13.1	338A29B8	map:647E18D2+2688						unchecked
 Ícone de missão: Bret	-3819.7	-3404.7	1.3	338A29B8	map:647E18D2+2688						near_game_location
 Ícone de missão: Bret	-5518.4	6948.7	5.5	338A29B8	map:4FDC4A20+336						near_game_location
 Ícone de missão: Desconhecido	-3382.0	2816.4	13.5	84BA40CC	map:944E8C34+1008						near_game_location
 Ícone de missão: Dodos Rising	-1306.7	-1635.4	8.3	15E833D8	map:40523E2E+672						near_game_location
-Ícone de missão: Dodos Rising	-2005.6	-5708.4	2.9	15E833D8	map:59DE5C6C+3024b						near_game_location
+Ícone de missão: Dodos Rising	-2005.6	-5708.4	2.9	15E833D8	map:849B1D6F+3360						near_game_location
 Ícone de missão: Dodos Rising	-6538.5	3603.2	4.8	15E833D8	map:6A1DF6AB+2688						near_game_location
 Ícone de missão: Karim	-1444.2	2988.0	15.8	02357CFA	map:6A1DF6AB+2352						near_game_location
 Ícone de missão: Karim	-2338.8	693.1	3.4	02357CFA	map:06A194F4+2016						near_game_location
+Ícone de missão: Karim	-4820.3	4348.9	22.3	02357CFA	map:849B1D6F+3024b						unchecked
 Ícone de missão: Karim	-4827.4	-3392.6	3.4	02357CFA	map:6A1DF6AB+4032						near_game_location
 Ícone de missão: Karim	-6975.4	276.2	17.2	02357CFA	map:944E8C34+1008						near_game_location
 Ícone de missão: Karim	-939.3	1553.2	4.7	02357CFA	map:944E8C34+1008						near_game_location
 Ícone de missão: Kenton	-1779.2	-2519.4	5.1	8514E071	map:647E18D2+1008						near_game_location
+Ícone de missão: Kenton	-2787.9	7371.3	70.3	8514E071	map:849B1D6F+1344						near_game_location
 Ícone de missão: Kenton	-4041.6	4083.5	36.9	8514E071	map:6A1DF6AB+4032						near_game_location
 Ícone de missão: Kirk	-2239.1	-1678.2	7.0	65511418	map:66DB6F9D+4032						near_game_location
 Ícone de missão: Kirk	-2620.0	-7158.8	0.0	65511418	map:6A226E4E+672						unchecked
@@ -1810,25 +1949,26 @@ eCola	-2341.4	691.0	4.5	1DB7DCA8	map:1DB7DCA8+80						near_game_location
 Ícone de missão: Kirk	-6582.1	3905.5	8.5	65511418	map:C3FC38E7+1344						near_game_location
 Ícone de missão: Kirk	-747.3	939.1	3.4	65511418	map:6A226E4E+3024b						near_game_location
 Ícone de missão: Kyle	-2170.0	-1969.1	1.5	EAF3DB8E	map:02357CFA+336						near_game_location
-Ícone de missão: Kyle	-3880.6	705.8	5.1	EAF3DB8E	map:B1CF5B6C+336						near_game_location
 Ícone de missão: Kyle	107.8	351.1	7.5	EAF3DB8E	map:647E18D2+2688						near_game_location
 Ícone de missão: Meditar em Leonida	-1972.2	160.9	4.5	A298613F	map:F375E1F2+336						near_game_location
 Ícone de missão: Meditar em Leonida	-2807.0	-3423.4	5.6	A298613F	map:C3FC38E7+2688						near_game_location
+Ícone de missão: Meditar em Leonida	-3803.2	1638.9	2.2	A298613F	map:881D1193+4032bbb						near_game_location
 Ícone de missão: Meditar em Leonida	-854.1	75.9	12.7	A298613F	map:9AF6BE37+2016						near_game_location
 Ícone de missão: Moses	-1213.7	84.1	1.4	1BB6695D	map:6A226E4E+2688						near_game_location
 Ícone de missão: Moses	-487.2	1212.2	3.0	1BB6695D	map:02357CFA+336						near_game_location
 Ícone de missão: Moses	-6349.9	4315.0	15.0	1BB6695D	map:66DB6F9D+4032b						near_game_location
-Ícone de missão: Randy	-2005.6	-5708.4	2.9	0D26C6C3	map:647E18D2+2688						near_game_location
 Ícone de missão: Randy	-2780.1	744.5	4.5	0D26C6C3	map:9AF6BE37+1680						near_game_location
 Ícone de missão: Randy	-2835.4	564.2	4.3	0D26C6C3	map:9AF6BE37+2016						near_game_location
 Ícone de missão: Randy	-2843.1	769.4	4.4	0D26C6C3	map:93B89D7C+2688						near_game_location
 Ícone de missão: Randy	-3768.7	4909.7	18.6	0D26C6C3	map:31E11456+2016						near_game_location
-Ícone de missão: Raul	-167.5	-99.6	3.6	8110C5DC	map:6A1DF6AB+3024						near_game_location
+Ícone de missão: Randy	-6443.2	3284.5	5.4	0D26C6C3	map:849B1D6F+1344						near_game_location
+Ícone de missão: Randy	-813.0	1420.5	7.1	0D26C6C3	map:B3A91E6D+3024						near_game_location
 Ícone de missão: Raul	-6875.2	3924.8	15.0	8110C5DC	map:B1CF5B6C+336						near_game_location
 Ícone de missão: Raul	-6936.1	178.6	14.3	8110C5DC	map:6A1DF6AB+3024						near_game_location
+Ícone de missão: Tyrone	-2638.3	855.4	3.7	FBC68663	map:93B89D7C+1344b						near_game_location
 Ícone de missão: Tyrone	-6936.1	178.6	14.3	FBC68663	map:8BFD1C07+2688						near_game_location
 Ícone de missão: Wyman	-6432.3	3699.0	9.0	17863F9E	map:02357CFA+336						near_game_location
 Ícone de missão: Wyman	-755.6	669.5	2.0	17863F9E	map:6A226E4E+2016						near_game_location
-Ícone de missão: Yasmani	-2005.6	-5708.4	2.9	7FF8CC47	map:0EA44FED+2352						near_game_location
+Ícone de missão: Yasmani	-1213.7	84.1	1.4	7FF8CC47	map:7FF8CC47+336						near_game_location
 Ícone de missão: Yasmani	-2345.6	691.0	12.6	7FF8CC47	map:6A1DF6AB+2016						near_game_location
 Ícone de missão: Yasmani	-785.2	487.6	3.4	7FF8CC47	map:6A226E4E+2016						near_game_location

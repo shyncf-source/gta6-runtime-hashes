@@ -4,13 +4,13 @@ name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id	posit
 247 - Belville	-1798.2	2701.9	19.4	E60A0B3D	place;poi;shop;map:47056B70+24	21	04040400	convenience		CCEF9DDC	game_file
 247 - Centro	-896.9	105.8	12.8	0BAB32CE	place;poi;shop;map:47056B70+24,B1B87B00+32	21	04040400	convenience		0B06EC88	game_file
 247 - Distrito Vice-Dale (oeste)	-4486.6	223.7	11.4	FAEC63B5	place;poi;shop;map:47056B70+24,B1B87B00+32	21	04040400	convenience		E371AF9D	game_file
-247 - Emerald Springs	-3379.6	2821.2	11.7	45BB24F9	poi;shop;map:47056B70+24,B1B87B00+32	21	04040400	convenience		89356617	game_file
+247 - Emerald Springs	-3379.6	2821.2	11.7	45BB24F9	place;poi;shop;map:47056B70+24,B1B87B00+32	21	04040400	convenience		89356617	game_file
 247 - Key Lento	-2000.4	-5352.8	8.9	AEE411C4	place;poi;shop;map:47056B70+24	21	04040400	convenience		0220A118	game_file
 247 - Millport	-1426.3	6359.4	98.9	02AC6134	poi;shop;map:47056B70+24	21	04040400	convenience		86A0FFC6	game_file
-247 - Ocean Beach	1801.1	310.7	4.6	6B1D9C99	place;poi;shop;map:47056B70+24,B1B87B00+32	21	04040400	convenience		706395CB	game_file
+247 - Ocean Beach	1801.1	310.7	4.6	6B1D9C99	place;poi;shop;map:47056B70+24,B1B87B00+32,E5CA5FC6+224	21	04040400	convenience		706395CB	game_file
 247 - Washington Beach	936.6	2906.2	6.6	B250C982	place;poi;shop;map:47056B70+24,94CF4125+224	21	04040400	convenience		4198AD96	game_file
 A Better You	-1236.2	2895.6	11.4	F2D4F14E	place;poi;shop;map:47056B70+24,C0F302CD+64	21	04040400	barber	742B4B96	07C93B10	game_file
-Alpha Sports - Ocean Beach	1719.3	-145.9	4.0	47056B70	map:47056B70+24						game_file
+Alpha Sports - Ocean Beach	1719.3	-145.9	4.0	47056B70	map:47056B70+24,E5CA5FC6+224						game_file
 Ammu-Nation Phil's	-1792.8	-2462.6	5.8	048935D2	place;poi;shop;map:47056B70+24,BAD613B1+64,BDCB784E+32,D4764CC9+224	21	04040400	ammunation	expanded	D7794433	game_file
 Armamentos Barrage	-6422.8	-6346.1	2.8	66AA5B2A	place;poi;shop;map:47056B70+24,70BC3BF3+64	21	04040400	ammunation	standard	55D7A576	game_file
 Armamentos Biff's	-3298.3	4242.7	32.3	0A963C4A	place;poi;shop;map:47056B70+24,BDCB784E+32b,CA9F8ABE+192	21	04040400	ammunation	standard	97ED1A9F	game_file
@@ -85,14 +85,14 @@ Mercado Xero - Sul do Distrito Kelly	-5332.2	1097.7	57.5	8C147A96	place;poi;shop
 Mercado Xero - Tequesta	-1108.6	-888.3	2.7	EC919F83	place;poi;shop;map:01066C5A+224,47056B70+24	21	04040400	convenience		5020E576	game_file
 Mercado Xero - Transversal	-700.7	1156.1	2.4	BA991F38	place;poi;shop;map:47056B70+24,B1B87B00+32	21	04040400	convenience		737F6DBF	game_file
 Mercado do Centro Automotivo Emilio's	-1098.5	731.3	5.4	9ADFDA57	place;poi;shop;map:47056B70+24,6F238BCF+224	21	04040400	convenience		13E19F22	game_file
-Mercado ¡Superprecios!	1800.4	43.3	4.2	16703B0B	place;poi;shop;map:47056B70+24,4A017B2E+64,B1B87B00+32	21	04040400	convenience		CFF64D90	game_file
+Mercado ¡Superprecios!	1800.4	43.3	4.2	16703B0B	place;poi;shop;map:47056B70+24,49D570EE+224,4A017B2E+64,B1B87B00+32	21	04040400	convenience		CFF64D90	game_file
 Mercearia Redshaw's	-3151.6	6971.6	139.1	B4138891	place;poi;shop;map:16D9B47B+128,47056B70+24,48A95112+224	21	04040400	convenience		65B4BBEE	game_file
 Minimercado Vetiver	-1007.7	1540.9	5.4	AA24DF40	place;poi;shop;map:155ACC78+224,47056B70+24,667465E8+64	21	04040400	convenience		37D0E682	game_file
 Nifty Threads Island Wear	-2682.7	-6111.7	5.6	14D9CAC7	poi;shop;map:47056B70+24	21	04040400	thrift	thrift	6C55A453	game_file
 Oomph!	1898.8	1620.5	5.5	FBBF83D9	place;poi;shop;map:47056B70+24,94CF4125+224	21	04040400	barber	742B4B96	AA2DA3FD	game_file
 Pawn & Gun - Port Gellhorn	-6346.8	3364.9	6.7	685C3489	poi;shop;map:47056B70+24,BDCB784E+32	21	04040400	pawn_and_gun	standard	4D79553D	game_file
 Pawn & Gun - Transversal	-759.8	651.2	3.9	96111C13	poi;shop;map:47056B70+24	21	04040400	pawn_and_gun	standard	913FE9F9	game_file
-Poppin' Caps	-895.3	98.8	11.9	A30773F3	poi;shop;map:47056B70+24,DB047B4E+224	21	04040400	bar		21E839D8	game_file
+Poppin' Caps	-895.3	98.8	11.9	A30773F3	poi;shop;map:47056B70+24,4D228969+32,DB047B4E+224	21	04040400	bar		21E839D8	game_file
 RON Stop'n'Snack - Balsero	-2067.7	1145.2	7.0	4B7F9792	poi;shop;map:47056B70+24,FB988362+224	21	04040400	convenience		2FB462C9	game_file
 RON Stop'n'Snack - Balsero	-2750.0	918.0	4.0	A8F78A48	place;poi;shop;map:47056B70+24,B1B87B00+32,B3A16E35+224	21	04040400	convenience		711378A8	game_file
 RON Stop'n'Snack - Lado Sul	-1707.2	-1772.3	6.5	79ECA914	place;poi;shop;map:47056B70+24	21	04040400	convenience		05A31523	game_file
@@ -129,7 +129,7 @@ The Rusty Anchor	-2255.5	-5267.5	4.0	4D228969	place;poi;shop;map:47056B70+24,4D2
 The Thirsty Wolf	-2022.7	3899.5	34.8	57DB8C4C	place;poi;shop;map:461AB57D+64,47056B70+24	21	04040400	bar		132D913B	game_file
 This / That - Areias Poentes	-240.4	3952.4	102.9	E8712BC0	poi;shop;map:47056B70+24	21	04040400	clothing	casual	BE8E7225	game_file
 This / That - Distrito Decor	-233.5	2323.7	3.2	4CBB1968	place;poi;shop;map:47056B70+24	21	04040400	clothing	casual	A77E098E	game_file
-This / That - Ocean Beach	1702.9	-145.0	3.6	A848126F	place;poi;shop;map:47056B70+24,F8124DAF+32	21	04040400	clothing	casual	AD034CA4	game_file
+This / That - Ocean Beach	1702.9	-145.0	3.6	A848126F	place;poi;shop;map:47056B70+24,49D570EE+224,F8124DAF+32	21	04040400	clothing	casual	AD034CA4	game_file
 This / That - Ocean Beach	1733.0	580.8	3.3	256FB94F	place;poi;shop;map:47056B70+24,9263F619+224	21	04040400	clothing	casual	2A75B6AE	game_file
 Tropik Haze	-1210.6	84.0	1.0	B86E5F9B	place;poi;map:47056B70+24,BC8196F6+64,FC6EE4FE+224	21	04040400				game_file
 Tucker's Citrus Farms	-3764.2	2955.0	30.2	73D254B9	place;poi;shop;map:47056B70+24,B1B87B00+32,B2112DEB+64	21	04040400	convenience		22B5DD7E	game_file

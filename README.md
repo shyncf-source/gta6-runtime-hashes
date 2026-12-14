@@ -7,7 +7,7 @@
 > - **[Florinida Research Library](https://github.com/ItsMK1/florinida-research-library)**: offline, searchable library
 > - **[Kerosene Research](https://kerosene.gg/research/)**: modding guides and an online database
 >
-> This repo is still useful for the game's **texts in Brazilian Portuguese** and for **places, map pins and elevators** with positions read from the game.
+> This repo may still be useful for the game's **places, map pins and elevators** with positions read from the game.
 
 Names, texts, items, prices, shops and map positions of GTA VI (Xbox 1.0.2.1), linked by the game's own hashes.
 

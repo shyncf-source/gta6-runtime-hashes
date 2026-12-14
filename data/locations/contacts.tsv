@@ -1,5 +1,5 @@
-name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id	position_check
-Depósito do Brian	-3253.3	-6553.1	3.2	AFB47CAD	poi;map:C6B06619+24	9	05050512				game_file
-Randy	-2638.3	855.4	3.7	253458F6	place;poi;map:CAB5885E+336bbb	9	05050505				game_file
-Trailer do Donnie	-2675.4	-6052.9	3.2	F6C7BF3C	poi;map:C6B06619+24	9	05050500				game_table
-Tyrone	-813.0	1420.5	7.2	8038D457	poi;map:34A82283+24,6DE7F4B9+2688	9	05050502				game_file
+name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id	position_check	city	district
+Depósito do Brian	-3253.3	-6553.1	3.2	AFB47CAD	poi;map:C6B06619+24	9	05050512				game_file	Key Lento	
+Randy	-2638.3	855.4	3.7	253458F6	place;poi;map:CAB5885E+336bbb	9	05050505				game_file	Vice City	Balsero
+Trailer do Donnie	-2675.4	-6052.9	3.2	F6C7BF3C	poi;map:C6B06619+24	9	05050500				game_table	Key Lento	
+Tyrone	-813.0	1420.5	7.2	8038D457	poi;map:34A82283+24,6DE7F4B9+2688	9	05050502				game_file	Vice City	La Perle

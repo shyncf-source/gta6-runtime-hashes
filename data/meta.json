@@ -1,6 +1,6 @@
 {
  "title": "GTA VI runtime data dump (Xbox build 1.0.2.1)",
- "description": "Data read from the memory of the running game (Xbox 1.0.2.1, under an emulator), compared with the game's own files and, for items, shops, prices and police speech, read from those files.",
+ "description": "Data read from the memory of the running game (Xbox 1.0.2.1, under an emulator), compared with the game's own files and, for items, shops, prices, police speech, elevators, cities and districts, read from those files.",
  "game_language": "Brazilian Portuguese (pt-BR). The strings are the game's own pt-BR localisation; the hashes are language-independent, so they can be matched to the text of other languages.",
  "hash_format": "32-bit hashes, upper-case hex, as the game stores them",
  "coordinates": "world x, y, z of the game",
@@ -25,7 +25,7 @@
   "label_table_entries_published": 7593,
   "police_speech": 6937,
   "map_pins": 1155,
-  "elevator_stops": 1508,
+  "elevator_stops": 1941,
   "items": 27114,
   "item_files": 15,
   "item_links": {
@@ -42,24 +42,27 @@
    "game_table": 1598,
    "game_file": 568,
    "checked_table": 170
-  }
+  },
+  "elevators": 473
  },
  "sections": {
   "texts": "hash -> game text string (text table read from memory)",
   "streets": "hash -> street name",
   "radio": "hash -> song, artist or station name",
   "scenarios": "hash -> NPC scenario name, each checked against the game's own scenario table",
-  "districts": "district -> reference points (x, y, nearest named place). The district of any position is the district of the nearest points.",
+  "districts": "district -> reference points (x, y, nearest named place). The nearest point gives the district of a position, right in about 83% of the cases compared.",
   "vehicles": "vehicle model infos read from memory: 64-bit model key (murmur3 x64 128 low half of the lower-case model name, the key GET_ENTITY_MODEL returns), model name (only when a string in game memory hashes to the key), text label hashes of display name, make and class with their pt-BR text",
   "label_tables": "every other game table of text labels a fixed stride apart (at least 15 entries, not dialogue): animals, fish, characters, clothing, weapons, food, loot, categories... Table id = first label hash + stride; entries in table order.",
   "npc_outfits": "outfits worn by NPCs seen in memory: outfit hash (first 4 bytes of the look) and the full look bytes",
   "police_speech": "clip hash -> named police and dispatch speech clip (CONTEXT_NN) and voice, from the game's speech audio banks",
-  "locations": "one row per place the game itself positions: named places, map POIs, shops and the map tables that match them",
-  "map_pins": "pins of the map: the place's own name, the kind of pin, x, y, z; all from one record. Pins of missions and activities change during the game",
-  "elevator_stops": "elevator stops: floor name and position, from one record; map_object says whether an object of the map files stands there",
+  "locations": "one row per place the game itself positions: named places, map POIs, shops and the map tables that match them; city and district come from areas the game draws",
+  "map_pins": "pins of the map: the place's own name, the kind of pin, x, y, z; all from one record. Pins of missions and activities change during the game. city and district come from areas the game draws",
+  "elevator_stops": "elevator stops from the game's elevator file: floor name (empty when the game has none), position, elevator number and the game's floor number",
   "items": "every item of the game's catalog: internal name, shop name, category, prices, shop types; one file per item group",
-  "item_links": "items linked to vehicles, weapons, stores, stock lists, shop menus and the pieces people wear"
+  "item_links": "items linked to vehicles, weapons, stores, stock lists, shop menus and the pieces people wear",
+  "elevators": "every elevator: city, district, stops, position, building number (same number = same interior area) and, when it could be deduced, the building name with the reason in name_from"
  },
  "license": "Shared for modding research. Contains no game files; the strings and names are game text and belong to their owner.",
- "layout": "locations/, items/ and label_tables/ are folders with one .tsv per category; the category names of locations/ and label_tables/ are ours. position_check: game_file = matches the game's shop / location setup files or its interiors placed on the map; game_table = from a place, POI or shop table; checked_table = from a map table that matches known positions. label_tables/place_names holds only place names that have no position in locations/."
+ "layout": "locations/, items/ and label_tables/ are folders with one .tsv per category; the category names of locations/ and label_tables/ are ours. position_check: game_file = matches the game's shop / location setup files or its interiors placed on the map; game_table = from a place, POI or shop table; checked_table = from a map table that matches known positions. label_tables/place_names holds only place names that have no position in locations/.",
+ "status": "final version (0.1.11), no longer updated"
 }

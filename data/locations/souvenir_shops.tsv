@@ -1,15 +1,15 @@
-name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id	position_check
-Dollar Domain	-2782.3	735.5	3.8	2CF35049	place;poi;map:AF3BC026+336,B1015C40+32,B57115FE+24	21	04040400				game_file
-Gifts A GoGo	1688.6	1243.1	5.7	557589B8	place;poi;map:58CF004B+224,B57115FE+24,BFC89E4D+64	21	04040400				game_file
-Lembrancinhas Coastal	1806.7	505.4	4.6	0213E27A	place;poi;map:B57115FE+24	21	04040400				game_file
-Lembrancinhas Lost Mines	-6250.5	-690.5	10.8	32799967	place;poi;map:71600328+224,B57115FE+24	21	04040400				game_file
-Lembrancinhas Starboard	-311.9	2.9	3.3	47BD0BEF	place;poi;map:14D08AFA+224,6E46AB3B+336bb,B57115FE+24	21	04040400				game_file
-Lembrancinhas Washed Ashore	-214.0	-68.8	3.4	3CC94B50	poi;map:B57115FE+24,DB047B4E+224	21	04040400				game_file
-Lembrancinhas do Olho do Cais	-303.5	-14.9	3.3	03D58B59	place;poi;map:2496EF5F+336,B57115FE+24,DB047B4E+224	21	04040400				game_file
-Lembranças Sea Swell	-309.7	32.0	3.3	2CD14432	place;poi;map:6E46AB3B+336bb,B57115FE+24	21	04040400				game_file
-Lembranças da Ilha	-266.0	-44.3	3.0	41638674	place;poi;map:B57115FE+24,DB047B4E+224	21	04040400				game_file
-Leroy's	-3170.6	-6654.4	8.4	E5780132	place;poi;map:11236880+448,B1015C40+32,B57115FE+24,B6854C5F+224	21	04040400				game_file
-Loja de lembrancinhas	-2780.0	787.0	4.5	A12E9333	place;poi;map:6E46AB3B+336bb,B57115FE+24	21	04040400				game_file
-Telegraphe	-321.8	154.4	8.3	B1015C40	place;poi;map:14D08AFA+224,B1015C40+32,B57115FE+24,D3233F10+64	21	04040400				game_file
-The Wonder Whale	-2942.2	-6400.0	5.6	380B7111	place;poi;map:B1015C40+32,B57115FE+24,B6854C5F+224,CF7E7A01+448	21	04040400				game_file
-Waves	1845.3	1348.7	10.5	9263F619	place;poi;map:9263F619+224,B0632F65+64,B1015C40+32,B57115FE+24	21	04040400				game_file
+name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id	position_check	city	district
+Dollar Domain	-2782.3	735.5	3.8	2CF35049	place;poi;map:AF3BC026+336,B1015C40+32,B57115FE+24	21	04040400				game_file	Vice City	Balsero
+Gifts A GoGo	1688.6	1243.1	5.7	557589B8	place;poi;map:58CF004B+224,B57115FE+24,BFC89E4D+64	21	04040400				game_file	Vice Beach	Ocean Beach
+Lembrancinhas Coastal	1806.7	505.4	4.6	0213E27A	place;poi;map:B57115FE+24	21	04040400				game_file	Vice Beach	Ocean Beach
+Lembrancinhas Lost Mines	-6250.5	-690.5	10.8	32799967	place;poi;map:71600328+224,B57115FE+24	21	04040400				game_file	Grassrivers	
+Lembrancinhas Starboard	-311.9	2.9	3.3	47BD0BEF	place;poi;map:14D08AFA+224,6E46AB3B+336bb,B57115FE+24	21	04040400				game_file	Vice City	Centro
+Lembrancinhas Washed Ashore	-214.0	-68.8	3.4	3CC94B50	poi;map:B57115FE+24,DB047B4E+224	21	04040400				game_file	Vice City	Centro
+Lembrancinhas do Olho do Cais	-303.5	-14.9	3.3	03D58B59	place;poi;map:2496EF5F+336,B57115FE+24,DB047B4E+224	21	04040400				game_file	Vice City	Centro
+Lembranças Sea Swell	-309.7	32.0	3.3	2CD14432	place;poi;map:6E46AB3B+336bb,B57115FE+24	21	04040400				game_file	Vice City	Centro
+Lembranças da Ilha	-266.0	-44.3	3.0	41638674	place;poi;map:B57115FE+24,DB047B4E+224	21	04040400				game_file	Vice City	Centro
+Leroy's	-3170.6	-6654.4	8.4	E5780132	place;poi;map:11236880+448,B1015C40+32,B57115FE+24,B6854C5F+224	21	04040400				game_file	Key Lento	
+Loja de lembrancinhas	-2780.0	787.0	4.5	A12E9333	place;poi;map:6E46AB3B+336bb,B57115FE+24	21	04040400				game_file	Vice City	Balsero
+Telegraphe	-321.8	154.4	8.3	B1015C40	place;poi;map:14D08AFA+224,B1015C40+32,B57115FE+24,D3233F10+64	21	04040400				game_file	Vice City	Centro
+The Wonder Whale	-2942.2	-6400.0	5.6	380B7111	place;poi;map:B1015C40+32,B57115FE+24,B6854C5F+224,CF7E7A01+448	21	04040400				game_file	Key Lento	
+Waves	1845.3	1348.7	10.5	9263F619	place;poi;map:9263F619+224,B0632F65+64,B1015C40+32,B57115FE+24	21	04040400				game_file	Vice Beach	Ocean Beach

@@ -1,9 +1,11 @@
 # Method
 
+The project is finished (last version: 0.1.11). This page stays as a record of how the data was made.
+
 The data comes from two places, both Xbox 1.0.2.1:
 
-- **The memory of the running game** (under an emulator): texts, streets, radio, scenarios, districts, vehicles, outfits, places, map pins, elevator stops, label tables and the internal names of items.
-- **The game's own files:** item catalog, prices, shop stock, store setups, worn pieces and police speech. The files were also used to check the memory data.
+- **The memory of the running game** (under an emulator): texts, streets, radio, scenarios, districts, vehicles, outfits, places, map pins, label tables and the internal names of items.
+- **The game's own files:** item catalog, prices, shop stock, store setups, worn pieces, police speech, elevators, cities and districts. The files were also used to check the memory data.
 
 Until 0.1.9 this page said that nothing came from game files. That was wrong. No tables come from other projects.
 
@@ -83,9 +85,9 @@ Checked against the game files: all 1,695 are keys of the `trackid` text table (
 
 ### `districts.tsv`: position → district
 
-The game's region polygons were not found in memory. Instead, many places carry their district in the name ("Fleeca - Washington Beach"). Every such place becomes a reference point of that district.
+The game's region polygons were not found in memory; since 0.1.11 the `district` columns use the ones in the game files (see "Cities and districts"). In this list, many places carry their district in the name ("Fleeca - Washington Beach"). Every such place becomes a reference point of that district.
 
-A district name is kept when it appears as a place-name suffix on at least two places more than 150 m apart, **or** when the game has a POI of kind 18 (the regions table) with exactly that name; that POI is then a reference point too. (The game's `region_*_name` strings were not found in memory, so no region label is used.) The district of any position is the district of its nearest reference points.
+A district name is kept when it appears as a place-name suffix on at least two places more than 150 m apart, **or** when the game has a POI of kind 18 (the regions table) with exactly that name; that POI is then a reference point too. (The game's `region_*_name` strings were not found in memory, so no region label is used.) The nearest reference point gives the district of a position. For the 1,266 places with a drawn district, it agrees in 1,057 (83%).
 
 ### `npc_outfits.json`: NPC outfits
 
@@ -147,13 +149,21 @@ The running game keeps its pins in one pool of 336-byte records:
 
 Either name can be empty. The offsets were settled by position: 616 of the 649 names that can be compared stand where the game's own places put them; the next best offset has 68 and shuffled names 12. Between two reads 132 pins changed their name, and 130 of them changed their kind too, which ties both fields to the same record. The player's own destination marker is left out.
 
-### `elevator_stops.tsv`: floors
+### `elevators.tsv` and `elevator_stops.tsv`
 
-Floor names ("2º andar", "Terraço") belong to elevator stops, in a table apart from the pins. The float x, y, z is **40 bytes before** the name label.
+Both come from `elevators.zmt` in the game files. It has the block layout of the item catalog: a list of blocks with type and size, and pointers that pack a block number (low 20 bits) and an offset.
 
-- Of 2,841 floor labels in memory, 2,537 have a possible position there and 1,355 of those stand on an object placed by the map files. The next best offsets have about 525.
-- Copies are merged: 1,508 stops. `map_object` is `yes` for the 777 that stand within 15 cm of such an object. `no` is not proof of an error; we only looked for the object types that matched known stops.
-- In 45 of the 47 elevators with three or more ranked floors, the names rise with the height. Shuffled names gave 3.
+- **Stops** are 112-byte records: float x, y, z at +0, name label at +40, floor number at +44.
+- **Elevators** are 128-byte records with a pointer to their stops and a count. The 473 elevators cover the 1,941 stops, each exactly once.
+- Until 0.1.10 the stops were read from memory. 1,501 of those 1,508 stops are in the file at the same position. The other 7 were removed.
+- **Building:** elevators are in the same building when their stops are inside the same interior area of the game (same 64-bit key and position). 69 elevators are in no such area.
+- **Building name:** deduced, as `name_from` says. A name that comes from a place is kept only when the place is inside the same interior area and at most 50 m from the elevator. These areas can be large and reach a neighbour, so a name can still be wrong.
+
+### Cities and districts
+
+`americascommon.rpf` holds the areas the game draws on its map, as polygons with a text label. `city` uses the layer `map_regions_40_city_town_rural`, or `map_regions_20_counties` where there is no city. `district` uses the named areas of `map_regions_50_neighborhoods`; most areas of that layer have no text, so many places have no district. When areas overlap, the smallest one is used.
+
+Check: 310 places name their own city or district and the game draws it too. 307 of them are inside that area.
 
 ### Shops (`shop` in `locations/`)
 

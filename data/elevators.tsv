@@ -1,0 +1,474 @@
+elevator	hash	building	building_name	name_from	city	district	stops	x	y	z_min	z_max
+1	1D9B4B49	1			Vice City	Peacock Bay	3	-1323.2	-1603.0	3.3	11.1
+2	647FD911	2	Pegassi Residences	place	Vice City	Condomínio Tequesta	13	-17.0	-949.8	2.7	198.3
+3	18FE6563	2	Pegassi Residences	place	Vice City	Condomínio Tequesta	13	-16.6	-947.4	2.7	198.3
+4	AB660A48	3			Vice City	Condomínio Tequesta	3	47.1	-1063.4	12.7	152.6
+5	0B2E8BE0	3			Vice City	Condomínio Tequesta	3	49.6	-1062.9	12.7	152.6
+6	5C41EBBB	2	Pegassi Residences	place	Vice City	Condomínio Tequesta	6	-5.2	-950.3	163.3	193.5
+7	3D35528F	4			Vice City	Centro	2	-202.3	409.0	6.6	10.1
+8	077CE733				Vice Beach	Dalton Island	4	1545.7	-1361.5	4.1	13.1
+9	BEE90BA2				Vice Beach	Dalton Island	4	1545.3	-1365.1	4.1	13.1
+10	A640FE5E				Vice Beach	Dalton Island	4	1618.7	-1398.3	5.0	14.0
+11	98306D45	5			Vice City	Centro	3	-492.6	401.9	3.0	169.4
+12	9D8382AC	5			Vice City	Centro	3	-491.0	399.1	3.0	169.4
+13	4F39C602	6			Vice Beach	Washington Beach	3	1930.3	1782.1	5.3	28.1
+14	A4FA7182				Vice City	Tequesta	3	-815.7	-814.3	2.4	22.3
+15	05D2CB76				Vice City	Tequesta	3	-825.7	-820.8	2.1	22.3
+16	F444E8BD	7			Vice Beach	Ocean Beach	6	1812.3	786.0	2.5	24.9
+17	2B6056F3	8			Vice Beach	Ocean Beach	5	1626.5	324.9	1.9	23.4
+18	A03E2370	8			Vice Beach	Ocean Beach	5	1631.3	323.6	1.9	23.4
+19	94400BAC	9	Condomínio Aichi	part of "Academia Externa Condomínio Aichi"	Vice Beach	Washington Beach	4	1491.3	2631.2	2.1	125.9
+20	C8FE8FD2	9	Condomínio Aichi	part of "Academia Externa Condomínio Aichi"	Vice Beach	Washington Beach	4	1487.4	2626.7	2.1	125.9
+21	72336B15	9	Condomínio Aichi	part of "Academia Externa Condomínio Aichi"	Vice Beach	Washington Beach	5	1472.9	2631.0	2.2	18.2
+22	C3422832	10			Vice City	Centro	7	-851.9	-104.3	2.5	52.1
+23	D5A5CCF9	11	Neo Paloma	part of "Bar no Terraço Neo Paloma"	Vice City	Tequesta	7	-871.1	-810.6	3.3	105.4
+24	A341C60E	11	Neo Paloma	part of "Bar no Terraço Neo Paloma"	Vice City	Tequesta	4	-872.2	-808.6	3.3	22.3
+25	9C52382B	12			Vice City	Tequesta	9	-1202.4	-1433.3	2.8	171.9
+26	F5D7FBC2	12			Vice City	Tequesta	7	-1206.0	-1431.2	2.8	171.9
+27	0B1E228B	13			Vice City	Centro	4	-740.3	306.5	8.3	50.6
+28	79E6801A	14			Vice City	Tequesta	3	-1112.3	-1456.0	3.0	84.5
+29	8A6F0B5C	14			Vice City	Tequesta	3	-1108.9	-1457.1	3.0	84.5
+30	F455DF28	15			Vice City	Tequesta	2	-1131.7	-1253.1	2.8	7.8
+31	558684BC	15			Vice City	Tequesta	2	-1128.3	-1254.4	2.8	7.8
+32	4D54F54D	16			Vice City	Centro	2	-512.9	38.8	2.0	104.0
+33	62DD205D	16			Vice City	Centro	2	-555.8	34.9	2.0	103.9
+34	304293F9	16			Vice City	Centro	2	-555.8	31.3	2.0	103.9
+35	53555A1E	17			Vice City	Centro	2	-259.9	418.4	-2.3	10.1
+36	1D5E3D7E	17			Vice City	Centro	2	-258.8	424.5	-2.3	10.1
+37	663CCF3A	18			Vice Beach	Ocean Beach	3	1469.6	1353.0	2.8	42.2
+38	25F03A4C	18			Vice Beach	Ocean Beach	3	1469.2	1356.5	2.8	42.2
+39	D72E9CC2	19			Vice City	Tequesta	7	-977.9	-1237.8	-1.1	44.6
+40	DAFD3E55	19			Vice City	Tequesta	7	-976.7	-1234.4	-1.1	44.6
+41	979492F7				Vice City	Centro	4	-855.2	-216.1	2.1	30.1
+42	B3EE4BAA	8			Vice Beach	Ocean Beach	6	1613.0	255.6	2.0	23.4
+43	8C4868E0	8			Vice Beach	Ocean Beach	6	1612.1	252.4	2.0	23.4
+44	FF644F12	8			Vice Beach	Ocean Beach	6	1605.1	254.3	2.0	23.4
+45	0661D179	8			Vice Beach	Ocean Beach	6	1606.0	257.5	2.0	23.4
+46	D3795D25	20	Apto. V.C. Heights	interior	Vice City	Bayside	7	-482.2	1226.5	2.9	23.1
+47	7E34B1F5	21	Apto. Venture	place	Vice City	Rockridge	2	-1311.1	648.5	3.0	3.1
+48	D6FA32F1	21	Apto. Venture	place	Vice City	Rockridge	6	-1313.7	646.2	2.5	26.5
+49	90CB2690	22			Vice City	Rockridge	2	-1037.0	918.5	5.5	17.5
+50	E1A55B7E	22			Vice City	Rockridge	2	-1034.0	916.8	5.5	17.5
+51	AB40EEB2	22			Vice City	Rockridge	2	-1049.4	961.9	5.5	11.6
+52	1504689C	22			Vice City	Rockridge	2	-1050.2	965.2	5.5	11.6
+53	15A9537E	22			Vice City	Rockridge	2	-1021.4	980.5	4.3	11.6
+54	E33E0206	22	Hospital de Vice City	place	Vice City	Rockridge	3	-1072.5	968.8	5.5	20.6
+55	7D1B35CA	22			Vice City	Rockridge	2	-1069.3	878.5	5.5	17.5
+56	FE234862	22			Vice City	Rockridge	2	-1071.3	881.3	5.5	17.5
+57	2519CD9E	23	Hotel Y	area	Vice Beach	Washington Beach	2	1986.0	1588.5	3.6	24.8
+58	8EFC2165	23	Hotel Y	area	Vice Beach	Washington Beach	3	1947.6	1588.3	3.6	72.0
+59	B171F7B9	23	Hotel Y	area	Vice Beach	Washington Beach	3	1947.6	1584.7	3.6	72.0
+60	98B9C661	23	Hotel Y	area	Vice Beach	Washington Beach	2	1943.5	1584.7	3.6	24.8
+61	FF5FB9C5	23	Hotel Y	area	Vice Beach	Washington Beach	2	1943.5	1588.3	3.6	24.8
+62	5191DD4F	23	Hotel Y	area	Vice Beach	Washington Beach	2	1903.7	1593.2	4.5	9.8
+63	F3714202	23	Hotel Y	area	Vice Beach	Washington Beach	4	1903.6	1583.2	4.5	24.8
+64	B9F46082	24			Vice Beach	Washington Beach	2	1945.6	1877.5	5.1	27.1
+65	D35BE0FB	25			Vice City	Bayside	2	-374.5	1334.2	2.0	39.2
+66	D44EB0A6				Vice Beach	Ocean Beach	4	1482.0	637.8	4.6	14.2
+67	AFF1B017	26	Luxx Apollo Heights	place	Vice Beach	Ocean Beach	2	1460.8	-15.5	7.0	118.8
+68	01E8A7C9	26	Luxx Apollo Heights	place	Vice Beach	Ocean Beach	2	1477.3	-42.8	7.0	97.2
+69	1114F8AA	26	Luxx Apollo Heights	place	Vice Beach	Ocean Beach	2	1504.8	-62.4	7.0	73.2
+70	1B8D0D9E	27	Luxx Artemis Heights	place	Vice Beach	Ocean Beach	4	1462.3	105.5	7.0	135.2
+71	1867F627	27	Luxx Artemis Heights	place	Vice Beach	Ocean Beach	4	1459.9	102.6	7.0	135.2
+72	69531810	27	Luxx Artemis Heights	place	Vice Beach	Ocean Beach	5	1483.4	83.6	7.0	108.8
+73	BB2CD28A	27	Luxx Artemis Heights	place	Vice Beach	Ocean Beach	5	1485.9	86.5	7.0	108.8
+74	85D067D6	28	Leonida Point	part of "Bar de Champanhe Leonida Point"	Vice Beach	Ocean Beach	2	1986.7	1140.1	5.5	26.8
+75	A3A25DCC	28	Leonida Point	part of "Bar de Champanhe Leonida Point"	Vice Beach	Ocean Beach	2	1986.7	1136.5	5.5	26.8
+76	6D2770CF	28			Vice Beach	Ocean Beach	4	2028.0	1133.0	5.8	26.8
+77	5A4AFCCF	28			Vice Beach	Ocean Beach	4	2024.4	1133.0	5.8	26.8
+78	5E2CB9AF	28	Leonida Point	part of "Bar de Champanhe Leonida Point"	Vice Beach	Ocean Beach	3	1989.1	1180.7	1.1	8.3
+79	0128624D	29			Vice Beach	Ocean Beach	3	1248.8	577.1	2.8	100.1
+80	8CB0F960				Vice City	Bayside	2	-390.4	1389.1	3.8	63.8
+81	EDC2D8D9				Vice City	Bayside	2	-386.9	1388.0	3.8	63.8
+82	6509B390	29			Vice Beach	Ocean Beach	3	1252.4	577.2	2.8	100.1
+83	32F9E0CC	30			Vice Beach	Ocean Beach	6	1637.7	593.2	6.1	21.1
+84	E8A3A683				Vice Beach	Ocean Beach	5	1469.2	1420.0	6.6	20.6
+85	154D7FD6	31			Vice Beach	Ocean Beach	4	1355.5	261.4	3.1	65.9
+86	F6104506	31			Vice Beach	Ocean Beach	4	1352.9	258.9	3.1	65.9
+87	B04CB980	31			Vice Beach	Ocean Beach	3	1382.6	246.3	3.1	11.6
+88	C5336308	31			Vice Beach	Ocean Beach	3	1386.2	238.5	3.1	11.6
+89	700338A9	32			Vice City	Centro	3	-468.6	-156.0	1.5	87.5
+90	455B832E	32			Vice City	Centro	3	-468.6	-152.5	1.5	87.5
+91	C276FD67	33	Grand Majestic	place	Vice City	Tequesta	3	-1048.3	-1311.6	2.8	137.1
+92	BED5FA10	33	Grand Majestic	place	Vice City	Tequesta	3	-1049.6	-1315.2	2.8	137.1
+93	01AA042A	34			Vice Beach	Ocean Beach	2	1628.4	-179.8	3.1	85.6
+94	27582036	34			Vice Beach	Ocean Beach	2	1595.5	-176.6	3.2	86.0
+95	627CCBB2	35			Vice Beach	Washington Beach	3	1751.7	2159.3	3.8	75.4
+96	169D86E4	35			Vice Beach	Washington Beach	4	1800.2	2190.9	3.8	19.6
+97	50447A31	36			Vice City	Centro	2	-406.8	-503.1	3.0	147.3
+98	56B2CCBC	36			Vice City	Centro	2	-406.2	-499.5	3.0	147.3
+99	6D10F964	37			Vice City	Bayside	2	-438.8	1560.1	8.0	14.0
+100	2067DFBB	37			Vice City	Bayside	2	-435.7	1558.3	8.0	14.0
+101	FD4A6D9C	38			Vice City	Tequesta	3	-676.8	-1312.3	1.6	53.5
+102	CF73D7B6	39			Vice City	Tequesta	3	-634.2	-1356.6	2.0	56.0
+103	93B7603A	40			Vice City	Transversal	4	-615.2	732.1	2.1	26.1
+104	97382C10	40			Vice City	Transversal	4	-618.8	732.1	2.1	26.1
+105	2F4D67E4	41			Vice Beach	Starfish Island	3	589.0	373.7	-0.2	7.8
+106	873011CD	42			Vice Beach	Ocean Beach	2	1750.2	-192.9	2.4	130.3
+107	E3CA4B00	43			Vice City	Tequesta	4	-997.5	-1365.5	3.4	122.7
+108	CC010318	43			Vice City	Tequesta	4	-1001.5	-1364.1	3.4	122.7
+109	689CBC55	44			Areias Poentes		2	46.1	4006.2	5.5	13.8
+110	8CCC4F47	44			Areias Poentes		2	30.8	4019.1	5.5	13.8
+111	AC23CF0B	45			Vice Beach	Ocean Beach	5	1760.4	1228.8	8.7	23.1
+112	61DFD3AC	45			Vice Beach	Ocean Beach	6	1799.5	1145.8	2.8	23.1
+113	6E38EDE0	46			Vice Beach	Washington Beach	3	1667.9	2394.3	3.2	59.8
+114	C3759858	47			Vice City	Tequesta	7	-757.1	-1257.9	4.3	92.7
+115	EA3A892B	47			Vice City	Tequesta	7	-760.5	-1256.7	4.3	92.7
+116	DE4F9864	33			Vice City	Tequesta	8	-1017.8	-1280.4	7.2	40.5
+117	0C95F4F0	48	Condomínio Vice Seven	place	Vice City	Tequesta	3	-1045.9	-1035.5	1.7	115.6
+118	FAED519F	48	Condomínio Vice Seven	place	Vice City	Tequesta	3	-1043.6	-1036.4	1.7	115.6
+119	A939AE39	48	Condomínio Vice Seven	place	Vice City	Tequesta	3	-1044.8	-1039.7	1.7	115.6
+120	5C6F2310	48	Condomínio Vice Seven	place	Vice City	Tequesta	3	-1047.2	-1038.9	1.7	115.6
+121	4E3D86AD	49			Vice City	Rockridge	2	-1546.5	1178.8	2.5	18.0
+122	7E6A670E	49			Vice City	Rockridge	2	-1501.2	1178.8	2.4	18.0
+123	70AC4B92	49			Vice City	Rockridge	2	-1546.5	1196.0	2.5	18.0
+124	EDF2F7FC	49			Vice City	Rockridge	2	-1501.2	1196.0	2.5	18.0
+125	6F1A2692	49			Vice City	Rockridge	2	-1555.7	1142.7	2.3	18.0
+126	543A70CF	50			Vice Beach	Washington Beach	3	1980.8	1365.4	3.3	43.2
+127	9A9FF796	50			Vice Beach	Washington Beach	4	1977.0	1366.2	3.3	43.2
+128	6FD9A20A	51	Peacock Bay - Torre Sul	part of "Bar no Terraço Peacock Bay - Torre Sul"	Vice City	Peacock Bay	4	-1130.2	-2048.2	5.9	88.8
+129	D751F210	51	Peacock Bay - Torre Sul	part of "Bar no Terraço Peacock Bay - Torre Sul"	Vice City	Peacock Bay	3	-1129.1	-2049.6	5.9	88.8
+130	4E485FFF	52	Peacock Bay (norte)	part of "Bar no Terraço Peacock Bay (norte)"	Vice City	Peacock Bay	3	-1161.7	-1981.2	5.9	87.7
+131	57B2BC38	52	Peacock Bay (norte)	part of "Bar no Terraço Peacock Bay (norte)"	Vice City	Peacock Bay	3	-1158.3	-1982.2	5.9	87.7
+132	37B17C36	53			Vice City	Centro	8	-470.8	-291.5	3.0	96.3
+133	EF79FB40	53			Vice City	Centro	8	-474.3	-292.2	3.0	96.3
+134	95FDA4AF	54	Casa de Ópera Galina	interior	Vice City	Transversal	3	-573.2	742.1	2.0	19.3
+135	74C41612				Vice City	Transversal	2	-668.9	1002.5	2.0	13.0
+136	E3ECF3AA	55			Vice Beach	Ocean Beach	5	2003.4	120.1	2.2	34.0
+137	4834BEBE	55			Vice Beach	Ocean Beach	5	1999.9	119.5	2.2	34.0
+138	BBBBFEB8	56			Vice City	Peacock Bay	5	-1355.8	-2088.7	2.2	88.8
+139	6AC1A15B	43			Vice City	Tequesta	5	-1011.1	-1330.0	2.4	50.7
+140	4EEC75A8	57			Vice City	Bayside	5	-472.0	1150.2	5.5	167.5
+141	D85EB735				Vice City	Centro	2	-407.3	-218.7	1.7	12.9
+142	F6285E51	58			Vice Beach	Ocean Beach	4	1608.0	407.6	2.8	22.3
+143	5E2CE6AA	59			Vice Beach	Washington Beach	3	1701.1	2282.6	8.1	73.1
+144	C34BB0EE	60			Vice Beach	Washington Beach	5	1867.9	1945.3	5.4	106.7
+145	0598252F	60			Vice Beach	Washington Beach	5	1868.0	1949.3	5.4	106.7
+146	60EE5BCA	61	Juliet Terrance	part of "Apto. Juliet Terrance"	Vice City	Salton	3	-1366.2	-1162.4	3.9	52.2
+147	C3ADC709	61	Juliet Terrance	part of "Apto. Juliet Terrance"	Vice City	Salton	3	-1369.8	-1161.8	3.9	52.2
+148	13064EF2	37			Vice City	Bayside	3	-436.7	1621.0	3.0	14.0
+149	78530ED3				Vice City	Salton	2	-1441.5	-1239.0	3.9	46.9
+150	D8934EFA				Vice City	Salton	3	-1446.4	-1197.8	3.9	52.2
+151	A00BCE15				Vice City	Salton	3	-1442.9	-1198.5	3.9	52.2
+152	588C46B0	62			Vice City	Centro	5	-879.4	-125.7	2.1	96.4
+153	F198A958	62			Vice City	Centro	5	-880.6	-142.1	2.1	96.4
+154	E3400CA7				Vice City	Centro	6	-867.3	-168.7	7.5	27.3
+155	5E4B302E				Vice City	Centro	6	-870.7	-168.7	7.5	27.3
+156	488FC07C	63			Vice City	Peacock Bay	4	-1363.0	-2022.7	3.8	89.8
+157	B693AF41	64			Vice City	Centro	4	-774.7	-398.3	3.0	30.5
+158	4AF228D7	65			Vice Beach	Ocean Beach	2	1881.1	-109.2	1.8	9.8
+159	9BAC925D	66			Vice City	Centro	3	-718.4	-154.7	2.5	44.3
+160	FCD04DD1	67			Vice City	Centro	2	-692.7	-136.3	2.4	40.3
+161	9A5AD0A4	68			Vice Beach	Ocean Beach	2	1766.8	217.5	4.4	38.4
+162	D32F3CF7	68			Vice Beach	Ocean Beach	2	1766.8	202.5	4.4	38.4
+163	E744E522	69			Aeroporto Internacional de Vice City		5	-2209.5	-768.7	3.0	29.7
+164	AFD6743D	69			Aeroporto Internacional de Vice City		5	-2209.5	-775.6	3.0	29.7
+165	1E385103	70			Vice City	Centro	3	-888.7	65.0	2.0	149.0
+166	889D8F0E	70			Vice City	Centro	3	-885.1	65.0	2.0	149.0
+167	6134C03D	71			Vice City	Tequesta	3	-743.3	-971.5	3.1	158.5
+168	A474A7AA	71			Vice City	Tequesta	3	-742.1	-968.1	3.1	158.5
+169	D7F22E7B	70			Vice City	Centro	2	-833.3	123.1	20.0	26.0
+170	E4CF5AFF	70			Vice City	Centro	2	-833.3	63.7	20.0	26.0
+171	E977644F				Vice City	Distrito Decor	14	20.8	2189.3	5.1	64.6
+172	F51244CF				Vice City	Distrito Decor	14	37.5	2269.7	5.3	64.6
+173	02D3E052	72			Vice City	Condomínio Tequesta	36	-151.9	-929.7	11.8	154.3
+174	6DD8428C	72			Vice City	Condomínio Tequesta	36	-151.9	-929.7	11.8	154.3
+175	7F25E527	73			Vice City	Bayside	7	-534.3	1245.0	5.0	87.4
+176	18EF5A2F				Vice City	Transversal	2	-594.8	1319.8	21.4	70.1
+177	AF188683	74			Vice Beach	Washington Beach	13	1982.0	1745.1	8.4	58.6
+178	506F1805	74			Vice Beach	Washington Beach	12	2022.4	1724.6	8.4	58.6
+179	52F93FB3				Vice City	Tequesta	6	-899.7	-1390.2	5.0	28.8
+180	3A31660E				Vice Beach	Ocean Beach	2	1585.2	-103.4	6.0	29.5
+181	CD786D49	69			Aeroporto Internacional de Vice City		2	-2338.9	-806.0	-2.8	5.9
+182	C24656E5	69			Aeroporto Internacional de Vice City		6	-2169.4	-708.2	3.0	29.1
+183	190D8476	69			Aeroporto Internacional de Vice City		6	-2099.0	-708.2	3.0	29.1
+184	47BD61D5	69			Aeroporto Internacional de Vice City		6	-2118.8	-890.6	3.0	29.1
+185	16A1FF9F	69			Aeroporto Internacional de Vice City		6	-2178.8	-890.6	3.0	29.1
+186	034A58F0	69			Aeroporto Internacional de Vice City		6	-2159.0	-754.4	3.0	29.1
+187	660D9E61	69			Aeroporto Internacional de Vice City		6	-2088.6	-754.4	3.0	29.1
+188	954A7CDA	69			Aeroporto Internacional de Vice City		6	-2102.0	-837.0	3.0	29.1
+189	4295D786	69			Aeroporto Internacional de Vice City		6	-2082.3	-655.4	3.0	29.1
+190	6FDDB201	69			Aeroporto Internacional de Vice City		6	-2169.2	-843.3	3.0	29.1
+191	C776E132	69			Aeroporto Internacional de Vice City		6	-2152.7	-655.4	3.0	29.1
+192	BE31CEA8	69			Aeroporto Internacional de Vice City		6	-2112.5	-789.7	3.0	29.1
+193	97D86CA3	69			Aeroporto Internacional de Vice City		6	-2172.5	-789.7	3.0	29.1
+194	DD7EF7EF	75			Aeroporto Internacional de Vice City		2	-2214.3	-930.4	2.0	9.2
+195	FFB4D698	76			Aeroporto Internacional de Vice City		2	-2273.4	-889.4	2.0	9.2
+196	E2279B76	77			Aeroporto Internacional de Vice City		2	-2179.2	-611.5	2.0	9.2
+197	5438FF93	78			Aeroporto Internacional de Vice City		2	-2299.8	-678.1	2.0	9.2
+198	FD83522D	76			Aeroporto Internacional de Vice City		2	-2277.1	-660.4	2.0	9.2
+199	1F39BD15	76			Aeroporto Internacional de Vice City		2	-2123.5	-610.7	2.0	9.2
+200	E23AC330	79	Sahara	place	Vice City	Tequesta	4	-811.9	-1124.5	2.8	155.0
+201	3CDEBAAD	79	Sahara	place	Vice City	Tequesta	4	-813.1	-1128.0	2.8	155.0
+202	A10582F9	80			Vice City	Condomínio Tequesta	9	-11.6	-926.3	2.7	34.3
+203	0FF7F6DC	80			Vice City	Condomínio Tequesta	9	-13.1	-923.0	2.7	34.3
+204	B05CB85D	81	Fircroft Capital	place	Vice City	Tequesta	5	-1106.2	-1168.2	2.0	92.5
+205	7ED4D556	81	Fircroft Capital	place	Vice City	Tequesta	3	-1109.3	-1182.9	3.9	92.5
+206	E430E9E0	81	Fircroft Capital	place	Vice City	Tequesta	3	-1105.9	-1184.1	3.9	92.5
+207	553DC880	82	Hospital St. Vitus	place	Vice Beach	Washington Beach	2	1039.6	2110.1	2.1	39.1
+208	D59C1043	82	Hospital St. Vitus	place	Vice Beach	Washington Beach	2	1040.1	2106.5	2.1	39.1
+209	17ED0C04	83			Vice City	Little Cuba	7	-1087.5	-343.7	8.4	28.3
+210	C44928DD	84			Vice City	Centro	6	-805.1	379.0	2.9	22.9
+211	958483B6	84			Vice City	Centro	6	-730.2	422.4	2.8	22.8
+212	B8860ADA	85			Vice City	Tequesta	5	-768.6	-1309.2	2.1	22.1
+213	1C1F520B	85			Vice City	Tequesta	5	-793.0	-1385.6	2.1	22.1
+214	51DA7C63	85			Vice City	Tequesta	5	-796.0	-1384.5	2.1	22.1
+215	CF30BB9A	85			Vice City	Tequesta	5	-765.6	-1310.3	2.1	22.1
+216	F6150966	86			Vice City	Tequesta	9	-602.8	-782.8	2.1	122.0
+217	2F37CE2C	86			Vice City	Tequesta	9	-604.4	-779.6	2.1	122.0
+218	63A6B725	87			Vice City	Porto de Vice City	4	308.9	-458.8	5.3	26.2
+219	5C821B11	87			Vice City	Porto de Vice City	4	305.4	-459.6	5.3	26.2
+220	12DB07C8				Areias Poentes		2	-24.6	4263.4	3.2	34.6
+221	7D6AEEEC				Areias Poentes		2	-21.1	4264.4	3.2	34.6
+222	D9DD27CF	88			Vice City	Distrito Decor	2	-2.1	2356.2	1.9	36.9
+223	699CEF9D	88			Vice City	Distrito Decor	2	1.1	2358.0	1.9	36.9
+224	BAE11224	89			Vice Beach	Ocean Beach	4	1311.8	312.8	2.7	70.6
+225	2C83CB5D	89			Vice Beach	Ocean Beach	4	1309.2	310.3	2.7	70.6
+226	4F4D90F0	3			Vice City	Condomínio Tequesta	3	70.9	-1060.0	12.7	20.6
+227	1AEBD86A	3			Vice City	Condomínio Tequesta	3	73.6	-1057.2	12.7	20.6
+228	E0D9E44B	90			Vice City	Centro	14	-507.6	565.1	3.1	175.4
+229	C3D7979E	90			Vice City	Centro	12	-506.2	560.5	3.1	175.4
+230	8EE82DC0	91			Vice City	Tequesta	5	-505.6	-798.5	3.2	156.9
+231	A0505090	91			Vice City	Tequesta	5	-504.5	-795.0	3.2	156.9
+232	6B8166EF	92			Vice City	Tequesta	3	-465.1	-797.7	1.9	163.4
+233	7CBC8969	93			Vice City	Tequesta	4	-458.3	-874.6	4.7	177.8
+234	47D29F92	93			Vice City	Tequesta	5	-454.9	-877.1	4.7	177.8
+235	D6CE3390	94			Vice City	Tequesta	6	-423.6	-790.3	1.9	180.4
+236	677F1771	95			Aeroporto Internacional de Vice City		2	-2390.7	-533.0	23.3	47.4
+237	4894E1C7	31			Vice Beach	Ocean Beach	3	1412.2	215.4	7.4	15.9
+238	5B4A8732	96			Vice City	Catalan Key	4	-389.7	-1827.0	4.7	20.9
+239	A2B605A8	96			Vice City	Catalan Key	3	-392.6	-1888.3	4.7	13.4
+240	E0D05765	97			Areias Poentes		2	366.7	3468.4	1.3	57.0
+241	5737A916	98			Vice City	Bayside	2	-430.4	1037.5	2.5	131.8
+242	F4C319A1	99			Vice City	Peacock Bay	4	-1359.8	-2169.4	3.8	89.8
+243	237C3A02	100			Vice Beach	Rialto Islands	2	320.7	1131.5	2.9	61.0
+244	842C0549	100			Vice Beach	Rialto Islands	2	289.4	1123.1	2.9	61.0
+245	153426F7	101			Vice City	Tequesta	5	-854.5	-1554.2	7.5	116.5
+246	00038CF7	101			Vice City	Tequesta	6	-851.8	-1551.8	7.5	116.5
+247	A26C51C6	102			Vice Beach	Ocean Beach	7	1442.6	1341.8	2.0	34.0
+248	0DD7CBE0	102			Vice Beach	Ocean Beach	7	1443.2	1336.5	2.0	34.0
+249	96534B2C	102			Vice Beach	Ocean Beach	2	1444.0	1343.9	39.7	43.7
+250	0A7356BF	103			Vice City	Centro	2	-499.6	-460.0	3.6	243.7
+251	D701B268	104			Vice Beach	Washington Beach	6	1420.0	1715.5	4.4	22.1
+252	D92E724E	104			Vice Beach	Washington Beach	6	1414.3	1617.2	4.4	22.1
+253	6FD91FA5	105			Vice City	Tequesta	5	-599.9	-1020.1	1.8	19.7
+254	7870B0BD	105			Vice City	Tequesta	5	-601.1	-1023.5	1.8	19.7
+255	D84658B0				Vice City	Centro	2	-920.5	7.7	2.0	7.9
+256	DA6D66ED				Vice City	Salton	2	-2209.2	153.6	2.5	13.3
+257	113310C0				Vice City	Centro	2	-620.8	366.9	2.0	12.8
+258	0F659922	106			Vice City	Tequesta	7	-543.9	-934.8	-0.2	23.8
+259	FD30F4B5	107	Hotel Rico Huxley	part of "Bar e Piscina Hotel Rico Huxley"	Vice City	Centro	9	-566.8	-568.0	2.1	182.2
+260	D3FF7F90	107	Hotel Rico Huxley	part of "Bar e Piscina Hotel Rico Huxley"	Vice City	Centro	9	-568.3	-571.2	2.1	182.2
+261	35299FBC	108			Vice City	Tequesta	2	-1253.3	-1424.2	4.7	22.2
+262	9AF31B91	109			Vice Beach	Ocean Beach	6	1488.1	1181.7	3.0	15.0
+263	658214EF				Vice City	Tequesta	2	-917.3	-1233.8	2.4	13.1
+264	7C9BA79D	110			Vice City	Centro	2	-761.9	-138.4	1.9	50.4
+265	58BD6202	111			Vice City	Centro	3	-763.3	-161.9	2.0	49.4
+266	230B769B	112			Vice City	Transversal	5	-703.3	789.9	3.3	48.2
+267	3C68A959	112			Vice City	Transversal	2	-684.6	776.2	15.0	48.2
+268	E3CD781C	112			Vice City	Transversal	3	-694.9	761.8	2.3	48.2
+269	FEB95621	112			Vice City	Transversal	3	-676.6	768.9	2.3	15.0
+270	ECFAB2A4	113			Vice City	Salton	2	-1512.2	-154.4	2.4	18.7
+271	AA682D80	113			Vice City	Salton	2	-1530.1	-193.7	2.8	18.8
+272	9866897D	113			Vice City	Salton	2	-1522.4	-203.7	2.8	18.8
+273	0F8B77C9	113			Vice City	Salton	4	-1550.2	-207.9	2.8	18.8
+274	FCD0D254	113			Vice City	Salton	2	-1544.0	-226.0	2.7	10.8
+275	B9BA4C28	113			Vice City	Salton	2	-1539.1	-222.3	2.7	10.8
+276	A7F4A89D	113			Vice City	Salton	4	-1555.0	-211.6	2.8	18.8
+277	F60C1C99	113			Vice City	Salton	2	-1585.0	-167.5	2.8	14.8
+278	3917CAA2	112			Vice City	Transversal	4	-683.8	797.3	3.8	16.1
+279	D296FD9E	114			Vice City	Rockridge	2	-1321.3	733.6	3.7	42.7
+280	37A3B866	114			Vice City	Rockridge	2	-1322.2	730.3	3.7	42.7
+281	3CE9C2F2	115			Vice City	Centro	3	-479.9	303.8	2.8	47.8
+282	CDD39085	115			Vice City	Centro	3	-476.5	304.2	2.8	12.5
+283	320D4CC9	115			Vice City	Centro	2	-479.2	296.9	2.8	47.4
+284	9BD8A05E	116			Vice City	Centro	8	-478.2	-238.3	2.0	137.6
+285	12245B5F	116			Vice City	Centro	8	-474.6	-238.3	2.0	137.6
+286	9EBAFE42	117			Vice City	Centro	2	-767.0	-447.6	2.2	18.3
+287	462B3388	118			Vice Beach	Ocean Beach	3	1856.7	360.0	2.7	9.7
+288	1A7A5C2B	119			Vice City	Rockridge	6	-1474.0	884.3	2.7	20.7
+289	A2CDD601	119			Vice City	Rockridge	4	-1477.6	896.6	2.7	20.7
+290	203347D7	120	Calique	place	Vice Beach	Ocean Beach	2	1938.4	831.4	3.5	14.5
+291	6C479023	120	Calique	place	Vice Beach	Ocean Beach	2	1919.5	822.0	3.0	14.5
+292	0654C43F	98			Vice City	Bayside	4	-429.9	1054.6	2.2	30.7
+293	011222A7	98			Vice City	Bayside	4	-430.8	1058.1	2.2	30.7
+294	56F94E80	121			Vice City	Bayside	11	-302.1	950.5	3.2	163.5
+295	7D0F82AF	121			Vice City	Bayside	12	-305.7	949.9	3.2	163.5
+296	CBE52051	121			Vice City	Bayside	12	-306.4	953.9	3.2	163.5
+297	F09B6C0A	121			Vice City	Bayside	11	-302.8	954.5	3.2	163.5
+298	D6F2B8B9	54	Casa de Ópera Galina	interior	Vice City	Bayside	5	-497.9	699.7	3.3	26.7
+299	475EF427	54	Casa de Ópera Galina	interior	Vice City	Bayside	4	-529.2	691.5	3.3	20.7
+300	2FF9646F	58			Vice Beach	Ocean Beach	4	1630.8	455.0	2.3	24.2
+301	05ABA6F2	122			Vice Beach	Ocean Beach	6	1868.9	405.9	2.3	21.4
+302	C30D88B2	123			Vice Beach	Ocean Beach	4	1491.3	403.8	3.1	17.0
+303	93A11983	124			Vice Beach	Ocean Beach	5	1538.1	1407.6	2.5	19.8
+304	25533CE9	124			Vice Beach	Ocean Beach	5	1565.4	1485.7	5.9	23.1
+305	BDE17E5A	124			Vice Beach	Ocean Beach	5	1561.4	1485.2	5.9	23.1
+306	A8A753E6	124			Vice Beach	Ocean Beach	5	1565.8	1451.1	4.8	22.0
+307	0C271AE4	124			Vice Beach	Ocean Beach	5	1569.8	1451.6	4.8	22.0
+308	4916A7B2	124			Vice Beach	Ocean Beach	5	1542.0	1408.1	2.5	19.8
+309	3A8689A3	125			Vice Beach	Ocean Beach	3	1279.9	435.4	2.1	12.2
+310	F50EEDA3	126			Aeroporto Internacional de Vice City		2	-1862.2	-990.4	3.8	7.5
+311	8AD79936	127	Hotel Sapphire	part of "Bar no Lounge Hotel Sapphire"	Vice Beach	Washington Beach	2	1654.5	1834.7	5.3	61.3
+312	1AE8B4D8	127	Hotel Sapphire	part of "Bar no Lounge Hotel Sapphire"	Vice Beach	Washington Beach	2	1657.4	1833.1	5.3	61.3
+313	AE5CD78C				Areias Poentes		2	528.9	4062.4	6.0	22.6
+314	CBA02381				Areias Poentes		2	534.4	4051.9	6.0	22.6
+315	54EC82BA	128			Vice City	Lado Sul	2	-1867.9	-2441.4	4.1	14.0
+316	673CF6AA	129			Vice City	Centro	2	-693.2	-590.7	2.3	139.6
+317	0C804132	130	Arcadia Towers	place	Vice City	Centro	3	-569.6	122.3	2.0	170.6
+318	F8B603DC	130	Arcadia Towers	place	Vice City	Centro	3	-569.6	129.2	2.0	170.6
+319	A8BE63EA	131	Arcadia Towers	place	Vice City	Centro	3	-629.1	90.6	2.0	170.6
+320	C62347FC	131	Arcadia Towers	place	Vice City	Centro	3	-622.3	90.6	2.0	170.6
+321	53256202	132			Vice Beach	Washington Beach	7	1637.2	2504.3	9.8	190.4
+322	F75984E4	132			Vice Beach	Washington Beach	8	1640.8	2506.6	9.8	190.4
+323	7DB491B0	117			Vice City	Centro	3	-738.5	-419.0	21.5	45.5
+324	E64A712D	117			Vice City	Centro	3	-737.8	-415.5	21.5	45.5
+325	B880959A	133	Fenestra Plaza	place	Vice City	Tequesta	7	-615.0	-928.3	4.2	139.8
+326	9EA16F12	133	Fenestra Plaza	place	Vice City	Tequesta	7	-622.0	-925.8	4.2	139.8
+327	4B4DC85C	134			Vice Beach	Ocean Beach	6	1819.6	69.1	3.4	25.9
+328	AC27E7D6	134			Vice Beach	Ocean Beach	5	1818.7	64.5	3.4	25.9
+329	A6C1F484	64			Vice City	Centro	6	-795.2	-429.8	1.9	151.3
+330	EFBBEEFD	64			Vice City	Centro	6	-789.7	-430.7	1.9	151.3
+331	1629D356	64			Vice City	Centro	6	-791.9	-427.5	1.9	151.3
+332	2B82E736	64			Vice City	Centro	6	-792.9	-433.0	1.9	151.3
+333	D2D12626	135			Vice City	Centro	4	-900.9	293.8	2.0	41.2
+334	921DBA01	135			Vice City	Centro	4	-864.8	325.7	7.0	41.0
+335	BD9D3B0C	98			Vice City	Bayside	7	-393.9	1056.0	2.2	150.7
+336	08C0D853				Vice Beach	Washington Beach	3	1541.4	2373.9	2.0	13.6
+337	BD99F4ED	136			Vice Beach	Washington Beach	5	1330.4	2498.7	2.4	18.4
+338	10C0CF19	137			Vice City	Tequesta	6	-819.5	-1212.6	2.7	24.3
+339	EBC20EBC	138			Vice Beach	Washington Beach	3	1440.8	1982.2	3.7	26.7
+340	C25C3BED				Vice Beach	Washington Beach	4	1225.2	2678.0	2.4	11.9
+341	C192B456				Vice Beach	Washington Beach	4	1324.2	2626.5	3.0	12.6
+342	2FDA90E8	33			Vice City	Tequesta	7	-1038.7	-1249.0	7.2	34.2
+343	2D7B9854	33			Vice City	Tequesta	7	-1035.3	-1250.2	7.2	34.2
+344	858CCD63	85			Vice City	Tequesta	2	-858.6	-1353.2	3.3	31.0
+345	CC7A8005	139			Vice City	Tequesta	5	-1019.2	-1464.9	3.8	23.7
+346	78F9C35C	139			Vice City	Tequesta	4	-1035.0	-1510.2	9.3	23.7
+347	EE514A69				Vice City	Peacock Bay	2	-1261.1	-1500.8	2.4	13.2
+348	9FEFADDF	140			Vice City	Peacock Bay	2	-1176.9	-2102.1	2.5	5.4
+349	0349E490	140			Vice City	Peacock Bay	2	-1178.0	-2110.6	2.5	5.4
+350	D1F501E7	141	The Sumerian	part of "Bar no Saguão The Sumerian"	Vice City	Bayside	5	-348.6	831.9	2.8	140.8
+351	F937D064	141	The Sumerian	part of "Bar no Saguão The Sumerian"	Vice City	Bayside	5	-344.5	832.6	2.8	140.8
+352	0707EC04	141	The Sumerian	part of "Bar no Saguão The Sumerian"	Vice City	Bayside	5	-343.9	828.8	2.8	140.8
+353	4A1E52B5	141	The Sumerian	part of "Bar no Saguão The Sumerian"	Vice City	Bayside	5	-347.9	828.1	2.8	140.8
+354	341C7BBC				Vice City	Balsero	3	-1867.5	748.4	49.8	80.5
+355	54017B24	142			Grassrivers		2	-2642.6	-4156.6	-9.0	-1.3
+356	0421A837				Vice Beach	Dalton Island	5	1451.2	-1003.2	6.7	19.2
+357	B798D38A				Vice Beach	Dalton Island	4	1373.1	-1047.9	5.8	14.8
+358	939B83AE	143			Vice Beach	Ocean Beach	4	1422.6	1250.4	7.4	22.5
+359	E0601D36	144			Vice City	Salton	5	-1375.9	-477.1	3.1	42.8
+360	BC3EC3C1	144			Vice City	Salton	5	-1390.9	-452.8	3.6	39.6
+361	082C4291	145			Vice City	Little Cuba	3	-1029.3	263.3	4.0	43.7
+362	902A702B	146			Vice City	Bayside	7	-501.2	1530.8	2.1	34.4
+363	78C24147	147			Vice Beach	Washington Beach	6	1108.9	1964.6	4.0	25.4
+364	C895D553	147			Vice Beach	Washington Beach	6	1109.3	1961.0	4.0	25.4
+365	D6F62122	148			Vice City	Distrito Decor	6	-166.0	2093.9	3.9	28.9
+366	E15BFC87	149			Vice City	Centro	5	-966.7	-535.0	5.8	21.8
+367	6F9098E2	150			Vice Beach	Dalton Island	5	1799.3	-1597.6	6.6	19.6
+368	C2EC3019	150			Vice Beach	Dalton Island	5	1829.4	-1589.5	6.6	19.6
+369	9754D2AD	151			Vice City	Centro	7	-441.5	-522.8	2.5	32.5
+370	2834F477	152			Vice City	Centro	6	-235.7	-489.0	1.7	21.7
+371	DCEBCC73	152			Vice City	Centro	6	-232.1	-489.6	1.7	21.7
+372	EB4E6938	153			Vice City	Centro	10	-700.0	79.9	2.1	47.0
+373	F31E0323	153			Vice City	Centro	8	-700.1	148.4	2.1	47.0
+374	5C0DCFB6				Millport		3	-724.8	6555.2	52.5	83.2
+375	480927A5	154			Vice Beach	Ocean Beach	4	1309.7	1250.4	4.2	36.1
+376	D48D422D	154			Vice Beach	Ocean Beach	5	1305.7	1249.8	4.2	36.1
+377	EF07DBEF				Vice Beach	Dalton Island	6	2019.4	-1166.5	8.3	24.7
+378	BD5B3C73	155			Vice Beach	Washington Beach	3	1842.2	1863.1	4.7	16.7
+379	C759D054	156	Monezza Heights	part of "Bar no Deck Monezza Heights"	Vice City	Condomínio Tequesta	3	-227.6	-1232.9	3.1	11.8
+380	F6637AC7	156	Monezza Heights	part of "Bar no Deck Monezza Heights"	Vice City	Condomínio Tequesta	3	-224.5	-1231.1	3.1	11.8
+381	0484970D				Vice Beach	Waxman Island	2	1041.9	94.2	4.0	8.3
+382	E8594C9F				Vice Beach	Waxman Island	2	1070.1	105.3	4.0	8.3
+383	8906A67D	157			Vice City	Transversal	5	-842.8	770.0	2.4	18.3
+384	90ACB7F4	158			Vice City	Distrito Decor	4	-285.8	2208.2	-6.2	8.0
+385	BE00129A	159			Vice City	Rockridge	6	-1427.6	1040.1	2.5	21.5
+386	2958F481	159			Vice City	Rockridge	6	-1427.6	1036.5	2.5	21.5
+387	B8DA4EDA						10	2317.6	-6546.2	149.9	188.5
+388	E6942A4D	160			Vice City	Tequesta	2	-749.5	-806.6	3.3	29.1
+389	0FC30A42				Vice City	Tequesta	2	-728.6	-810.3	3.3	29.1
+390	2DBFBE7A	161	The Shores	part of "Bar e Piscina The Shores"	Vice Beach	Ocean Beach	2	1986.6	875.9	8.4	37.8
+391	DF2F54B9	162			Vice Beach	Ocean Beach	2	1857.4	198.4	2.2	19.6
+392	91B0B979	163			Vice City	Tequesta	5	-976.4	-775.8	2.1	129.6
+393	A11E7F17	164			Vice Beach	Ocean Beach	2	2068.2	1043.5	3.6	13.1
+394	DC0466FD	165			Vice Beach	Ocean Beach	2	1915.8	735.3	3.5	13.4
+395	6F4C75C1	166			Vice City	Tequesta	2	-1094.4	-936.7	2.3	40.2
+396	76CEB4EF	17			Vice City	Centro	2	-215.9	474.6	1.9	6.3
+397	65081162	167			Capri		2	-7143.8	50.9	9.2	51.3
+398	7EEA7712	167			Capri		2	-7148.6	57.2	9.2	51.3
+399	BC588967	168			Vice Beach	Washington Beach	4	1606.5	1651.5	5.3	25.9
+400	6218CB36	169			Vice Beach	Ocean Beach	2	1948.2	739.3	2.4	33.4
+401	EA79812F	170	Ocean View	part of "Bar no Terraço Ocean View"	Vice Beach	Ocean Beach	4	1951.4	668.6	2.9	19.8
+402	3B1D2265				Vice Beach	Waxman Island	2	367.1	374.2	3.2	7.8
+403	9641C01F				Vice Beach	Waxman Island	2	364.0	372.5	3.2	7.8
+404	43E29B5E	171			Vice City	Centro	2	-544.3	-351.1	5.9	10.0
+405	D285A1C1	171			Vice City	Centro	2	-544.3	-354.7	5.9	10.0
+406	8E7B19AD				Vice City	Porto de Vice City	2	1053.9	-259.5	10.2	46.3
+407	BEB8FA28				Vice City	Porto de Vice City	2	1146.5	-335.9	10.2	46.3
+408	6D0556C2				Vice City	Porto de Vice City	2	1247.6	-419.4	10.2	46.3
+409	9B503357				Vice City	Porto de Vice City	2	1367.7	-518.5	10.2	46.3
+410	2AF1D2A0				Vice City	Porto de Vice City	2	1439.8	-577.9	10.2	46.3
+411	60CC3E54				Vice City	Porto de Vice City	2	1332.2	-716.9	10.5	46.6
+412	0C8915CF				Vice City	Porto de Vice City	2	1234.7	-738.2	10.5	46.6
+413	39FEF0BA				Vice City	Porto de Vice City	2	1063.1	-775.7	10.5	46.6
+414	436C179D				Vice City	Porto de Vice City	2	927.8	-805.2	10.5	46.6
+415	B4C17A4A	172			Vice Beach	Ocean Beach	5	2054.0	978.5	3.2	50.8
+416	8D3F43E7	172			Vice Beach	Ocean Beach	5	2057.9	978.5	3.2	50.8
+417	C2B02ED0	173	The Emerald	part of "Bar no Terraço The Emerald"	Vice Beach	Ocean Beach	3	1723.8	1051.9	3.9	20.4
+418	F41BB2B4	173	The Emerald	part of "Bar no Terraço The Emerald"	Vice Beach	Ocean Beach	3	1720.2	1051.9	3.9	20.4
+419	8DAAE5D4	174			Vice Beach	Ocean Beach	2	1301.9	816.8	7.5	51.4
+420	B90805D0	174			Vice Beach	Ocean Beach	2	1304.0	813.8	7.5	51.4
+421	0AEEAA14	174			Vice Beach	Ocean Beach	2	1307.0	816.0	7.5	51.4
+422	8B38A9FB	174			Vice Beach	Ocean Beach	2	1305.0	818.9	7.5	51.4
+423	74467C1B	175			Vice Beach	Ocean Beach	2	1235.1	947.7	7.5	51.4
+424	0A982F53	175			Vice Beach	Ocean Beach	2	1236.9	944.6	7.5	51.4
+425	B9128C4D	175			Vice Beach	Ocean Beach	2	1240.1	946.4	7.5	51.4
+426	A8992E57	175			Vice Beach	Ocean Beach	2	1238.3	949.6	7.5	51.4
+427	D6713DF7	176			Vice City	Balsero	2	-2794.3	723.0	2.9	15.9
+428	DB5147B7	177	Cruzeiro Lazaretto	area	Vice City	Porto de Vice City	2	410.0	-310.7	9.5	36.8
+429	EC7B6A0B	177	Cruzeiro Lazaretto	area	Vice City	Porto de Vice City	2	411.3	-305.8	9.5	36.8
+430	EFB57083	177	Cruzeiro Lazaretto	area	Vice City	Porto de Vice City	2	417.5	-307.5	9.5	36.8
+431	01851426	177	Cruzeiro Lazaretto	area	Vice City	Porto de Vice City	2	416.2	-312.3	9.5	36.8
+432	146439E4	177	Cruzeiro Lazaretto	area	Vice City	Porto de Vice City	3	256.2	-264.2	9.5	36.8
+433	F5F222AC	177	Cruzeiro Lazaretto	area	Vice City	Porto de Vice City	3	254.9	-269.0	9.5	36.8
+434	86364350	178			Vice City	Transversal	7	-783.2	795.6	-3.6	22.4
+435	0389BDF5	179	Hotel Chariot	sign	Capri		12	-7022.4	-58.2	5.2	38.1
+436	13E3EBED	179	Hotel Chariot	sign	Capri		12	-6986.7	-100.8	5.1	38.1
+437	612B067E	86			Vice City	Tequesta	3	-678.5	-809.5	2.1	122.0
+438	5E1AD458	86			Vice City	Tequesta	3	-673.3	-819.7	2.1	122.0
+439	FF05162E	48			Vice City	Tequesta	2	-965.5	-1031.7	-3.8	35.5
+440	8D92FF96	48			Vice City	Tequesta	2	-962.7	-1032.7	-3.8	35.5
+441	9C841D7C	48			Vice City	Tequesta	2	-965.1	-1039.3	-3.8	35.5
+442	CD8721A3	48			Vice City	Tequesta	2	-967.9	-1038.3	-3.8	35.5
+443	FD9281BD	180	Açaí Dreams	place	Vice Beach	Ocean Beach	5	1972.1	-310.5	6.5	138.5
+444	5B28FE88	180	Açaí Dreams	place	Vice Beach	Ocean Beach	5	1973.4	-313.8	6.5	138.5
+445	67D489A5	181			Vice City	Centro	2	-760.2	482.3	3.4	11.5
+446	5EC7F78C	83			Vice City	Little Cuba	2	-1114.9	-300.9	4.0	126.4
+447	7ABFDC66	83			Vice City	Little Cuba	2	-1114.4	-304.2	4.0	126.4
+448	5006D6F4	83			Vice City	Little Cuba	3	-1096.5	-338.9	3.9	126.4
+449	E39A9751	182			Vice City	Tequesta	2	-746.4	-1475.0	1.6	53.4
+450	4C1AE850	183	Torre Seville	place	Vice Beach	Washington Beach	2	1864.3	1684.0	7.4	44.2
+451	B02E6876	183	Torre Seville	place	Vice Beach	Washington Beach	2	1861.1	1682.5	7.4	44.2
+452	708433B3	184			Vice City	Tequesta	2	-789.6	-1087.4	2.6	43.4
+453	F230B70A				Draper Island		2	-7588.0	4604.4	11.5	47.6
+454	0B00E8AA				Draper Island		2	-7842.6	4663.5	11.4	47.5
+455	E748AA7D				Draper Island		2	-7980.3	4753.6	11.2	47.5
+456	F613FDA0				Vice Beach	Washington Beach	4	1421.7	2105.7	3.8	17.8
+457	34381731	185			Vice City	Little Cuba	5	-1121.3	-196.4	2.8	22.7
+458	CFB41246	186			Vice City	Rockridge	5	-1054.9	1113.7	5.0	18.8
+459	85F076CB				Vice Beach	Ocean Beach	4	1767.1	287.8	3.1	12.2
+460	D7186951				Vice Beach	Ocean Beach	2	1832.4	231.0	4.1	4.2
+461	BCE2BB45				Vice City	Bayside	2	-403.6	979.3	8.1	8.2
+462	15ACCFBA				Vice City	Bayside	2	-377.1	1383.4	22.6	22.7
+463	F1C270E8				Vice City	Centro	2	-495.9	-163.7	10.7	10.8
+464	E6F49B85				Vice Beach	Ocean Beach	2	1564.3	266.6	23.4	23.5
+465	3A10C1A8				Vice City	Centro	2	-472.9	-249.7	137.6	137.7
+466	4DE23DB1				Vice City	Centro	2	-476.5	-249.7	137.6	137.7
+467	711E58D0				Vice City	Condomínio Tequesta	2	-374.2	-1178.9	7.9	8.0
+468	0CB18FF4				Vice City	Condomínio Tequesta	2	-367.0	-1184.7	7.9	8.0
+469	5076F8A4				Vice City	Condomínio Tequesta	2	-362.9	-1185.6	7.9	8.0
+470	F676318B	55			Vice Beach	Ocean Beach	2	1937.4	107.1	6.3	6.4
+471	10C0CF19	55			Vice Beach	Ocean Beach	2	1937.0	110.6	6.3	6.4
+472	445A0D47	138			Vice Beach	Washington Beach	2	1441.9	1984.6	3.7	3.8
+473	9B68EDA7	187			Vice City	Bayside	2	-228.4	685.8	12.8	12.9

@@ -1,6 +1,6 @@
 # Prompt for an AI assistant
 
-Paste the block below into an AI coding assistant that can run code on your PC, such as Claude Code. It tells the assistant how to dump more name tables from **your own** running copy of the game, using the method in [METHOD.md](METHOD.md). The output is ready for a pull request here.
+Paste the block below into an AI coding assistant that can run code on your PC, such as Claude Code. It tells the assistant how to dump more name tables from **your own** running copy of the game, using the method in [METHOD.md](METHOD.md). This repo no longer takes contributions, so the output is for your own use or your own fork.
 
 ```text
 You are helping me extract name tables (hash -> name) from GTA VI (Xbox 1.0.2.1) running under an emulator on my own PC, for modding research. Follow these rules and this method.
@@ -33,9 +33,7 @@ OUTPUT
 - A UTF-8 TSV with a header row: hash<TAB>name, sorted by hash. Escape tab, newline and backslash as \t, \n and \\.
 - If some names are guesses that could not be checked against a game table, add a column "guessed" with 1 for those rows.
 - Also write a short note: which table you found, its entry layout, how you found it, how many entries, and how you verified the names.
-- Keep the script you used, with no hard-coded addresses, so you can rerun it on new builds. Only the TSV and the note go into the pull request.
+- Keep the script you used, with no hard-coded addresses, so you can rerun it on new builds. Share only the TSV and the note, never game files.
 
 Start by asking me which category I want, then find the emulator process and show me what you find before writing the final files.
 ```
-
-When you are done, open a pull request with the TSV in `data/` and the note added to `METHOD.md`, following [CONTRIBUTING.md](CONTRIBUTING.md).

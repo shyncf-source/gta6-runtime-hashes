@@ -1,2 +1,2 @@
-name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id	position_check
-Estacionamento	-383.9	1627.0	3.7	308DB39E	place;map:823B1209+64,D2540E81+336						game_table
+name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id	position_check	city	district
+Estacionamento	-383.9	1627.0	3.7	308DB39E	place;map:823B1209+64,D2540E81+336						game_table	Vice City	Bayside

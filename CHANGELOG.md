@@ -1,6 +1,42 @@
-# Older changes
+# Changes
 
-For 0.1.10 see the README. Some claims about generic map points below were corrected there.
+## 0.1.11: last version
+
+- **The project is finished.** The README now points to two projects that cover more and were still being updated.
+- **Elevators:** `elevators.tsv` is new, with 473 elevators. `elevator_stops.tsv` now comes from the game's elevator file instead of memory and grows from 1,508 to 1,941 stops, 86 of the new ones with a name.
+- **7 wrong stops removed.** Their positions are not in the game's elevator file, and six of them had a height of 0.
+- **`map_object` is gone** from `elevator_stops.tsv`. It was a check for the memory reading and is no longer needed. `elevator` and `stop` are new columns.
+- **Cities and districts:** `locations/` and `map_pins.tsv` have `city` and `district`.
+- **Wording:** the README of 0.1.10 called all positions in `locations/` confirmed. That was too strong for the 170 `checked_table` rows.
+
+## 0.1.10
+
+`items/` became the full catalog (27,114 items) and replaced the four partial lists of 0.1.9. `item_links/`, `map_pins.tsv` and `elevator_stops.tsv` were new. `texts.tsv` grew to 207,894, `label_tables/` to 7,593 and `districts.tsv` to 483 points.
+
+Why `locations/` got smaller:
+
+Places with a checked source did not shrink: 2,326 in 0.1.9, 2,336 in 0.1.10. The 2,002 rows that left had no such source:
+
+| Left `locations/` | Rows |
+|---|---|
+| Generic points ("Posto de gasolina", "Bar", "Terraço"...), many with the name of their neighbour | 1,583 |
+| Names of map filters ("Estilo", "Roubos"...), which are not places | 419 |
+
+1,267 of the 1,583 generic positions stayed, now with the name read from the same record: see `map_pins.tsv` and `elevator_stops.tsv`. The other 316 were not found in a good read.
+
+Corrections to 0.1.9:
+
+**If you use positions from 0.1.9 or older, please replace them.**
+
+- **Many generic pins and floors had the name of their neighbour.** The scan took the position of the next record. We read the pin table again with the name and position of the same record. Of the 1,594 generic rows we checked, 832 had a wrong name, 425 were right and 337 could not be decided. A few mission and activity pins may have been right when they were first read. All of them are out of `locations/`; the right pairs are in `map_pins.tsv` and `elevator_stops.tsv`.
+- **`near_game_location` and `unchecked` are gone.** The README called the first "strong" evidence. That was wrong: the place was real, but the name often was not.
+- **Map filter pins removed.** "Estilo", "Roubos", "Comidas e bebidas" and similar names fit their positions no better than shuffled names.
+- **Two district points removed:** Bayside (0, 1936) and Transversal (0, 1153). Their x was read as zero.
+- **The method page was wrong** in saying that nothing comes from game files. Several sections were checked against them or read from them.
+- **16 second positions removed.** The place has one map pin, and this other position was far from it.
+- The player's own vehicles are no longer listed as places.
+
+Some claims about generic map points in the versions below were corrected here.
 
 ## 0.1.9
 

@@ -1,6 +1,11 @@
 # Method
 
-Everything here was read from the memory of the **running** game (Xbox 1.0.2.1, under an emulator). Nothing was taken from static reverse engineering, from game files on disk, or from other projects' data.
+The data comes from two places, both Xbox 1.0.2.1:
+
+- **The memory of the running game** (under an emulator): texts, streets, radio, scenarios, districts, vehicles, outfits, places, map pins, elevator stops, label tables and the internal names of items.
+- **The game's own files:** item catalog, prices, shop stock, store setups, worn pieces and police speech. The files were also used to check the memory data.
+
+Until 0.1.9 this page said that nothing came from game files. That was wrong. No tables come from other projects.
 
 ## How the memory is read
 
@@ -27,7 +32,7 @@ All 32-bit hashes in `data/` are written as 8-digit upper-case hex.
 
 ## Names from the game's own strings
 
-Where a table holds only hashes, names are found by brute force over the game's own strings. Every identifier-like string found in the running game's memory (`[A-Za-z0-9_-]{2,40}`, about 4.1 million distinct strings) is a candidate. A candidate is kept only if its hash matches. Nothing is guessed: a column `*_guessed` says so explicitly where it applies.
+Where a table holds only hashes, names are found by brute force over the game's own strings. Every identifier-like string found in the running game's memory (`[A-Za-z0-9_-]{2,40}`, about 4.1 million distinct strings) is a candidate. A candidate is kept only if its hash matches. In `vehicles.tsv`, the column `model_name_guessed` says whether a name was guessed (none was). Item category names are a different case: see "Category names" below.
 
 ## Sections
 
@@ -68,7 +73,7 @@ The label is resolved through the text table. Records whose coordinates are not 
 1. **The game's scenario registry** is a sorted table of `{ u32 scenario_hash, u32 small_index }` pairs. It is found from one known hash: `stand_shopkeeper` = `0x2380A8BF`. The right hit is the one whose neighbours are ascending hashes with small indices.
 2. **Candidate names** come from animation dictionary names. A scenario's name is its animation folder: `ambient@scenarios@sit@bench@drink@male_a@...` plays the scenario `sit_bench_drink`. That is the path after `ambient@scenarios@`, up to the first gender or variant folder, with `@` replaced by `_`. `itemuse_<name>` variants exist too.
 3. A candidate is kept **only if its joaat is in the registry**, so every listed name is certain up to a 32-bit collision.
-4. Checked against the game files: every one of the 742 hashes is stored in the scenario definition files `data.rpf\data\scenario\info\*.zmt` (a random 32-bit value turns up there about 0.15% of the time). The files hold only hashes, not the names. One known collision: `0x60CA0367` is both `sit_chair_attable_interested_forward_drink` (this list) and `standard_3lyr`, a string from elsewhere in the game.
+4. Checked against the game files: every one of the 743 hashes is stored in the scenario definition files `data.rpf\data\scenario\info\*.zmt` (a random 32-bit value turns up there about 0.15% of the time). The files hold only hashes, not the names. One known collision: `0x60CA0367` is both `sit_chair_attable_interested_forward_drink` (this list) and `standard_3lyr`, a string from elsewhere in the game.
 
 ### `radio.tsv`: songs, artists, stations
 
@@ -118,15 +123,37 @@ Each kind gives the location's category, named from the table above. Kind 21 mix
 
 POIs and named places are two different game tables that overlap. About half of the places sit within 15 m of a POI; the rest (bridges, depots, labs…) never get a map icon.
 
-### `items/`: item lists
+### `items/` and `item_links/`: the item catalog
 
-The item database keeps sorted lists of u32 item hashes, and an item's hash is its text label. A list is accepted when:
-- it is a strictly ascending run of at least 20 u32 values;
-- more than 70% of its values are labels in the text table.
+1. **Catalog:** `catalog_sp.zmt` in the game's item database lists 27,114 items. Each has a key, a category, a group, tags and text labels for its name and its variant (colour). These files are 16-byte block headers followed by typed blocks; pointers pack a block number and an offset.
+2. **Internal names** (`GARMENT_S01_...`) come from the running game's memory. A name is kept only when its joaat is the item's key. All 27,114 have one.
+3. **Shop names** are the item's text labels, looked up in the Portuguese and English language files.
+4. **Prices:** `catalog_price_sp.zmt` has a buy and a sell table. `buy_price` is the default shop price, or the counter, drink or vehicle price when there is no default one.
+5. **Shops:** `catalog_shop_sp.zmt` has the shop types, the stock lists and the menu entry of each item. A store is linked to a stock list when the list's hash occurs in the store's setup file (`parseddata_final.rpf`). The store's position comes from that setup, else from its own map pin, else from its only place in `locations/`; a store with several possible places has none.
+6. **Worn pieces** (`ped_kits.tsv`) come from the game's kit files: piece, category and base piece.
+7. **`registry_only.tsv`** holds item names found in the running game's registry that are not in the catalog.
 
-Addresses change between runs, so a list is identified by its first value and its length (for example `001C44E7+438`). A list starts with a small marker value (`00000000`, `00000001`, `00000002`), which is not an item and is dropped. Because of that marker the id is not stable: the same list is seen again under other ids, sometimes as a part of it or as two lists merged under one id. Lists are written from the largest down, and a list whose items are all in larger lists already written is a copy and is left out. Four lists remain: consumables (438), weapons and equipment (131), melee weapons (25) and weapons (19), 613 items, one file per list in `items/`.
+**Category names.** The files hold only hashes. We combined words from the items' own names into candidates (`ci_category_wardrobe_coats`) and kept a candidate when its joaat matched. 1,194 of the 1,439 categories have a name. A few could be chance matches. Shop types (`st_...`) were found the same way; six have no name. `st_wardrobe_*` is probably the player's own wardrobe, not a shop.
 
-Check against the game files: every published item is in the story pack's item catalog (`data\itemdatabase\catalog_unlocks_sp.zmt`), each list complete in that one file.
+### `map_pins.tsv`: the pins of the map
+
+The running game keeps its pins in one pool of 336-byte records:
+
+| Offset from the name | Field |
+|---|---|
+| +0 | place name (text label) |
+| +8 | float x, y, z |
+| +56 | kind of pin (text label) |
+
+Either name can be empty. The offsets were settled by position: 616 of the 649 names that can be compared stand where the game's own places put them; the next best offset has 68 and shuffled names 12. Between two reads 132 pins changed their name, and 130 of them changed their kind too, which ties both fields to the same record. The player's own destination marker is left out.
+
+### `elevator_stops.tsv`: floors
+
+Floor names ("2º andar", "Terraço") belong to elevator stops, in a table apart from the pins. The float x, y, z is **40 bytes before** the name label.
+
+- Of 2,841 floor labels in memory, 2,537 have a possible position there and 1,355 of those stand on an object placed by the map files. The next best offsets have about 525.
+- Copies are merged: 1,508 stops. `map_object` is `yes` for the 777 that stand within 15 cm of such an object. `no` is not proof of an error; we only looked for the object types that matched known stops.
+- In 45 of the 47 elevators with three or more ranked floors, the names rise with the height. Shuffled names gave 3.
 
 ### Shops (`shop` in `locations/`)
 
@@ -158,7 +185,7 @@ In these records, bytes 1–3 of `flags` are equal and nonzero.
    | +0xC8 | class |
 
 3. **Model names.** Every game-memory string whose 64-bit model key is one of the 327 keys in the pool becomes a model name. All 327 were confirmed this way, so `model_name_guessed` is `no` everywhere. Names are lower case, because the key ignores case.
-4. **Missing texts.** About 30 display names are not in our text table yet, so their `text` is empty.
+4. **Missing texts.** 29 display names are not in our text table, so their `text` is empty.
 
 **Cross-check (comparison only, not a source).** After the extraction, the keys were compared with a public native/model database. All 327 keys and all 327 names match.
 
@@ -179,6 +206,8 @@ The sections above each needed a known entry shape. This scan finds tables of te
    - Several offsets can pass: the end of the previous record also holds a position. Each candidate is scored by how many labels land within 60 m of the same label's position in the named-places or POI tables, and the best one wins. Tables with no such reference use the smallest non-negative offset.
    - A table with at least 3 referenced labels is rejected when fewer than 60% of them hit at its best offset.
    - (0.1.4 and 0.1.5 took the first offset that passed, which was usually the previous record's position. Fixed in 0.1.6: 99% of checkable points now hit.)
+
+**What this scan gets wrong.** A float triple that looks right at one offset can belong to the **next** record. Generic names ("Academia", "Terraço") have no known position to expose the mistake. In 0.1.9, of 1,594 such rows, 832 had a wrong name, 425 were right and 337 could not be decided. Since 0.1.10 a map-table point is published only when its table matches known positions (`checked_table`); pins and floors come from their own tables, described above.
 
 **Map points** are the records of every table with a coordinate offset. Some tables pass the float test but hold other numbers, so a whole table is rejected when any of these holds:
 - more than 50% of records have y == 0, or more than 50% have z == 0 (on-screen layout, such as elevator menus);
@@ -214,22 +243,17 @@ The game keeps the same place in several tables: named places, map POIs, the sho
 2. Within a group, rows closer than 60 m horizontally and 15 m in height are one location (the height check keeps stacked floors of one building apart).
 3. The position comes from the most precise source: POI, then named place, then map table, then shop.
 4. `sources` lists every table the location was found in: `place`, `poi`, `shop` and `map:<table ids>`. POI kind and flags and shop type, subtype and id are kept in their own columns.
-5. Shop and location setups from the game files (`script.rpf\levels\americas\script\parseddata_final.rpf`, one file per setup) give the game's own position for a label: the setup's file name is the location's text label (`joaat("bar_sb_40_sg96557")` is the label of "Bar VIP Açaí Dreams"). The interior position, or else the first placed item, is used. Before grouping, a record whose label has a setup 60 m or more away is moved to the setup (41 records; for example "Restaurante Hotel High Tide" had been placed 5 km from its hotel).
-6. Interiors placed on the map confirm positions too. The map placement archives (`levels.rpf\levels\americas\map\environment\...\<area>_metadata.rpf`, 256 archives, 83,352 `.zmap` files) hold 2,237 interior files named `*_milo_.zmap` (for example `ss_68_interior_ss68_lqr_1_gfa_bespoke_milo_.zmap`, a liquor store). A `.zmap` is a resource: a table of blocks at the pointer at `0x48` (count: u16 at `0x5A`), entries `{ u32 type, u32 size, u64 pointer }`, pointers `0x5xxxxxxx` (offset = pointer & `0x0FFFFFFF`). Blocks of type `CE501483` are arrays of placed entities of `0x90` bytes, the position at `+0x48`. The entities of one interior file are within about 60 m of each other, so their centre is the interior's position (1,746 interior files have entities). The interior's name label is a u32 somewhere in the same file. A file also holds a few values that equal text keys by chance, so interiors only confirm and never move a position: a location counts as confirmed when one of its labels is in an interior file and that interior is within 60 m. 412 locations match an interior (79 of them have no setup). Control: with every record moved 1 km or 3 km in a random direction, 0 match; with the labels given to other interiors at random, 2 match.
-7. `position_check` says how sure the position is: `game_file` when a setup or an interior of one of the location's labels is within 60 m; `game_table` when it comes from a place, POI or shop record; `checked_table` when it comes from a map table where at least 3 labels also have a game position and 60% or more of them land within 60 m of it; otherwise `near_game_location` when the point is within 60 m horizontally (and 60 m in height) of a `game_table` or `game_file` location, else `unchecked`. On this map a random point is that close to a game location only about 5% of the time.
+5. Shop and location setups from the game files (`script.rpf\levels\americas\script\parseddata_final.rpf`, one file per setup) give the game's own position for a label: the setup's file name is the location's text label (`joaat("bar_sb_40_sg96557")` is the label of "Bar VIP Açaí Dreams"). The interior position, or else the first placed item, is used. Before grouping, a record whose label has a setup 60 m or more away is moved to the setup (51 records; for example "Restaurante Hotel High Tide" had been placed 5 km from its hotel).
+6. Interiors placed on the map confirm positions too. The map placement archives (`levels.rpf\levels\americas\map\environment\...\<area>_metadata.rpf`, 256 archives, 83,352 `.zmap` files) hold 2,237 interior files named `*_milo_.zmap` (for example `ss_68_interior_ss68_lqr_1_gfa_bespoke_milo_.zmap`, a liquor store). A `.zmap` is a resource: a table of blocks at the pointer at `0x48` (count: u16 at `0x5A`), entries `{ u32 type, u32 size, u64 pointer }`, pointers `0x5xxxxxxx` (offset = pointer & `0x0FFFFFFF`). Blocks of type `CE501483` are arrays of placed entities of `0x90` bytes, the position at `+0x48`. The entities of one interior file are within about 60 m of each other, so their centre is the interior's position (1,746 interior files have entities). The interior's name label is a u32 somewhere in the same file. A file also holds a few values that equal text keys by chance, so interiors only confirm and never move a position: a location counts as confirmed when one of its labels is in an interior file and that interior is within 60 m. When this was measured (0.1.8), 412 locations matched an interior (79 of them had no setup). Control: with every record moved 1 km or 3 km in a random direction, 0 match; with the labels given to other interiors at random, 2 match.
+7. `position_check` says where the position comes from: `game_file` when a setup or an interior of one of the location's labels is within 60 m; `game_table` when it comes from a place, POI or shop record; `checked_table` when it comes from a map table where at least 3 labels also have a game position and 60% or more of them land within 60 m of it. Points with none of these are not published. When a place has one map pin and two positions, the one far from the pin is dropped if other names share its exact spot or the name says the district (16 rows; positions confirmed by the files are kept). Map filter names ("Estilo", "Roubos") and the player's own vehicles are left out too.
 8. The category is, in order: the POI's category (kind, or the business split by name), the shop type, the most common category of its map tables, else `places`.
 
 Positions that are not real world positions are left out first:
 
 - a map table where 30% or more of the rows have an impossible height (below −60 m or above 700 m) or `x`/`y` exactly 0 is dropped whole; these tables are read with the wrong field order;
-- a map table of elevator floor labels (`59D5AD91+3776`) is left out: its positions look plausible but can't be checked and don't match the floors;
 - single rows with an impossible height or a zero axis lose their position;
 - a spot (rounded to 1 m) shared by 10 or more different names is a placeholder the game uses for things it hasn't placed yet, so those rows lose their position too.
 
 A name left with no position is not a location; it stays in `texts.tsv` and `label_tables/`. `meta.json` (`locations_fake_positions_removed`) counts what was removed.
 
 Label-table entries whose label already has a position here are removed from `label_tables/`; place names with no position are in `label_tables/place_names.tsv`.
-
-## Checking against other projects
-
-To see what is new, every value was searched for in the docs, SDK and profiles of the public GTA VI modding repos we know of. See `data/meta.json` for the numbers.

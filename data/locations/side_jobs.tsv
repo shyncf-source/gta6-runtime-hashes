@@ -1,6 +1,6 @@
 name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id	position_check
 Acordo de confidencialidade	-2653.3	-4165.7	-8.0	C9B60901	poi;map:C6B06619+24	8	05050512				game_table
-Aplicação aérea	-4059.4	4086.1	37.7	82C3E446	poi;map:461C3E5C+336,B36C8845+2464	8	06060600				game_table
+Aplicação aérea	-4059.4	4086.1	37.7	82C3E446	poi;map:80AB3A7B+336,B36C8845+2464	8	06060600				game_table
 DIGA SIM PRO LUCRO	305.2	1127.1	4.0	8078614C	poi	8	05050500				game_table
 Descarga derradeira	-1206.6	-1214.2	3.0	D4F31CF4	poi	8	06060600				game_table
 Flores para a senhora	-2928.8	-6367.1	3.7	F51EF13E	poi;map:C6B06619+24	8	05050502				game_table

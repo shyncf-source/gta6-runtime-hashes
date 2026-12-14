@@ -1,0 +1,588 @@
+hash	item	name_pt	variant_pt	name_en	variant_en	name_label	group	category_hash	category	buy_price	sell_price	shop_types
+004F662A	COLLECTIBLE_CARD_N1N_JESENIA_GOLD					3EA5DC1A	collectible	927516A1	ci_category_collectible		650	st_pawn_shop
+00AC5F01	COLLECTIBLE_CARD_RATFACE_KRUEKS_BLUE					B8A29586	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+010FB75B	COLLECTIBLE_CARD_POUNDERS_GOLDBART_YELLOW					60E9B0CA	collectible	927516A1	ci_category_collectible		600	st_pawn_shop
+011BCD1E	COLLECTIBLE_CARD_JOH_VANESSA_BRONZE					5661517F	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+0183CAF3	COLLECTIBLE_CARD_EDUNI_EFFECTS_ORANGE					BE9D6A89	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+02405BE8	COLLECTIBLE_CARD_FLAMINGOS_DELGADO_SILVER					EFEBA354	collectible	927516A1	ci_category_collectible		1200	st_pawn_shop
+025ED890	COLLECTIBLE_CARD_SWINGERS_VELASCO_SILVER					69F28C03	collectible	927516A1	ci_category_collectible		700	st_pawn_shop
+03AA1C8B	COLLECTIBLE_CARD_POUNDERS_PATON_REG					AF7498BC	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+03E0F65E	COLLECTIBLE_CARD_FLAMINGOS_CABALLERO_BRONZE					C41B7618	collectible	927516A1	ci_category_collectible		1350	st_pawn_shop
+04730232	COLLECTIBLE_CARD_WRATH_STINE_BRONZE					B38C0001	collectible	927516A1	ci_category_collectible		1650	st_pawn_shop
+05D3D9B1	COLLECTIBLE_CARD_CORKERS_LARIOS_GOLD					8D75A378	collectible	927516A1	ci_category_collectible		800	st_pawn_shop
+061FAC9B	COLLECTIBLE_CARD_SWINGERS_VELASCO_BRONZE					EDE8D2C2	collectible	927516A1	ci_category_collectible		550	st_pawn_shop
+06BFC6F2	COLLECTIBLE_CARD_CORKERS_HERNDON_BRONZE					B385D7A9	collectible	927516A1	ci_category_collectible		1800	st_pawn_shop
+0780158E	COLLECTIBLE_KENTON_TREASURE_INSTRUMENT_DIPTYCH_DIAL						collectible	927516A1	ci_category_collectible		270	
+07E515BD	COLLECTIBLE_CARD_FLAMINGOS_CIENFUEGOS_PINK					92ED3D80	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+0903D073	COLLECTIBLE_CARD_PENETRATORS_HERBET_SILVER					FC5BB8DB	collectible	927516A1	ci_category_collectible		400	st_pawn_shop
+097646B9	COLLECTIBLE_CARD_AMHERO_UNCLESAM_BLUE					0FDFAD8A	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+098AF602	COLLECTIBLE_CARD_RATFACE_TODD_BLUE					53B85D78	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+09D9F1B2	COLLECTIBLE_KENTON_TREASURE_ITEM_013					09D9F1B2	collectible	927516A1	ci_category_collectible		250	
+09F68107	COLLECTIBLE_CARD_JOH_JEMILA_PURPLE					77EA3BFD	collectible	927516A1	ci_category_collectible		175	st_pawn_shop
+09FEF24A	COLLECTIBLE_KENTON_TREASURE_INCAN_GOLD_LLAMA_FIGURINE						collectible	927516A1	ci_category_collectible		300	
+0A5F276F	COLLECTIBLE_CARD_EDUNI_DIAGNOSIS_LIGHTBLUE					2CE4D33C	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+0A7A1865	COLLECTIBLE_CARD_AMHERO_FLAMERRW_RED					D4C9B1F9	collectible	927516A1	ci_category_collectible		275	st_pawn_shop
+0A9FB112	COLLECTIBLE_KENTON_TREASURE_INCAN_GOLD_VESSEL						collectible	927516A1	ci_category_collectible		310	
+0B092B1F	COLLECTIBLE_CARD_EDUNI_RATFACE_SILVER					7F832BD6	collectible	927516A1	ci_category_collectible		300	st_pawn_shop
+0B3A759B	COLLECTIBLE_KENTON_TREASURE_ITEM_026					0B3A759B	collectible	927516A1	ci_category_collectible		200	
+0B3AC213	COLLECTIBLE_CARD_JOH_KELLY_DEEPRED					43CB74A8	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+0BB1A300	COLLECTIBLE_CARD_DELIGHTS_F_KANDI_REG					F67D124F	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+0C673DB7	COLLECTIBLE_CARD_PANIC_ALLEN_SILVER					9FAA319C	collectible	927516A1	ci_category_collectible		6000	st_pawn_shop
+0CBF5643	COLLECTIBLE_CARD_FLAMINGOS_WHITLOCK_BRONZE					1BED110C	collectible	927516A1	ci_category_collectible		2100	st_pawn_shop
+0D03D686	COLLECTIBLE_KENTON_TREASURE_ITEM_002					0D03D686	collectible	927516A1	ci_category_collectible		300	
+0D580C72	COLLECTIBLE_CARD_FLAMINGOS_CABALLERO_GOLD					95A0EAE5	collectible	927516A1	ci_category_collectible		2700	st_pawn_shop
+0D88F318	COLLECTIBLE_CARD_PANIC_ORLOV_YELLOW					A5C1F16D	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+0DE6A29A	COLLECTIBLE_CARD_CORKERS_CHOO_REG					B50AF268	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+0DFC8AB0	COLLECTIBLE_CARD_CORKERS_CLEMMONS_SILVER					903A0FCB	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+0E0AFDBC	COLLECTIBLE_CARD_DELIGHTS_M_JASON_REG					E77F9070	collectible	927516A1	ci_category_collectible		350	st_pawn_shop
+0E13CD46	COLLECTIBLE_CARD_BY_WRESTLING_HEAVY_REG					848EC5FE	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+0EB577A1	COLLECTIBLE_CARD_RATFACE_WOKESTER_MAROON					4B97B896	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+0F5BC280	COLLECTIBLE_CARD_CORKERS_HERNDON_GOLD					AC66E265	collectible	927516A1	ci_category_collectible		3150	st_pawn_shop
+104BDBD5	COLLECTIBLE_KENTON_TREASURE_PIRATE_MEDALLION_04					104BDBD5	collectible	927516A1	ci_category_collectible		250	
+108C0AF3	COLLECTIBLE_CARD_EDUNI_VACCERINE_ORANGE					052BECFC	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+1188F562	COLLECTIBLE_CARD_RATFACE_DEATHSWALLOW_MAROON					EC59935B	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+11AFF1E9	COLLECTIBLE_CARD_EDUNI_FORNICATOR_LIGHTBLUE					1F7607C5	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+11FC3A9D	COLLECTIBLE_KENTON_TREASURE_METEORITE_ALIEN					11FC3A9D	collectible	927516A1	ci_category_collectible		50	
+122217E0	COLLECTIBLE_CARD_CLUBFUTBOL_VASQUEZ_TEAL					761B8A12	collectible	927516A1	ci_category_collectible		215	st_pawn_shop
+12790968	COLLECTIBLE_CARD_FLAMINGOS_HALL_REG					420EAD75	collectible	927516A1	ci_category_collectible		60	st_pawn_shop
+12DF5CC7	COLLECTIBLE_CARD_PANIC_CARTER_PURPLE					21171D14	collectible	927516A1	ci_category_collectible		810	st_pawn_shop
+149F5044	COLLECTIBLE_CARD_NARCOS_ROOK_BRONZE					E99EA21D	collectible	927516A1	ci_category_collectible		4800	st_pawn_shop
+155F20A7	COLLECTIBLE_CARD_MANATEES_MARCUS_REG					54C276C7	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+15B72301	COLLECTIBLE_CARD_HOOKER_ANGEL_SILVER					126887A3	collectible	927516A1	ci_category_collectible		1800	st_pawn_shop
+1639E31A	COLLECTIBLE_CARD_AMHERO_THEY_BLUE					95984625	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+181E0D88	COLLECTIBLE_CARD_JOH_PACE_GOLD					0215841D	collectible	927516A1	ci_category_collectible		650	st_pawn_shop
+18299E05	COLLECTIBLE_KENTON_TREASURE_ITEM_033					18299E05	collectible	927516A1	ci_category_collectible		300	
+187EAED1	COLLECTIBLE_CARD_JOH_WATTS_GOLD					66FA44C4	collectible	927516A1	ci_category_collectible		1150	st_pawn_shop
+19011128	COLLECTIBLE_KENTON_TREASURE_ITEM_027					19011128	collectible	927516A1	ci_category_collectible		200	
+192F4DBC	COLLECTIBLE_KENTON_TREASURE_INCAN_GOLD_BURIAL_GLOVE						collectible	927516A1	ci_category_collectible		290	
+19DAC670	COLLECTIBLE_CARD_BY_WRESTLING_MCLEAN_REG					D7A97BAF	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+1AC57209	COLLECTIBLE_KENTON_TREASURE_ITEM_003					1AC57209	collectible	927516A1	ci_category_collectible		200	
+1BAC2D4E	COLLECTIBLE_CARD_N1N_CHRISSIE_PURPLE					34046D4F	collectible	927516A1	ci_category_collectible		175	st_pawn_shop
+1C0DBA86	COLLECTIBLE_CARD_RATFACE_ILLUMINAUGHTY_MAROON					6FBF215F	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+1C1F8026	COLLECTIBLE_CARD_PANIC_BELLO_SILVER					BD42A039	collectible	927516A1	ci_category_collectible		700	st_pawn_shop
+1C9DF479	COLLECTIBLE_KENTON_TREASURE_PIRATE_MEDALLION_05					1C9DF479	collectible	927516A1	ci_category_collectible		250	
+1CBB2946	COLLECTIBLE_CARD_BY_WRESTLING_DEANGELO_REG					7FAA387C	collectible	927516A1	ci_category_collectible		150	st_pawn_shop
+1CF5C466	COLLECTIBLE_CARD_PANIC_CARTER_YELLOW					8DDB46D9	collectible	927516A1	ci_category_collectible		660	st_pawn_shop
+1D5221B4	COLLECTIBLE_CARD_RATFACE_IFRED_BLUE					B68F938B	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+1DD2E31D	COLLECTIBLE_CARD_REPARATOR_FOXYHO_BRIGHTRED					65190AB3	collectible	927516A1	ci_category_collectible		50	
+1DFBAD65	COLLECTIBLE_CARD_WRATH_BARNETT_GOLD					E8091550	collectible	927516A1	ci_category_collectible		800	st_pawn_shop
+1E0BB066	COLLECTIBLE_CARD_DELIGHTS_F_PERLA_REG					02122F4D	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+1F3379B9	COLLECTIBLE_CARD_FLAMINGOS_CRUZ_GOLD					B396AD42	collectible	927516A1	ci_category_collectible		800	st_pawn_shop
+1F35CF76	COLLECTIBLE_CARD_JOH_JEMILA_PINK					7CC0363C	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+1F3E1C7A	COLLECTIBLE_KENTON_TREASURE_ITEM_016					1F3E1C7A	collectible	927516A1	ci_category_collectible		300	
+21144E3D	COLLECTIBLE_CARD_PENETRATORS_PETROV_REG					7221272A	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+2129973A	COLLECTIBLE_CARD_JOH_MONALISA_BRONZE					0E3AED91	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+2165B1A0	COLLECTIBLE_KENTON_TREASURE_INCAN_GOLD_FUNERAL_MASK						collectible	927516A1	ci_category_collectible		330	
+226A0304	COLLECTIBLE_CARD_PENETRATORS_RODRIGUEZ_REG					9465EFFA	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+22A3B2F9	COLLECTIBLE_KENTON_TREASURE_ITEM_032					22A3B2F9	collectible	927516A1	ci_category_collectible		250	
+2315BE52	COLLECTIBLE_CARD_CORKERS_AYALA_REG					17E683F2	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+238528F0	COLLECTIBLE_CARD_RATFACE_DEATHSWALLOW_BLUE					20D6C757	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+247EF803	COLLECTIBLE_CARD_JOH_CAMPBELL_GOLD					F2C8CC0E	collectible	927516A1	ci_category_collectible		650	st_pawn_shop
+24882221	COLLECTIBLE_CARD_FLAMINGOS_DELGADO_PINK					BBFE2A62	collectible	927516A1	ci_category_collectible		600	st_pawn_shop
+249C15DB	COLLECTIBLE_CARD_BY_WRESTLING_SHOVEL_REG					A3928438	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+2600AB73	COLLECTIBLE_CARD_PENETRATORS_AVAIN_SILVER					295928E0	collectible	927516A1	ci_category_collectible		300	st_pawn_shop
+26446C84	COLLECTIBLE_CARD_CLUBFUTBOL_BADGE_BRONZE					773594C9	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+265C5333	COLLECTIBLE_CARD_JOH_LUCKETT_BRONZE					AEBB0B81	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+26C82620	COLLECTIBLE_CARD_CLUBFUTBOL_KASIMU_REG					CE8D061F	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+283423CB	COLLECTIBLE_CARD_WRATH_STINE_GOLD					E90A38C5	collectible	927516A1	ci_category_collectible		3000	st_pawn_shop
+28568D2B	COLLECTIBLE_KENTON_TREASURE_ITEM_008					28568D2B	collectible	927516A1	ci_category_collectible		300	
+2A243A3A	COLLECTIBLE_CARD_SWINGERS_KIM_REG					9B53898E	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+2A31FB5B	COLLECTIBLE_CARD_EDUNI_EFFECTS_PINK					E5B0AC0A	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+2B0478B0	COLLECTIBLE_CARD_SWINGERS_ZAMUDIO_REG					A201DBEC	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+2B56264F	COLLECTIBLE_CARD_JOH_CAMPBELL_SILVER					81E90AAB	collectible	927516A1	ci_category_collectible		350	st_pawn_shop
+2BD3BE62	COLLECTIBLE_CARD_SWINGERS_RUGAMA_NAVYBLUE					1D71398E	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+2C7DE9A1	COLLECTIBLE_CARD_CORKERS_TURNER_SILVER					BF42D724	collectible	927516A1	ci_category_collectible		500	st_pawn_shop
+2C8E62A1	COLLECTIBLE_CARD_POUNDERS_BUTLER_SILVER					E8C0E9FE	collectible	927516A1	ci_category_collectible		500	st_pawn_shop
+2CEB1D4E	COLLECTIBLE_CARD_NARCOS_HEFFER_ORANGE					42027766	collectible	927516A1	ci_category_collectible		275	st_pawn_shop
+2D059FBD	COLLECTIBLE_CARD_HOOKER_DRAKE_GOLD					36F796DA	collectible	927516A1	ci_category_collectible		600	st_pawn_shop
+2D0677DF	COLLECTIBLE_CARD_SWINGERS_FREEMAN_SILVER					F8393E83	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+2E0BBA15	COLLECTIBLE_KENTON_TREASURE_ITEM_015					2E0BBA15	collectible	927516A1	ci_category_collectible		200	
+2E558E5A	COLLECTIBLE_CARD_PENETRATORS_VOLKOV_SILVER					995BA806	collectible	927516A1	ci_category_collectible		500	st_pawn_shop
+2E5BE598	COLLECTIBLE_CARD_HOOKER_ANGEL_BRONZE					EBB3E7EC	collectible	927516A1	ci_category_collectible		1350	st_pawn_shop
+2EAC085E	COLLECTIBLE_CARD_WRATH_BOWERY_SILVER					9756AEC7	collectible	927516A1	ci_category_collectible		300	st_pawn_shop
+2EB02A13	COLLECTIBLE_CARD_MANATEES_ZEIDAN_REG					7A59698F	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+2ED124E7	COLLECTIBLE_CARD_MANATEES_TAUFUA_SILVER					0D58F2A5	collectible	927516A1	ci_category_collectible		300	st_pawn_shop
+2EF563BC	COLLECTIBLE_CARD_RATFACE_ILLUMINAUGHTY_PURPLE					D793D9B0	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+2F319DC8	COLLECTIBLE_CARD_POUNDERS_BUTLER_BRONZE					BF9BF8E7	collectible	927516A1	ci_category_collectible		450	st_pawn_shop
+2F3822F4	COLLECTIBLE_CARD_CORKERS_TURNER_BRONZE					9B2549E9	collectible	927516A1	ci_category_collectible		450	st_pawn_shop
+2F50CF90	COLLECTIBLE_CARD_POUNDERS_BEACH_REG					E5DC9E8F	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+2F5D221E	COLLECTIBLE_CARD_N1N_CHRISSIE_PINK					05B87115	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+30162A3C	COLLECTIBLE_CARD_AMHERO_FLAMER_WHITE					AB0A9559	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+30EB9E71	COLLECTIBLE_CARD_WRATH_TRINH_BRONZE					D0DC4976	collectible	927516A1	ci_category_collectible		1800	st_pawn_shop
+31148AAA	COLLECTIBLE_CARD_HOOKER_CHASTITY_REG					9DA5E61F	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+31D2E670	COLLECTIBLE_KENTON_TREASURE_INCAN_GOLD_MALE_FIGURINE						collectible	927516A1	ci_category_collectible		350	
+31F55326	COLLECTIBLE_CARD_MANATEES_MACKLERATH_GOLD					A5E6824C	collectible	927516A1	ci_category_collectible		800	st_pawn_shop
+3285F11F	COLLECTIBLE_CARD_EDUNI_MRI_LIGHTBLUE					6C101099	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+328E0CEA	COLLECTIBLE_KENTON_TREASURE_METEORITE_ALIEN_SECREOFH2					328E0CEA	collectible	927516A1	ci_category_collectible		50	
+32F543E8	COLLECTIBLE_KENTON_TREASURE_ITEM_017					32F543E8	collectible	927516A1	ci_category_collectible		200	
+32F7896B	COLLECTIBLE_CARD_PENETRATORS_AVAIN_NAVYBLUE					7F777DE0	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+34933F66	COLLECTIBLE_CARD_PENETRATORS_BLANC_REG					00DC792E	collectible	927516A1	ci_category_collectible		60	st_pawn_shop
+34AB35E4	COLLECTIBLE_CARD_AMHERO_RIGHTWING_RED					DFCBA897	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+35F3A724	COLLECTIBLE_KENTON_TREASURE_PIRATE_MEDALLION_06					35F3A724	collectible	927516A1	ci_category_collectible		250	
+35F51F6B	COLLECTIBLE_CARD_REPARATOR_SNOWBUNNY_BRIGHTRED					3489A57E	collectible	927516A1	ci_category_collectible		50	
+364D2918	COLLECTIBLE_KENTON_TREASURE_ITEM_009					364D2918	collectible	927516A1	ci_category_collectible		200	
+36C0C54D	COLLECTIBLE_CARD_JOH_CHRISTEL_PINK					A9EF3F3F	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+36EA95DC	COLLECTIBLE_CARD_REPARATOR_WHITEDEVIL_VIOLET					57622A74	collectible	927516A1	ci_category_collectible		50	
+36F6DB9F	COLLECTIBLE_KENTON_TREASURE_ITEM_035					36F6DB9F	collectible	927516A1	ci_category_collectible		300	
+370E28E6	COLLECTIBLE_CARD_MANATEES_RIVERS_GOLD					F13E8E7C	collectible	927516A1	ci_category_collectible		8500	st_pawn_shop
+3724B23D	COLLECTIBLE_CARD_CLUBFUTBOL_HARRIS_GOLD					574A7422	collectible	927516A1	ci_category_collectible		2250	st_pawn_shop
+37EA4EFA	COLLECTIBLE_KENTON_TREASURE_ITEM_028					37EA4EFA	collectible	927516A1	ci_category_collectible		250	
+37F297A7	COLLECTIBLE_KENTON_TREASURE_METEORITE_ALIEN_SECREOFH4					37F297A7	collectible	927516A1	ci_category_collectible		50	
+3871B82A	COLLECTIBLE_CARD_EDUNI_CAPSULE_LIGHTBLUE					59609973	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+38777C4E	COLLECTIBLE_CARD_EDUNI_RIGHTWING_GOLD					1027AC6B	collectible	927516A1	ci_category_collectible		600	st_pawn_shop
+38845506	COLLECTIBLE_CARD_DELIGHTS_F_AMBER_REG					9A041B8F	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+38B78733	COLLECTIBLE_CARD_WRATH_YEE_SILVER					AAE437EA	collectible	927516A1	ci_category_collectible		300	st_pawn_shop
+3942BADA	COLLECTIBLE_CARD_RATFACE_SWALLOW_MAROON					02B420AC	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+39950F98	COLLECTIBLE_CARD_CLUBFUTBOL_FLORENCE_DUSTYPINK					9FBED44F	collectible	927516A1	ci_category_collectible		230	st_pawn_shop
+3999F575	COLLECTIBLE_KENTON_TREASURE_METEORITE_ALIEN_SECREMS					3999F575	collectible	927516A1	ci_category_collectible		50	
+3A249E68	COLLECTIBLE_CARD_JOH_PACE_BRONZE					D3FE5195	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+3A6D15C5	COLLECTIBLE_CARD_FLAMINGOS_TOYE_PINK					52614C2E	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+3ABFCAF4	COLLECTIBLE_CARD_REPARATOR_EXEKKKUTIONER_BRIGHTRED					473EE7CE	collectible	927516A1	ci_category_collectible		50	
+3CE7154A	COLLECTIBLE_CARD_MANATEES_ROSS_SILVER					9406A0F9	collectible	927516A1	ci_category_collectible		300	st_pawn_shop
+3D233130	COLLECTIBLE_CARD_SWINGERS_BALLS_GOLD					2B9F1DE0	collectible	927516A1	ci_category_collectible		800	st_pawn_shop
+3D6B815E	COLLECTIBLE_CARD_N1N_MEGHAN_BRONZE					04238876	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+3DC133A9	COLLECTIBLE_CARD_MANATEES_TAUFUA_DUSTYPINK					43E61161	collectible	927516A1	ci_category_collectible		130	st_pawn_shop
+3E31C434	COLLECTIBLE_CARD_PENETRATORS_HERBET_BRIGHTORANGE					5DAA3BA2	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+3E52546C	COLLECTIBLE_CARD_WRATH_TRINH_SILVER					CC764598	collectible	927516A1	ci_category_collectible		2250	st_pawn_shop
+3EBDEDF4	COLLECTIBLE_CARD_JOH_BLUE_DEEPRED					B3B5D461	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+3EEE66D2	COLLECTIBLE_CARD_PENETRATORS_YAPA_NAVYBLUE					065C27AB	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+3F3EE6FC	COLLECTIBLE_CARD_HOOKER_KALISHA_GOLD					1DFB275D	collectible	927516A1	ci_category_collectible		600	st_pawn_shop
+3F905BBF	COLLECTIBLE_CARD_RATFACE_ILLUMINAUGHTY_BLUE					26775503	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+407B1422	COLLECTIBLE_CARD_HOOKER_DIEGO_REG					C98A7FB3	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+4089BABB	COLLECTIBLE_CARD_JOH_MONALISA_SILVER					A8C4D67F	collectible	927516A1	ci_category_collectible		350	st_pawn_shop
+4102D558	COLLECTIBLE_KENTON_TREASURE_INSTRUMENT_MARINERS_COMPASS						collectible	927516A1	ci_category_collectible		280	
+411ED51E	COLLECTIBLE_CARD_MANATEES_BRIZZOLATO_SILVER					2D60218E	collectible	927516A1	ci_category_collectible		5600	st_pawn_shop
+424A74F9	COLLECTIBLE_CARD_EDUNI_CLOWNMAN_LIGHTBLUE					96463D68	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+43400B21	COLLECTIBLE_CARD_EDUNI_DIAGNOSIS_ORANGE					E3438C6D	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+437A3781	COLLECTIBLE_CARD_PANIC_ERICKS_SILVER					1C11CB04	collectible	927516A1	ci_category_collectible		500	st_pawn_shop
+439CB022	COLLECTIBLE_CARD_JOH_CHRISTEL_DEEPRED					A1754E30	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+441BB4DC	COLLECTIBLE_CARD_SWINGERS_YAMADA_GOLD					2E69B56B	collectible	927516A1	ci_category_collectible		3150	st_pawn_shop
+442944D0	COLLECTIBLE_KENTON_TREASURE_ITEM_006					442944D0	collectible	927516A1	ci_category_collectible		300	
+45A7EA75	COLLECTIBLE_KENTON_TREASURE_ITEM_029					45A7EA75	collectible	927516A1	ci_category_collectible		250	
+45C22C5F	COLLECTIBLE_CARD_POUNDERS_TOPOLSKI_BRONZE					6081C473	collectible	927516A1	ci_category_collectible		1800	st_pawn_shop
+45E33394	COLLECTIBLE_KENTON_TREASURE_METEORITE_ALIEN_SECREOFH1					45E33394	collectible	927516A1	ci_category_collectible		50	
+46186C24	COLLECTIBLE_CARD_BY_WRESTLING_BONEZ_REG					74A1F995	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+46B3CC44	COLLECTIBLE_CARD_BY_WRESTLING_STERLING_REG					1F4EB8BA	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+4702FB2E	COLLECTIBLE_CARD_N1N_MEGHAN_SILVER					D25EA2A0	collectible	927516A1	ci_category_collectible		350	st_pawn_shop
+47130B69	COLLECTIBLE_CARD_HOOKER_CRYSTAL_REG					DFC4D227	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+47356C6C	COLLECTIBLE_CARD_FLAMINGOS_SPEARS_REG					38C1E2AF	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+48287E02	COLLECTIBLE_KENTON_TREASURE_ITEM_034					48287E02	collectible	927516A1	ci_category_collectible		250	
+48B77985	COLLECTIBLE_CARD_PENETRATORS_YAPA_SILVER					08F4DE64	collectible	927516A1	ci_category_collectible		400	st_pawn_shop
+48EFCD1C	COLLECTIBLE_KENTON_TREASURE_PIRATE_MEDALLION_03					48EFCD1C	collectible	927516A1	ci_category_collectible		200	
+48FD6808	COLLECTIBLE_CARD_POUNDERS_MAIVIA_GOLD					76DB5ED0	collectible	927516A1	ci_category_collectible		2700	st_pawn_shop
+49742273	COLLECTIBLE_CARD_REPARATOR_MAYORTOM_BRIGHTGREEN					E814ED40	collectible	927516A1	ci_category_collectible		50	
+4A16045D	COLLECTIBLE_CARD_AMHERO_UNCLESAM_WHITE					BF2391C6	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+4A34C251	COLLECTIBLE_CARD_CORKERS_JACKSON_DEEPRED					9E1A4961	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+4A9A3058	COLLECTIBLE_CARD_AMHERO_RWVLW_RED					4CA59147	collectible	927516A1	ci_category_collectible		275	st_pawn_shop
+4B19D735	COLLECTIBLE_CARD_HOOKER_SAPPHIRE_BRONZE					2DE54FCA	collectible	927516A1	ci_category_collectible		1800	st_pawn_shop
+4B390423	COLLECTIBLE_KENTON_TREASURE_ITEM_036					4B390423	collectible	927516A1	ci_category_collectible		250	
+4B9CE64E	COLLECTIBLE_KENTON_TREASURE_INCAN_GOLD_CEREMONIAL_CUP						collectible	927516A1	ci_category_collectible		350	
+4BF746C0	COLLECTIBLE_CARD_RATFACE_KRUEKS_PURPLE					8BB448F9	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+4C0C97F9	COLLECTIBLE_CARD_CORKERS_CLEMMONS_DEEPRED					B4A1FC59	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+4C16303A	COLLECTIBLE_KENTON_TREASURE_INSTRUMENT_CHART_DIVIDER						collectible	927516A1	ci_category_collectible		240	
+4C728DB6	COLLECTIBLE_CARD_SWINGERS_KING_DEEPRED					CFB07378	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+4D05C6D9	COLLECTIBLE_CARD_NARCOS_HEFFER_SILVER					FCC9BDD4	collectible	927516A1	ci_category_collectible		400	st_pawn_shop
+4D65D19B	COLLECTIBLE_CARD_NARCOS_MCVEE_BRONZE					C41106C4	collectible	927516A1	ci_category_collectible		550	st_pawn_shop
+4D6E3AA6	COLLECTIBLE_CARD_POUNDERS_TOPOLSKI_SILVER					DAEB1EC6	collectible	927516A1	ci_category_collectible		2250	st_pawn_shop
+4DCDC1FF	COLLECTIBLE_CARD_POUNDERS_APA_YELLOW					FE3D186E	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+4E2CE494	COLLECTIBLE_CARD_WRATH_GOOSEN_REG					8246876E	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+4E2E7190	COLLECTIBLE_CARD_NARCOS_HEFFER_TEAL					DCADFFE6	collectible	927516A1	ci_category_collectible		215	st_pawn_shop
+4E688348	COLLECTIBLE_CARD_REPARATOR_OFFICERPIG_VIOLET					A6641658	collectible	927516A1	ci_category_collectible		50	
+4E8F59CC	COLLECTIBLE_CARD_REPARATOR_RIDEORDIE_VIOLET					C8FBB01B	collectible	927516A1	ci_category_collectible		50	
+4F1B0C8B	COLLECTIBLE_KENTON_TREASURE_INCAN_GOLD_CEREMONIAL_NECKLACE						collectible	927516A1	ci_category_collectible		310	
+4F270065	COLLECTIBLE_CARD_AMHERO_SAMANDBLUNT_RED					0E706BC8	collectible	927516A1	ci_category_collectible		275	st_pawn_shop
+4F917321	COLLECTIBLE_CARD_FLAMINGOS_NORTON_REG					1B2CE062	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+4F9D7C7A	COLLECTIBLE_CARD_AMHERO_EDUCATEDWOMAN_WHITE					67A81994	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+4FD9F1AD	COLLECTIBLE_CARD_MANATEES_SCHNEEMAN_REG					D86ACA63	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+5072080E	COLLECTIBLE_CARD_MANATEES_ROSS_DUSTYPINK					2082C5F9	collectible	927516A1	ci_category_collectible		130	st_pawn_shop
+50D26808	COLLECTIBLE_CARD_DELIGHTS_F_DAISY_REG					9E6515DF	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+515304C0	COLLECTIBLE_CARD_MANATEES_ROSS_GREEN					070FD854	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+51DFCBA4	COLLECTIBLE_CARD_MANATEES_STILLS_REG					688BC462	collectible	927516A1	ci_category_collectible		60	st_pawn_shop
+51F0E05F	COLLECTIBLE_KENTON_TREASURE_ITEM_007					51F0E05F	collectible	927516A1	ci_category_collectible		250	
+5215A936	COLLECTIBLE_CARD_REPARATOR_EXEKKKUTIONER_VIOLET					7F6562FC	collectible	927516A1	ci_category_collectible		50	
+52203263	COLLECTIBLE_CARD_NARCOS_ADAMS_SILVER					FF5532C0	collectible	927516A1	ci_category_collectible		900	st_pawn_shop
+5294F00F	COLLECTIBLE_CARD_EDUNI_CAPSULE_PINK					F538D54A	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+53348466	COLLECTIBLE_KENTON_TREASURE_ITEM_019					53348466	collectible	927516A1	ci_category_collectible		250	
+533D7D4A	COLLECTIBLE_CARD_WRATH_BARNETT_SILVER					27BEDD61	collectible	927516A1	ci_category_collectible		500	st_pawn_shop
+537C3602	COLLECTIBLE_CARD_RATFACE_RATFACE_MAROON					13DFA34B	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+53C6C6C5	COLLECTIBLE_CARD_JOH_CHRISTEL_PURPLE					95A0BD30	collectible	927516A1	ci_category_collectible		175	st_pawn_shop
+5467B2D2	COLLECTIBLE_CARD_WRATH_POKEII_SILVER					0BE73815	collectible	927516A1	ci_category_collectible		400	st_pawn_shop
+54ECBC08	COLLECTIBLE_CARD_N1N_LAVINIA_DEEPRED					3DFCDA09	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+555CD5CD	COLLECTIBLE_CARD_POUNDERS_MEASE_YELLOW					06BF69D4	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+55F89860	COLLECTIBLE_CARD_POUNDERS_QUINTANA_REG					DB76AA6A	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+56239D87	COLLECTIBLE_CARD_DELIGHTS_F_THELMA_REG					1A4E0CB5	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+5631C78E	COLLECTIBLE_CARD_POUNDERS_MEASE_SILVER					0B2D7C72	collectible	927516A1	ci_category_collectible		300	st_pawn_shop
+57774AFE	COLLECTIBLE_CARD_JOH_JEMILA_DEEPRED					2898D0C2	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+577D19CF	COLLECTIBLE_CARD_EDUNI_EFFECTS_LIGHTBLUE					14A93F73	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+582AE0B2	COLLECTIBLE_CARD_JOH_CAMPBELL_BRONZE					6E132266	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+584B55A6	COLLECTIBLE_CARD_PANIC_ORLOV_PURPLE					312DAE23	collectible	927516A1	ci_category_collectible		175	st_pawn_shop
+58818A33	COLLECTIBLE_CARD_PANIC_BERNARD_REG					5A8A99F6	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+5911609B	COLLECTIBLE_CARD_WRATH_POKEII_NAVYBLUE					828A8730	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+5967ECC3	COLLECTIBLE_CARD_PANIC_LOPEZ_REG					41AF97ED	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+5B425BA6	COLLECTIBLE_CARD_HOOKER_BRAELYNNE_BRONZE					5758CEC0	collectible	927516A1	ci_category_collectible		1350	st_pawn_shop
+5B536BD7	COLLECTIBLE_CARD_N1N_GEORGIA_DEEPRED					98B2082A	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+5B78BEF2	COLLECTIBLE_CARD_REPARATOR_FOXYHO_BRIGHTGREEN					91EC2134	collectible	927516A1	ci_category_collectible		50	
+5BA22FAD	COLLECTIBLE_CARD_EDUNI_SURGEON_ORANGE					70F8B8A4	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+5C01FDA8	COLLECTIBLE_CARD_SWINGERS_BALLS_SILVER					846DF078	collectible	927516A1	ci_category_collectible		500	st_pawn_shop
+5CD15EB3	COLLECTIBLE_CARD_WRATH_YEE_NAVYBLUE					E6EB7C0D	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+5D223021	COLLECTIBLE_CARD_MANATEES_MACKLERATH_BRONZE					7B35C1BA	collectible	927516A1	ci_category_collectible		450	st_pawn_shop
+5D9CB39A	COLLECTIBLE_CARD_RATFACE_RATSTER_PURPLE					9564785A	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+5E111556	COLLECTIBLE_CARD_POUNDERS_APA_DEEPRED					05AECDF1	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+5E1B9C6E	COLLECTIBLE_CARD_FLAMINGOS_LEE_REG					09171C21	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+5E2BB105	COLLECTIBLE_CARD_RATFACE_DUO_BLUE					9614462B	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+5E649FC3	COLLECTIBLE_CARD_PANIC_MARKIC_PURPLE					C5D3FE0E	collectible	927516A1	ci_category_collectible		175	st_pawn_shop
+5E91EAF4	COLLECTIBLE_CARD_CLUBFUTBOL_NORTHGATE_REG					666F1E1E	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+5EF96B24	COLLECTIBLE_CARD_DELIGHTS_M_LUCKY_REG					7AFE5FC8	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+5F1CB75A	COLLECTIBLE_CARD_DELIGHTS_F_NEVAEH_REG					CB659415	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+5FB07737	COLLECTIBLE_KENTON_TREASURE_INCAN_GOLD_SUN_DISC						collectible	927516A1	ci_category_collectible		380	
+5FDF0660	COLLECTIBLE_CARD_SWINGERS_RUGAMA_SILVER					86D23AFC	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+6060D25B	COLLECTIBLE_CARD_EDUNI_RATFACE_GOLD					F1B19B6B	collectible	927516A1	ci_category_collectible		600	st_pawn_shop
+6114195B	COLLECTIBLE_CARD_EDUNI_CAPSULE_ORANGE					D514E284	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+616F20DB	COLLECTIBLE_KENTON_TREASURE_ITEM_018					616F20DB	collectible	927516A1	ci_category_collectible		300	
+61B0E851	COLLECTIBLE_CARD_AMHERO_RWTRUCK_RED					BC53B940	collectible	927516A1	ci_category_collectible		275	st_pawn_shop
+61D13E6D	COLLECTIBLE_CARD_HOOKER_KALVYN_REG					231F29C6	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+62CB5E4A	COLLECTIBLE_CARD_NARCOS_MCVEE_SILVER					A8AA198F	collectible	927516A1	ci_category_collectible		700	st_pawn_shop
+635EBD15	COLLECTIBLE_CARD_CLUBFUTBOL_BADGE_DUSTYPINK					37C76B15	collectible	927516A1	ci_category_collectible		180	st_pawn_shop
+63628E7A	COLLECTIBLE_CARD_PANIC_CAMP_REG					CE5095D5	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+63B264B3	COLLECTIBLE_CARD_WRATH_POKEII_DEEPRED					5F5BE3E0	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+63D7107B	COLLECTIBLE_CARD_CORKERS_CLEMMONS_NAVYBLUE					076D56CC	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+647D4F40	COLLECTIBLE_CARD_NARCOS_MACKJR_SILVER					FA949296	collectible	927516A1	ci_category_collectible		700	st_pawn_shop
+65A0FDD0	COLLECTIBLE_CARD_N1N_CHRISSIE_DEEPRED					D29D5D35	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+65A595C3	COLLECTIBLE_CARD_PENETRATORS_RICHARDSON_SILVER					680F23F9	collectible	927516A1	ci_category_collectible		500	st_pawn_shop
+66C1F9E5	COLLECTIBLE_CARD_JOH_KADISHA_PINK					7FC3DF9B	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+66F8927C	COLLECTIBLE_CARD_EDUNI_FORNICATOR_PINK					768D6E37	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+675D1D14	COLLECTIBLE_CARD_PENETRATORS_VOLKOV_BRONZE					EE759716	collectible	927516A1	ci_category_collectible		450	st_pawn_shop
+67B0D772	COLLECTIBLE_CARD_NARCOS_ADAMS_ORANGE					2D746C3B	collectible	927516A1	ci_category_collectible		510	st_pawn_shop
+67CAEBD9	COLLECTIBLE_CARD_REPARATOR_KKKLASH_BRIGHTRED					968F0520	collectible	927516A1	ci_category_collectible		50	
+67EFACB0	COLLECTIBLE_CARD_WRATH_ALAALATOA_REG					A14859F5	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+686F8544	COLLECTIBLE_CARD_WRATH_IBARRAJR_REG					C24695EE	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+68E1D5F4	COLLECTIBLE_CARD_PANIC_MARKIC_YELLOW					6315F2C4	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+69051A99	COLLECTIBLE_CARD_N1N_CLARISSA_BRONZE					DD770543	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+6922A899	COLLECTIBLE_CARD_MANATEES_RIVERS_SILVER					1895628B	collectible	927516A1	ci_category_collectible		6000	st_pawn_shop
+698340D0	COLLECTIBLE_CARD_HOOKER_DRAKE_BRONZE					F7B7E3DA	collectible	927516A1	ci_category_collectible		150	st_pawn_shop
+69C63C9C	COLLECTIBLE_CARD_CLUBFUTBOL_BURKE_DUSTYPINK					977A7A0C	collectible	927516A1	ci_category_collectible		130	st_pawn_shop
+6A7F9160	COLLECTIBLE_CARD_FLAMINGOS_TOYE_SILVER					049C82D2	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+6AE549E5	COLLECTIBLE_CARD_BY_WRESTLING_HUGHES_REG					4BB474AC	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+6B51E43E	COLLECTIBLE_CARD_CLUBFUTBOL_WOLFF_SILVER					C1FCD9AF	collectible	927516A1	ci_category_collectible		250	st_pawn_shop
+6C532ED8	COLLECTIBLE_CARD_N1N_JULIA_GOLD					18431259	collectible	927516A1	ci_category_collectible		1150	st_pawn_shop
+6D8A2B11	COLLECTIBLE_CARD_AMHERO_EDUCATEDWOMAN_RED					8926C2B1	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+6E4CA689	COLLECTIBLE_CARD_REPARATOR_KKKLASH_BRIGHTGREEN					1BAA5B8B	collectible	927516A1	ci_category_collectible		50	
+6E934365	COLLECTIBLE_CARD_N1N_LAVINIA_PURPLE					3B5C2DB9	collectible	927516A1	ci_category_collectible		175	st_pawn_shop
+6EAB07B0	COLLECTIBLE_CARD_NARCOS_ROOK_SILVER					7752286B	collectible	927516A1	ci_category_collectible		6000	st_pawn_shop
+6F4582EE	COLLECTIBLE_CARD_RATFACE_SWALLOW_BLUE					1671EF2D	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+6F5E60A2	COLLECTIBLE_CARD_AMHERO_SAMANDBLUNT_BLUE					8F49C4CC	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+6F8C53E3	COLLECTIBLE_CARD_EDUNI_VACCERINE_PINK					CACEF28A	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+6FB57B16	COLLECTIBLE_CARD_PENETRATORS_RICHARDSON_BRONZE					7AC2A6ED	collectible	927516A1	ci_category_collectible		450	st_pawn_shop
+6FEB23B3	COLLECTIBLE_CARD_REPARATOR_WHITEWASH_BRIGHTGREEN					CE57A75E	collectible	927516A1	ci_category_collectible		50	
+7002A2B0	COLLECTIBLE_CARD_RATFACE_BETRAYAL_PURPLE					50E4B49B	collectible	927516A1	ci_category_collectible		175	st_pawn_shop
+70587277	COLLECTIBLE_CARD_PANIC_ALLEN_GOLD					F840167A	collectible	927516A1	ci_category_collectible		8500	st_pawn_shop
+71832F73	COLLECTIBLE_CARD_CLUBFUTBOL_VASQUEZ_DUSTYPINK					4B19D80C	collectible	927516A1	ci_category_collectible		230	st_pawn_shop
+7183C8B1	COLLECTIBLE_CARD_HOOKER_BRAELYNNE_SILVER					3110A28B	collectible	927516A1	ci_category_collectible		1800	st_pawn_shop
+71932370	COLLECTIBLE_KENTON_TREASURE_INCAN_GOLD_AVIAN_PLATE						collectible	927516A1	ci_category_collectible		400	
+71D8461D	COLLECTIBLE_CARD_MANATEES_RIVERS_BRONZE					CFB79433	collectible	927516A1	ci_category_collectible		4800	st_pawn_shop
+7206C01A	COLLECTIBLE_CARD_CLUBFUTBOL_BADGE_SILVER					466DDB36	collectible	927516A1	ci_category_collectible		350	st_pawn_shop
+729A71CB	COLLECTIBLE_CARD_WRATH_ORLOWSKI_REG					BA6A2074	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+737FF884	COLLECTIBLE_KENTON_TREASURE_METEORITE_ALIEN_SECREURF1					737FF884	collectible	927516A1	ci_category_collectible		50	
+73A1CFC3	COLLECTIBLE_CARD_SWINGERS_KING_NAVYBLUE					A440E22A	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+73FD70A4	COLLECTIBLE_CARD_REPARATOR_SNOWBUNNY_BRIGHTGREEN					2E940BFA	collectible	927516A1	ci_category_collectible		50	
+743FD232	COLLECTIBLE_CARD_JOH_MALENA_PINK					9C9D5E61	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+750E3A70	COLLECTIBLE_CARD_REPARATOR_RIDEORDIE_BRIGHTGREEN					EF0E09BB	collectible	927516A1	ci_category_collectible		50	
+759873B6	COLLECTIBLE_CARD_PANIC_BELLO_BRONZE					82D05041	collectible	927516A1	ci_category_collectible		550	st_pawn_shop
+759B992E	COLLECTIBLE_CARD_HOOKER_SKYLA_REG					C784FE46	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+75DF15B2	COLLECTIBLE_CARD_JOH_BLUE_PINK					CF39346E	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+7628B200	COLLECTIBLE_CARD_FLAMINGOS_WHITLOCK_GOLD					D54E79DA	collectible	927516A1	ci_category_collectible		3500	st_pawn_shop
+773DF4D1	COLLECTIBLE_CARD_JOH_PACE_SILVER					106B355E	collectible	927516A1	ci_category_collectible		350	st_pawn_shop
+7818D5A1	COLLECTIBLE_CARD_NARCOS_LEWICKI_ORANGE					288E5D4F	collectible	927516A1	ci_category_collectible		275	st_pawn_shop
+78830409	COLLECTIBLE_CARD_CORKERS_HERNDON_SILVER					D588F753	collectible	927516A1	ci_category_collectible		2250	st_pawn_shop
+7945BDCD	COLLECTIBLE_CARD_AMHERO_IMMIGRINTASMA_WHITE					1A64267D	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+7975FC3D	COLLECTIBLE_CARD_FLAMINGOS_WHITLOCK_SILVER					EFDA12DB	collectible	927516A1	ci_category_collectible		2600	st_pawn_shop
+7994DF56	COLLECTIBLE_CARD_MANATEES_MACKLERATH_SILVER					3E0199EF	collectible	927516A1	ci_category_collectible		500	st_pawn_shop
+7AB1667C	COLLECTIBLE_CARD_RATFACE_TODD_MAROON					C7CFDC1E	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+7B0035A5	COLLECTIBLE_KENTON_TREASURE_INCAN_GOLD_DECORATIVE_BOWL						collectible	927516A1	ci_category_collectible		350	
+7D0A7B4B	COLLECTIBLE_CARD_N1N_AMIE_DEEPRED					64EBBFE2	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+7D4A0AD6	COLLECTIBLE_CARD_NARCOS_POWERS_REG					71CE9398	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+7D979B09	COLLECTIBLE_CARD_AMHERO_BLUNT_BLUE					55B932F5	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+7DA0A3DF	COLLECTIBLE_KENTON_TREASURE_METEORITE_IRON					7DA0A3DF	collectible	927516A1	ci_category_collectible		50	
+7DA1611B	COLLECTIBLE_CARD_DELIGHTS_M_MARIO_REG					1E090A2A	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+7E40EDF3	COLLECTIBLE_CARD_SWINGERS_YAMADA_BRONZE					D3C9489A	collectible	927516A1	ci_category_collectible		1800	st_pawn_shop
+7E461B9E	COLLECTIBLE_CARD_RATFACE_DUO_MAROON					BF8D5A35	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+7FC1EF21	COLLECTIBLE_CARD_WRATH_YEE_DEEPRED					1B5EB8E6	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+80117BB9	COLLECTIBLE_CARD_REPARATOR_THEOG_BRIGHTRED					85B474C1	collectible	927516A1	ci_category_collectible		50	
+808E9D20	COLLECTIBLE_CARD_PANIC_ERICKS_BRONZE					DBC7F3E5	collectible	927516A1	ci_category_collectible		450	st_pawn_shop
+8129963C	COLLECTIBLE_CARD_AMHERO_BLUNT_WHITE					F1B4E1C2	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+82CB8B85	COLLECTIBLE_CARD_EDUNI_PLACEBO_PINK					902012A3	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+838C8CF1	COLLECTIBLE_CARD_SWINGERS_FREEMAN_DEEPRED					03414B26	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+83B6AC32	COLLECTIBLE_CARD_SWINGERS_GARCIA_REG					194EDDA0	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+83EF8755	COLLECTIBLE_CARD_PENETRATORS_YAPA_BRIGHTORANGE					C596143C	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+84243039	COLLECTIBLE_CARD_EDUNI_CLOWNMAN_ORANGE					E7646DDD	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+852EBB34	COLLECTIBLE_CARD_CORKERS_LARIOS_BRONZE					397E9106	collectible	927516A1	ci_category_collectible		450	st_pawn_shop
+85C0A816	COLLECTIBLE_CARD_AMHERO_FLAMERRW_BLUE					75A32FA0	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+8670C4D1	COLLECTIBLE_CARD_JOH_WATTS_BRONZE					7E93349C	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+86FCCDFA	COLLECTIBLE_CARD_FLAMINGOS_FLORES_REG					1EEAA1E5	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+87FD434F	COLLECTIBLE_CARD_POUNDERS_GOLDBART_DEEPRED					1401817B	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+88099F20	COLLECTIBLE_CARD_CORKERS_MARAVILLA_REG					34100839	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+887FFEF8	COLLECTIBLE_CARD_DELIGHTS_F_HARLEY_REG					389B242D	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+88A032D0	COLLECTIBLE_CARD_REPARATOR_EXEKKKUTIONER_BRIGHTGREEN					F6D91192	collectible	927516A1	ci_category_collectible		50	
+88BC8549	COLLECTIBLE_CARD_CLUBFUTBOL_CROYDON_GOLD					B59C19BA	collectible	927516A1	ci_category_collectible		2250	st_pawn_shop
+89599BE2	COLLECTIBLE_CARD_WRATH_TRINH_GOLD					25AD1D64	collectible	927516A1	ci_category_collectible		3150	st_pawn_shop
+89637F50	COLLECTIBLE_CARD_PANIC_ERICKS_GOLD					6D278B31	collectible	927516A1	ci_category_collectible		800	st_pawn_shop
+89A93886	COLLECTIBLE_CARD_DELIGHTS_M_CYRUS_REG					AED56773	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+89EAC83E	COLLECTIBLE_CARD_AMHERO_IMMIGRINTASMA_RED					A61A365D	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+8A958E94	COLLECTIBLE_CARD_REPARATOR_SNOWBUNNY_VIOLET					AD37B98F	collectible	927516A1	ci_category_collectible		50	
+8A96CD39	COLLECTIBLE_CARD_RATFACE_BETRAYAL_MAROON					4DF5D2DC	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+8AACE121	COLLECTIBLE_CARD_N1N_CLARISSA_GOLD					F9636177	collectible	927516A1	ci_category_collectible		650	st_pawn_shop
+8AD04A5E	COLLECTIBLE_CARD_EDUNI_FORNICATOR_ORANGE					8115CC32	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+8B3F214D	COLLECTIBLE_CARD_SWINGERS_RUGAMA_DEEPRED					04B98A69	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+8B84904F	COLLECTIBLE_CARD_JOH_VANESSA_SILVER					18529024	collectible	927516A1	ci_category_collectible		350	st_pawn_shop
+8BBC3D32	COLLECTIBLE_CARD_RATFACE_RATSTER_MAROON					DC1A0443	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+8C28C2EC	COLLECTIBLE_CARD_PENETRATORS_RICHARDSON_GOLD					8C3C5245	collectible	927516A1	ci_category_collectible		800	st_pawn_shop
+8CCF7914	COLLECTIBLE_KENTON_TREASURE_METEORITE_ALIEN_DISCOBML					8CCF7914	collectible	927516A1	ci_category_collectible		50	
+8D711E9E	COLLECTIBLE_KENTON_TREASURE_METEORITE_MARTIAN					8D711E9E	collectible	927516A1	ci_category_collectible		50	
+8E20947F	COLLECTIBLE_CARD_AMHERO_QUINN_WHITE					9C896A0A	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+8E8B1D58	COLLECTIBLE_CARD_RATFACE_RATFACE_PURPLE					FD214F8F	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+8EE535C9	COLLECTIBLE_CARD_AMHERO_RWVLW_BLUE					270E582B	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+8F37D463	COLLECTIBLE_CARD_RATFACE_WOKESTER_BLUE					D95A2DCF	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+8F9A1DD6	COLLECTIBLE_CARD_EDUNI_FEMINEM_SILVER					9E188CBD	collectible	927516A1	ci_category_collectible		300	st_pawn_shop
+902A86A0	COLLECTIBLE_CARD_AMHERO_RWTRUCK_WHITE					8952621F	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+9117BD52	COLLECTIBLE_CARD_N1N_AMIE_PURPLE					FF40CE3E	collectible	927516A1	ci_category_collectible		175	st_pawn_shop
+91BD8F82	COLLECTIBLE_CARD_RATFACE_KRUEKS_MAROON					2EB4A664	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+91CC9C06	COLLECTIBLE_CARD_JOH_MONALISA_GOLD					354CDB2F	collectible	927516A1	ci_category_collectible		650	st_pawn_shop
+91FB76BE	COLLECTIBLE_CARD_HOOKER_BRAELYNNE_GOLD					4FA328EF	collectible	927516A1	ci_category_collectible		2700	st_pawn_shop
+92B95C68	COLLECTIBLE_CARD_FLAMINGOS_WOODSWORTH_REG					0B1EF62C	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+931E9E99	COLLECTIBLE_CARD_WRATH_BOWERY_DEEPRED					C415BE3A	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+93A5DEC7	COLLECTIBLE_CARD_N1N_CLARISSA_SILVER					9AB4AAB6	collectible	927516A1	ci_category_collectible		350	st_pawn_shop
+93D74D62	COLLECTIBLE_CARD_CORKERS_BUONO_NAVYBLUE					2E53E9F8	collectible	927516A1	ci_category_collectible		660	st_pawn_shop
+954E7F7A	COLLECTIBLE_CARD_CLUBFUTBOL_WOLFF_TEAL					2C46A919	collectible	927516A1	ci_category_collectible		60	st_pawn_shop
+95743CC6	COLLECTIBLE_CARD_N1N_GEORGIA_PURPLE					B08AEB1B	collectible	927516A1	ci_category_collectible		175	st_pawn_shop
+95ACE1AA	COLLECTIBLE_CARD_CORKERS_GOMEZ_REG					2B7DF654	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+9680E62C	COLLECTIBLE_CARD_AMHERO_RWTRUCK_BLUE					65B9E298	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+9738950A	COLLECTIBLE_CARD_REPARATOR_FATHERS_VIOLET					7D88514F	collectible	927516A1	ci_category_collectible		50	
+978BD9D5	COLLECTIBLE_CARD_CLUBFUTBOL_FLORENCE_TEAL					A4DA7179	collectible	927516A1	ci_category_collectible		215	st_pawn_shop
+97ED64CF	COLLECTIBLE_CARD_N1N_LOUISE_GOLD					49ED807F	collectible	927516A1	ci_category_collectible		650	st_pawn_shop
+991266E0	COLLECTIBLE_CARD_PANIC_MARKIC_SILVER					53239629	collectible	927516A1	ci_category_collectible		300	st_pawn_shop
+99165A10	COLLECTIBLE_CARD_EDUNI_FEMINEM_BRONZE					1D8983D2	collectible	927516A1	ci_category_collectible		150	st_pawn_shop
+99273A0A	COLLECTIBLE_CARD_SWINGERS_BUXTON_REG					104153C3	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+9975B46E	COLLECTIBLE_CARD_PENETRATORS_HERBET_NAVYBLUE					51B91ACD	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+99F9EAF6	COLLECTIBLE_CARD_FLAMINGOS_TOYE_LIGHTBLUE					B7AFD73B	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+9AEEF9FB	COLLECTIBLE_CARD_CLUBFUTBOL_JUAREZ_REG					AE77B4EA	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+9B4B59B8	COLLECTIBLE_CARD_CORKERS_LARIOS_SILVER					E0FCCF9F	collectible	927516A1	ci_category_collectible		500	st_pawn_shop
+9BA7C25E	COLLECTIBLE_CARD_SWINGERS_BALLS_BRONZE					BE08F883	collectible	927516A1	ci_category_collectible		450	st_pawn_shop
+9BB01DFA	COLLECTIBLE_CARD_REPARATOR_THEOG_BRIGHTGREEN					93F186DC	collectible	927516A1	ci_category_collectible		50	
+9C8C62B3	COLLECTIBLE_KENTON_TRH_CHRT_GOLD_DOUBLOON					9C8C62B3	collectible	927516A1	ci_category_collectible		200	
+9D378023	COLLECTIBLE_KENTON_TREASURE_INCAN_GOLD_SACRIFICIAL_KNIFE						collectible	927516A1	ci_category_collectible		280	
+9DCD37F1	COLLECTIBLE_CARD_NARCOS_MACKJR_BRONZE					0C9FAECB	collectible	927516A1	ci_category_collectible		550	st_pawn_shop
+9E01D11F	COLLECTIBLE_CARD_JOH_KADISHA_DEEPRED					2F4A2055	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+9E2266A3	COLLECTIBLE_CARD_RATFACE_DEATHSWALLOW_PURPLE					0B83E9A0	collectible	927516A1	ci_category_collectible		175	st_pawn_shop
+9EBE8542	COLLECTIBLE_CARD_RATFACE_SWALLOW_PURPLE					074E6ADC	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+9F5C4145	COLLECTIBLE_CARD_CLUBFUTBOL_BURKE_TEAL					D2AA4139	collectible	927516A1	ci_category_collectible		215	st_pawn_shop
+A0A753BE	COLLECTIBLE_CARD_WRATH_BARNETT_BRONZE					D3BD66E8	collectible	927516A1	ci_category_collectible		450	st_pawn_shop
+A1726110	COLLECTIBLE_CARD_AMHERO_FLAMERRW_WHITE					511D58E3	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+A1C126C5	COLLECTIBLE_CARD_AMHERO_FLAMER_RED					3047528C	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+A231350D	COLLECTIBLE_CARD_PANIC_BELTON_REG					9D11F168	collectible	927516A1	ci_category_collectible		2000	st_pawn_shop
+A29C60AB	COLLECTIBLE_CARD_CLUBFUTBOL_FLORENCE_SILVER					B44CFD67	collectible	927516A1	ci_category_collectible		400	st_pawn_shop
+A2C29BEA	COLLECTIBLE_CARD_JOH_KADISHA_PURPLE					2A8BD55A	collectible	927516A1	ci_category_collectible		175	st_pawn_shop
+A2CDABC8	COLLECTIBLE_CARD_CORKERS_FUENTE_REG					3BDC219A	collectible	927516A1	ci_category_collectible		60	st_pawn_shop
+A2E48245	COLLECTIBLE_KENTON_TREASURE_ITEM_001					A2E48245	collectible	927516A1	ci_category_collectible		300	
+A35D2D24	COLLECTIBLE_CARD_N1N_JULIA_SILVER					B072CD67	collectible	927516A1	ci_category_collectible		350	st_pawn_shop
+A42A186C	COLLECTIBLE_CARD_JOH_KELLY_PURPLE					7E061FB7	collectible	927516A1	ci_category_collectible		175	st_pawn_shop
+A5789394	COLLECTIBLE_CARD_NARCOS_ADAMS_TEAL					D93774AD	collectible	927516A1	ci_category_collectible		330	st_pawn_shop
+A57B2A1E	COLLECTIBLE_KENTON_TREASURE_ITEM_020					A57B2A1E	collectible	927516A1	ci_category_collectible		300	
+A5E14F54	COLLECTIBLE_CARD_PANIC_ROBINSON_REG					85DB52E3	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+A5F95E1F	COLLECTIBLE_CARD_JOH_LUCKETT_SILVER					582212B8	collectible	927516A1	ci_category_collectible		350	st_pawn_shop
+A69F3D6F	COLLECTIBLE_CARD_CLUBFUTBOL_HARRIS_SILVER					9996F66F	collectible	927516A1	ci_category_collectible		1350	st_pawn_shop
+A7038922	COLLECTIBLE_KENTON_TREASURE_PIRATE_MEDALLION_01						collectible	927516A1	ci_category_collectible		200	
+A776CE82	COLLECTIBLE_CARD_CLUBFUTBOL_CROYDON_SILVER					90338D95	collectible	927516A1	ci_category_collectible		1350	st_pawn_shop
+A7CF598A	COLLECTIBLE_CARD_FLAMINGOS_DELGADO_LIGHTBLUE					F9815391	collectible	927516A1	ci_category_collectible		660	st_pawn_shop
+A8373218	COLLECTIBLE_CARD_EDUNI_DIAGNOSIS_PINK					0925DA9B	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+A8B0F874	COLLECTIBLE_CARD_AMHERO_BLUNT_RED					6A2B9359	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+A8C93E54	COLLECTIBLE_CARD_DELIGHTS_F_VICKI_REG					FEF75115	collectible	927516A1	ci_category_collectible		150	st_pawn_shop
+A901CA35	COLLECTIBLE_CARD_CLUBFUTBOL_BADGE_GOLD					7A7411B9	collectible	927516A1	ci_category_collectible		650	st_pawn_shop
+AAEFF334	COLLECTIBLE_CARD_SWINGERS_YAMADA_SILVER					37121BA7	collectible	927516A1	ci_category_collectible		2250	st_pawn_shop
+ABA0D2BC	COLLECTIBLE_CARD_N1N_LAVINIA_PINK					C2F6108A	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+ABB12925	COLLECTIBLE_CARD_N1N_MEGHAN_GOLD					7F2F7A84	collectible	927516A1	ci_category_collectible		650	st_pawn_shop
+ACA237ED	COLLECTIBLE_CARD_SWINGERS_KENDRICKS_REG					B9B16556	collectible	927516A1	ci_category_collectible		60	st_pawn_shop
+ACDCF8C9	COLLECTIBLE_CARD_JOH_WATTS_SILVER					EA8B823B	collectible	927516A1	ci_category_collectible		350	st_pawn_shop
+ACEBF38C	COLLECTIBLE_KENTON_TREASURE_METEORITE_ALIEN_DISCORT					ACEBF38C	collectible	927516A1	ci_category_collectible		50	
+ADB39921	COLLECTIBLE_CARD_JOH_BLUE_PURPLE					48BC00A4	collectible	927516A1	ci_category_collectible		175	st_pawn_shop
+AE17F614	COLLECTIBLE_CARD_FLAMINGOS_CIENFUEGOS_SILVER					B46F00A8	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+AE1B4DDC	COLLECTIBLE_CARD_NARCOS_LEWICKI_TEAL					BD8C7757	collectible	927516A1	ci_category_collectible		115	st_pawn_shop
+AED8C9F4	COLLECTIBLE_CARD_SWINGERS_KING_SILVER					55638664	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+AF84929F	COLLECTIBLE_CARD_RATFACE_IFRED_MAROON					7ADD464C	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+AF9B613E	COLLECTIBLE_CARD_HOOKER_BORIS_GOLD					5A7F219B	collectible	927516A1	ci_category_collectible		600	st_pawn_shop
+B1546AE4	COLLECTIBLE_CARD_DELIGHTS_F_TRACY_REG					BE59D34B	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+B2247035	COLLECTIBLE_CARD_CLUBFUTBOL_VASQUEZ_SILVER					CA656C66	collectible	927516A1	ci_category_collectible		400	st_pawn_shop
+B233299C	COLLECTIBLE_CARD_BY_WRESTLING_KATIEK_REG					6F7AC85E	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+B239231E	COLLECTIBLE_CARD_RATFACE_IFRED_PURPLE					A5B5B191	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+B262B93D	COLLECTIBLE_CARD_AMHERO_IMMIGRINTASMA_BLUE					1850FE13	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+B275F440	COLLECTIBLE_CARD_REPARATOR_FOXYHO_VIOLET					E4432570	collectible	927516A1	ci_category_collectible		50	
+B29DF0E0	COLLECTIBLE_CARD_HOOKER_DRAKE_SILVER					A6EE4BF7	collectible	927516A1	ci_category_collectible		300	st_pawn_shop
+B34045A8	COLLECTIBLE_KENTON_TREASURE_ITEM_021					B34045A8	collectible	927516A1	ci_category_collectible		250	
+B39FC53F	COLLECTIBLE_KENTON_TREASURE_ITEM_010					B39FC53F	collectible	927516A1	ci_category_collectible		200	
+B3EFC003	COLLECTIBLE_CARD_AMHERO_THEY_WHITE					05DC9431	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+B4F81009	COLLECTIBLE_CARD_HOOKER_SAPPHIRE_SILVER					09E6318B	collectible	927516A1	ci_category_collectible		2250	st_pawn_shop
+B5896095	COLLECTIBLE_CARD_EDUNI_PLACEBO_ORANGE					EBE1734F	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+B6E2A9A7	COLLECTIBLE_CARD_EDUNI_RIGHTWING_SILVER					FB376E96	collectible	927516A1	ci_category_collectible		300	st_pawn_shop
+B7E806A8	COLLECTIBLE_KENTON_TREASURE_METEORITE_ALIEN_DISCOWMLS					B7E806A8	collectible	927516A1	ci_category_collectible		50	
+B81C40F6	COLLECTIBLE_CARD_PENETRATORS_AVAIN_BRIGHTORANGE					774FCA2D	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+B828B593	COLLECTIBLE_CARD_REPARATOR_KKKLASH_VIOLET					E43E094D	collectible	927516A1	ci_category_collectible		50	
+B8E2608A	COLLECTIBLE_CARD_AMHERO_FLAMER_BLUE					1C0F139F	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+B928A048	COLLECTIBLE_CARD_N1N_BRAELYNN_PURPLE					5387EED1	collectible	927516A1	ci_category_collectible		175	st_pawn_shop
+B9D063E0	COLLECTIBLE_CARD_EDUNI_MRI_ORANGE					6022CBFC	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+B9E6E094	COLLECTIBLE_CARD_NARCOS_KASEY_REG					C64F9CD0	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+B9FCF0E6	COLLECTIBLE_CARD_REPARATOR_OFFICERPIG_BRIGHTRED					9488C37A	collectible	927516A1	ci_category_collectible		50	
+BAF3CBA4	COLLECTIBLE_CARD_PANIC_ORLOV_SILVER					A33EEFAE	collectible	927516A1	ci_category_collectible		300	st_pawn_shop
+BAFAA5D3	COLLECTIBLE_CARD_HOOKER_ANGEL_GOLD					ECF2AC79	collectible	927516A1	ci_category_collectible		2700	st_pawn_shop
+BB4F7867	COLLECTIBLE_CARD_NARCOS_LEWICKI_SILVER					1B57E31C	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+BBE76628	COLLECTIBLE_CARD_N1N_SERENA_GOLD					DB1F45A4	collectible	927516A1	ci_category_collectible		650	st_pawn_shop
+BC20B377	COLLECTIBLE_CARD_REPARATOR_WHITEDEVIL_BRIGHTGREEN					744A58F7	collectible	927516A1	ci_category_collectible		50	
+BCDAE87B	COLLECTIBLE_KENTON_TREASURE_INSTRUMENT_ASTROLABE						collectible	927516A1	ci_category_collectible		280	
+BD7CD441	COLLECTIBLE_CARD_POUNDERS_MAIVIA_BRONZE					4E673289	collectible	927516A1	ci_category_collectible		1350	st_pawn_shop
+BDF7E361	COLLECTIBLE_CARD_EDUNI_FEMINEM_GOLD					1EC14BBE	collectible	927516A1	ci_category_collectible		600	st_pawn_shop
+BF69AAED	COLLECTIBLE_CARD_CLUBFUTBOL_CORREO_SILVER					1C3C4922	collectible	927516A1	ci_category_collectible		1500	st_pawn_shop
+BF864E03	COLLECTIBLE_CARD_BY_WRESTLING_SMITH_REG					B1158944	collectible	927516A1	ci_category_collectible		150	st_pawn_shop
+BFE4BC01	COLLECTIBLE_CARD_DELIGHTS_F_NICOLE_REG					88C888FF	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+C09F63A6	COLLECTIBLE_CARD_AMHERO_RIGHTWING_WHITE					3FCE0A62	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+C100A92C	COLLECTIBLE_CARD_WRATH_STINE_SILVER					DF70B7E1	collectible	927516A1	ci_category_collectible		2100	st_pawn_shop
+C1892BD4	COLLECTIBLE_CARD_PENETRATORS_MARCUS_SILVER					1C08F4C0	collectible	927516A1	ci_category_collectible		2250	st_pawn_shop
+C1DB695D	COLLECTIBLE_CARD_POUNDERS_BROOKS_REG					B6C02F02	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+C200A887	COLLECTIBLE_KENTON_TREASURE_METEORITE_LUNAR					C200A887	collectible	927516A1	ci_category_collectible		50	
+C20B6692	COLLECTIBLE_KENTON_TRH_CHRT_GOLD_DOUBLOON_SINGLE					FCEACA6E	collectible	927516A1	ci_category_collectible		200	
+C21EE365	COLLECTIBLE_KENTON_TREASURE_ITEM_022					C21EE365	collectible	927516A1	ci_category_collectible		250	
+C2986D32	COLLECTIBLE_CARD_N1N_GEORGIA_PINK					7F5790FA	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+C49F48CC	COLLECTIBLE_CARD_BY_WRESTLING_LUKEX_REG					9EBD7BFD	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+C4B31622	COLLECTIBLE_CARD_N1N_LENORA_PINK					F5F21E0E	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+C4D94EC3	COLLECTIBLE_CARD_MANATEES_PIERCE_REG					A456E336	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+C4F5A57B	COLLECTIBLE_CARD_PANIC_ALLEN_BRONZE					6CBB3421	collectible	927516A1	ci_category_collectible		4800	st_pawn_shop
+C5677F21	COLLECTIBLE_CARD_JOH_LUCKETT_GOLD					BB34ABAB	collectible	927516A1	ci_category_collectible		650	st_pawn_shop
+C59EBB1C	COLLECTIBLE_CARD_N1N_JULIA_BRONZE					4DF6B377	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+C5B1C8D7	COLLECTIBLE_CARD_REPARATOR_MAYORTOM_VIOLET					2A1ABC1C	collectible	927516A1	ci_category_collectible		50	
+C5E68CAF	COLLECTIBLE_CARD_JOH_MALENA_DEEPRED					8B238059	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+C6616B4F	COLLECTIBLE_CARD_RATFACE_DIDDLER_BLUE					DEDCB8E3	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+C6643117	COLLECTIBLE_CARD_RATFACE_RATFACE_BLUE					63A48F65	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+C705B52D	COLLECTIBLE_CARD_POUNDERS_JOHNSON_REG					E303CE58	collectible	927516A1	ci_category_collectible		60	st_pawn_shop
+C7FF1F09	COLLECTIBLE_CARD_CLUBFUTBOL_HARRIS_DUSTYPINK					3CE841EA	collectible	927516A1	ci_category_collectible		840	st_pawn_shop
+C9B0133C	COLLECTIBLE_CARD_MANATEES_MORGAN_DUSTYPINK					2A0E6F44	collectible	927516A1	ci_category_collectible		230	st_pawn_shop
+C9ECE599	COLLECTIBLE_CARD_HOOKER_BORIS_SILVER					883FEDC1	collectible	927516A1	ci_category_collectible		300	st_pawn_shop
+C9F76DE5	COLLECTIBLE_CARD_N1N_SERENA_BRONZE					4E7B1367	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+CA0AB1D0	COLLECTIBLE_CARD_CORKERS_BUONO_SILVER					39E9293D	collectible	927516A1	ci_category_collectible		1200	st_pawn_shop
+CAAE35BF	COLLECTIBLE_CARD_WRATH_BOWERY_NAVYBLUE					1099DE88	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+CABB9C7F	COLLECTIBLE_CARD_HOOKER_BORIS_BRONZE					EC5486D4	collectible	927516A1	ci_category_collectible		150	st_pawn_shop
+CACD5250	COLLECTIBLE_CARD_REPARATOR_WHITEDEVIL_BRIGHTRED					5D9F1C60	collectible	927516A1	ci_category_collectible		50	
+CADF0A03	COLLECTIBLE_CARD_DELIGHTS_M_LANCE_REG					E2E3A4FC	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+CB0631AA	COLLECTIBLE_CARD_AMHERO_SAMANDBLUNT_WHITE					B6D2DF72	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+CC1C0C00	COLLECTIBLE_CARD_JOH_VANESSA_GOLD					235EB70D	collectible	927516A1	ci_category_collectible		650	st_pawn_shop
+CCA7728F	COLLECTIBLE_CARD_CLUBFUTBOL_BADGE_TEAL					5BE9AA4A	collectible	927516A1	ci_category_collectible		160	st_pawn_shop
+CCAC60B4	COLLECTIBLE_CARD_PANIC_MOHAMMED_REG					67475C77	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+CCD34222	COLLECTIBLE_CARD_BY_WRESTLING_WILD_REG					827965E5	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+CE57660E	COLLECTIBLE_CARD_N1N_LENORA_PURPLE					BDE6B9C2	collectible	927516A1	ci_category_collectible		175	st_pawn_shop
+CE7AA2D1	COLLECTIBLE_CARD_CLUBFUTBOL_PRETTYMAN_REG					BD23915E	collectible	927516A1	ci_category_collectible		60	st_pawn_shop
+CE9F9858	COLLECTIBLE_CARD_AMHERO_UNCLESAM_RED					E76E428B	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+CEB3C854	COLLECTIBLE_CARD_PENETRATORS_MILES_REG					CAF17E4B	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+CEFE5C73	COLLECTIBLE_CARD_HOOKER_KALISHA_SILVER					22F6CA5E	collectible	927516A1	ci_category_collectible		300	st_pawn_shop
+CFD49D2A	COLLECTIBLE_CARD_AMHERO_EDUCATEDWOMAN_BLUE					E2B407B7	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+CFDDD462	COLLECTIBLE_CARD_FLAMINGOS_CABALLERO_SILVER					FB1F2F11	collectible	927516A1	ci_category_collectible		1800	st_pawn_shop
+D0866A27	COLLECTIBLE_CARD_POUNDERS_BUTLER_GOLD					6C9C4DF8	collectible	927516A1	ci_category_collectible		800	st_pawn_shop
+D0A1D183	COLLECTIBLE_CARD_POUNDERS_TABER_REG					CD9289DA	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+D200A153	COLLECTIBLE_CARD_RATFACE_DIDDLER_MAROON					471E4669	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+D288A1A2	COLLECTIBLE_CARD_HOOKER_BAMBI_REG					044BE536	collectible	927516A1	ci_category_collectible		60	st_pawn_shop
+D2BDB53B	COLLECTIBLE_CARD_WRATH_BRIGGS_REG					22D64161	collectible	927516A1	ci_category_collectible		60	st_pawn_shop
+D346EB10	COLLECTIBLE_CARD_HOOKER_SAPPHIRE_GOLD					EB207ED9	collectible	927516A1	ci_category_collectible		3150	st_pawn_shop
+D4162E48	COLLECTIBLE_CARD_EDUNI_MRI_PINK					ACDFDCF9	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+D4447384	COLLECTIBLE_CARD_POUNDERS_APA_SILVER					BAC8190A	collectible	927516A1	ci_category_collectible		400	st_pawn_shop
+D44DDA31	COLLECTIBLE_CARD_REPARATOR_OFFICERPIG_BRIGHTGREEN					28C2A298	collectible	927516A1	ci_category_collectible		50	
+D6637F49	COLLECTIBLE_CARD_CLUBFUTBOL_CORREO_GOLD					189EB9AC	collectible	927516A1	ci_category_collectible		2400	st_pawn_shop
+D682E892	COLLECTIBLE_CARD_POUNDERS_MAIVIA_SILVER					EE14135D	collectible	927516A1	ci_category_collectible		1800	st_pawn_shop
+D6D65E91	COLLECTIBLE_CARD_CORKERS_JACKSON_SILVER					98B08856	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+D74B0660	COLLECTIBLE_CARD_N1N_BRAELYNN_DEEPRED					9D9FD294	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+D7DE76B4	COLLECTIBLE_CARD_FLAMINGOS_CRUZ_SILVER					AA92EA2E	collectible	927516A1	ci_category_collectible		500	st_pawn_shop
+D91C0B2B	COLLECTIBLE_CARD_DELIGHTS_M_CHIP_REG					8259D217	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+D938D3A2	COLLECTIBLE_CARD_FLAMINGOS_CIENFUEGOS_LIGHTBLUE					F55F8F0D	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+DA23B97A	COLLECTIBLE_CARD_POUNDERS_GOLDBART_SILVER					CBDC62AE	collectible	927516A1	ci_category_collectible		300	st_pawn_shop
+DA6C12D7	COLLECTIBLE_KENTON_TREASURE_ITEM_012					DA6C12D7	collectible	927516A1	ci_category_collectible		300	
+DAB99F75	COLLECTIBLE_CARD_SWINGERS_DELGADO_REG					7980E741	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+DBBC02CA	COLLECTIBLE_CARD_REPARATOR_THEOG_VIOLET					30D22FA9	collectible	927516A1	ci_category_collectible		50	
+DBF1AF3F	COLLECTIBLE_CARD_PANIC_BELLO_GOLD					602B1FDC	collectible	927516A1	ci_category_collectible		1000	st_pawn_shop
+DC1CF2F5	COLLECTIBLE_CARD_REPARATOR_WHITEWASH_VIOLET					8F420B24	collectible	927516A1	ci_category_collectible		50	
+DC2DCD96	COLLECTIBLE_CARD_EDUNI_SURGEON_PINK					4E7AA0DD	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+DC4F3EF7	COLLECTIBLE_CARD_RATFACE_RATSTER_BLUE					C0D1E62D	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+DC5EA7A6	COLLECTIBLE_CARD_MANATEES_MORGAN_SILVER					1066FA22	collectible	927516A1	ci_category_collectible		400	st_pawn_shop
+DC900C97	COLLECTIBLE_CARD_RATFACE_DIDDLER_PURPLE					0272C054	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+DCD90830	COLLECTIBLE_CARD_NARCOS_STEVENSON_REG					31591C3A	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+DD03CD61	COLLECTIBLE_CARD_SWINGERS_FREEMAN_NAVYBLUE					F1C0ECBC	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+DD7F8869	COLLECTIBLE_CARD_POUNDERS_MEASE_DEEPRED					B86F05DF	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+DE306013	COLLECTIBLE_CARD_CLUBFUTBOL_CORREO_DUSTYPINK					9537EDCC	collectible	927516A1	ci_category_collectible		990	st_pawn_shop
+DFD43BC7	COLLECTIBLE_CARD_REPARATOR_MAYORTOM_BRIGHTRED					C8E0F43C	collectible	927516A1	ci_category_collectible		50	
+DFEB1EFD	COLLECTIBLE_KENTON_TREASURE_ITEM_023					DFEB1EFD	collectible	927516A1	ci_category_collectible		250	
+E02DF49B	COLLECTIBLE_CARD_RATFACE_DUO_PURPLE					E505ADE5	collectible	927516A1	ci_category_collectible		175	st_pawn_shop
+E0E929CF	COLLECTIBLE_CARD_NARCOS_MCVEE_GOLD					C2A34E9C	collectible	927516A1	ci_category_collectible		1000	st_pawn_shop
+E16A93CB	COLLECTIBLE_CARD_PANIC_CARTER_SILVER					6A67EE6A	collectible	927516A1	ci_category_collectible		1200	st_pawn_shop
+E171F9A2	COLLECTIBLE_CARD_MANATEES_BRIZZOLATO_BRONZE					A653E21F	collectible	927516A1	ci_category_collectible		4400	st_pawn_shop
+E1750EDA	COLLECTIBLE_CARD_DELIGHTS_F_CRYSTAL_REG					1E39513D	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+E1F42C14	COLLECTIBLE_CARD_EDUNI_CLOWNMAN_PINK					0928B3EA	collectible	927516A1	ci_category_collectible		50	st_pawn_shop
+E23602D6	COLLECTIBLE_CARD_JOH_KELLY_PINK					0D9F56BF	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+E24CAA3B	COLLECTIBLE_CARD_AMHERO_RIGHTWING_BLUE					1EEE30B6	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+E25F6CC1	COLLECTIBLE_KENTON_TREASURE_INSTRUMENT_BRASS_SPYGLASS						collectible	927516A1	ci_category_collectible		260	
+E39DDD8B	COLLECTIBLE_CARD_CORKERS_JACKSON_NAVYBLUE					CCAC388B	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+E40CC153	COLLECTIBLE_CARD_RATFACE_BETRAYAL_BLUE					2DB491A4	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+E429C235	COLLECTIBLE_CARD_PENETRATORS_BERRY_REG					3053094F	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+E4913175	COLLECTIBLE_CARD_WRATH_PEARSON_REG					7F4FEE68	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+E4CB0A63	COLLECTIBLE_CARD_HOOKER_KALISHA_BRONZE					FD4F9202	collectible	927516A1	ci_category_collectible		150	st_pawn_shop
+E546288B	COLLECTIBLE_KENTON_TREASURE_ITEM_011					E546288B	collectible	927516A1	ci_category_collectible		300	
+E599B358	COLLECTIBLE_CARD_N1N_LOUISE_SILVER					5CDAAA91	collectible	927516A1	ci_category_collectible		350	st_pawn_shop
+E5D65D0F	COLLECTIBLE_CARD_EDUNI_RATFACE_BRONZE					B0E9E4EB	collectible	927516A1	ci_category_collectible		150	st_pawn_shop
+E5F55BAB	COLLECTIBLE_CARD_AMHERO_RWVLW_WHITE					D0720141	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+E608FF92	COLLECTIBLE_CARD_SWINGERS_VELASCO_GOLD					856B0C25	collectible	927516A1	ci_category_collectible		1000	st_pawn_shop
+E6433EF3	COLLECTIBLE_CARD_REPARATOR_FATHERS_BRIGHTRED					1D538A4F	collectible	927516A1	ci_category_collectible		50	
+E6E47F4A	COLLECTIBLE_CARD_REPARATOR_WHITEWASH_BRIGHTRED					15E47335	collectible	927516A1	ci_category_collectible		50	
+E719B664	COLLECTIBLE_CARD_NARCOS_RONCEVIC_REG					77677D33	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+E7257DA8	COLLECTIBLE_CARD_N1N_LENORA_DEEPRED					1B4F2C04	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+E7296178	COLLECTIBLE_CARD_N1N_BRAELYNN_PINK					670F7DD7	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+E8617E0B	COLLECTIBLE_CARD_EDUNI_SURGEON_LIGHTBLUE					03EDFCFB	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+E8CF3A5E	COLLECTIBLE_CARD_N1N_JESENIA_SILVER					07340F3B	collectible	927516A1	ci_category_collectible		350	st_pawn_shop
+E9409A85	COLLECTIBLE_CARD_CLUBFUTBOL_WOLFF_DUSTYPINK					31C339DD	collectible	927516A1	ci_category_collectible		80	st_pawn_shop
+E94D3E71	COLLECTIBLE_CARD_AMHERO_THEY_RED					A36A822B	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+E98E7441	COLLECTIBLE_CARD_EDUNI_RIGHTWING_BRONZE					0E4E4A7A	collectible	927516A1	ci_category_collectible		150	st_pawn_shop
+E9CB7BCB	COLLECTIBLE_CARD_NARCOS_MACKJR_GOLD					80FC5C5B	collectible	927516A1	ci_category_collectible		1000	st_pawn_shop
+E9DB31F9	COLLECTIBLE_CARD_BY_WRESTLING_OGLADE_REG					A7D53DD7	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+EA3C7CE9	COLLECTIBLE_CARD_PENETRATORS_DENG_REG					68F3F65B	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+EAD810EE	COLLECTIBLE_KENTON_TREASURE_PIRATE_MEDALLION_02					EAD810EE	collectible	927516A1	ci_category_collectible		200	
+EB004D72	COLLECTIBLE_CARD_NARCOS_BELLO_REG					5118D9E3	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+EB7BC886	COLLECTIBLE_CARD_CORKERS_BUONO_DEEPRED					0EBE5522	collectible	927516A1	ci_category_collectible		660	st_pawn_shop
+EBB7DA48	COLLECTIBLE_CARD_EDUNI_PLACEBO_LIGHTBLUE					B4033CFA	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+EC017107	COLLECTIBLE_CARD_RATFACE_TODD_PURPLE					49A0865B	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+ED7C3D81	COLLECTIBLE_CARD_NARCOS_SCHULZ_REG					C9ADFC7C	collectible	927516A1	ci_category_collectible		60	st_pawn_shop
+EDA94909	COLLECTIBLE_KENTON_TREASURE_ITEM_031					EDA94909	collectible	927516A1	ci_category_collectible		200	
+EE4CE22A	COLLECTIBLE_CARD_REPARATOR_FATHERS_BRIGHTGREEN					17C495A8	collectible	927516A1	ci_category_collectible		50	
+EEA77696	COLLECTIBLE_CARD_MANATEES_ALFORD_REG					CEF61FE1	collectible	927516A1	ci_category_collectible		60	st_pawn_shop
+EEBCBCA0	COLLECTIBLE_KENTON_TREASURE_ITEM_024					EEBCBCA0	collectible	927516A1	ci_category_collectible		200	
+EF0585CE	COLLECTIBLE_KENTON_TREASURE_METEORITE_ALIEN_SECREOFH5					EF0585CE	collectible	927516A1	ci_category_collectible		50	
+EFDD24B9	COLLECTIBLE_CARD_CLUBFUTBOL_BURKE_SILVER					B05F8772	collectible	927516A1	ci_category_collectible		300	st_pawn_shop
+F1863692	COLLECTIBLE_CARD_CORKERS_TURNER_GOLD					FAFB149D	collectible	927516A1	ci_category_collectible		800	st_pawn_shop
+F19F1FBD	COLLECTIBLE_KENTON_TREASURE_ITEM_004					F19F1FBD	collectible	927516A1	ci_category_collectible		250	
+F2991444	COLLECTIBLE_CARD_JOH_MALENA_PURPLE					44529FD7	collectible	927516A1	ci_category_collectible		175	st_pawn_shop
+F33D98B8	COLLECTIBLE_CARD_EDUNI_VACCERINE_LIGHTBLUE					BBE619B6	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+F3979BFC	COLLECTIBLE_CARD_PENETRATORS_MARCUS_GOLD					2EF04C62	collectible	927516A1	ci_category_collectible		3150	st_pawn_shop
+F4752C8B	COLLECTIBLE_CARD_DELIGHTS_F_CLEO_REG					E78E0549	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+F4E701E5	COLLECTIBLE_CARD_N1N_JESENIA_BRONZE					AEFBF2C4	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+F5C991F8	COLLECTIBLE_CARD_PENETRATORS_VOLKOV_GOLD					2E072008	collectible	927516A1	ci_category_collectible		800	st_pawn_shop
+F65DBD1C	COLLECTIBLE_CARD_REPARATOR_RIDEORDIE_BRIGHTRED					50826CB5	collectible	927516A1	ci_category_collectible		50	
+F6C9F4CB	COLLECTIBLE_CARD_FLAMINGOS_CRUZ_BRONZE					765E00FC	collectible	927516A1	ci_category_collectible		450	st_pawn_shop
+F77FB98D	COLLECTIBLE_CARD_NARCOS_ROOK_GOLD					937DA1B5	collectible	927516A1	ci_category_collectible		8500	st_pawn_shop
+F81CBCBC	COLLECTIBLE_CARD_MANATEES_TAUFUA_GREEN					08590A16	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+F889D215	COLLECTIBLE_CARD_CORKERS_WATANABE_REG					80041FB3	collectible	927516A1	ci_category_collectible		20	st_pawn_shop
+F8F56E89	COLLECTIBLE_CARD_MANATEES_MORGAN_GREEN					B921975A	collectible	927516A1	ci_category_collectible		225	st_pawn_shop
+F8FA6AB5	COLLECTIBLE_CARD_N1N_SERENA_SILVER					CB68825A	collectible	927516A1	ci_category_collectible		350	st_pawn_shop
+F93E0857	COLLECTIBLE_CARD_MANATEES_BRIZZOLATO_GOLD					FBF663C9	collectible	927516A1	ci_category_collectible		8000	st_pawn_shop
+F9AF6CB0	COLLECTIBLE_CARD_AMHERO_QUINN_BLUE					0824591C	collectible	927516A1	ci_category_collectible		75	st_pawn_shop
+FB9AD7FD	COLLECTIBLE_CARD_PENETRATORS_MARCUS_BRONZE					930AC9C9	collectible	927516A1	ci_category_collectible		1800	st_pawn_shop
+FC687176	COLLECTIBLE_CARD_N1N_AMIE_PINK					CF36B102	collectible	927516A1	ci_category_collectible		100	st_pawn_shop
+FC805827	COLLECTIBLE_KENTON_TREASURE_ITEM_025					FC805827	collectible	927516A1	ci_category_collectible		250	
+FCA95751	COLLECTIBLE_KENTON_TREASURE_ITEM_014					FCA95751	collectible	927516A1	ci_category_collectible		250	
+FCEACA6E	COLLECTIBLE_KENTON_TREASURE_GOLD_DOUBLOON					FCEACA6E	collectible	927516A1	ci_category_collectible		200	
+FDB60EF0	COLLECTIBLE_CARD_AMHERO_QUINN_RED					45414248	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+FEDDE7D3	COLLECTIBLE_CARD_CLUBFUTBOL_CROYDON_DUSTYPINK					ECAD8C45	collectible	927516A1	ci_category_collectible		840	st_pawn_shop
+FEF89DDA	COLLECTIBLE_CARD_RATFACE_WOKESTER_PURPLE					8EECE9A7	collectible	927516A1	ci_category_collectible		125	st_pawn_shop
+FF1B0088	COLLECTIBLE_CARD_N1N_LOUISE_BRONZE					58EA6727	collectible	927516A1	ci_category_collectible		200	st_pawn_shop
+FF4754A5	COLLECTIBLE_CARD_POUNDERS_TOPOLSKI_GOLD					8091C80B	collectible	927516A1	ci_category_collectible		3150	st_pawn_shop
+FF7BBB76	COLLECTIBLE_KENTON_TREASURE_ITEM_005					FF7BBB76	collectible	927516A1	ci_category_collectible		250	
+FFEEED94	COLLECTIBLE_KENTON_TREASURE_ITEM_030					FFEEED94	collectible	927516A1	ci_category_collectible		200	

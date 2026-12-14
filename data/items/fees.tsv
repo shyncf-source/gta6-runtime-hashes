@@ -1,0 +1,599 @@
+hash	item	name_pt	variant_pt	name_en	variant_en	name_label	group	category_hash	category	buy_price	sell_price	shop_types
+001C44E7	FEE_DISPENSER_DRINK_COFFEE_LOW_001	Café		Coffee		001C44E7	fee	52C1A636	ci_category_fee	2		st_convenience_store
+0110FAC4	FEE_COUNTER_DRINK_HURRICANE_001	Hurricane		Hurricane		0110FAC4	fee	52C1A636	ci_category_fee	10		st_food_drink
+017D512A	FEE_COUNTER_DRINK_MARTINI_GIN_001	Martíni de gim		Gin Martini		017D512A	fee	52C1A636	ci_category_fee	12		st_food_drink
+019ACBB9	FEE_DISPENSER_DRINK_BEER_PACK_004	Caixa de cerveja Barracho com 6		Barracho Beer 6-Pack		019ACBB9	fee	52C1A636	ci_category_fee	17		st_convenience_store
+01FE50F5	FEE_VENDING_DRINK_SODA_CAN_002	Refrigerante Sprunk		Sprunk Soda		01FE50F5	fee	52C1A636	ci_category_fee	2		st_vending_machine
+028FC7FC	FEE_CHARGE_CAUGHT_SLIPPING_ENTRY						fee	52C1A636	ci_category_fee	1		
+02F14E0C	FEE_CHARGE_BASE_PARTNER_TATTOO_001						fee	52C1A636	ci_category_fee	1		
+0337F9EA	FEE_MEAL_FOOD_REVERSE_CHICKEN_SANDWICH_POLLO_001	Combo de sanduíche invertido de frango		Reverse Chicken Sandwich Meal		0337F9EA	fee	52C1A636	ci_category_fee	14		st_food_drink
+03599C84	FEE_CHARGE_VEHICLEMOD_STOCK_WINDSHIELD	Original		Stock		03599C84	fee	52C1A636	ci_category_fee	50		st_mod_shop_bike
+03ABC2BF	FEE_CHARGE_VEHICLEMOD_STOCK_TAILLIGHTS						fee	52C1A636	ci_category_fee	50		st_mod_shop_bike
+03EDEA23	FEE_COUNTER_DRINK_BEER_LOGGER_TALL_001	Cerveja Logger (latão)		Logger Beer (Tall)		03EDEA23	fee	52C1A636	ci_category_fee	8		st_food_drink
+0547EBB7	FEE_DISPENSER_DRINK_SMOOTHIE_002	Vitamina Blitz de frutas silvestres		Blitz Berry Smoothie		0547EBB7	fee	52C1A636	ci_category_fee	5		st_convenience_store,st_food_drink
+058EC48D	FEE_CHARGE_WEAPON_VARIANT_NONE_001						fee	52C1A636	ci_category_fee			
+05932FB6	FEE_CHARGE_VEHICLEMOD_STOCK_INDUCTION	Indução original		Stock Induction		05932FB6	fee	52C1A636	ci_category_fee	200		st_mod_shop,st_mod_shop_bike
+05D43B8B	FEE_COUNTER_DRINK_MILKSHAKE_001	Shake de morango		Strawberry Shake		05D43B8B	fee	52C1A636	ci_category_fee	5		st_food_drink
+05D934AD	FEE_VENDING_DRINK_COFFEE_LOW_001	Café		Coffee		05D934AD	fee	52C1A636	ci_category_fee	2		st_vending_machine
+062A836A	FEE_CHARGE_VEHICLEMOD_STOCK_CALIPERS	Pinça de freio original		Stock Calipers		062A836A	fee	52C1A636	ci_category_fee	65		st_mod_shop,st_mod_shop_bike
+064B74FA	FEE_COUNTER_DRINK_SODA_CAN_004	Refrigerante Médaillon		Médaillon Soda		064B74FA	fee	52C1A636	ci_category_fee	2		st_food_drink
+079D364C	FEE_CHARGE_TIP_VALET	Dar gorjeta		Tip		5A6CE90F	fee	52C1A636	ci_category_fee	10		
+083521E6	FEE_COUNTER_DRINK_WHISKEY_SHOT_001	Dose de uísque		Whiskey Shot		083521E6	fee	52C1A636	ci_category_fee	6		st_food_drink
+092F4A6C	FEE_COUNTER_DRINK_WINE_WHITE_PLASTIC_CUP_002	Conservado e gelado		Cold and Straight		092F4A6C	fee	52C1A636	ci_category_fee	8		st_food_drink
+0A1CE202	FEE_DISPENSER_MISSION_TASK_GROCERY_MAKEUP_BAG					0A1CE202	fee	52C1A636	ci_category_fee	12		
+0AFC0B74	FEE_DISPENSER_DRUGS_OVERDOSE_001					0AFC0B74	fee	52C1A636	ci_category_fee			
+0B0A7803	FEE_DISPENSER_MISSION_TASK_GROCERY_SANDWICHES					0B0A7803	fee	52C1A636	ci_category_fee	5		
+0B3810C6	FEE_CHARGE_VEHICLEMOD_RESTORE_LIVERY					0B3810C6	fee	52C1A636	ci_category_fee	200		
+0B447790	FEE_CHARGE_BEGGAR_001	Espalhar a riqueza		Spread the wealth		0B447790	fee	52C1A636	ci_category_fee	1		
+0B8F7343	FEE_CHARGE_RACE_HUB_SILVER_LOW						fee	52C1A636	ci_category_fee	250		
+0B943D53	FEE_COUNTER_DRINK_WINE_GLASS_ROSE_MID_001						fee	52C1A636	ci_category_fee	9		
+0BA22CDE	FEE_CHARGE_RENT_MOTEL_002					149C7A36	fee	52C1A636	ci_category_fee	1080		
+0BB543A8	FEE_VENDING_CIGARETTES_001	Cigarros		Cigarettes		0BB543A8	fee	52C1A636	ci_category_fee	10		st_vending_machine
+0C0AED94	FEE_CHARGE_RACE_HUB_SILVER_HIGH						fee	52C1A636	ci_category_fee	375		
+0C557DFF	FEE_CHARGE_JUKEBOX_001	Jukebox		Jukebox		0C557DFF	fee	52C1A636	ci_category_fee	2		
+0CD0CEDD	FEE_COUNTER_DRINK_VODKA_TONIC_DISPOSABLE_CUP_001	Tônica com vodca		Vodka Tonic		0CD0CEDD	fee	52C1A636	ci_category_fee	9		st_food_drink
+0D2057FF	FEE_CHARGE_SCOOTERBROS_UPGRADE						fee	52C1A636	ci_category_fee	12500		
+0DB663CA	FEE_COUNTER_DRINK_COCONUT_WATER_GLASS_001	Água de coco		Coconut Water		0DB663CA	fee	52C1A636	ci_category_fee	5		st_food_drink
+0DEA8480	FEE_COUNTER_DRINK_SODA_BIG_CHUG_005	Big Chug de Sprunk		Sprunk Big Chug		0DEA8480	fee	52C1A636	ci_category_fee	4		
+0E84BD6B	FEE_COUNTER_DRINK_WINE_BOTTLE_RED_MID_001						fee	52C1A636	ci_category_fee	13		
+0E8F6322	FEE_CHARGE_TAXI_TIP_001						fee	52C1A636	ci_category_fee	1		
+0E9E2038	FEE_COUNTER_DRINK_MARTINI_WATERMELON_001	Martíni de melancia		Watermelon Martini		0E9E2038	fee	52C1A636	ci_category_fee	9		
+0ED3CE50	FEE_COUNTER_DRINK_SODA_POLLO_DIABLO_001	Refrigerante		Soda		0ED3CE50	fee	52C1A636	ci_category_fee	3		st_food_drink
+0F103395	FEE_CHARGE_VEHICLEMOD_STOCK_FRONT_SPLITTER	Original		Stock		3D873BC6	fee	52C1A636	ci_category_fee	50		st_mod_shop
+0FBFDE55	FEE_COUNTER_FOOD_TACOS_002	Taco vegano		Plant Based Tacos		0FBFDE55	fee	52C1A636	ci_category_fee	12		
+0FF86874	FEE_DISPENSER_DRINK_BEER_PACK_005	Caixa de cerveja Lavazas com 6		Lavazas Beer 6-Pack		0FF86874	fee	52C1A636	ci_category_fee	15		st_convenience_store
+107A1230	FEE_INSTANT_FOOD_GUMBALL_001	Chiclete		Gumball		107A1230	fee	52C1A636	ci_category_fee	1		
+10C90225	FEE_COUNTER_DRINK_BEER_PATRIOT_TALL_001	Cerveja Patriot (latão)		Patriot Beer (Tall)		10C90225	fee	52C1A636	ci_category_fee	8		st_food_drink
+115CF094	FEE_COUNTER_DRINK_TEA_SWEETGRASS_001	Chá de erva-doce		Sweetgrass Tea		115CF094	fee	52C1A636	ci_category_fee	3		st_food_drink
+115FBD3A	FEE_DISPENSER_DRINK_SODA_BIG_CHUG_006	Big Chug de Sprunk Light		Sprunk Light Big Chug		115FBD3A	fee	52C1A636	ci_category_fee	4		st_convenience_store
+11635890	FEE_CHARGE_VEHICLEMOD_STOCK_AERIAL	Original		Stock		11635890	fee	52C1A636	ci_category_fee	50		st_mod_shop
+11F8BFBF	FEE_DISPENSER_MISSION_TASK_GROCERY_CEREAL					11F8BFBF	fee	52C1A636	ci_category_fee	6		
+1232AB7D	FEE_COUNTER_DRINK_CHAMPAGNE_GLASS_MID_001	Champanhe Gros Poulet		Gros Poulet Champagne		1232AB7D	fee	52C1A636	ci_category_fee	16		st_food_drink
+1282E3DB	FEE_COUNTER_FOOD_TACOS_001	Taco		Tacos		1282E3DB	fee	52C1A636	ci_category_fee	9		st_food_drink
+12974411	FEE_COUNTER_DRINK_OLD_FASHIONED_001	Old Fashioned		Old Fashioned		12974411	fee	52C1A636	ci_category_fee	10		st_food_drink
+13141AA7	FEE_CHARGE_SCOOTERBROS_DELIVERY						fee	52C1A636	ci_category_fee	100		
+1323ABCC	FEE_CHARGE_TIP_CONCIERGE	Dar gorjeta		Tip		5A6CE90F	fee	52C1A636	ci_category_fee	10		
+13E4A4A1	FEE_COUNTER_DRINK_SODA_BURGERSHOT_001	Refrigerante		Soda		13E4A4A1	fee	52C1A636	ci_category_fee	3		st_food_drink
+140FDF46	FEE_COUNTER_DRINK_WINE_BOTTLE_ROSE_MID_001						fee	52C1A636	ci_category_fee	13		
+14713762	FEE_CHARGE_GOLF_9_HOLES_PARTNER	9 buracos com parceiro		9 Holes with Partner		14713762	fee	52C1A636	ci_category_fee	15		
+14920E7A	FEE_CHARGE_SHOOTING_RANGE_001	Locações do estande de tiro		Shooting Range Rental		14920E7A	fee	52C1A636	ci_category_fee	10		
+14A41567	FEE_CHARGE_VEHICLEMOD_STOCK_TRANSMISSION	Transmissão original		Stock Transmission		14A41567	fee	52C1A636	ci_category_fee	200		st_mod_shop,st_mod_shop_bike
+14EB6F31	FEE_COUNTER_FOOD_EMPANADA_001	Empanada		Empanada		14EB6F31	fee	52C1A636	ci_category_fee	5		st_food_drink
+14F100E4	FEE_COUNTER_DRINK_MILKSHAKE_MARBLES_001	Milkshake		Milkshake		14F100E4	fee	52C1A636	ci_category_fee	4		st_food_drink
+152A5231	FEE_COUNTER_FOOD_SANDWICH_007	Pão com camarão de Catalan Bay		Catalan Bay Shrimp Roll		152A5231	fee	52C1A636	ci_category_fee	16		st_food_drink
+158BCC5B	FEE_CHARGE_RACE_RENTAL_RATING_800						fee	52C1A636	ci_category_fee	450		
+15DA2829	FEE_MEAL_FOOD_DOUBLE_BALL_001	Combo Big Ball duplo		Double Big Ball Meal		15DA2829	fee	52C1A636	ci_category_fee	14		st_food_drink
+166EC762	FEE_COUNTER_DRINK_SODA_TACO_BOMB_001	Refrigerante		Soda		166EC762	fee	52C1A636	ci_category_fee	3		st_food_drink
+16B8DFF6	FEE_CHARGE_VEHICLEMOD_STOCK_TRUCKBED	Caçamba original		Stock Truckbed		16B8DFF6	fee	52C1A636	ci_category_fee	200		st_mod_shop
+16ECE883	FEE_DISPENSER_DRINK_SLUSHIE_CUP_ECOLA_001	Sub Zero eCola		eCola Sub Zero		16ECE883	fee	52C1A636	ci_category_fee	5		st_convenience_store
+16EDF035	FEE_COUNTER_DRINK_SUNRISE_MIMOSA_001	Mimosa Sunrise		Sunrise Mimosa		16EDF035	fee	52C1A636	ci_category_fee	14		
+17169BF3	FEE_COUNTER_DRINK_TEA_ICED_POLLO_DIABLO_001	Chá gelado		Iced Tea		17169BF3	fee	52C1A636	ci_category_fee	4		st_food_drink
+17331911	FEE_CHARGE_OIL_001	Óleo de motor		Engine Oil		17331911	fee	52C1A636	ci_category_fee	25		
+1749A2C9	FEE_CHARGE_BASE_FLOW_CAL_MEDICAL_001						fee	52C1A636	ci_category_fee	1		
+1788B774	FEE_CHARGE_VEHICLE_SUMMON						fee	52C1A636	ci_category_fee	1		
+17ACB3C9	FEE_COUNTER_DRINK_WINE_GLASS_ROSE_HIGH_001	Guzzelle Rosé		Guzzelle Rosé		17ACB3C9	fee	52C1A636	ci_category_fee	10		st_food_drink
+17DFA60F	FEE_COUNTER_DRINK_BEER_BOTTLE_LOGGER_001	Cerveja Logger		Logger Beer		17DFA60F	fee	52C1A636	ci_category_fee	5		st_food_drink
+181626ED	FEE_CHARGE_BASE_FLOW_KEYS_STASH_BURNDOWN						fee	52C1A636	ci_category_fee	1		
+184FA700	FEE_CHARGE_MAKEUP_NONE_001	Sem maquiagem		No Makeup		184FA700	fee	52C1A636	ci_category_fee			
+186F2C52	FEE_MEAL_FOOD_STEAK_SUB_SANDWICH_HANKS_001	Sanduba de carne com milkshake		Steak Sub and Shake		186F2C52	fee	52C1A636	ci_category_fee	15		
+18D42EA8	FEE_VENDING_DRINK_ESPRESSO_001	Espresso		Espresso		18D42EA8	fee	52C1A636	ci_category_fee	3		st_vending_machine
+18D5AF3B	FEE_CHARGE_VEHICLE_RECOVERY_TOW_001	Solicitar guincho		Request Tow		18D5AF3B	fee	52C1A636	ci_category_fee	100		
+18E65C3D	FEE_CHARGE_LOMBIKE_001	Locadora Lombike		Lombike Rental		18E65C3D	fee	52C1A636	ci_category_fee	5		
+18F783FC	FEE_COUNTER_DRINK_CHAMPAGNE_GLASS_HIGH_001	Champanhe La Nuit Étoilée		La Nuit Étoilée Champagne		18F783FC	fee	52C1A636	ci_category_fee	29		st_food_drink
+1901AE57	FEE_DISPENSER_DRUGS_CONFISCATED_001					1901AE57	fee	52C1A636	ci_category_fee			
+191AA046	FEE_CHARGE_CLUB_FAST_FOOD_001						fee	52C1A636	ci_category_fee	10		
+192069E0	FEE_CHARGE_VENDING_CIGARETTES_001	Cigarros		Cigarettes		192069E0	fee	52C1A636	ci_category_fee	10		
+19915FA3	FEE_COUNTER_DRINK_SODA_JOH_001	Refrigerante eCola		eCola Soda		19915FA3	fee	52C1A636	ci_category_fee	6		st_food_drink
+19C06C23	FEE_CHARGE_RACE_HUB_BRONZE_HIGH						fee	52C1A636	ci_category_fee	225		
+1A5650DC	FEE_DISPENSER_DRINK_SODA_CAN_005	Refrigerante Fizzazz		Fizzazz Soda		1A5650DC	fee	52C1A636	ci_category_fee	2		st_convenience_store,st_food_drink
+1A6D58DC	FEE_CHARGE_GARMENTFULL_S01_OUT02_M_002					1A6D58DC	fee	52C1A636	ci_category_fee	95		
+1AF48C70	FEE_COUNTER_DRINK_SODA_CUP_004	Bebida de limão		Lemonade		1AF48C70	fee	52C1A636	ci_category_fee	2		st_food_drink
+1B06864E	FEE_CHARGE_TICKET_001						fee	52C1A636	ci_category_fee	1		
+1B09EF4B	FEE_COUNTER_DRINK_MARTINI_FRENCH_001	Martíni francês		French Martini		1B09EF4B	fee	52C1A636	ci_category_fee	14		st_food_drink
+1BA98B42	FEE_COUNTER_DRINK_VODKA_TONIC_001	Tônica com vodca		Vodka Tonic		1BA98B42	fee	52C1A636	ci_category_fee	12		st_food_drink
+1BAC8C01	FEE_DISPENSER_DRINK_SLUSHIE_CUP_SPRUNK_001	Sub Zero Sprunk		Sprunk Sub Zero		1BAC8C01	fee	52C1A636	ci_category_fee	5		st_convenience_store
+1C1C7185	FEE_CHARGE_RACE_RENTAL_RATING_500						fee	52C1A636	ci_category_fee	150		
+1CA064D7	FEE_CHARGE_NINE_1_NINE_VIP_BOOTH_001					C4D49F89	fee	52C1A636	ci_category_fee	10000		
+1DB7DCA8	FEE_COUNTER_DRINK_SODA_ECOLA_GLASS_001	eCola		eCola		1DB7DCA8	fee	52C1A636	ci_category_fee	2		
+1DF57EE6	FEE_COUNTER_DRINK_WINE_BOTTLE_RED_HIGH_001						fee	52C1A636	ci_category_fee	15		
+1E22CA2C	FEE_CHARGE_VEHICLEMOD_STOCK_SIDESTEPS	Original		Stock		1E22CA2C	fee	52C1A636	ci_category_fee	50		st_mod_shop
+1E481A7A	FEE_COUNTER_DRINK_JUICE_002	Guarapo		Guarapo		1E481A7A	fee	52C1A636	ci_category_fee	5		
+1E9FA0BA	FEE_COUNTER_FOOD_CHIPS_BOCADILLOS_001	Salgadinho Bocadillos		Bocadillos Chips		1E9FA0BA	fee	52C1A636	ci_category_fee	3		st_food_drink
+1F0B266B	FEE_COUNTER_DRINK_SLUSHIE_GLASS_006	Daiquiri frozen de manga		Frozen Mango Daiquiri		1F0B266B	fee	52C1A636	ci_category_fee	11		st_food_drink
+1F206A98	FEE_COUNTER_DRINK_BEER_BOTTLE_PRIDEBREW_001	Pride Brew Lager		Pride Brew Lager		1F206A98	fee	52C1A636	ci_category_fee	5		st_food_drink
+20944E66	FEE_CHARGE_RACE_RENTAL_RATING_300						fee	52C1A636	ci_category_fee	50		
+21EC3585	FEE_CHARGE_BASE_MUGGING_DRUNK_THIEF_001						fee	52C1A636	ci_category_fee	1		
+220E03B2	FEE_DISPENSER_DRINK_SLUSHSQUATCH_CUP_001	Slushsquatch Blitz de frutas silvestres		Berry Blitz Slushsquatch		220E03B2	fee	52C1A636	ci_category_fee	4		st_convenience_store,st_food_drink
+222316FD	FEE_CHARGE_BASE_CAR_RENTAL_001						fee	52C1A636	ci_category_fee	1		
+23AB1192	FEE_CHARGE_BASE_BRIBE_SHOWROOM_TIP_001						fee	52C1A636	ci_category_fee	1		
+23BEFBD1	FEE_COUNTER_DRINK_WINE_BOTTLE_WHITE_MID_001						fee	52C1A636	ci_category_fee	14		
+2446F91E	FEE_CHARGE_BASE_EMERGENT_ROBBERY_001						fee	52C1A636	ci_category_fee	1		
+25D8B70B	FEE_MEAL_FOOD_PAELLA_001	Paella		Paella		25D8B70B	fee	52C1A636	ci_category_fee	18		
+2649913B	FEE_COUNTER_DRINK_TEQUILA_SHOT_001	Dose de tequila		Tequila Shot		2649913B	fee	52C1A636	ci_category_fee	6		st_food_drink
+269DA594	FEE_COUNTER_DRINK_COGNAC_DISPOSABLE_CUP_001	Conhaque		Cognac		269DA594	fee	52C1A636	ci_category_fee	21		st_food_drink
+26B27BC7	FEE_COUNTER_DRINK_VODKA_TONIC_GLASS_001	Tônica com vodca		Vodka Tonic		26B27BC7	fee	52C1A636	ci_category_fee	11		st_food_drink
+27438502	FEE_DISPENSER_DRINK_SODA_CAN_CBD_001	Refrigerante CBD		CBD Soda		27438502	fee	52C1A636	ci_category_fee	4		st_convenience_store,st_food_drink
+27D2F782	FEE_COUNTER_FOOD_SANDWICH_006	Koppe pan		Koppe Pan		27D2F782	fee	52C1A636	ci_category_fee	9		st_food_drink
+2836B918	FEE_COUNTER_DRINK_SODA_BIG_CHUG_004	Big Chug de Mr. Enigma		Mr Enigma Big Chug		2836B918	fee	52C1A636	ci_category_fee	4		
+2850C584	FEE_CHARGE_RACE_RENTAL_RATING_700						fee	52C1A636	ci_category_fee	300		
+292B28DD	FEE_COUNTER_DRINK_SODA_CUP_005	Refrigerante Mr. Enigma		Mr Enigma Soda		292B28DD	fee	52C1A636	ci_category_fee	2		
+29CF6912	FEE_CHARGE_BASE_MUGGING_ATM_001						fee	52C1A636	ci_category_fee	1		
+2A0FF821	FEE_CHARGE_GARMENTFULL_S01_OUT02_M_001					2A0FF821	fee	52C1A636	ci_category_fee	70		
+2A8F6B6F	FEE_DISPENSER_DRINK_SLUSHIE_001	Raspadinha de laranja		Orange Slushie		2A8F6B6F	fee	52C1A636	ci_category_fee	3		
+2A9057EE	FEE_DISPENSER_DRINK_ENERGY_DRINK_001	Refrigerante Sprunk Fuel		Sprunk Fuel Soda		2A9057EE	fee	52C1A636	ci_category_fee	4		st_convenience_store,st_food_drink
+2AFED10F	FEE_COUNTER_FOOD_BAGEL_001	Bagel		Bagel		2AFED10F	fee	52C1A636	ci_category_fee	6		
+2C19F463	FEE_DISPENSER_DRINK_SODA_CAN_006	Refrigerante Sprunk Light		Sprunk Light Soda		2C19F463	fee	52C1A636	ci_category_fee	2		st_convenience_store
+2CAC18B5	FEE_CHARGE_VEHICLEMOD_STOCK_ROOF_SCOOP		Original		Stock		fee	52C1A636	ci_category_fee	100		st_mod_shop
+2CD2D99F	FEE_COUNTER_DRINK_JUICE_MANGO_TAKEAWAY_CUP_001	Suco de manga		Mango Juice		2CD2D99F	fee	52C1A636	ci_category_fee	4		st_food_drink
+2D485E87	FEE_CHARGE_NINE1NINE_PRIVATE_001						fee	52C1A636	ci_category_fee	300		
+2DED3B53	FEE_INSTANT_DRINK_WATER_001						fee	52C1A636	ci_category_fee			
+2DFCB1B9	FEE_MEAL_FOOD_BREAKFAST_MUFFIN_FRANKS_001	Muffin de café da manhã e cappuccino		Breakfast Muffin and Cappuccino		2DFCB1B9	fee	52C1A636	ci_category_fee	8		st_food_drink
+2E68FCC6	FEE_DISPENSER_FOOD_CHEESEBURGER_001	Cheeseburguer		Cheeseburger		2E68FCC6	fee	52C1A636	ci_category_fee	5		
+2ED6EE90	FEE_DISPENSER_FOOD_FRUIT_MUSCADINE_GRAPES_001	Uva-muscadina		Muscadine Grapes		2ED6EE90	fee	52C1A636	ci_category_fee	1		
+306514F9	FEE_DISPENSER_DRINK_CHAMPAGNE_GLASS_MID_001	Champanhe La Nuit Étoilée		La Nuit Étoilée Champagne		18F783FC	fee	52C1A636	ci_category_fee			
+309100C3	FEE_CHARGE_VEHICLEMOD_STOCK_STANDARD						fee	52C1A636	ci_category_fee	60		
+30B783BE	FEE_CHARGE_BRIBE_CLUB_VIP_LOUNGE_001						fee	52C1A636	ci_category_fee	250		
+30C97AC1	FEE_DISPENSER_FOOD_CHIPS_BOCADILLOS_001	Salgadinho Bocadillos		Bocadillos Chips		30C97AC1	fee	52C1A636	ci_category_fee	3		st_convenience_store
+314879B7	FEE_CHARGE_VEHICLEMOD_STOCK_SPROCKET		Coroa original		Stock Sprocket		fee	52C1A636	ci_category_fee	50		st_mod_shop_bike
+31937DF3	FEE_COUNTER_FOOD_DONUT_CANDY_FISH_GLAZE_001	Donut glaceado peixe-bala		Candy Fish Glaze Donut		31937DF3	fee	52C1A636	ci_category_fee	4		st_food_drink
+32292D5F	FEE_CHARGE_SCOOTERBROS_LOW						fee	52C1A636	ci_category_fee	75		
+32909C34	FEE_CHARGE_RYDEME_GTAPLUS_001						fee	52C1A636	ci_category_fee	1		
+32A80A8C	FEE_DISPENSER_FOOD_FRUIT_MANGO_001	Manga		Mango		32A80A8C	fee	52C1A636	ci_category_fee	1		
+336373B9	FEE_COUNTER_DRINK_RUM_MIXER_001	Rum com eCola		Rum and eCola		336373B9	fee	52C1A636	ci_category_fee	7		st_food_drink
+342A3550	FEE_VENDING_DRINK_SODA_CAN_001	Refrigerante eCola		eCola Soda		342A3550	fee	52C1A636	ci_category_fee	2		st_vending_machine
+3438CBE8	FEE_CHARGE_VEHICLEMOD_STOCK_STICKERS					3438CBE8	fee	52C1A636	ci_category_fee	50		st_mod_shop,st_mod_shop_bike
+34AE4211	FEE_COUNTER_DRINK_TAMARRO_SPRITZ_001	Tamarro Spritz		Tamarro Spritz		34AE4211	fee	52C1A636	ci_category_fee	16		st_food_drink
+34B0D9CC	FEE_CHARGE_RACE_HUB_BRONZE_MEDIUM						fee	52C1A636	ci_category_fee	190		
+34C3CBFA	FEE_MEAL_FOOD_EMPANADA_ROOM_SERVICE_001	Empanadas e Pindayho		Empanadas & Pindayho		34C3CBFA	fee	52C1A636	ci_category_fee	29		st_food_drink
+3519BE20	FEE_CHARGE_BASE_PUBLIC_TRANSPORT_001						fee	52C1A636	ci_category_fee	1		
+355033A5	FEE_CHARGE_RACE_HUB_SILVER_MEDIUM						fee	52C1A636	ci_category_fee	315		
+3659E07C	FEE_CHARGE_BIG_HOUSE_STORAGE_001						fee	52C1A636	ci_category_fee	50		
+36DDD474	FEE_COUNTER_DRINK_MUDSLIDE_001	Mudslide		Mudslide		36DDD474	fee	52C1A636	ci_category_fee	13		st_food_drink
+373F1533	FEE_CHARGE_VEHICLEMOD_STOCK_INTAKE	Entrada original		Stock Intake		373F1533	fee	52C1A636	ci_category_fee	150		st_mod_shop,st_mod_shop_bike
+37CB8A11	FEE_DISPENSER_DRINK_SODA_BIG_CHUG_003	Big Chug de Junk		Junk Big Chug		37CB8A11	fee	52C1A636	ci_category_fee	4		st_convenience_store
+37E10BF1	FEE_DISPENSER_DRINK_SODA_CAN_003	Refrigerante Mr. Enigma		Mr Enigma Soda		37E10BF1	fee	52C1A636	ci_category_fee	2		st_convenience_store
+380E5996	FEE_DISPENSER_UTILITY_INJECTOR_SERA_BUNKER_001					380E5996	fee	52C1A636	ci_category_fee			
+38D67A2E	FEE_COUNTER_DRINK_MILKSHAKE_HANKS_001	Milkshake		Milkshake		38D67A2E	fee	52C1A636	ci_category_fee	4		st_food_drink
+3973FD19	FEE_DISPENSER_UTILITY_INJECTOR_SECRET_HATCH_001					3973FD19	fee	52C1A636	ci_category_fee			
+3A34221E	FEE_COUNTER_DRINK_GIN_TONIC_GLASS_001	Gim-tônica		Gin and Tonic		3A34221E	fee	52C1A636	ci_category_fee	9		st_food_drink
+3A795D9D	FEE_COUNTER_DRINK_SODA_BIG_CHUG_003	Big Chug de Junk		Junk Big Chug		3A795D9D	fee	52C1A636	ci_category_fee	4		
+3AEFA7FB	FEE_DEBT_BASE_001						fee	52C1A636	ci_category_fee			
+3D3ADA7D	FEE_COUNTER_FOOD_STEAK_SUB_SANDWICH_MILKSHAKE_001						fee	52C1A636	ci_category_fee	15		
+3D873BC6	FEE_CHARGE_VEHICLEMOD_STOCK_001	Original		Stock		3D873BC6	fee	52C1A636	ci_category_fee	50		st_mod_shop_bike
+3DE4BEC2	FEE_CHARGE_SCOOTERBROS_RECOVERY						fee	52C1A636	ci_category_fee	125		
+3E18C39A	FEE_VENDING_FOOD_CHIPS_FLAMINGOS_001	Salgadinho de pimenta Flaming-Os		Flaming O's Chili Chips		3E18C39A	fee	52C1A636	ci_category_fee	3		st_vending_machine
+3E8B4804	FEE_COUNTER_DRINK_VODKA_SODA_GLASS_001	Refrigerante com vodca		Vodka Soda		3E8B4804	fee	52C1A636	ci_category_fee	8		st_food_drink
+3EFBB9FC	FEE_VENDING_DRINK_SODA_CAN_MR_ENIGMA_LIGHT_001	Refrigerante Mr. Enigma diet		Mr Enigma Diet Soda		3EFBB9FC	fee	52C1A636	ci_category_fee	2		
+3FF4FB72	FEE_MEAL_FOOD_CHICKEN_BURGER_BURGERSHOT_001	Combo de sanduíche de frango		Chicken Sandwich Meal		3FF4FB72	fee	52C1A636	ci_category_fee	14		st_food_drink
+40532CB8	FEE_VENDING_DRINK_TEA_HERBAL_001	Chá de ervas		Herbal Tea		40532CB8	fee	52C1A636	ci_category_fee	3		st_vending_machine
+414E09CF	FEE_CHARGE_DELJA_ITEM_001	Camiseta de banda de rock antiga		Old Rock Band T-Shirt		414E09CF	fee	52C1A636	ci_category_fee	25		
+417EC42C	FEE_COUNTER_FOOD_CHICKEN_BURGER_MEAL_BURGERSHOT_001	Combo de sanduíche de frango		Chicken Sandwich Meal		417EC42C	fee	52C1A636	ci_category_fee	14		
+41E8B397	FEE_DISPENSER_FOOD_ICE_CREAM_RIVALRY_001					41E8B397	fee	52C1A636	ci_category_fee			
+42FBAF03	FEE_COUNTER_FOOD_CROISSANT_001	Croissant		Croissant		42FBAF03	fee	52C1A636	ci_category_fee	4		st_food_drink
+4357264A	FEE_COUNTER_DRINK_RUM_GLASS_001	Coquetel de rum		Rum Cocktail		4357264A	fee	52C1A636	ci_category_fee	8		
+43DB61F5	FEE_DISPENSER_FOOD_EMPANADA_001	Empanada		Empanada		43DB61F5	fee	52C1A636	ci_category_fee	5		st_convenience_store
+4406FED0	FEE_DISPENSER_FOOD_FRUIT_APPLE_001	Maçã		Apple		4406FED0	fee	52C1A636	ci_category_fee	1		st_convenience_store
+44314837	FEE_MEAL_FOOD_REBEL_ROOSTER_001	Combo Rebel Rooster		Rebel Rooster Meal		44314837	fee	52C1A636	ci_category_fee	12		st_food_drink
+4451671C	FEE_COUNTER_DRINK_SMOOTHIE_CUP_001	Vitamina de capim-navalha		Sawgrass Smoothie		4451671C	fee	52C1A636	ci_category_fee	8		st_food_drink
+445D46E0	FEE_CHARGE_BASE_TAXI_APP_001						fee	52C1A636	ci_category_fee	1		
+4470E54F	FEE_COUNTER_FOOD_CHICKEN_WAFFLE_SANDWICH_ORANGE_JUICE_001	Sanduíche de waffle de frango e suco de laranja		Chicken Waffle Sandwich and OJ		4470E54F	fee	52C1A636	ci_category_fee	10		
+44A46B9C	FEE_CHARGE_PARTNER_GIFT						fee	52C1A636	ci_category_fee	1		
+451E6F23	FEE_CHARGE_BASE_TRAIN_SERVICE_001						fee	52C1A636	ci_category_fee	1		
+45EADEEE	FEE_MEAL_FOOD_TACOS_FISH_001	Tacos de peixe		Fish Tacos		45EADEEE	fee	52C1A636	ci_category_fee	16		
+464A9E5E	FEE_COUNTER_DRINK_SODA_GLASS_001	Refrigerante eCola		eCola Soda		464A9E5E	fee	52C1A636	ci_category_fee	4		st_food_drink
+46EEEACB	FEE_CHARGE_MOTEL_MUD_CLUB_001						fee	52C1A636	ci_category_fee	50		
+484143DA	FEE_CHARGE_BASE_TARGET_PRACTICE_REDNECKS_001						fee	52C1A636	ci_category_fee	1		
+490F1DB5	FEE_CHARGE_VEHICLE_CLEAR_HEAT_001	Neutralizar Pressão		Clear Heat		490F1DB5	fee	52C1A636	ci_category_fee	200		
+49833B94	FEE_COUNTER_FOOD_ICE_CREAM_001	Sorvete de morango		Strawberry Ice Cream		49833B94	fee	52C1A636	ci_category_fee	6		st_food_drink
+4990FB84	FEE_COUNTER_DRINK_SODA_CAN_001	Refrigerante eCola		eCola Soda		4990FB84	fee	52C1A636	ci_category_fee	2		st_food_drink
+49A19CB4	FEE_COUNTER_DRINK_BEER_BOTTLE_BARRACHO_001	Cerveja Barracho		Barracho Beer		49A19CB4	fee	52C1A636	ci_category_fee	4		st_food_drink
+49BDAFAA	FEE_DISPENSER_DRINK_SODA_CAN_004	Refrigerante Médaillon		Médaillon Soda		49BDAFAA	fee	52C1A636	ci_category_fee	2		st_convenience_store
+4A55DD2E	FEE_DISPENSER_DRINK_BEER_PACK_001	Caixa de Pisswasser com 6		Pißwasser 6-Pack		4A55DD2E	fee	52C1A636	ci_category_fee	14		
+4AB92FEC	FEE_DISPENSER_DRINK_SODA_BIG_CHUG_002	Big Chug de eCola de sorvete		eCola Ice Cream Big Chug		4AB92FEC	fee	52C1A636	ci_category_fee	4		st_convenience_store
+4B1BFEE2	FEE_COUNTER_DRINK_SODA_BIG_CHUG_002	Big Chug de eCola de sorvete		eCola Ice Cream Big Chug		4B1BFEE2	fee	52C1A636	ci_category_fee	4		
+4B3A983C	FEE_CHARGE_BRIBE_ANTIQUE_SEARCH_001	Subornar		Bribe		4B3A983C	fee	52C1A636	ci_category_fee	20		
+4B9A56CA	FEE_DISPENSER_DRINK_SLUSHSQUATCH_CUP_003	Slushsquatch de chiclete		Bubblegum Slushsquatch		4B9A56CA	fee	52C1A636	ci_category_fee	4		st_convenience_store,st_food_drink
+4BC297A5	FEE_CHARGE_VEHICLEMOD_STOCK_ROOF	Teto original		Stock Roof		4BC297A5	fee	52C1A636	ci_category_fee	200		st_mod_shop
+4C52060A	FEE_MEAL_FOOD_CHEESEBURGER_BURGERSHOT_001	Combo de cheeseburguer duplo		Double Cheeseburger Meal		4C52060A	fee	52C1A636	ci_category_fee	12		st_food_drink
+4C6294DE	FEE_CHARGE_BASE_POOL_BET_001						fee	52C1A636	ci_category_fee	1		
+4CDDC18F	FEE_COUNTER_FOOD_SANDWICH_003	Poboy de lagostim		Crawfish Po-Boy		4CDDC18F	fee	52C1A636	ci_category_fee	8		st_food_drink
+4DA5FFFB	FEE_CHARGE_FACIAL_HAIR_MATCH_COLOR_001		Combinar com a cor do cabelo		Match Hair Color		fee	52C1A636	ci_category_fee	35		st_hairdresser_male
+4DE05583	FEE_COUNTER_DRINK_CAPPUCCINO_001	Cappuccino		Cappuccino		4DE05583	fee	52C1A636	ci_category_fee	3		st_food_drink
+4DF5BBAF	FEE_CHARGE_BASE_MOTEL_RENT_001						fee	52C1A636	ci_category_fee	1		
+4E00D208	FEE_COUNTER_DRINK_JUICE_ORANGE_TAKEAWAY_CUP_001	Suco de laranja		Orange Juice		4E00D208	fee	52C1A636	ci_category_fee	4		st_food_drink
+4E3A9BAF	FEE_CHARGE_VEHICLE_REGISTER_001						fee	52C1A636	ci_category_fee	1		
+4EA39111	FEE_CHARGE_BASE_ALLEY_AMBUSH_001						fee	52C1A636	ci_category_fee	1		
+4F0CDE9C	FEE_DISPENSER_DRUGS_WRESTLING_BOOST_001					4F0CDE9C	fee	52C1A636	ci_category_fee			
+4F7F8C5B	FEE_COUNTER_FOOD_REVERSE_CHICKEN_SANDWICH_MEAL_POLLO_001	Combo de sanduíche invertido de frango		Reverse Chicken Sandwich Meal		4F7F8C5B	fee	52C1A636	ci_category_fee	14		
+508594EC	FEE_COUNTER_DRINK_WINE_GLASS_WHITE_LOW_001	Vinho branco		White Wine		508594EC	fee	52C1A636	ci_category_fee	9		
+50DA89D7	FEE_COUNTER_DRINK_COFFEE_MUG_001	Café		Coffee		50DA89D7	fee	52C1A636	ci_category_fee	3		
+522E6737	FEE_COUNTER_FOOD_MACKEREL_SANDWICH_001						fee	52C1A636	ci_category_fee			
+5265E106	FEE_CHARGE_BASE_MUGGING_MOBILITY_SCOOTER_001						fee	52C1A636	ci_category_fee	1		
+52661751	FEE_CHARGE_PUBLIC_TRANSPORT_DUO						fee	52C1A636	ci_category_fee	8		
+5291DF9F	FEE_DISPENSER_MISSION_TASK_GROCERY_SOUP					5291DF9F	fee	52C1A636	ci_category_fee	3		
+52AAFD66	FEE_CHARGE_VEHICLEMOD_STOCK_WINGS						fee	52C1A636	ci_category_fee	100		
+52E1F510	FEE_DISPENSER_FOOD_CHIPS_FLAMINGOS_001	Salgadinho de pimenta Flaming-Os		Flaming O's Chili Chips		52E1F510	fee	52C1A636	ci_category_fee	3		st_convenience_store
+52E466E7	FEE_VENDING_FOOD_ENERGY_BAR_001	Barra de proteína Fuel Tank		Fuel Tank Protein Bar		52E466E7	fee	52C1A636	ci_category_fee	3		st_vending_machine
+5335525D	FEE_COUNTER_FOOD_HAMBURGER_001	Hambúrguer		Hamburger		5335525D	fee	52C1A636	ci_category_fee	10		
+5432B06B	FEE_COUNTER_DRINK_BEER_BOTTLE_DREICH_001	Dreich Pilsner		Dreich Pilsner		5432B06B	fee	52C1A636	ci_category_fee	5		st_food_drink
+54511C20	FEE_COUNTER_DRINK_BEER_STEAMBOAT_DRAFT_001	Cerveja Steamboat		Steamboat Beer		54511C20	fee	52C1A636	ci_category_fee	9		st_food_drink
+546CF15C	FEE_DISPENSER_DRINK_BEER_PACK_002	Caixa de cerveja Patriot com 6		Patriot Beer 6-Pack		546CF15C	fee	52C1A636	ci_category_fee	16		st_convenience_store
+547DC52A	FEE_DISPENSER_DRINK_SODA_CAN_001	Refrigerante eCola		eCola Soda		547DC52A	fee	52C1A636	ci_category_fee	2		st_convenience_store
+54A26FAD	FEE_COUNTER_DRINK_WATER_BOTTLE_001	Água Rainé		Rainé Water		54A26FAD	fee	52C1A636	ci_category_fee	2		st_food_drink,st_kiosk
+55BACA9F	FEE_COUNTER_DRINK_MILKSHAKE_CHACEYS_001	Milkshake		Milkshake		55BACA9F	fee	52C1A636	ci_category_fee	4		st_food_drink
+560BCF31	FEE_COUNTER_DRINK_MOJITO_001	Mojito		Mojito		560BCF31	fee	52C1A636	ci_category_fee	10		st_food_drink
+566012A9	FEE_COUNTER_DRINK_MARTINI_ESPRESSO_001	Martíni de espresso		Espresso Martini		566012A9	fee	52C1A636	ci_category_fee	9		st_food_drink
+5671B699	FEE_COUNTER_FOOD_STEAK_SUB_SANDWICH_001	Sanduba de carne		Steak Sub Sandwich		5671B699	fee	52C1A636	ci_category_fee	11		
+569D692B	FEE_COIN_BINOCULARS	Binóculos		Binoculars		569D692B	fee	52C1A636	ci_category_fee	1		
+56A43A69	FEE_MEAL_FOOD_PRAIRIE_SANDWICH_001	Combo Sanduíche Pradaria		Prairie Sandwich Meal		56A43A69	fee	52C1A636	ci_category_fee	14		st_food_drink
+58C85228	FEE_DISPENSER_FOOD_HOTDOG_001	Cachorro-quente		Hot Dog		58C85228	fee	52C1A636	ci_category_fee	4		st_convenience_store
+58DD77E8	FEE_COUNTER_FOOD_GOLD_LEAF_BURGER_001	Hambúrguer de wagyu com folha de ouro		Wagyu Gold Leaf Burger		58DD77E8	fee	52C1A636	ci_category_fee	94		st_food_drink
+58E1C15D	FEE_CHARGE_VEHICLEMOD_STOCK_SHIFTER_HEAD	Manopla de câmbio original		Stock Shifter Head		58E1C15D	fee	52C1A636	ci_category_fee	50		st_mod_shop
+598EF90A	FEE_CHARGE_VEHICLE_REPAIR_001	Consertar		Repair		598EF90A	fee	52C1A636	ci_category_fee	1		st_mod_shop,st_mod_shop_bike
+5A07F3A5	FEE_DISPENSER_DRINK_SLUSHSQUATCH_CUP_002	Slushsquatch de cheesecake		Cheesecake Slushsquatch		5A07F3A5	fee	52C1A636	ci_category_fee	4		st_convenience_store
+5A0A8A9B	FEE_COUNTER_DRINK_SODA_CUP_003	Refrigerante Junk		Junk Soda		5A0A8A9B	fee	52C1A636	ci_category_fee	2		
+5A6CE90F	FEE_CHARGE_TIP_001	Dar gorjeta		Tip		5A6CE90F	fee	52C1A636	ci_category_fee	10		
+5AA9DDE1	FEE_COUNTER_FOOD_ICE_CREAM_002	Sorvete de flocos		Chocolate Chip Ice Cream		5AA9DDE1	fee	52C1A636	ci_category_fee	6		st_food_drink
+5B24B1B1	FEE_COUNTER_DRINK_VODKA_ENERGY_GLASS_001	Sprunk Fuel com vodca		Vodka Sprunk Fuel		5B24B1B1	fee	52C1A636	ci_category_fee	12		st_food_drink
+5B8B48C4	FEE_COUNTER_FOOD_MISSION_ROSITA_COCKTAIL_001	Rosita		Rosita		5B8B48C4	fee	52C1A636	ci_category_fee	19		st_food_drink
+5BC69467	FEE_CHARGE_SKIP_PUBLIC_TRANSPORT_001						fee	52C1A636	ci_category_fee	1		
+5C5AEAC4	FEE_CHARGE_VEHICLEMOD_STOCK_EXHAUST_VFX	Escapamento original		Stock Exhaust		5C5AEAC4	fee	52C1A636	ci_category_fee	50		st_mod_shop,st_mod_shop_bike
+5CB22C9C	FEE_VENDING_FOOD_CHIPS_MAIZEBALLS_001	Maize Balls		Maize Balls		5CB22C9C	fee	52C1A636	ci_category_fee	3		
+5CB9CF0C	FEE_CHARGE_RENT_MOTEL_003					149C7A36	fee	52C1A636	ci_category_fee	1500		
+5D349346	FEE_DISPENSER_DRINK_WATER_COOLER_001	Água		Water		5D349346	fee	52C1A636	ci_category_fee			
+5D7A4223	FEE_CHARGE_VEHICLEMOD_STOCK_REAR_BUMPER	Para-choque traseiro original		Stock Rear Bumper		5D7A4223	fee	52C1A636	ci_category_fee	150		st_mod_shop
+5E5223BE	FEE_DISPENSER_UTILITY_PILLS_VET_VEHICLE_001					5E5223BE	fee	52C1A636	ci_category_fee			
+5E920DC3	FEE_COUNTER_DRINK_SLUSHIE_CUP_001	Raspadinha		Slushie		5E920DC3	fee	52C1A636	ci_category_fee	4		st_food_drink
+5EC06554	FEE_COUNTER_FOOD_SANDWICH_002	Sanduíche mexicano		Torta Sandwich		5EC06554	fee	52C1A636	ci_category_fee	8		
+5FCB92CD	FEE_MEAL_FOOD_SEAFOOD_RAVIOLI_001	Ravióli de frutos do mar		Seafood Ravioli		5FCB92CD	fee	52C1A636	ci_category_fee	32		
+60E1D848	FEE_CHARGE_MOD_UNOWNED_VEHICLE						fee	52C1A636	ci_category_fee	1		
+6139C570	FEE_CHARGE_JACK_OF_HEARTS_VIP_BOOTH_001					C4D49F89	fee	52C1A636	ci_category_fee	1000		
+6212154E	FEE_COUNTER_DRINK_SODA_PLASTIC_CUP_001	Refrigerante eCola		eCola Soda		6212154E	fee	52C1A636	ci_category_fee	2		st_food_drink
+6232B617	FEE_CHARGE_VEHICLE_CLEAR_WANTED_001	Remover Procurado		Clear Wanted		6232B617	fee	52C1A636	ci_category_fee	400		
+631CC8B4	FEE_COUNTER_FOOD_GIROT_PORK_SANDWICH_001	Sanduíche de griot de porco		Griot Pork Sandwich		631CC8B4	fee	52C1A636	ci_category_fee	15		st_food_drink
+6365BFD8	FEE_CHARGE_NAILS_NONE_001	Sem esmalte		No Nails		6365BFD8	fee	52C1A636	ci_category_fee			
+63D38F18	FEE_DISPENSER_FOOD_CANDY_BAR_001	Chocolate ao leite Candybox		Candybox Milk Chocolate		63D38F18	fee	52C1A636	ci_category_fee	1		st_convenience_store,st_food_drink
+6400F08F	FEE_COUNTER_FOOD_ICE_CREAM_003	Sorvete de baunilha		Vanilla Ice Cream		6400F08F	fee	52C1A636	ci_category_fee	6		st_food_drink
+647B882C	FEE_DISPENSER_FOOD_CAKE_001	Bam Bams		Bam Bams		647B882C	fee	52C1A636	ci_category_fee	3		
+65136655	FEE_DISPENSER_DRINK_SODA_CAN_002	Refrigerante Sprunk		Sprunk Soda		65136655	fee	52C1A636	ci_category_fee	2		st_convenience_store
+653EE8F7	FEE_DISPENSER_DRINK_SLUSHIE_CUP_SHALLOWS_001	Sub Zero Sweety Hollows		Sweety Hollows Sub Zero		653EE8F7	fee	52C1A636	ci_category_fee	5		st_convenience_store
+65428BA3	FEE_VENDING_FOOD_ENERGY_BAR_002	Barra de proteína Throb		Throb Protein Bar		65428BA3	fee	52C1A636	ci_category_fee	3		st_vending_machine
+6673E280	FEE_CHARGE_RENT_MOTEL_004					149C7A36	fee	52C1A636	ci_category_fee	3000		
+66942501	FEE_CHARGE_BASE_BRIBE_MISSING_PERSON_001						fee	52C1A636	ci_category_fee	1		
+66BBE465	FEE_COUNTER_FOOD_DONUT_001	Donut glaceado		Glazed Donut		66BBE465	fee	52C1A636	ci_category_fee	3		st_food_drink
+6761F7F5	FEE_COUNTER_DRINK_MARTINI_APPLE_001	Martíni de maçã		Apple Martini		6761F7F5	fee	52C1A636	ci_category_fee	10		st_food_drink
+67633201	FEE_COUNTER_DRINK_MISSION_TEQUILA_SODA_001	Tequila Soda		Tequila Soda		67633201	fee	52C1A636	ci_category_fee	9		st_food_drink
+68381150	FEE_CHARGE_VEHICLEMOD_STOCK_STEERING	Volante original		Stock Steering		68381150	fee	52C1A636	ci_category_fee	50		st_mod_shop
+6897989F	FEE_DISPENSER_DRINK_SODA_PACK_002	Pacote de Sprunk Fuel		Sprunk Fuel Multipack		6897989F	fee	52C1A636	ci_category_fee	5		
+68B51293	FEE_DISPENSER_MISSION_TASK_GROCERY_COFFEE					68B51293	fee	52C1A636	ci_category_fee	8		
+69215D58	FEE_COUNTER_DRINK_MILKSHAKE_BURGERSHOT_001	Milkshake		Milkshake		69215D58	fee	52C1A636	ci_category_fee	4		st_food_drink
+697D2081	FEE_CHARGE_CLUB_SHOE_STORE_001						fee	52C1A636	ci_category_fee	1580		
+698C1F45	FEE_CHARGE_VEHICLEMOD_STOCK_RACING_KIT	Calibragem original		Stock Calibration		698C1F45	fee	52C1A636	ci_category_fee	250		st_mod_shop,st_mod_shop_bike
+6A96BD85	FEE_COUNTER_DRINK_SLUSHIE_GLASS_003	Raspadinha de coco		Coconut Slushie		6A96BD85	fee	52C1A636	ci_category_fee	4		st_food_drink
+6B36D3C5	FEE_DISPENSER_FOOD_APPLE_GOLDEN_001	Maçã dourada		Golden Apple		6B36D3C5	fee	52C1A636	ci_category_fee			
+6B4582D8	FEE_COUNTER_DRINK_COFFEE_LOW_001	Café		Coffee		6B4582D8	fee	52C1A636	ci_category_fee	3		st_food_drink
+6BD13AB5	FEE_COUNTER_DRINK_BLUE_LAGOON_001	Lagoa azul		Blue Lagoon		6BD13AB5	fee	52C1A636	ci_category_fee	10		st_food_drink
+6C83D70D	FEE_MEAL_FOOD_CHICKEN_WAFFLE_SANDWICH_FRANKS_001	Sanduíche de waffle de frango e suco de laranja		Chicken Waffle Sandwich and OJ		6C83D70D	fee	52C1A636	ci_category_fee	10		st_food_drink
+6D7F58CB	FEE_COUNTER_FOOD_PATTIE_001	Pastel jamaicano		Jamaican Patty		6D7F58CB	fee	52C1A636	ci_category_fee	5		st_food_drink
+6D98A2A2	FEE_DISPENSER_FOOD_CANDY_BAR_002	Barra Meteorite		Meteorite Bar		6D98A2A2	fee	52C1A636	ci_category_fee	1		
+6DCAEA85	FEE_VENDING_DRINK_SMOOTHIE_002	Vitamina Blitz de frutas silvestres		Blitz Berry Smoothie		6DCAEA85	fee	52C1A636	ci_category_fee	5		st_vending_machine
+6E1ABAAE	FEE_COUNTER_DRINK_SMOOTHIE_CUP_002	Vitamina verde		Green Smoothie		6E1ABAAE	fee	52C1A636	ci_category_fee	8		st_food_drink
+6F30B383	FEE_COUNTER_DRINK_BEER_BOTTLE_PINDAYHO_001	Cerveja Pindayho		Pindayho Beer		6F30B383	fee	52C1A636	ci_category_fee	6		st_food_drink
+703BDA1B	FEE_DISPENSER_FOOD_CHIPS_QUADS_001	Batatas Quads		Quads Chips		703BDA1B	fee	52C1A636	ci_category_fee	3		st_convenience_store,st_food_drink
+71000841	FEE_DISPENSER_FOOD_BOILED_PEANUTS_001	Amendoins cozidos		Boiled Peanuts		71000841	fee	52C1A636	ci_category_fee	4		st_convenience_store,st_food_drink
+716FEA13	FEE_VENDING_FOOD_CHIPS_PHATCHIPS_001	Phat Chips		Phat Chips		716FEA13	fee	52C1A636	ci_category_fee	3		
+71E14C35	FEE_COUNTER_DRINK_BEER_BOTTLE_LAVAZAS_001	Cerveja Lavazas		Lavazas Beer		71E14C35	fee	52C1A636	ci_category_fee	4		st_food_drink
+725F9AC8	FEE_COUNTER_FOOD_BREAKFAST_MUFFIN_CAPUCCINO_001	Muffin de café da manhã e cappuccino		Breakfast Muffin and Cappuccino		725F9AC8	fee	52C1A636	ci_category_fee	8		
+732EBC5B	FEE_CHARGE_RACE_HUB_GOLD_HIGH						fee	52C1A636	ci_category_fee	600		
+73578AF3	FEE_CHARGE_N1N_TIP_001						fee	52C1A636	ci_category_fee	50		
+738E6C39	FEE_CHARGE_IE_CRYPTO_NUT_004						fee	52C1A636	ci_category_fee	50000		
+74113C00	FEE_CHARGE_REMOVE_TRACKER_ADVANCED_001	Remover rastreador avançado		Remove Advanced Tracker		74113C00	fee	52C1A636	ci_category_fee	10000		
+74D918EB	FEE_DISPENSER_UTILITY_INJECTOR_UNDERWATER_RESEARCH_001					74D918EB	fee	52C1A636	ci_category_fee			
+74E110A7	FEE_DISPENSER_DRINK_SODA_CUP_005	Refrigerante Mr. Enigma		Mr Enigma Soda		74E110A7	fee	52C1A636	ci_category_fee	2		st_convenience_store
+75207F7A	FEE_COUNTER_FOOD_PRAIRIE_SANDWICH_CHACEYS_001	Sanduíche Pradaria		Prairie Sandwich		75207F7A	fee	52C1A636	ci_category_fee	10		st_food_drink
+7566E519	FEE_CHARGE_VEHICLEMOD_STOCK_EXHAUST	Escapamento original		Stock Exhaust		7566E519	fee	52C1A636	ci_category_fee	100		st_mod_shop,st_mod_shop_bike
+75801783	FEE_COUNTER_DRINK_SODA_JOH_002	Refrigerante Sprunk		Sprunk Soda		75801783	fee	52C1A636	ci_category_fee	6		st_food_drink
+76EEB4A2	FEE_DISPENSER_DRINK_WINE_BOTTLE_ROSE_MID_001						fee	52C1A636	ci_category_fee	13		
+7728F791	FEE_DISPENSER_FOOD_FRUIT_BLUEBERRY_001	Mirtilo		Blueberry		7728F791	fee	52C1A636	ci_category_fee	1		
+776EC55F	FEE_COUNTER_DRINK_SODA_CUP_006	Refrigerante Sprunk		Sprunk Soda		776EC55F	fee	52C1A636	ci_category_fee	2		st_food_drink
+77969DA8	FEE_COUNTER_DRINK_WINE_RED_PLASTIC_CUP_002	Agarra-guelra		Gill Grabber		77969DA8	fee	52C1A636	ci_category_fee	8		st_food_drink
+78511F25	FEE_COUNTER_DRINK_WINE_ROSE_PLASTIC_CUP_002	Lamúria liberal		Liberal Whine		78511F25	fee	52C1A636	ci_category_fee	8		st_food_drink
+7936C965	FEE_DISPENSER_DRINK_BEER_BOTTLE_BARRACHO_001	Cerveja Barracho		Barracho Beer		7936C965	fee	52C1A636	ci_category_fee	4		st_convenience_store
+79F84220	FEE_COUNTER_FOOD_REGULAR_BIG_BALL_MARBLES_001	Big Ball tradicional		Regular Big Ball		79F84220	fee	52C1A636	ci_category_fee	9		st_food_drink
+7B59C3A3	FEE_COUNTER_DRINK_CHAMPAGNE_GLASS_ROSE_VERY_HIGH_001	Champanhe Kunzite Rosé		Kunzite Rosé Champagne		7B59C3A3	fee	52C1A636	ci_category_fee	30		st_food_drink
+7CE0F1C9	FEE_CHARGE_VEHICLE_EV_CHARGER_001	Carregar veículo		Charge Vehicle		7CE0F1C9	fee	52C1A636	ci_category_fee	1		
+7D6B2444	FEE_CHARGE_PIANIST_TIP_001						fee	52C1A636	ci_category_fee	10		
+7D78B996	FEE_COUNTER_DRINK_JUICE_BLUE_BUDDY_001	Suco Buddy azul		Blue Buddy Juice		7D78B996	fee	52C1A636	ci_category_fee	5		st_food_drink
+7F1B9282	FEE_CHARGE_RACE_HUB_GOLD_MEDIUM						fee	52C1A636	ci_category_fee	500		
+7F6E2856	FEE_CHARGE_VEHICLEMOD_RESTORE_FINISH	Restaurar acabamento		Restore Finish		7F6E2856	fee	52C1A636	ci_category_fee	185		st_mod_shop,st_mod_shop_bike
+7FA287CA	FEE_MEAL_FOOD_TACO_CLASSICO_001	Combo Taco Classico		Taco Classico Meal		7FA287CA	fee	52C1A636	ci_category_fee	12		st_food_drink
+8019DF14	FEE_DISPENSER_DRINK_BEER_CAN_LAVAZAS_001	Lata de Lavazas		Lavazas Beer Can		8019DF14	fee	52C1A636	ci_category_fee	4		st_convenience_store,st_food_drink
+801C928C	FEE_VENDING_DRINK_LARGE_LATTE_001	Latte grande		Large Latte		801C928C	fee	52C1A636	ci_category_fee	5		
+80D4B024	FEE_COUNTER_DRINK_WINE_RED_PLASTIC_CUP_001	Vinho tinto		Red Wine		80D4B024	fee	52C1A636	ci_category_fee	8		st_food_drink
+80FCF4FA	FEE_VENDING_DRINK_WATER_BOTTLE_001	Água Rainé		Rainé Water		80FCF4FA	fee	52C1A636	ci_category_fee	2		st_vending_machine
+810F012B	FEE_COUNTER_FOOD_FRUIT_APPLE_001	Maçã		Apple		810F012B	fee	52C1A636	ci_category_fee	1		st_food_drink
+823BCD3C	FEE_COUNTER_DRINK_WINE_GLASS_RED_HIGH_001	Bordeaux Vézelay		Vézelay Bordeaux		823BCD3C	fee	52C1A636	ci_category_fee	18		st_food_drink
+82487429	FEE_CHARGE_BRIBE_CLUB_SHOE_001						fee	52C1A636	ci_category_fee	250		
+826BE95A	FEE_DISPENSER_MISSION_TASK_GROCERY_NOODLES					826BE95A	fee	52C1A636	ci_category_fee	2		
+82C50F74	FEE_DISPENSER_DRINK_BEER_BOTTLE_PINDAYHO_001	Cerveja Pindayho		Pindayho Beer		82C50F74	fee	52C1A636	ci_category_fee	6		st_convenience_store,st_food_drink
+82FD0B7D	FEE_COUNTER_DRINK_BEER_BOTTLE_PATRIOT_001	Cerveja Patriot		Patriot Beer		82FD0B7D	fee	52C1A636	ci_category_fee	5		st_food_drink
+830AD3DE	FEE_COUNTER_FOOD_ENERGY_BAR_001	Barra de proteína Fuel Tank		Fuel Tank Protein Bar		830AD3DE	fee	52C1A636	ci_category_fee	3		st_food_drink
+830B1D68	FEE_COUNTER_FOOD_REBEL_ROOSTER_PEEWEES_001	Rebel Rooster		Rebel Rooster		830B1D68	fee	52C1A636	ci_category_fee	9		st_food_drink
+83D5B05A	FEE_CHARGE_VEHICLEMOD_STOCK_WINDOW_TINT	Película 0%		Window Tint 0%		83D5B05A	fee	52C1A636	ci_category_fee	75		st_mod_shop,st_mod_shop_bike
+840E18D4	FEE_COUNTER_DRINK_SNOWBIRD_001	Snowbird		Snowbird		840E18D4	fee	52C1A636	ci_category_fee	10		st_food_drink
+84C1307F	FEE_DISPENSER_DRINK_SODA_CUP_001	Refrigerante eCola		eCola Soda		84C1307F	fee	52C1A636	ci_category_fee	2		st_convenience_store
+84E16624	FEE_COUNTER_DRINK_COCONUT_WATER_CUP_001	Água de coco		Coconut Water		84E16624	fee	52C1A636	ci_category_fee	5		
+84E37E58	FEE_COUNTER_DRINK_ENERGY_DRINK_001	Refrigerante Sprunk Fuel		Sprunk Fuel Soda		84E37E58	fee	52C1A636	ci_category_fee	4		st_food_drink
+8520A37D	FEE_CHARGE_VEHICLEMOD_STOCK_FORKS		Garfo original		Stock Forks		fee	52C1A636	ci_category_fee	50		st_mod_shop_bike
+85921911	FEE_COUNTER_DRINK_MILKSHAKE_BANANA_001	Shake de banana		Banana Shake		85921911	fee	52C1A636	ci_category_fee	5		st_food_drink
+85B861F2	FEE_COUNTER_DRINK_SODA_CUP_007	Refrigerante Sprunk Light		Sprunk Light Soda		85B861F2	fee	52C1A636	ci_category_fee	2		
+8603D5C3	FEE_CHARGE_RACE_RENTAL_RATING_400						fee	52C1A636	ci_category_fee	100		
+86166997	FEE_CHARGE_CELERICA_MEMBERSHIP						fee	52C1A636	ci_category_fee	500		
+866B1ADE	FEE_DISPENSER_DRINK_BEER_BOTTLE_LOGGER_001	Cerveja Logger		Logger Beer		866B1ADE	fee	52C1A636	ci_category_fee	5		st_convenience_store
+868BC293	FEE_DISPENSER_DRINK_BEER_CAN_BARRACHO_001	Lata de Barracho		Barracho Beer Can		868BC293	fee	52C1A636	ci_category_fee	4		st_convenience_store
+871ABCB8	FEE_COUNTER_DRINK_WINE_ROSE_PLASTIC_CUP_001	Vinho rosé		Rosé Wine		871ABCB8	fee	52C1A636	ci_category_fee	8		st_food_drink
+877CE24C	FEE_MEAL_FOOD_BURGER_ROOM_SERVICE_001	Hambúrgueres wagyu com folha de ouro e champanhe		Wagyu Gold Leaf Burgers & Champagne		877CE24C	fee	52C1A636	ci_category_fee	142		st_food_drink
+87D6F49B	FEE_DISPENSER_UTILITY_DRUGS_HANGOVER_001					87D6F49B	fee	52C1A636	ci_category_fee			
+883DF666	FEE_MEAL_FOOD_SURF_TURF_001	Surf and Turf		Surf and Turf		883DF666	fee	52C1A636	ci_category_fee	86		
+891444F2	FEE_VENDING_FOOD_CANDY_BAR_002	Barra Meteorite		Meteorite Bar		891444F2	fee	52C1A636	ci_category_fee	1		st_vending_machine
+8941FADB	FEE_COUNTER_DRINK_SLUSHIE_GLASS_005	Daiquiri frozen de cereja		Frozen Cherry Daiquiri		8941FADB	fee	52C1A636	ci_category_fee	11		st_food_drink
+8A74BBB6	FEE_CHARGE_WASTED_FINE_001	Se fodeu		Wasted		8A74BBB6	fee	52C1A636	ci_category_fee	50		
+8A9873EA	FEE_COUNTER_DRINK_BEER_BOTTLE_STRONZO_001	Cerveja Stronzo		Stronzo Beer		8A9873EA	fee	52C1A636	ci_category_fee			
+8AAFDA95	FEE_CHARGE_VEHICLEMOD_STOCK_FUEL_TANK	Tampa do tanque original		Stock Gas Cap		8AAFDA95	fee	52C1A636	ci_category_fee	50		st_mod_shop_bike
+8AD53633	FEE_CHARGE_BRIBE_BARTENDER_001						fee	52C1A636	ci_category_fee	50		
+8B16FF0D	FEE_CHARGE_VEHICLEMOD_STOCK_NONE	Nenhum		None		8B16FF0D	fee	52C1A636	ci_category_fee	50		st_mod_shop,st_mod_shop_bike
+8B8121A8	FEE_COUNTER_DRINK_WINE_GLASS_RED_MID_001	Merlot Twisted Desire		Twisted Desire Merlot		8B8121A8	fee	52C1A636	ci_category_fee	10		st_food_drink
+8B9002AC	FEE_COUNTER_DRINK_ROOT_BEER_001	Root Beer		Root Beer		8B9002AC	fee	52C1A636	ci_category_fee	5		st_food_drink
+8C00AF49	FEE_DISPENSER_MISSION_TASK_GROCERY_HAIR_CLIPPERS					8C00AF49	fee	52C1A636	ci_category_fee	20		
+8C36E0DE	FEE_CHARGE_PUBLIC_TRANSPORT_SINGLE						fee	52C1A636	ci_category_fee	5		
+8C80E5FC	FEE_VENDING_DRINK_SODA_CAN_003	Refrigerante Mr. Enigma		Mr Enigma Soda		8C80E5FC	fee	52C1A636	ci_category_fee	2		st_vending_machine
+8CD6ECFA	FEE_COUNTER_DRINK_JUICE_PINEAPPLE_TAKEAWAY_CUP_001	Suco de abacaxi		Pineapple Juice		8CD6ECFA	fee	52C1A636	ci_category_fee	4		st_food_drink
+8D521899	FEE_DISPENSER_UTILITY_DRUGS_BLACK_EAGLE_001					8D521899	fee	52C1A636	ci_category_fee			
+8D5A713A	FEE_COUNTER_DRINK_SODA_CUP_001	Refrigerante eCola		eCola Soda		8D5A713A	fee	52C1A636	ci_category_fee	2		st_food_drink
+8E2245EF	FEE_DISPENSER_DRINK_BEER_BOTTLE_DIGNITY_001	Dignity Lager		Dignity Lager		8E2245EF	fee	52C1A636	ci_category_fee	5		
+8E533EA2	FEE_CHARGE_BASE_MOTEL_SHOPPING_LIST_001						fee	52C1A636	ci_category_fee	1		
+8EA1217E	FEE_CHARGE_IE_ATV_SPEEDERS_STUNT_003						fee	52C1A636	ci_category_fee	150		
+8F09CCF8	FEE_CHARGE_BASE_001	Base		Base		8F09CCF8	fee	52C1A636	ci_category_fee	1		
+8F5CC730	FEE_CHARGE_VEHICLEMOD_STOCK_SHIFTER_ARM	Alavanca de câmbio original		Stock Shifter Arm		8F5CC730	fee	52C1A636	ci_category_fee	50		st_mod_shop
+903BEE40	FEE_COUNTER_FOOD_ENERGY_BAR_002	Barra de proteína Throb		Throb Protein Bar		903BEE40	fee	52C1A636	ci_category_fee	3		st_food_drink
+903C0738	FEE_MEAL_FOOD_BREAKFAST_WAFFLE_HANKS_001	Waffle de café da manhã e café		Breakfast Waffle and Coffee		903C0738	fee	52C1A636	ci_category_fee	10		st_food_drink
+9088C936	FEE_COUNTER_DRINK_COFFEE_CANDYSHOT_001	Café Candyshot		Candyshot Coffee		9088C936	fee	52C1A636	ci_category_fee	6		st_food_drink
+917931E1	FEE_VENDING_DRINK_SMOOTHIE_003	Vitamina Blitz verde		Blitz Green Smoothie		917931E1	fee	52C1A636	ci_category_fee	5		st_vending_machine
+917EA3D3	FEE_CHARGE_PAINKILLERS_DRIVE_TO_TOWN_001						fee	52C1A636	ci_category_fee	50		
+918F1678	FEE_DISPENSER_FOOD_ENERGY_BAR_001	Barra de proteína Fuel Tank		Fuel Tank Protein Bar		918F1678	fee	52C1A636	ci_category_fee	3		st_convenience_store,st_food_drink
+91FF8CA8	FEE_COUNTER_DRINK_SODA_BIG_CHUG_006	Big Chug de Sprunk Light		Sprunk Light Big Chug		91FF8CA8	fee	52C1A636	ci_category_fee	4		
+920E0F82	FEE_DISPENSER_UTILITY_INJECTOR_STORAGE_UNIT_001					920E0F82	fee	52C1A636	ci_category_fee			
+92603F35	FEE_DISPENSER_DRINK_SODA_BIG_CHUG_001	Big Chug de eCola		eCola Big Chug		92603F35	fee	52C1A636	ci_category_fee	4		st_convenience_store
+927DE13D	FEE_WASTED_DYNAMIC						fee	52C1A636	ci_category_fee	1		
+92D8F570	FEE_COUNTER_FOOD_PIZZA_003	Pizza cubana		Cuban Pizza		92D8F570	fee	52C1A636	ci_category_fee	8		st_food_drink
+9383FD9D	FEE_DISPENSER_MISSION_TASK_GROCERY_GAUZE					9383FD9D	fee	52C1A636	ci_category_fee	6		
+93B6FCB4	FEE_CHARGE_BASE_RACING_PAYMENT_001						fee	52C1A636	ci_category_fee	1		
+93E4D941	FEE_COUNTER_DRINK_TEA_GREEN_001	Chá verde		Green Tea		93E4D941	fee	52C1A636	ci_category_fee	2		st_food_drink
+93F6104D	FEE_COUNTER_DRINK_SODA_CAN_005	Refrigerante Fizzazz		Fizzazz Soda		93F6104D	fee	52C1A636	ci_category_fee	2		st_food_drink
+954E3014	FEE_CHARGE_DELIGHTS_TIP_002						fee	52C1A636	ci_category_fee	10		
+9562D01E	FEE_COUNTER_DRINK_WINE_BOTTLE_WHITE_HIGH_001						fee	52C1A636	ci_category_fee	12		
+96FB4B5B	FEE_COUNTER_DRINK_JUICE_CANDYFISH_001	Suco peixe-bala		Candyfish Juice		96FB4B5B	fee	52C1A636	ci_category_fee	5		st_food_drink
+976D3D8E	FEE_VENDING_DRINK_COFFEE_HIGH_001	Café		Coffee		976D3D8E	fee	52C1A636	ci_category_fee	6		
+97A17189	FEE_DISPENSER_DRINK_WINE_BOTTLE_ROSE_HIGH_001	Rosé: Guzzelle		Rosé: Guzzelle		97A17189	fee	52C1A636	ci_category_fee	15		
+98981D83	FEE_COUNTER_DRINK_LEMONADE_HIGHBALL_GLASS_001	Bebida de limão		Lemonade		98981D83	fee	52C1A636	ci_category_fee	4		st_food_drink
+9898EB23	FEE_VENDING_FOOD_CHIPS_QUADS_001	Batatas Quads		Quads Chips		9898EB23	fee	52C1A636	ci_category_fee	3		st_vending_machine
+9919D7E9	FEE_CHARGE_VEHICLEMOD_STOCK_MIRRORS	Retrovisor original		Stock Mirrors		9919D7E9	fee	52C1A636	ci_category_fee	50		st_mod_shop,st_mod_shop_bike
+994BD97C	FEE_DISPENSER_DRINK_SODA_CUP_003	Refrigerante Junk		Junk Soda		994BD97C	fee	52C1A636	ci_category_fee	2		st_convenience_store
+99534D1F	FEE_DISPENSER_DRINK_SODA_BIG_CHUG_005	Big Chug de Sprunk		Sprunk Big Chug		99534D1F	fee	52C1A636	ci_category_fee	4		st_convenience_store
+999E7300	FEE_CHARGE_VEHICLEMOD_STOCK_BREAK_DISCS	Disco de freio original		Stock Brake Rotors		999E7300	fee	52C1A636	ci_category_fee	70		st_mod_shop,st_mod_shop_bike
+9A73D0F5	FEE_COUNTER_DRINK_SODA_MARBLES_001	Refrigerante		Soda		9A73D0F5	fee	52C1A636	ci_category_fee	3		st_food_drink
+9A754A3D	FEE_DISPENSER_DRINK_BEER_BOTTLE_PATRIOT_001	Cerveja Patriot		Patriot Beer		9A754A3D	fee	52C1A636	ci_category_fee	5		st_convenience_store
+9AD1C50D	FEE_COUNTER_DRINK_SOFT_DRINK_CUP_001	Guarapo		Guarapo		9AD1C50D	fee	52C1A636	ci_category_fee	2		st_food_drink
+9B086567	FEE_DISPENSER_DRINK_BEER_BOTTLE_LAVAZAS_001	Cerveja Lavazas		Lavazas Beer		9B086567	fee	52C1A636	ci_category_fee	4		st_convenience_store
+9B848BA9	FEE_VENDING_VAPE_001	Vape Driip		Driip Vape		9B848BA9	fee	52C1A636	ci_category_fee	12		st_vending_machine
+9BE1BAB9	FEE_CHARGE_RACE_HUB_GOLD_LOW						fee	52C1A636	ci_category_fee	400		
+9C5ECB6E	FEE_CHARGE_FARM_MONSTER_MAN_BUY_VAN_OFFER_001					9C5ECB6E	fee	52C1A636	ci_category_fee	5000		
+9D3B8A1D	FEE_COUNTER_FOOD_PIZZA_001	Pizza de pepperoni		Pepperoni Pizza		9D3B8A1D	fee	52C1A636	ci_category_fee	7		st_food_drink
+9E77F306	FEE_CHARGE_REMOVE_TRACKER_001	Remover rastreador padrão		Remove Standard Tracker		9E77F306	fee	52C1A636	ci_category_fee	200		
+9EA4C770	FEE_COUNTER_FOOD_CANDY_BAR_001	Chocolate ao leite Candybox		Candybox Milk Chocolate		9EA4C770	fee	52C1A636	ci_category_fee	1		st_food_drink
+9F5B62D9	FEE_COUNTER_DRINK_ORANGE_JUICE_GLASS_001	Suco de laranja		Orange Juice		9F5B62D9	fee	52C1A636	ci_category_fee	4		st_food_drink
+9F8148BA	FEE_COUNTER_FOOD_CHICKEN_BURGER_BURGERSHOT_001	Sanduíche de frango		Chicken Sandwich		9F8148BA	fee	52C1A636	ci_category_fee	10		st_food_drink
+A0551F2C	FEE_COUNTER_FOOD_MUFFIN_001	Muffin		Muffin		A0551F2C	fee	52C1A636	ci_category_fee	4		
+A060DF33	FEE_CHARGE_RYDEME_PREMIUM_001						fee	52C1A636	ci_category_fee	1		
+A0A290F7	FEE_COUNTER_FOOD_PIZZA_002	Pizza marguerita		Margherita Pizza		A0A290F7	fee	52C1A636	ci_category_fee	5		st_food_drink
+A0F63CEA	FEE_DISPENSER_MISSION_TASK_GROCERY_BREAD					A0F63CEA	fee	52C1A636	ci_category_fee	5		
+A20B0C97	FEE_DISPENSER_DRINK_BEER_PACK_006	Caixa de cerveja Pindayho com 6		Pindayho Beer 6-Pack		A20B0C97	fee	52C1A636	ci_category_fee	20		st_convenience_store
+A2648DBE	FEE_CHARGE_VEHICLEMOD_STOCK_FRONT_BUMPER	Para-choque dianteiro original		Stock Front Bumper		A2648DBE	fee	52C1A636	ci_category_fee	150		st_mod_shop
+A2DD9CF2	FEE_COUNTER_FOOD_CLUCKLESS_WONDER_PEEWEES_001	Maravilha Desfrangada		Cluckless Wonder		A2DD9CF2	fee	52C1A636	ci_category_fee	10		st_food_drink
+A2DED0A5	FEE_COUNTER_DRINK_BLOODY_MARY_GLASS_001	Bloody Mary		Bloody Mary		A2DED0A5	fee	52C1A636	ci_category_fee	20		st_food_drink
+A358F334	FEE_COUNTER_DRINK_SODA_JOH_003	Refrigerante Sprunk Fuel		Sprunk Fuel Soda		A358F334	fee	52C1A636	ci_category_fee	6		
+A48FAACF	FEE_DISPENSER_FOOD_PATTIE_001	Pastel jamaicano		Jamaican Patty		A48FAACF	fee	52C1A636	ci_category_fee	5		st_convenience_store
+A4D3299C	FEE_CHARGE_ARMOR_TORSO_SWAT	Colete balístico		Body Armor		A4D3299C	fee	52C1A636	ci_category_fee	250		
+A5692751	FEE_DISPENSER_FOOD_HAMBURGER_001	Hambúrguer		Hamburger		A5692751	fee	52C1A636	ci_category_fee	10		
+A6056683	FEE_DISPENSER_DRINK_SODA_BIG_CHUG_004	Big Chug de Mr. Enigma		Mr Enigma Big Chug		A6056683	fee	52C1A636	ci_category_fee	4		st_convenience_store
+A6222DC2	FEE_COUNTER_FOOD_SWAMPDOG_001	Dogão do pântano		Swamp Dog		A6222DC2	fee	52C1A636	ci_category_fee	4		st_food_drink
+A65CF78F	FEE_CHARGE_VEHICLEMOD_STOCK_SEATS	Banco original		Stock Seats		A65CF78F	fee	52C1A636	ci_category_fee	100		st_mod_shop
+A6BDC9FF	FEE_COUNTER_DRINK_VODKA_ENERGY_001	Sprunk Fuel com vodca		Vodka Sprunk Fuel		A6BDC9FF	fee	52C1A636	ci_category_fee	12		st_food_drink
+A756E774	FEE_CHARGE_BASE_AMBIENT_OBJECTIVE_001						fee	52C1A636	ci_category_fee	1		
+A77F9783	FEE_CHARGE_CHAPTER_002_REDUCTION_001						fee	52C1A636	ci_category_fee	1		
+A7C66B2D	FEE_CHARGE_EBOOST_001						fee	52C1A636	ci_category_fee	10		
+A7E2344B	FEE_CHARGE_CRASHED_PARAGLIDER_001						fee	52C1A636	ci_category_fee	1		
+A820555C	FEE_CHARGE_IE_CRYPTO_NUT_002						fee	52C1A636	ci_category_fee	10000		
+A8DED5B9	FEE_CHARGE_BASE_PARTNER_JEWELRY_001						fee	52C1A636	ci_category_fee	475		
+A939CF60	FEE_CHARGE_RYDEME_TIP_001						fee	52C1A636	ci_category_fee	1		
+A94423B1	FEE_COUNTER_DRINK_SODA_PLASTIC_CUP_002	Bebida de limão		Lemonade		A94423B1	fee	52C1A636	ci_category_fee	2		st_food_drink
+A9CB972C	FEE_CHARGE_BASE_PSYCHIC_001						fee	52C1A636	ci_category_fee	1		
+A9E25598	FEE_CHARGE_BASE_SHOOTING_RANGE_001						fee	52C1A636	ci_category_fee	1		
+AA203560	FEE_COUNTER_DRINK_RUM_COLA_PLASTIC_CUP_001	Rum com eCola		Rum and eCola		AA203560	fee	52C1A636	ci_category_fee	9		st_food_drink
+AA9A3D95	FEE_COUNTER_DRINK_SODA_CAN_002	Refrigerante Sprunk		Sprunk Soda		AA9A3D95	fee	52C1A636	ci_category_fee	2		st_food_drink
+AB867DF1	FEE_DISPENSER_DRINK_SODA_CUP_002	Refrigerante eCola de sorvete		eCola Ice Cream Soda		AB867DF1	fee	52C1A636	ci_category_fee	2		st_convenience_store
+AC261F8D	FEE_CHARGE_BASE_ROGUE_DEPUTY_PERFORMER_001						fee	52C1A636	ci_category_fee	1		
+AE2A825C	FEE_VENDING_DRINK_COFFEE_MID_001	Café		Coffee		AE2A825C	fee	52C1A636	ci_category_fee	5		
+AEA9F8F5	FEE_CHARGE_VEHICLE_RESPRAY_001	Pintar veículo		Respray Vehicle		AEA9F8F5	fee	52C1A636	ci_category_fee	100		
+AF278D96	FEE_CHARGE_VEHICLE_REPAIR_REGISTER_001	Consertar e remover número do chassi		Repair and Remove VIN		AF278D96	fee	52C1A636	ci_category_fee	1		
+AF99A4B8	FEE_COUNTER_FOOD_BREAKFAST_WAFFLE_SANDWICH_001	Sanduíche de waffle de café da manhã		Breakfast Waffle Sandwich		AF99A4B8	fee	52C1A636	ci_category_fee	8		st_food_drink
+B122E98E	FEE_CHARGE_VEHICLEMOD_STOCK_NITROUS_001	Nenhum		None		8B16FF0D	fee	52C1A636	ci_category_fee	100		st_mod_shop,st_mod_shop_bike
+B302BB03	FEE_BUSTED_DYNAMIC						fee	52C1A636	ci_category_fee	1		
+B3307883	FEE_CHARGE_VEHICLEMOD_STOCK_TRIM	Acabamento original		Stock Trim		B3307883	fee	52C1A636	ci_category_fee	100		st_mod_shop,st_mod_shop_bike
+B438459D	FEE_COUNTER_DRINK_SMOOTHIE_001	Vitamina de frutas silvestres		Berry Smoothie		B438459D	fee	52C1A636	ci_category_fee	5		st_food_drink
+B4EE1FBB	FEE_COUNTER_FOOD_CHIPS_QUADS_001	Batatas Quads		Quads Chips		B4EE1FBB	fee	52C1A636	ci_category_fee	3		st_food_drink
+B549DE5D	FEE_COUNTER_DRINK_RUM_MIXER_GLASS_001	Rum com eCola		Rum and eCola		B549DE5D	fee	52C1A636	ci_category_fee	9		st_food_drink
+B5DF3C36	FEE_CHARGE_INVISIBLE_NAKED_MAN_001						fee	52C1A636	ci_category_fee	1		
+B63B38F6	FEE_COUNTER_FOOD_RED_SNAPPER_SANDWICH_001	Sanduíche de cioba-vermelha		Red Snapper Sandwich		B63B38F6	fee	52C1A636	ci_category_fee	16		st_food_drink
+B6422E07	FEE_VENDING_FOOD_CHIPS_BOCADILLOS_001	Salgadinho Bocadillos		Bocadillos Chips		B6422E07	fee	52C1A636	ci_category_fee	3		st_vending_machine
+B6D72077	FEE_VENDING_FOOD_CANDY_BAR_001	Chocolate ao leite Candybox		Candybox Milk Chocolate		B6D72077	fee	52C1A636	ci_category_fee	1		st_vending_machine
+B71C4296	FEE_DISPENSER_DRINK_WATER_BOTTLE_001	Água Rainé		Rainé Water		B71C4296	fee	52C1A636	ci_category_fee	2		st_convenience_store,st_food_drink
+B71DFB36	FEE_DISPENSER_DRINK_BEER_BOTTLE_DREICH_001	Dreich Pilsner		Dreich Pilsner		B71DFB36	fee	52C1A636	ci_category_fee	5		
+B722805D	FEE_COUNTER_DRINK_COFFEE_HIGH_001	Café		Coffee		B722805D	fee	52C1A636	ci_category_fee	8		st_food_drink
+B7E28279	FEE_CHARGE_FARM_MONSTER_MAN_BUY_VAN_OFFER_003					B7E28279	fee	52C1A636	ci_category_fee			
+B85AD916	FEE_COUNTER_DRINK_SODA_CAN_003	Refrigerante Mr. Enigma		Mr Enigma Soda		B85AD916	fee	52C1A636	ci_category_fee	2		st_food_drink
+B8CCDD83	FEE_CHARGE_BASE_FERRY_001					B8CCDD83	fee	52C1A636	ci_category_fee	1		
+B91C1A16	FEE_COUNTER_FOOD_SANDWICH_005	Sanduíche de costela desossada		Boneless Rib Sandwich		B91C1A16	fee	52C1A636	ci_category_fee	8		st_food_drink
+B95F78D2	FEE_COUNTER_DRINK_BEER_BOTTLE_PISSWASSER_001	Pisswasser Pilsner		Pißwasser Pilsner		B95F78D2	fee	52C1A636	ci_category_fee	3		st_food_drink
+B95F93DB	FEE_CHARGE_VEHICLEMOD_STOCK_DOORS						fee	52C1A636	ci_category_fee	80		
+B9696390	FEE_CHARGE_BASE_YARD_SALE_001						fee	52C1A636	ci_category_fee	1		
+B9DA78D0	FEE_CHARGE_IE_CRYPTO_NUT_003						fee	52C1A636	ci_category_fee	20000		
+BC449001	FEE_DISPENSER_DRINK_CAFE_CON_LECHE_001	Café con leche		Café Con Leche		BC449001	fee	52C1A636	ci_category_fee	6		
+BC523D0D	FEE_CHARGE_DELIGHTS_PRIVATE_001						fee	52C1A636	ci_category_fee	40		
+BC7AA395	FEE_CHARGE_VEHICLEMOD_STOCK_PANNIERS		Original		Stock		fee	52C1A636	ci_category_fee	50		st_mod_shop_bike
+BCC97AB7	FEE_DISPENSER_FOOD_SANDWICH_001	Sanduba		Sub Sandwich		BCC97AB7	fee	52C1A636	ci_category_fee	5		st_convenience_store
+BD58BDCD	FEE_COUNTER_DRINK_WINE_GLASS_WHITE_HIGH_001	Montrachet Vézelay		Vézelay Montrachet		BD58BDCD	fee	52C1A636	ci_category_fee	17		st_food_drink
+BD6D5385	FEE_VENDING_DRINK_LATTE_001	Latte		Regular Latte		BD6D5385	fee	52C1A636	ci_category_fee	3		st_vending_machine
+BDC9481A	FEE_CHARGE_VEHICLEMOD_STOCK_ENGINE	Motor original		Stock Engine		BDC9481A	fee	52C1A636	ci_category_fee	200		st_mod_shop,st_mod_shop_bike
+BDCF6458	FEE_COUNTER_FOOD_PLANTBASED_BURGER_001	Hambúrguer vegano		Vegan Burger		BDCF6458	fee	52C1A636	ci_category_fee	12		st_food_drink
+BE016FFA	FEE_COUNTER_FOOD_BAGEL_BLT_001	Bagel BLT		BLT Bagel		BE016FFA	fee	52C1A636	ci_category_fee	8		st_food_drink
+BE23CEA5	FEE_CHARGE_VEHICLEMOD_STOCK_WINDOWS	Janela original		Stock Windows		BE23CEA5	fee	52C1A636	ci_category_fee	50		st_mod_shop
+BE2C9C95	FEE_CHARGE_MOVING_FURNITURE_001						fee	52C1A636	ci_category_fee	30		
+BE80E15B	FEE_CHARGE_BASE_SINKHOLE_DONATION_001						fee	52C1A636	ci_category_fee	1		
+BE8F2345	FEE_DISPENSER_DRINK_SLUSHIE_CUP_MRENIGMA_001	Sub Zero Mr. Enigma		Mr Enigma Sub Zero		BE8F2345	fee	52C1A636	ci_category_fee	5		st_convenience_store
+BF11C481	FEE_COUNTER_DRINK_MILKSHAKE_PEEWEES_001	Milkshake		Milkshake		BF11C481	fee	52C1A636	ci_category_fee	4		st_food_drink
+BF4FD752	FEE_DISPENSER_FOOD_FRUIT_STRAWBERRY_001	Morango		Strawberry		BF4FD752	fee	52C1A636	ci_category_fee	1		
+BF5AF20F	FEE_DISPENSER_FOOD_ENERGY_BAR_002	Barra de proteína Throb		Throb Protein Bar		BF5AF20F	fee	52C1A636	ci_category_fee	3		st_convenience_store
+BF90DB24	FEE_COUNTER_DRINK_DAIQUIRI_001	Daiquiri		Daiquiri		BF90DB24	fee	52C1A636	ci_category_fee	11		st_food_drink
+C0333875	FEE_COUNTER_DRINK_WINE_WHITE_PLASTIC_CUP_001	Vinho branco		White Wine		C0333875	fee	52C1A636	ci_category_fee	8		st_food_drink
+C0381474	FEE_CHARGE_VEHICLE_TUNEUP_001	Consertar		Repair		C0381474	fee	52C1A636	ci_category_fee	1		
+C06CA316	FEE_COUNTER_DRINK_WINE_GLASS_WHITE_MID_001	Chardonnay Valley Bike		Valley Bike Chardonnay		C06CA316	fee	52C1A636	ci_category_fee	10		st_food_drink
+C0A2E2AB	FEE_COUNTER_DRINK_MILKSHAKE_CHOCOLATE_001	Shake de chocolate		Chocolate Shake		C0A2E2AB	fee	52C1A636	ci_category_fee	5		st_food_drink
+C3B52E66	FEE_DISPENSER_DRINK_SODA_CUP_007	Refrigerante Sprunk Light		Sprunk Light Soda		C3B52E66	fee	52C1A636	ci_category_fee	2		st_convenience_store
+C3C44FE5	FEE_CHARGE_UPSET_SHOPPER_INTERACTION_001	Interação com cliente		Shopper Interaction		C3C44FE5	fee	52C1A636	ci_category_fee	17		
+C46DA14F	FEE_MEAL_FOOD_PIZZA_ROOM_SERVICE_001	Pizzas margueritas e Rum Runners		Margherita Pizzas & Rum Runners		C46DA14F	fee	52C1A636	ci_category_fee	59		st_food_drink
+C4D28DE0	FEE_CHARGE_IE_ATV_SPEEDERS_STUNT_002						fee	52C1A636	ci_category_fee	50		
+C56E5B95	FEE_DISPENSER_DRINK_SODA_CAN_ECOLA_LITE_001	Refrigerante eCola Lite		eCola Lite Soda		C56E5B95	fee	52C1A636	ci_category_fee	2		st_convenience_store
+C592A013	FEE_COUNTER_FOOD_HOTDOG_001	Cachorro-quente		Hot Dog		C592A013	fee	52C1A636	ci_category_fee	4		st_food_drink
+C64BF4EE	FEE_COUNTER_DRINK_SLUSHIE_GLASS_001	Daiquiri frozen de banana		Frozen Banana Daiquiri		C64BF4EE	fee	52C1A636	ci_category_fee	11		st_food_drink
+C791951B	FEE_CHARGE_GAS_001	Reabastecer		Refuel		C791951B	fee	52C1A636	ci_category_fee	1		
+C793DFAE	FEE_COUNTER_DRINK_JUICE_HEART_SOLE_001	Suco corpo e palma		Heart & Sole Juice		C793DFAE	fee	52C1A636	ci_category_fee	5		st_food_drink
+C7C2B28F	FEE_CHARGE_BASE_SPIRIT_PREACHER_001						fee	52C1A636	ci_category_fee	1		
+C8C5B969	FEE_COUNTER_FOOD_SANDWICH_004	Sanduíche de rabo de jacaré ao barbecue		BBQ Gator Tail Sandwich		C8C5B969	fee	52C1A636	ci_category_fee	8		st_food_drink
+C93A2EE0	FEE_COUNTER_DRINK_SODA_CAN_ECOLA_LITE_001	Refrigerante eCola Lite		eCola Lite Soda		C93A2EE0	fee	52C1A636	ci_category_fee	2		st_food_drink
+C9DABB95	FEE_DISPENSER_DRINK_BEER_CAN_PATRIOT_001	Lata de Patriot		Patriot Beer Can		C9DABB95	fee	52C1A636	ci_category_fee	5		st_convenience_store
+CA85179B	FEE_VENDING_CIGARS_001	Charutos Macizo		Macizo Cigars		CA85179B	fee	52C1A636	ci_category_fee	15		st_vending_machine
+CAF87697	FEE_CHARGE_SCOOTERBROS_MID						fee	52C1A636	ci_category_fee	150		
+CBD4DA26	FEE_CHARGE_VEHICLEMOD_STOCK_BONNET	Capô original		Stock Hood		CBD4DA26	fee	52C1A636	ci_category_fee	200		st_mod_shop
+CCB0AC15	FEE_CHARGE_FARM_MONSTER_MAN_BUY_VAN_OFFER_002					CCB0AC15	fee	52C1A636	ci_category_fee	3000		
+CCB4EFEE	FEE_COUNTER_DRINK_SODA_CUP_002	Refrigerante eCola de sorvete		eCola Ice Cream Soda		CCB4EFEE	fee	52C1A636	ci_category_fee	3		
+CD2C02F4	FEE_COUNTER_DRINK_SODA_BIG_CHUG_001	Big Chug de eCola		eCola Big Chug		CD2C02F4	fee	52C1A636	ci_category_fee	4		
+CE64984F	FEE_COUNTER_FOOD_CHICKEN_WAFFLE_SANDWICH_001	Sanduíche de waffle de frango		Chicken Waffle Sandwich		CE64984F	fee	52C1A636	ci_category_fee	8		st_food_drink
+CEABBA1B	FEE_COUNTER_DRINK_ICED_LATTE_001	Latte gelado		Iced Latte		CEABBA1B	fee	52C1A636	ci_category_fee	6		st_food_drink
+CF150003	FEE_COUNTER_DRINK_WHISKEY_GLASS_001	Uísque		Whiskey		CF150003	fee	52C1A636	ci_category_fee	10		
+CFC9952A	FEE_COUNTER_DRINK_MILKSHAKE_PINA_COLADA_001	Piña Colada		Piña Colada		CFC9952A	fee	52C1A636	ci_category_fee	14		st_food_drink
+D0EC5A47	FEE_CHARGE_SCOOTERBROS_HIGH						fee	52C1A636	ci_category_fee	500		
+D123A7B0	FEE_DISPENSER_DRINK_BEER_CAN_LOGGER_001	Lata de Logger		Logger Beer Can		D123A7B0	fee	52C1A636	ci_category_fee	5		st_convenience_store
+D14F014F	FEE_COUNTER_FOOD_CHEESEBURGER_001	Cheeseburguer		Cheeseburger		D14F014F	fee	52C1A636	ci_category_fee	11		st_food_drink
+D1AF50E3	FEE_DISPENSER_FOOD_CHIPS_PHATCHIPS_001	Phat Chips		Phat Chips		D1AF50E3	fee	52C1A636	ci_category_fee	3		
+D3983B19	FEE_COUNTER_FOOD_BURGER_MEAL_BURGERSHOT_001	Combo de cheeseburguer duplo		Double Cheeseburger Meal		D3983B19	fee	52C1A636	ci_category_fee	12		
+D399E63C	FEE_DISPENSER_DRINK_BEER_BOTTLE_STRONZO_001	Cerveja Stronzo		Stronzo Beer		D399E63C	fee	52C1A636	ci_category_fee	6		
+D39A2562	FEE_COUNTER_DRINK_CHAMPAGNE_GLASS_VERY_HIGH_001	Champanhe Kunzite		Kunzite Champagne		D39A2562	fee	52C1A636	ci_category_fee	30		st_food_drink
+D44AB7A7	FEE_CHARGE_RACE_RENTAL_RATING_900						fee	52C1A636	ci_category_fee	500		
+D51DD931	FEE_COUNTER_FOOD_BREAKFAST_MUFFIN_001	Muffin de café da manhã		Breakfast Muffin		D51DD931	fee	52C1A636	ci_category_fee	5		st_food_drink
+D52E7E79	FEE_COUNTER_DRINK_SODA_CAN_MR_ENIGMA_LIGHT_001	Refrigerante Mr. Enigma diet		Mr Enigma Diet Soda		D52E7E79	fee	52C1A636	ci_category_fee	2		st_food_drink
+D5386869	FEE_DISPENSER_DRINK_WINE_BOTTLE_RED_LOW_001	Tinto: Crimson Harlot		Red: Crimson Harlot		D5386869	fee	52C1A636	ci_category_fee	15		
+D56562A8	FEE_COUNTER_DRINK_CAFE_CON_LECHE_001	Café con leche		Café Con Leche		D56562A8	fee	52C1A636	ci_category_fee	6		st_food_drink
+D5D022E7	FEE_COUNTER_DRINK_TEQUILA_SUNRISE_001	Tequila Sunrise		Tequila Sunrise		D5D022E7	fee	52C1A636	ci_category_fee	12		st_food_drink
+D6084C6C	FEE_CHARGE_VEHICLEMOD_STOCK_PLATE_POSITION	Original		Stock		3D873BC6	fee	52C1A636	ci_category_fee	50		st_mod_shop_bike
+D6C1E1F1	FEE_COUNTER_FOOD_BREAKFAST_WAFFLE_COFFEE_001	Waffle de café da manhã e café		Breakfast Waffle and Coffee		D6C1E1F1	fee	52C1A636	ci_category_fee	10		
+D7630774	FEE_CHARGE_VEHICLEMOD_STOCK_MUDGUARD		Para-lama original		Stock Mudguard		fee	52C1A636	ci_category_fee	50		st_mod_shop_bike
+D772345F	FEE_CHARGE_DELIGHTS_TIP_001						fee	52C1A636	ci_category_fee	5		
+D8F22377	FEE_DISPENSER_DRINK_BEER_BOTTLE_STEAMBOAT_001	Cerveja Steamboat		Steamboat Beer		D8F22377	fee	52C1A636	ci_category_fee	4		
+D93EB53F	FEE_CHARGE_FERRY_001	Balsa		Ferry		D93EB53F	fee	52C1A636	ci_category_fee	50		
+DBD9DB1F	FEE_DISPENSER_DRINK_BEER_BOTTLE_PISSWASSER_001	Pisswasser Pilsner		Pißwasser Pilsner		DBD9DB1F	fee	52C1A636	ci_category_fee	3		
+DC3EB55B	FEE_CHARGE_BASE_RYDEME_SERVICE_001						fee	52C1A636	ci_category_fee	1		
+DCA20F76	FEE_VENDING_DRINK_CAPPUCCINO_001	Cappuccino		Cappuccino		DCA20F76	fee	52C1A636	ci_category_fee	3		
+DD932259	FEE_VENDING_DRINK_ENERGY_DRINK_001	Refrigerante Sprunk Fuel		Sprunk Fuel Soda		DD932259	fee	52C1A636	ci_category_fee	4		st_vending_machine
+DE112231	FEE_COUNTER_DRINK_RUMRUNNER_001	Rum Runner		Rum Runner		DE112231	fee	52C1A636	ci_category_fee	14		st_food_drink
+DE31541F	FEE_CHARGE_BUSTED_FINE_001	Flagrante		Busted		DE31541F	fee	52C1A636	ci_category_fee	250		
+DF49AD05	FEE_DISPENSER_DRINK_WINE_BOTTLE_WHITE_MID_001						fee	52C1A636	ci_category_fee	14		
+DF981C54	FEE_COUNTER_DRINK_SMOOTHIE_003	Vitamina Blitz verde		Blitz Green Smoothie		DF981C54	fee	52C1A636	ci_category_fee			
+DFD0351D	FEE_COUNTER_FOOD_LEGENDARY_CHICKEN_SANDWICH_001	Sanduíche Frango Ligeiro		Elusive Chicken Sandwich		DFD0351D	fee	52C1A636	ci_category_fee	12		st_food_drink
+DFF64A81	FEE_CHARGE_BASE_BRIBE_SYNTHETICS_LAB_001						fee	52C1A636	ci_category_fee	1		
+E05B994B	FEE_VENDING_DRINK_BOTTLE_PROTEIN_SHAKE_001	Shake de proteína		Protein Shake		E05B994B	fee	52C1A636	ci_category_fee	8		st_vending_machine
+E06044FB	FEE_CHARGE_IE_ATV_SPEEDERS_STUNT_004						fee	52C1A636	ci_category_fee	500		
+E1AD7349	FEE_COUNTER_FOOD_REVERSE_CHICKEN_SANDWICH_001	Sanduíche invertido de frango		Reverse Chicken Sandwich		E1AD7349	fee	52C1A636	ci_category_fee	10		st_food_drink
+E2066C90	FEE_COUNTER_DRINK_BEER_BOTTLE_DIGNITY_001	Dignity Lager		Dignity Lager		E2066C90	fee	52C1A636	ci_category_fee	5		st_food_drink
+E2115A20	FEE_CHARGE_VEHICLE_RECOVERY_SHOP_001	Recuperar		Recover		E2115A20	fee	52C1A636	ci_category_fee	1		
+E23C6012	FEE_COUNTER_DRINK_SODA_PEEWEES_001	Refrigerante		Soda		E23C6012	fee	52C1A636	ci_category_fee	3		st_food_drink
+E259D30D	FEE_INSTANT_INJECT_SPECIAL_DRUG_001	Droga experimental		Experimental Drug		E259D30D	fee	52C1A636	ci_category_fee			
+E27BB947	FEE_CHARGE_VEHICLEMOD_STOCK_SUMPGUARD		Protetor de cárter original		Stock Sump Guard		fee	52C1A636	ci_category_fee	50		st_mod_shop_bike
+E2E7E749	FEE_BANK_PAYMENT_SELINA_NO_DRUNK_PASSENGER						fee	52C1A636	ci_category_fee	1		
+E390D3F5	FEE_COUNTER_DRINK_MARGARITA_001	Margarita		Margarita		E390D3F5	fee	52C1A636	ci_category_fee	12		st_food_drink
+E3993CA6	FEE_COUNTER_DRINK_BOTTLE_PROTEIN_SHAKE_001	Shake de proteína		Protein Shake		E3993CA6	fee	52C1A636	ci_category_fee	6		st_food_drink
+E459FA26	FEE_CHARGE_COOLANT_001	Arrefecedor		Coolant		E459FA26	fee	52C1A636	ci_category_fee	15		
+E471C8D0	FEE_CHARGE_SCOOTERBROS_SUPER						fee	52C1A636	ci_category_fee	1000		
+E541C5C4	FEE_CHARGE_VEHICLE_RECOVERY_TOW_FOLLOW_001	Solicitar guincho e seguir		Request Tow and Follow		E541C5C4	fee	52C1A636	ci_category_fee	100		
+E66A67E8	FEE_COUNTER_DRINK_GIN_TONIC_001	Gim-tônica		Gin and Tonic		E66A67E8	fee	52C1A636	ci_category_fee	10		st_food_drink
+E67473E4	FEE_DISPENSER_DRINK_SODA_CUP_006	Refrigerante Sprunk		Sprunk Soda		E67473E4	fee	52C1A636	ci_category_fee	2		st_convenience_store
+E7429709	FEE_DISPENSER_DRINK_BEER_PACK_003	Caixa de cerveja Logger com 6		Logger Beer 6-Pack		E7429709	fee	52C1A636	ci_category_fee	17		st_convenience_store
+E77E6A8C	FEE_COUNTER_DRINK_LONG_ISLAND_ICED_TEA_BLUE_001	Key Lento Iced Tea		Key Lento Iced Tea		E77E6A8C	fee	52C1A636	ci_category_fee	18		st_food_drink
+E79814EF	FEE_CHARGE_BASE_TAXI_SERVICE_001						fee	52C1A636	ci_category_fee	1		
+E92E30F3	FEE_COUNTER_DRINK_COFFEE_MID_001	Café		Coffee		E92E30F3	fee	52C1A636	ci_category_fee	5		st_food_drink
+E99A16D2	FEE_CHARGE_RACE_HUB_BRONZE_LOW						fee	52C1A636	ci_category_fee	150		
+E9D8676C	FEE_DISPENSER_MISSION_TASK_GROCERY_WINE					E9D8676C	fee	52C1A636	ci_category_fee	12		
+EA3D1BF4	FEE_DISPENSER_DRINK_SODA_PACK_001	Pacote de eCola		eCola Multipack		EA3D1BF4	fee	52C1A636	ci_category_fee	5		
+EA94B33A	FEE_DISPENSER_FOOD_DONUT_001	Donut glaceado		Glazed Donut		EA94B33A	fee	52C1A636	ci_category_fee	3		st_convenience_store
+EAC45EFA	FEE_CHARGE_GOLF_9_HOLES	9 buracos		9 Holes		EAC45EFA	fee	52C1A636	ci_category_fee	10		
+EAE43737	FEE_DISPENSER_MISSION_TASK_GROCERY_MASKS					EAE43737	fee	52C1A636	ci_category_fee	8		
+EB9BFDE4	FEE_CHARGE_TATTOO_REMOVE_001	Remover		Remove		EB9BFDE4	fee	52C1A636	ci_category_fee	250		
+EC650CCF	FEE_CHARGE_BASE_CONSUMABLE_MENU_001						fee	52C1A636	ci_category_fee	1		
+EC791F72	FEE_CHARGE_CAR_WASH_001	Lava-rápido		Car Wash		EC791F72	fee	52C1A636	ci_category_fee	10		
+EC82E09C	FEE_CHARGE_VEHICLEMOD_STOCK_SPOILER		Original		Stock		fee	52C1A636	ci_category_fee	50		st_mod_shop
+ED5C756F	FEE_CHARGE_TOLLBOOTH_001	Pedágio		Toll Charge		ED5C756F	fee	52C1A636	ci_category_fee	1		
+ED869C68	FEE_COUNTER_DRINK_MIMOSA_001	Mimosa		Mimosa		ED869C68	fee	52C1A636	ci_category_fee	10		st_food_drink
+ED92E987	FEE_DISPENSER_MISSION_TASK_GROCERY_PIZZA					ED92E987	fee	52C1A636	ci_category_fee	10		
+ED97D4EA	FEE_DISPENSER_DRINK_WINE_BOTTLE_RED_HIGH_001						fee	52C1A636	ci_category_fee	15		
+EE1EEA37	FEE_MEAL_FOOD_VEGAN_BALL_001	Combo Big Ball vegano		Vegan Big Ball Meal		EE1EEA37	fee	52C1A636	ci_category_fee	11		st_food_drink
+EEA9F595	FEE_CHARGE_QUICK_QUESTION_ADVICE						fee	52C1A636	ci_category_fee	1		
+EED3DA63	FEE_CHARGE_VEHICLEMOD_STOCK_SPEED	Velocidade padrão		Default Speed		EED3DA63	fee	52C1A636	ci_category_fee	60		st_mod_shop
+EF03C121	FEE_CHARGE_SCOOTERBROS_IMPOUNDED_001						fee	52C1A636	ci_category_fee	450		
+EF59988D	FEE_DISPENSER_FOOD_JERKY_KOSHER_HUNTER_001					EF59988D	fee	52C1A636	ci_category_fee			
+F0218820	FEE_COUNTER_FOOD_SANDWICH_001	Sanduba		Sub Sandwich		F0218820	fee	52C1A636	ci_category_fee	5		st_food_drink
+F05CE584	FEE_CHARGE_RACE_RENTAL_RATING_600						fee	52C1A636	ci_category_fee	250		
+F0B0863F	FEE_COUNTER_FOOD_VEGAN_BIG_BALL_MARBLES_001	Big Ball vegano		Vegan Big Ball		F0B0863F	fee	52C1A636	ci_category_fee	8		st_food_drink
+F0F9DC27	FEE_CHARGE_VEHICLEMOD_STOCK_UNDERGLOW					F0F9DC27	fee	52C1A636	ci_category_fee	50		st_mod_shop
+F1550B81	FEE_CHARGE_GOLF_18_HOLES	18 buracos		18 Holes		F1550B81	fee	52C1A636	ci_category_fee	15		
+F1674CE8	FEE_CHARGE_SEASHARK_001	Locadora Seashark		Seashark Rental		F1674CE8	fee	52C1A636	ci_category_fee	100		
+F1E20B0F	FEE_MEAL_FOOD_CLUCKLESS_WONDER_001	Combo Maravilha Desfrangada		Cluckless Wonder Meal		F1E20B0F	fee	52C1A636	ci_category_fee	13		st_food_drink
+F1F30F1F	FEE_COUNTER_DRINK_SCOTCH_WHISKY_001	Uísque escocês com gelo		Scotch on the Rocks		F1F30F1F	fee	52C1A636	ci_category_fee	12		st_food_drink
+F27B3598	FEE_DISPENSER_DRINK_BEER_BOTTLE_PRIDEBREW_001	Pride Brew		Pride Brew		F27B3598	fee	52C1A636	ci_category_fee	5		
+F309C73B	FEE_DISPENSER_DRINK_SMOOTHIE_003	Vitamina Blitz verde		Blitz Green Smoothie		F309C73B	fee	52C1A636	ci_category_fee	5		st_convenience_store,st_food_drink
+F3E54EC0	FEE_DISPENSER_DRINK_WINE_BOTTLE_WHITE_HIGH_001						fee	52C1A636	ci_category_fee	12		
+F3FA6F5C	FEE_COUNTER_DRINK_MAI_TAI_001	Mai Tai		Mai Tai		F3FA6F5C	fee	52C1A636	ci_category_fee	10		
+F40AE860	FEE_COUNTER_DRINK_COFFEE_CAFECITO_001	Cafecito		Cafecito		F40AE860	fee	52C1A636	ci_category_fee	4		st_food_drink
+F488EA4B	FEE_DISPENSER_FOOD_CHIPS_MAIZEBALLS_001	Maize Balls		Maize Balls		F488EA4B	fee	52C1A636	ci_category_fee	3		
+F4EBD0A0	FEE_COUNTER_DRINK_WINE_BOTTLE_ROSE_HIGH_001						fee	52C1A636	ci_category_fee	15		
+F4ED6E15	FEE_CHARGE_IE_ATV_SPEEDERS_STUNT_001						fee	52C1A636	ci_category_fee	25		
+F57C9388	FEE_CHARGE_GOLF_18_HOLES_PARTNER	18 buracos com parceiro		18 Holes with Partner		F57C9388	fee	52C1A636	ci_category_fee	25		
+F5D15DCB	FEE_DISPENSER_DRINK_WINE_BOTTLE_RED_MID_001						fee	52C1A636	ci_category_fee	13		
+F650B39E	FEE_CHARGE_VEHICLEMOD_STOCK_SKIRT		Original		Stock		fee	52C1A636	ci_category_fee	100		st_mod_shop
+F6E59476	FEE_CHARGE_VEHICLEMOD_STOCK_SEATS_BIKE	Banco original		Stock Seat		F6E59476	fee	52C1A636	ci_category_fee	100		st_mod_shop_bike
+F76D968C	FEE_COUNTER_DRINK_TEA_ICED_001	Chá gelado		Iced Tea		F76D968C	fee	52C1A636	ci_category_fee	3		st_food_drink
+F7A4B231	FEE_COUNTER_FOOD_TACOS_CLASSICO_001	Taco Classico		Taco Classico		F7A4B231	fee	52C1A636	ci_category_fee	9		st_food_drink
+F7DDF4DA	FEE_CHARGE_TIP_WAITSTAFF	Dar gorjeta		Tip		5A6CE90F	fee	52C1A636	ci_category_fee	10		
+F7FFC993	FEE_COUNTER_FOOD_CUBAN_SANDWICH_001	Sanduíche cubano		Cuban Sandwich		F7FFC993	fee	52C1A636	ci_category_fee	15		st_food_drink
+F8E1D2AC	FEE_DISPENSER_DRINK_VODKA_BOTTLE_001	Vodca		Vodka		F8E1D2AC	fee	52C1A636	ci_category_fee	13		
+F99D471F	FEE_CHARGE_BASE_BRIBE_MECHANIC_WORKER_001						fee	52C1A636	ci_category_fee	1		
+F9F68569	FEE_COUNTER_DRINK_WHISKEY_SHOT_002	Dose de Uísque Bullet		Whiskey Bullet Shot		F9F68569	fee	52C1A636	ci_category_fee	6		st_food_drink
+FAB258C9	FEE_CHARGE_VEHICLEMOD_STOCK_ANGLE	Ângulo padrão		Default Angle		FAB258C9	fee	52C1A636	ci_category_fee	90		st_mod_shop
+FB948CC3	FEE_CHARGE_RENT_MOTEL_001					149C7A36	fee	52C1A636	ci_category_fee	900		
+FC4A19D5	FEE_COUNTER_FOOD_BURGER_BURGERSHOT_001	Cheeseburguer duplo		Double Cheeseburger		FC4A19D5	fee	52C1A636	ci_category_fee	8		st_food_drink
+FD164922	FEE_DISPENSER_UTILITY_CIGAR_ILLEGAL_001					FD164922	fee	52C1A636	ci_category_fee			
+FE2D0178	FEE_CHARGE_IE_CRYPTO_NUT_001						fee	52C1A636	ci_category_fee	5000		
+FE4D1730	FEE_DISPENSER_FOOD_ICE_POP_001	Picolé		Popsicle		FE4D1730	fee	52C1A636	ci_category_fee	3		
+FE5B0ED2	FEE_CHARGE_VEHICLEMOD_STOCK_HEADLIGHTS	Farol original		Stock Headlights		FE5B0ED2	fee	52C1A636	ci_category_fee	50		st_mod_shop,st_mod_shop_bike
+FE6857EC	FEE_CHARGE_VEHICLEMOD_RESTORE_ENGINE	Restaurar motor		Restore Engine		FE6857EC	fee	52C1A636	ci_category_fee	200		
+FF2E2530	FEE_MEAL_PEEWEES_SCUFFLE_MISSION_001					FF2E2530	fee	52C1A636	ci_category_fee	32		
+FFE9913A	FEE_CHARGE_BASE_JUKEBOX_001						fee	52C1A636	ci_category_fee	1		

@@ -1,20 +1,132 @@
-list	item	text
-00000002+20	01B42DD9	Kozlov Hind
-00000002+20	13A8DC79	Fortune & Son Laird 350
-00000002+20	298D4E30	Duke 556
-00000002+20	362C337E	Girardi ES9
-00000002+20	5595784F	Desarmado
-00000002+20	5694B416	Wortham W-22
-00000002+20	5875B5DC	Klose K17
-00000002+20	5DD5E66D	Kozlov KZ-59
-00000002+20	5EA6E528	BZI Vatra
-00000002+20	63701876	Duke 1922
-00000002+20	6B992EEE	Faca de caça
-00000002+20	A17B7528	Faca de sobrevivência
-00000002+20	B0942FB7	Hawk & Little .38
-00000002+20	BB98E9A9	Canivete
-00000002+20	CCCA787D	Vara de pesca
-00000002+20	E685E32F	Hawk & Little Mediator
-00000002+20	EDDA1BF8	Vom Feuer VF5C
-00000002+20	F238661C	Fortune & Son Moreland 850
-00000002+20	F6A49C8C	Shrewsbury Hobo
+hash	item	name_pt	variant_pt	name_en	variant_en	name_label	group	category_hash	category	buy_price	sell_price	shop_types
+01B42DD9	WEAPONSPEC_AUTORIFLE_ASSAULT_SHORT	Kozlov Hind		Kozlov Hind		01B42DD9	weapon	E4524324	ci_category_weapon_autorifle_assault_short	1700		E7D23526,st_ammunation
+0208AC5F	WEAPONSPEC_SPORTS_GOLF_DRIVER_DEFAULT	Taco de golfe		Golf Club		0208AC5F	weapon	5C94FFA2	ci_category_weapon_sports	150		
+027DF103	WEAPONSPEC_MELEE_SLEDGEHAMMER_01A	Marreta		Sledgehammer		027DF103	weapon	92C1AB18	ci_category_melee			
+117C38E9	WEAPONSPEC_DEER_DEFAULT						weapon	A1A9D0B9				
+13A8DC79	WEAPONSPEC_SNIPER_COUNTRY_DEFAULT	Fortune & Son Laird 350		Fortune & Son Laird 350		13A8DC79	weapon	D0E620AC	ci_category_weapon_sniper_country	950		E7D23526,st_ammunation,st_gun_pawn_shop
+1CDD313E	WEAPONSPEC_AUTORIFLE_BULLPUP_DEFAULT	Hillinger Heathen		Hillinger Heathen		1CDD313E	weapon	17B92B80	ci_category_weapon_autorifle_bullpup	2450		E7D23526,st_ammunation
+1D1EABBB	WEAPONSPEC_SPORTS_GOLF_PUTTER_DEFAULT	Taco de golfe		Golf Club		1D1EABBB	weapon	5C94FFA2	ci_category_weapon_sports	150		
+1F1A340C	WEAPONSPEC_MELEE_KNIFE_FILLET	Faca de filetar		Fillet Knife		1F1A340C	weapon	5454499A	ci_category_melee_knife			
+1FEF3CBD	WEAPONSPEC_LAUNCHED_RPG_DEFAULT	Hauners H-AT		Hauners H-AT		1FEF3CBD	weapon	29B5A111	ci_category_weapon_launched_rpg	16000		E7D23526,st_ammunation
+218CBD7D	WEAPONSPEC_SHOTGUN_SEMIAUTO_SHORT	Girardi Verro		Girardi Verro		218CBD7D	weapon	1D1D106C	ci_category_weapon_shotgun_semiauto_short	2700		E7D23526,st_ammunation
+241C85A2	WEAPONSPEC_SMG_MICRO_DEFAULT	Wortham W-10		Wortham W-10		241C85A2	weapon	20037B9A	ci_category_weapon_smg_micro	825		E7D23526,st_ammunation,st_gun_pawn_shop
+25DCBACC	WEAPONSPEC_MELEE_POOLCUE_DEFAULT	Taco de sinuca		Pool Cue		25DCBACC	weapon	B2A06C9E	ci_category_weapon_melee_poolcue_default	50		
+25EAE03C	WEAPONSPEC_THROWN_BOMB_DEFAULT	Bomba adesiva		Sticky Bomb		25EAE03C	weapon	D905CE1C	ci_category_weapon_thrown	185		E7D23526
+298D4E30	WEAPONSPEC_AUTORIFLE_CARBINE_DEFAULT	Duke 556		Duke 556		298D4E30	weapon	241395B3	ci_category_weapon_autorifle_carbine	1450		E7D23526,st_ammunation
+29E48687	WEAPONSPEC_MELEE_BAT_DEFAULT	Taco de beisebol		Baseball Bat		29E48687	weapon	5DF4331C	ci_category_weapon_melee_bat_default	50		E7D23526
+29EB8AE0	WEAPONSPEC_PISTOL_FIFTYCAL_DEFAULT	Fairview Kalinga .50		Fairview Kalinga .50		29EB8AE0	weapon	4BC6B624	ci_category_weapon_pistol_fiftycal	3100		E7D23526,st_ammunation
+2ADA4BA0	WEAPONSPEC_MELEE_WRENCH_01B	Chave de grifo		Pipe Wrench		2ADA4BA0	weapon	92C1AB18	ci_category_melee			
+2B14D923	WEAPONSPEC_SPORTS_GOLF_IRON_DEFAULT	Taco de golfe		Golf Club		2B14D923	weapon	5C94FFA2	ci_category_weapon_sports	150		
+2E40179C	WEAPONSPEC_SHOTGUN_SEMIAUTO_DEFAULT	Girardi AZ1200		Girardi AZ1200		2E40179C	weapon	1D8164DB	ci_category_weapon_shotgun_semiauto	2300		E7D23526,st_ammunation
+2EDAFB4B	WEAPONSPEC_MELEE_PIPE_01A	Cano		Pipe		2EDAFB4B	weapon	92C1AB18	ci_category_melee			
+2F824957	WEAPONSPEC_SNIPER_SERVICE_DEFAULT	Fairview FF-SR		Fairview FF-SR		2F824957	weapon	3F67D387	ci_category_weapon_sniper_service	2950		E7D23526,st_ammunation
+300AEA9F	WEAPONSPEC_SPORTS_AMERICAN_FOOTBALL_DEFAULT	Bola de futebol americano		Football		300AEA9F	weapon	5C94FFA2	ci_category_weapon_sports	15		
+304358ED	WEAPONSPEC_MELEE_BATON_DEFAULT	Bastão		Baton		304358ED	weapon	40169EC8	ci_category_weapon_melee_baton	160		E7D23526,st_ammunation
+362C337E	WEAPONSPEC_PISTOL_MILITARY_DEFAULT	Girardi ES9		Girardi ES9		362C337E	weapon	BDA7B17D	ci_category_weapon_pistol_military	700		E7D23526,st_ammunation
+36570765	WEAPONSPEC_WOLF_DEFAULT						weapon	A1A9D0B9				
+3A7F4DE1	WEAPONSPEC_SHOTGUN_SBS_DEFAULT	Shrewsbury Drifter		Shrewsbury Drifter		3A7F4DE1	weapon	399A5DD7	ci_category_weapon_shotgun_sbs	1150		E7D23526,st_ammunation
+3B209582	WEAPONSPEC_SMG_TACTICAL_DEFAULT	Deever Tech DSG		Deever Tech DSG		3B209582	weapon	E8AF9F1A	ci_category_weapon_smg_tactical	1350		E7D23526,st_ammunation
+3BB4EDF6	WEAPONSPEC_MELEE_HAMMERLADY_01	Martelo de unha		Claw Hammer		3BB4EDF6	weapon	92C1AB18	ci_category_melee			
+3DB03763	WEAPONSPEC_SNIPER_HUNTER_DEFAULT	Shrewsbury SM-69		Shrewsbury SM-69		3DB03763	weapon	5C0E2A5A	ci_category_weapon_sniper_hunter	1850		E7D23526,st_ammunation
+3DEF9F33	WEAPONSPEC_MELEE_KNIFE_SWITCHBLADE	Stiletto		Switchblade		3DEF9F33	weapon	7AB27EDC	ci_category_weapon_melee_knife_switchblade	290		E7D23526,st_ammunation
+40C2BFB8	WEAPONSPEC_REVOLVER_COMPACT_DEFAULT	Wortham WCR1		Wortham WCR1		40C2BFB8	weapon	2C9C136B	ci_category_weapon_revolver_compact	600		E7D23526,st_ammunation,st_gun_pawn_shop
+42A2194A	WEAPONSPEC_SMG_COMBATPDW_DEFAULT	Schlamm DW-9		Schlamm DW-9		42A2194A	weapon	AD0EEA6A	ci_category_weapon_smg_combatpdw	1750		E7D23526,st_ammunation
+44B3E022	WEAPONSPEC_MELEE_SPADE_01A	Pá de corte		Spade		44B3E022	weapon	92C1AB18	ci_category_melee			
+48281305	WEAPONSPEC_SPORTS_FLYING_DISC_DEFAULT	Disco Wheee		Wheee Disc		48281305	weapon	5C94FFA2	ci_category_weapon_sports	25		
+4969611C	WEAPONSPEC_MELEE_KNIFE_COMBAT	Faca de combate		Combat Knife		4969611C	weapon	DAF0A9BC	ci_category_weapon_melee_knife_combat	285		E7D23526,st_ammunation
+49D27B05	WEAPONSPEC_ANIMAL_DEFAULT						weapon	A1A9D0B9				
+517AB3F0	WEAPONSPEC_THROWN_MOLOTOV_DEFAULT	Coquetel molotov		Molotov		517AB3F0	weapon	D905CE1C	ci_category_weapon_thrown	75		E7D23526
+51F46B13	WEAPONSPEC_SNAPPING_TURTLE_DEFAULT						weapon	A1A9D0B9				
+535741A4	WEAPONSPEC_MELEE_SPANNER_04B	Chave inglesa		Wrench		535741A4	weapon	92C1AB18	ci_category_melee			
+5595784F	WEAPONSPEC_UNARMED_DEFAULT	Desarmado		Unarmed		5595784F	weapon	A1A9D0B9		1		
+5694B416	WEAPONSPEC_TACRIFLE_SPORTING_DEFAULT	Wortham W-22		Wortham W-22		5694B416	weapon	9F1CDF22	ci_category_weapon_tacrifle_sporting	1100		E7D23526,st_ammunation,st_gun_pawn_shop
+573FE73A	WEAPONSPEC_MELEE_HAMMER_03A	Martelo de unha		Claw Hammer		573FE73A	weapon	CE19D5F3	ci_category_melee_hammer	25		
+57DF654F	WEAPONSPEC_MELEE_SHOVEL_02A	Pá		Shovel		FB1F3128	weapon	92C1AB18	ci_category_melee			
+5875B5DC	WEAPONSPEC_PISTOL_POLYMER_DEFAULT	Klose K17		Klose K17		5875B5DC	weapon	1A5D72E8	ci_category_weapon_pistol_polymer	975		E7D23526,st_ammunation
+58A6DAA2	WEAPONSPEC_PISTOL_POLYMER_AUTO	Klose K17 MCD		Klose K17 MCD		58A6DAA2	weapon	CB517839	ci_category_weapon_pistol_polymer_auto	2525		E7D23526,st_ammunation
+5DD5E66D	WEAPONSPEC_AUTORIFLE_ASSAULT_DEFAULT	Kozlov KZ-59		Kozlov KZ-59		5DD5E66D	weapon	8FCF399B	ci_category_weapon_autorifle_assault	1250		E7D23526,st_ammunation
+5DDF8E20	WEAPONSPEC_LAUNCHED_RPG_HOMING	Hauners H-AT		Hauners H-AT		1FEF3CBD	weapon	BBEE289E	ci_category_weapon_launched_rpg_homing	25		
+5EA6E528	WEAPONSPEC_SMG_HEAVY_DEFAULT	BZI Vatra		BZI Vatra		5EA6E528	weapon	C84D4A4D	ci_category_weapon_smg_heavy	1200		E7D23526,st_ammunation
+62315124	WEAPONSPEC_SHOTGUN_AUTO_DEFAULT	Kozlov KVGA-12		Kozlov KVGA-12		62315124	weapon	DF6DA1B0	ci_category_weapon_shotgun_auto	3650		E7D23526,st_ammunation
+63701876	WEAPONSPEC_PISTOL_SERVICE_DEFAULT	Duke 1922		Duke 1922		63701876	weapon	C9D59A12	ci_category_weapon_pistol_service	1050		E7D23526,st_ammunation
+63900E61	WEAPONSPEC_REVOLVER_MAGNUM_DEFAULT	Duke Mustang .357		Duke Mustang .357		63900E61	weapon	E8C47C75	ci_category_weapon_revolver_magnum	1800		E7D23526,st_ammunation
+6531E559	WEAPONSPEC_MELEE_SPANNER_04A	Chave inglesa		Wrench		6531E559	weapon	92C1AB18	ci_category_melee			
+665A20B5	WEAPONSPEC_SPORTS_BASKETBALL_DEFAULT	Bola de basquete		Basketball		665A20B5	weapon	5C94FFA2	ci_category_weapon_sports	20		
+6B992EEE	WEAPONSPEC_MELEE_KNIFE_DEFAULT	Faca de caça		Hunting Knife		6B992EEE	weapon	5454499A	ci_category_melee_knife	125		E7D23526,st_ammunation,st_gun_pawn_shop
+6D3C24F6	WEAPONSPEC_SPORTS_GOLF_WEDGE_DEFAULT	Taco de golfe		Golf Club		6D3C24F6	weapon	5C94FFA2	ci_category_weapon_sports	150		
+6EE185AC	WEAPONSPEC_SHOTGUN_DOUBLE_DEFAULT	Mason & Keen Longshot		Mason & Keen Longshot		6EE185AC	weapon	7EE70802	ci_category_weapon_shotgun_double	1425		E7D23526,st_ammunation
+7115D13A	WEAPONSPEC_LAUNCHED_GRENADE_DEFAULT	Deever Tech GLR40		Deever Tech GLR40		7115D13A	weapon	08CF90A4	ci_category_weapon_launched_grenade	15500		E7D23526,st_ammunation
+72E7B75C	WEAPONSPEC_MELEE_MALLETHAMMER_01A	Malho		Mallet		72E7B75C	weapon	92C1AB18	ci_category_melee			
+73C0E6BD	WEAPONSPEC_SHOTGUN_PUMPACTION_SHORT	Fortune & Son Gorse 425		Fortune & Son Gorse 425		73C0E6BD	weapon	A791E19A	ci_category_weapon_shotgun_pumpaction_short	850		E7D23526,st_ammunation
+74FBF8D2	WEAPONSPEC_SPORTS_GOLF_PUTTER_MINI	Taco de golfe		Golf Club		74FBF8D2	weapon	5C94FFA2	ci_category_weapon_sports	50		
+77080F3E	WEAPONSPEC_TACRIFLE_HUNTING_DEFAULT	Wortham W-14		Wortham W-14		77080F3E	weapon	EA48C4AA	ci_category_weapon_tacrifle_hunting	1400		E7D23526,st_ammunation
+7834603F	WEAPONSPEC_THROWN_ITEM_DEFAULT						weapon	D905CE1C	ci_category_weapon_thrown	25		
+78F78BAD	WEAPONSPEC_SMG_ASSAULT_DEFAULT	AdB PD-90		AdB PD-90		78F78BAD	weapon	1A5D415C	ci_category_weapon_smg_assault	3350		E7D23526,st_ammunation
+796A1F2A	WEAPONSPEC_REVOLVER_LONG_DEFAULT	Hawk & Little Morgan		Hawk & Little Morgan		796A1F2A	weapon	C92879FC	ci_category_weapon_revolver_long	3300		E7D23526,st_ammunation
+7B806ACE	WEAPONSPEC_SPORTS_TENNIS_RACKET_DEFAULT	Raquete de tênis		Tennis Racket		7B806ACE	weapon	5C94FFA2	ci_category_weapon_sports	15		
+7CE5574E	WEAPONSPEC_ALLIGATOR_DEFAULT						weapon	A1A9D0B9				
+7F0243FE	WEAPONSPEC_PISTOL_FIFTYCAL_ARCADE_TOPDOWN	Pistola		Pistol		7F0243FE	weapon	4BC6B624	ci_category_weapon_pistol_fiftycal	25		
+817F229B	WEAPONSPEC_SMG_MACHINE_DEFAULT	Zhang Wu Type 9		Zhang Wu Type 9		817F229B	weapon	88DECE39	ci_category_weapon_smg_machine	1100		E7D23526,st_ammunation
+82ACE2D4	WEAPONSPEC_THROWN_FLASHBANG_DEFAULT	Granada de atordoamento		Flash Grenade		82ACE2D4	weapon	D905CE1C	ci_category_weapon_thrown	150		E7D23526
+8A47693C	WEAPONSPEC_SHOTGUN_ASSAULT_DEFAULT	Goodwin Comshot 12		Goodwin Comshot 12		8A47693C	weapon	D7299990	ci_category_weapon_shotgun_assault	3825		E7D23526,st_ammunation
+8A545EC9	WEAPONSPEC_MELEE_KNIFE_VEGETABLE_01A	Faca de legumes		Vegetable Knife		8A545EC9	weapon	92C1AB18	ci_category_melee			
+8D6185FC	WEAPONSPEC_MELEE_KNIFE_FIXED	Faca de bushcraft		Bushcraft Knife		8D6185FC	weapon	91985582	ci_category_weapon_melee_knife_fixed	230		E7D23526,st_ammunation
+92B24A47	WEAPONSPEC_MELEE_TOOLHAMMER_02A	Marreta curta		Club Hammer		92B24A47	weapon	92C1AB18	ci_category_melee			
+98E79C22	WEAPONSPEC_MELEE_KNIFE_CHEF_01A	Faca de chef		Chef's Knife		98E79C22	weapon	92C1AB18	ci_category_melee			
+9A605B86	WEAPONSPEC_LAUNCHED_COMPACTGL_DEFAULT	Hillinger Boomer		Hillinger Boomer		9A605B86	weapon	2CB4BAE3	ci_category_weapon_launched_compactgl	12000		E7D23526,st_ammunation
+9B1C613C	WEAPONSPEC_TOOL_BINOCULARS_DEFAULT	Binóculos		Binoculars		9B1C613C	weapon	7BA7F23C	ci_category_weapon_tool_binoculars	50		
+9B877501	WEAPONSPEC_SMG_COMPACT_DEFAULT	Vom Feuer VF5		Vom Feuer VF5		9B877501	weapon	F84B6B88	ci_category_weapon_smg_compact	2325		E7D23526,st_ammunation
+9BFBEA47	WEAPONSPEC_SPORTS_AMERICAN_FOOTBALL_MINI	Minibola oval		Mini Football		9BFBEA47	weapon	5C94FFA2	ci_category_weapon_sports			
+9C7767FE	WEAPONSPEC_LAUNCHED_SPEARGUN_DEFAULT	Arras Bullhead		Arras Bullhead		9C7767FE	weapon	76F2A779	ci_category_weapon_launched_speargun	150		
+9FCAD864	WEAPONSPEC_PISTOL_TACTICAL_DEFAULT	Schlamm DRX		Schlamm DRX		9FCAD864	weapon	AB935999	ci_category_weapon_pistol_tactical	2100		E7D23526,st_ammunation
+A0F6D6A7	WEAPONSPEC_PISTOL_CIVILIAN_DEFAULT	Scorpio Nipper .38		Scorpio Nipper .38		A0F6D6A7	weapon	29B7F27C	ci_category_weapon_pistol_civilian	550		E7D23526,st_ammunation
+A120AF7B	WEAPONSPEC_TOOL_BINOCULARS_HIGHTECH	Binóculos		Binoculars		9B1C613C	weapon	7BA7F23C	ci_category_weapon_tool_binoculars	50		
+A13BCF8E	WEAPONSPEC_AUTORIFLE_SPECIAL_ARCADE_TOPDOWN	Fuzil de assalto		Assault Rifle		A13BCF8E	weapon	F785EB55	ci_category_weapon_autorifle_special	25		
+A17B7528	WEAPONSPEC_MELEE_KNIFE_SURVIVAL	Faca de sobrevivência		Survival Knife		A17B7528	weapon	9CB9758B	ci_category_weapon_melee_knife_survival	315		E7D23526,st_ammunation
+A2FB1CAE	WEAPONSPEC_TOOL_FUELCAN_DEFAULT	Galão de gasolina		Gas Can		A2FB1CAE	weapon	26CEFF83	ci_category_weapon_tool_fuelcan	25		
+A4C51AAE	WEAPONSPEC_SHOTGUN_COMBAT_DEFAULT	Girardi Super400		Girardi Super400		A4C51AAE	weapon	E135FC02	ci_category_weapon_shotgun_combat	2825		E7D23526,st_ammunation
+A6023444	WEAPONSPEC_TOOL_CAMERA_DEFAULT	Câmera		Camera		A6023444	weapon	28466329	ci_category_weapon_tool_camera			
+A856495A	WEAPONSPEC_MELEE_BAT_METAL	Taco de alumínio		Aluminum Bat		A856495A	weapon	122115BC	ci_category_weapon_melee_bat_metal	25		E7D23526
+A96D4140	WEAPONSPEC_REVOLVER_HEAVY_DEFAULT	Scorpio Akulus		Scorpio Akulus		A96D4140	weapon	7FECCA67	ci_category_weapon_revolver_heavy	3000		E7D23526,st_ammunation
+AA9A07A0	WEAPONSPEC_SNAKE_DEFAULT						weapon	A1A9D0B9				
+ACBF3E81	WEAPONSPEC_TACRIFLE_MARKSMAN_DEFAULT	Hillinger M306		Hillinger M306		ACBF3E81	weapon	22DCBF26	ci_category_weapon_tacrifle_marksman	2375		E7D23526,st_ammunation
+B0942FB7	WEAPONSPEC_REVOLVER_CIVILIAN_DEFAULT	Hawk & Little .38		Hawk & Little .38		B0942FB7	weapon	C9974DEF	ci_category_weapon_revolver_civilian	1075		E7D23526,st_ammunation
+B371B958	WEAPONSPEC_AUTORIFLE_SPECIAL_DEFAULT	Vom Feuer VF-G1		Vom Feuer VF-G1		B371B958	weapon	F785EB55	ci_category_weapon_autorifle_special	3700		E7D23526,st_ammunation
+B46F4EFE	WEAPONSPEC_PISTOL_MILITARY_BURST	Girardi ES18		Girardi ES18		B46F4EFE	weapon	5AC5DE96	ci_category_weapon_pistol_military_burst	1550		E7D23526,st_ammunation
+B77A8708	WEAPONSPEC_SPORTS_AMERICAN_FOOTBALL_EGG	Ovo de Páscoa		Easter Egg		B77A8708	weapon	5C94FFA2	ci_category_weapon_sports			
+BB98E9A9	WEAPONSPEC_MELEE_KNIFE_EDC	Canivete		EDC Knife		BB98E9A9	weapon	943C0CC7	ci_category_weapon_melee_knife_edc	275		E7D23526,st_ammunation
+C24E18BF	WEAPONSPEC_THROWN_GRENADE_DEFAULT	Granada de fragmentação		Frag Grenade		C24E18BF	weapon	D905CE1C	ci_category_weapon_thrown	140		E7D23526
+C35C9BF1	WEAPONSPEC_SPORTS_VOLLEYBALL_DEFAULT	Bola de vôlei		Volleyball		C35C9BF1	weapon	5C94FFA2	ci_category_weapon_sports	15		
+C4E9D4ED	WEAPONSPEC_SNIPER_HUNTER_ADV	Shrewsbury SMS-01		Shrewsbury SMS-01		C4E9D4ED	weapon	5C1A5151	ci_category_weapon_sniper_hunter_adv	2150		E7D23526,st_ammunation
+C64CC482	WEAPONSPEC_MELEE_TORQUEWRENCH_01A	Chave de torque		Torque Wrench		C64CC482	weapon	92C1AB18	ci_category_melee			
+CA18897A	WEAPONSPEC_FOX_DEFAULT						weapon	A1A9D0B9				
+CCCA787D	WEAPONSPEC_SPORTS_FISHINGROD_DEFAULT	Vara de pesca		Fishing Rod		CCCA787D	weapon	41823D3B	ci_category_weapon_fishingrod	25		
+CD41EFD4	WEAPONSPEC_MELEE_SPADE_02A	Pá		Shovel		FB1F3128	weapon	92C1AB18	ci_category_melee			
+CECD88AB	WEAPONSPEC_SPECIAL_FLAREGUN_DEFAULT	Arras Flasher		Arras Flasher		CECD88AB	weapon	C88D2EDC	ci_category_weapon_special_flaregun	375		
+CF339C0D	WEAPONSPEC_TACRIFLE_MARKSMAN_ADV	Hillinger M306 TMR		Hillinger M306 TMR		CF339C0D	weapon	0C68446B	ci_category_weapon_tacrifle_marksman_adv	2550		E7D23526,st_ammunation
+D09C7B82	WEAPONSPEC_SHARK_DEFAULT						weapon	A1A9D0B9				
+D17E2826	WEAPONSPEC_TOOL_DETECTOR_DEFAULT	Detector de metal		Metal Detector		D17E2826	weapon	7778FF43	ci_category_tool	25		
+D1882243	WEAPONSPEC_HEAVY_COMBATMG_DEFAULT	AdB M350		AdB M350		D1882243	weapon	6BB9327D	ci_category_weapon_heavy_combatmg	10000		E7D23526,st_ammunation
+D20C3144	WEAPONSPEC_AUTORIFLE_BATTLE_DEFAULT	AdB FRA		AdB FRA		D20C3144	weapon	C0A9C48B	ci_category_weapon_autorifle_battle	2875		E7D23526,st_ammunation
+D39BACD9	WEAPONSPEC_MELEE_CROWBAR_01A	Pé-de-cabra		Crowbar		D39BACD9	weapon	92C1AB18	ci_category_melee			
+D5B28DE0	WEAPONSPEC_MELEE_CLEAVER_01A	Cutelo		Cleaver		D5B28DE0	weapon	92C1AB18	ci_category_melee			
+DC972F17	WEAPONSPEC_MELEE_WRENCH_01A	Chave de grifo		Pipe Wrench		DC972F17	weapon	92C1AB18	ci_category_melee			
+DD26FA33	WEAPONSPEC_SHOTGUN_DOUBLE_SHORT	Mason & Keen Shortstraw		Mason & Keen Shortstraw		DD26FA33	weapon	B86816F9	ci_category_weapon_shotgun_double_short	1625		E7D23526,st_ammunation
+E33BF980	WEAPONSPEC_SHOTGUN_ASSAULT_ARCADE_TOPDOWN	Escopeta		Shotgun		E33BF980	weapon	D7299990	ci_category_weapon_shotgun_assault	25		
+E55C5763	WEAPONSPEC_MUSKRAT_DEFAULT						weapon	A1A9D0B9				
+E685E32F	WEAPONSPEC_TACRIFLE_CARBINE_DEFAULT	Hawk & Little Mediator		Hawk & Little Mediator		E685E32F	weapon	EA14F401	ci_category_weapon_tacrifle_carbine	900		E7D23526,st_ammunation
+E7A06CE9	WEAPONSPEC_BEAR_DEFAULT						weapon	A1A9D0B9				
+E9578D10	WEAPONSPEC_MELEE_KNUCKLE_DEFAULT	Soco-inglês		Brass Knuckles		E9578D10	weapon	B5FC2ACB	ci_category_weapon_melee_knuckle	95		E7D23526,st_ammunation
+EBA4BBDE	WEAPONSPEC_TOOL_FLASHLIGHT_DEFAULT	Lanterna		Flashlight		EBA4BBDE	weapon	25DFF329	ci_category_weapon_tool_flashlight	50		
+EC26DA4A	WEAPONSPEC_MELEE_KNIFE_DIVER	Faca de mergulho		Diving Knife		EC26DA4A	weapon	C9142A8D	ci_category_weapon_melee_knife_diver	300		E7D23526,st_ammunation
+ED1CDFF9	WEAPONSPEC_COUGAR_DEFAULT						weapon	A1A9D0B9				
+ED6E6008	WEAPONSPEC_MELEE_MACHETE_DEFAULT	Machete		Machete		ED6E6008	weapon	A1A220D3	ci_category_melee_machete	50		
+EDDA1BF8	WEAPONSPEC_SMG_COMPACT_SHORT	Vom Feuer VF5C		Vom Feuer VF5C		EDDA1BF8	weapon	BEA6E50F	ci_category_weapon_smg_compact_short	2600		E7D23526,st_ammunation
+F0C8AEDA	WEAPONSPEC_COYOTE_DEFAULT						weapon	A1A9D0B9				
+F238661C	WEAPONSPEC_SHOTGUN_PUMPACTION_DEFAULT	Fortune & Son Moreland 850		Fortune & Son Moreland 850		F238661C	weapon	195A1B07	ci_category_weapon_shotgun_pumpaction	700		E7D23526,st_ammunation
+F2FB85F4	WEAPONSPEC_HEAVY_GPMG_DEFAULT	Goodwin metralhadora leve 6		Goodwin LMG 6		F2FB85F4	weapon	AE5213E0	ci_category_weapon_heavy_gpmg	15250		E7D23526,st_ammunation
+F591E1D5	WEAPONSPEC_SPECIAL_STUNGUN_DEFAULT	Coil Shocker		Coil Shocker		F591E1D5	weapon	B398863D	ci_category_weapon_special_stungun	25		E7D23526
+F59F9D17	WEAPONSPEC_MELEE_HAMMER_01A	Martelo de unha		Claw Hammer		F59F9D17	weapon	CE19D5F3	ci_category_melee_hammer			
+F6A49C8C	WEAPONSPEC_SHOTGUN_SBS_SHORT	Shrewsbury Hobo		Shrewsbury Hobo		F6A49C8C	weapon	7AD2EDC7	ci_category_weapon_shotgun_sbs_short	1325		E7D23526,st_ammunation
+F6F083A9	WEAPONSPEC_SNIPER_HEAVY_DEFAULT	Fairview FF-50		Fairview FF-50		F6F083A9	weapon	2AA18AB8	ci_category_weapon_sniper_heavy	3975		E7D23526,st_ammunation
+FB1F3128	WEAPONSPEC_MELEE_SHOVEL_01A	Pá		Shovel		FB1F3128	weapon	92C1AB18	ci_category_melee			

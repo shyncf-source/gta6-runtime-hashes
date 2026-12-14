@@ -1,0 +1,389 @@
+hash	item	name_pt	variant_pt	name_en	variant_en	name_label	group	category_hash	category	buy_price	sell_price	shop_types
+00A63CA2	VEHICLESPEC_MANCHEZ_BASE_SPEC_ITEM	Manchez		Manchez		00A63CA2	vehicle	5B9A5ADE	ci_category_vehiclespec_manchez_base	10700	350	
+00F409E4	VEHICLESPEC_TOWTRUCK_BASE_SPEC_ITEM	Yankee (1980)		'80 Yankee		00F409E4	vehicle	4C1BA64F	ci_category_vehiclespec_towtruck_base	28500	900	
+025F4E84	VEHICLESPEC_DRAFTER_BASE_SPEC_ITEM	8F Drafter		8F Drafter		025F4E84	vehicle	40E334D0	ci_category_vehiclespec_drafter_base	74500	2400	
+0569912B	VEHICLESPEC_ESSKEY_BASE_SPEC_ITEM	Esskey		Esskey		0569912B	vehicle	6D094AE0	ci_category_vehiclespec_esskey_base	16900	550	
+05C8A166	VEHICLESPEC_SHIFTER_BASE_SPEC_ITEM	Shifter		Shifter		05C8A166	vehicle	08351DB3	ci_category_vehiclespec_shifter_base	29000	900	
+0603C0BF	VEHICLESPEC_RHODE_POLICE_SPEC_ITEM	Rhode policial		Police Rhode		0603C0BF	vehicle	3CE982B9	ci_category_vehiclespec_rhode_police			
+06D9F280	VEHICLESPEC_FREIGHTGRAIN_BASE_SPEC_ITEM	Vagão graneleiro		Freight Grain		06D9F280	vehicle	AA2C4734	ci_category_vehiclespec_freightgrain_base			
+0738747C	VEHICLESPEC_CADDY2_BASE_SPEC_ITEM	Carrinho de golfe (1982)		'82 Caddy		0738747C	vehicle	20D929B5	ci_category_vehiclespec_caddy2_base	3500	250	
+07935274	VEHICLESPEC_YOSEMITE_BASE_SPEC_ITEM	Yosemite (1967)		'67 Yosemite		07935274	vehicle	19BDD684	ci_category_vehiclespec_yosemite_base	25000	800	
+0846F0B1	VEHICLESPEC_LECTRO_BASE_SPEC_ITEM	Lectro		Lectro		0846F0B1	vehicle	B871D4FA	ci_category_vehiclespec_lectro_base	21500	700	
+0881C14E	VEHICLESPEC_SFB1000_BASE_SPEC_ITEM	SFB 1000		SFB 1000		0881C14E	vehicle	819B6085	ci_category_vehiclespec_sfb1000_base	42000	1350	
+08E9D604	VEHICLESPEC_VERUS_BASE_SPEC_ITEM	Verus		Verus		08E9D604	vehicle	B23CAB75	ci_category_vehiclespec_verus_base	14000	450	
+090E2137	VEHICLESPEC_SQUALO_BASE_SPEC_ITEM	Squalo		Squalo		090E2137	vehicle	B0C54B5A	ci_category_vehiclespec_squalo_base	77500	2500	
+0969402A	VEHICLESPEC_SHUTTLE_BASE_SPEC_ITEM	Shuttle		Shuttle		0969402A	vehicle	BE16C999	ci_category_vehiclespec_shuttle_base	25500	800	
+09F8D750	VEHICLESPEC_HERMES_BASE_SPEC_ITEM	Hermes (1950)		'50 Hermes		09F8D750	vehicle	67901548	ci_category_vehiclespec_hermes_base	86500	2750	
+0B1572C3	VEHICLESPEC_DUMP_BASE_SPEC_ITEM	Caminhão basculante		Dump		0B1572C3	vehicle	3081F16D	ci_category_vehiclespec_dump_base	200000	6400	
+0B78819F	VEHICLESPEC_EBOOST_BASE_SPEC_ITEM	FAN-E		FAN-E		0B78819F	vehicle	EBAEC9C4	ci_category_vehiclespec_eboost_base	750	150	
+0CB77BDC	VEHICLESPEC_COASTGUARD_BASE_SPEC_ITEM	Garda		Garda		0CB77BDC	vehicle	924EA4A0	ci_category_vehiclespec_coastguard_base	190000	6100	
+0CFEA779	VEHICLESPEC_DOMINATOR9_BASE_SPEC_ITEM	Dominator GT		Dominator GT		0CFEA779	vehicle	A8801E26	ci_category_vehiclespec_dominator9_base	43000	1400	
+0D49A96A	VEHICLESPEC_MARSHALL_BASE_SPEC_ITEM	Marshall (2020)		'20 Marshall		0D49A96A	vehicle	94D259CE	ci_category_vehiclespec_marshall_base	285000	7150	
+0D9C71B0	VEHICLESPEC_VSTR_BASE_SPEC_ITEM	V-STR		V-STR		0D9C71B0	vehicle	7539A214	ci_category_vehiclespec_vstr_base	59000	1900	
+0E4B5625	VEHICLESPEC_OUTLAW_BASE_SPEC_ITEM	Outlaw		Outlaw		0E4B5625	vehicle	8964797A	ci_category_vehiclespec_outlaw_base	32500	1050	
+0E877B20	VEHICLESPEC_WYMAN_MAMBAGT_BASE_SPEC_ITEM	Wyman Mamba GT (1964)		Wyman '64 Mamba GT		0E877B20	vehicle	586BCCCC	ci_category_vehiclespec_wyman_mambagt_base	179000	5700	
+0F4F6452	VEHICLESPEC_FEROCI_BASE_SPEC_ITEM	Feroci (1998)		'98 Feroci		0F4F6452	vehicle	231635C2	ci_category_vehiclespec_feroci_base	12500	400	
+0F59B7A3	VEHICLESPEC_WYMAN_RIATACLASSIC_BASE_SPEC_ITEM	Riata do Wyman (1970)		Wyman '70 Riata		0F59B7A3	vehicle	0470514D	ci_category_vehiclespec_wyman_riataclassic_base	80000	2550	
+1020A4CC	VEHICLESPEC_ENDURO_BASE_SPEC_ITEM	Enduro (1972)		'72 Enduro		1020A4CC	vehicle	481E7D3D	ci_category_vehiclespec_enduro_base	9500	300	
+10B20896	VEHICLESPEC_BUZZARD_BASE_SPEC_ITEM	Buzzard		Buzzard		10B20896	vehicle	6271F7D6	ci_category_vehiclespec_buzzard_base			
+10CDBD82	VEHICLESPEC_GAUNTLET4_POLICE_SPEC						vehicle	EB398E29	ci_category_vehiclespec_gauntlet4_police			
+114F2E01	VEHICLESPEC_SPEEDER700GT_BASE_SPEC_ITEM	700 GT		700 GT		114F2E01	vehicle	53979845	ci_category_vehiclespec_speeder700gt_base	255000	7100	
+11D58914	VEHICLESPEC_VIVANITE_TAXI_SPEC						vehicle	6A47CD77	ci_category_vehiclespec_vivanite_taxi			
+11DB89EE	VEHICLESPEC_CRANE_BASE_SPEC_ITEM	CR5013		CR5013		11DB89EE	vehicle	C8C68F94	ci_category_vehiclespec_crane_base	50500	1600	
+1237E568	VEHICLESPEC_GOLFCARTHOTROD_BASE_SPEC_ITEM	Golfer (1932)		'32 Golfer		1237E568	vehicle	93E2ECF6	ci_category_vehiclespec_golfcarthotrod_base	12500	400	
+12FE6320	VEHICLESPEC_FORTUNE_BASE_SPEC_ITEM	Fortune		Fortune		12FE6320	vehicle	238875A7	ci_category_vehiclespec_fortune_base	865000	8300	
+1339D759	VEHICLESPEC_YOUGAXL_BASE_SPEC_ITEM	Youga XL (1979)		'79 Youga XL		1339D759	vehicle	A40C34B1	ci_category_vehiclespec_yougaxl_base	42500	1350	
+1499747F	VEHICLESPEC_SEASHARK_BASE_SPEC_ITEM	Hydroblast		Hydroblast		1499747F	vehicle	E0DFF621	ci_category_vehiclespec_seashark_base	8000	250	
+14A0449B	VEHICLESPEC_ALEUTIAN_POLICE_SPEC						vehicle	11976105	ci_category_vehiclespec_aleutian_police			
+14D1EEE4	VEHICLESPEC_METROTRAIN2_BASE_SPEC_ITEM	Bonde metropolitano		Metrotrain		14D1EEE4	vehicle	EEB37497	ci_category_vehiclespec_metrotrain2_base			
+14E2857B	VEHICLESPEC_WILLARD_BASE_SPEC_ITEM	Transient		Transient		14E2857B	vehicle	6ABAA858	ci_category_vehiclespec_willard_base	28500	900	
+15734375	VEHICLESPEC_SWIFT_BASE_SPEC_ITEM	Swift		Swift		15734375	vehicle	AB000899	ci_category_vehiclespec_swift_base			
+15AFFB9D	VEHICLESPEC_HAULER_BASE_SPEC_ITEM	Hauler		Hauler		15AFFB9D	vehicle	1B5D01F2	ci_category_vehiclespec_hauler_base	41000	1300	
+15C2B3CA	VEHICLESPEC_DZY200_BASE_SPEC						vehicle	B968C428	ci_category_vehiclespec_dzy200_base			
+16887F07	VEHICLESPEC_CRUSHER_BASE_SPEC_ITEM	Crusher		Crusher		16887F07	vehicle	3AA14168	ci_category_vehiclespec_crusher_base	1500	250	
+170DEDA6	VEHICLESPEC_TEMPESTA_POLICE_SPEC						vehicle	CA3E1EA7	ci_category_vehiclespec_tempesta_police			
+183E006D	VEHICLESPEC_SEAENCHANTRESS_BASE_SPEC_ITEM	Sea Enchantress		Sea Enchantress		183E006D	vehicle	BE073B22	ci_category_vehiclespec_seaenchantress_base	72000	2300	
+188EADB9	VEHICLESPEC_AIRGATOR_POLICE_SPEC						vehicle	45A70D7F	ci_category_vehiclespec_airgator_police			
+190A0949	VEHICLESPEC_BISON3800_BASE_SPEC_ITEM	Bison 3800		Bison 3800		190A0949	vehicle	9FEE299B	ci_category_vehiclespec_bison3800_base	54000	1700	
+1A4A51FE	VEHICLESPEC_NIMBE_GANG_PTT_SPEC						vehicle	110AC466	ci_category_vehiclespec_nimbe_gang_ptt			
+1A92CCE7	VEHICLESPEC_TACO_BASE_SPEC	Van de taco		Taco Van		1A92CCE7	vehicle	17FC2C88	ci_category_vehiclespec_taco_base	22500	700	
+1B644F90	VEHICLESPEC_TRAILERFUEL_BASE_SPEC_ITEM	Trailer		Trailer		1B644F90	vehicle	36D4110A	ci_category_vehiclespec_trailerfuel_base			
+1B649421	VEHICLESPEC_RIDGWAY_BASE_SPEC						vehicle	6C1D48F2	ci_category_vehiclespec_ridgway_base			
+1C50690B	VEHICLESPEC_GRETA_BASE_SPEC_ITEM	Greta		Greta		1C50690B	vehicle	44AA0C73	ci_category_vehiclespec_greta_base	11500	350	
+1D4E18E2	VEHICLESPEC_RENTALBUS_BASE_SPEC_ITEM	Ônibus fretado		Rental Bus		1D4E18E2	vehicle	A4934896	ci_category_vehiclespec_rentalbus_base	23000	750	
+207709B7	VEHICLESPEC_SULTAN_BASE_SPEC_ITEM	Sultan		Sultan		207709B7	vehicle	122ACB94	ci_category_vehiclespec_sultan_base	21500	700	
+20BEDDD0	VEHICLESPEC_DIBNAH_BASE_SPEC_ITEM	Dibnah		Dibnah		20BEDDD0	vehicle	5B7E8B59	ci_category_vehiclespec_dibnah_base	5000000	10000	
+21A2E919	VEHICLESPEC_DODO_BASE_SPEC_ITEM	Dodo		Dodo		21A2E919	vehicle	2C54B6D9	ci_category_vehiclespec_dodo_base			
+228F88C8	VEHICLESPEC_FCR_BASE_SPEC_ITEM	FCR 1000		FCR 1000		228F88C8	vehicle	A81C19FF	ci_category_vehiclespec_fcr_base	17700	550	
+22B1035D	VEHICLESPEC_FREIGHTTRAILER_BASE_SPEC_ITEM	Carreta de carga		Freight Trailer		22B1035D	vehicle	80AB06CC	ci_category_vehiclespec_freighttrailer_base			
+2427D956	VEHICLESPEC_DIGGER_BASE_SPEC_ITEM	B3000 Excavator		B3000 Excavator		2427D956	vehicle	1FFEC67C	ci_category_vehiclespec_digger_base	27500	900	
+247E12A8	VEHICLESPEC_GRAINTRAILER_BASE_SPEC_ITEM	Caçamba de grãos		Grain Trailer		247E12A8	vehicle	1F8A012D	ci_category_vehiclespec_graintrailer_base			
+25AC4B59	VEHICLESPEC_RECLAIMER_BASE_SPEC_ITEM	Reclaimer		Reclaimer		25AC4B59	vehicle	229B531D	ci_category_vehiclespec_reclaimer_base	43000	1400	
+25BC4298	VEHICLESPEC_TRAINCAR1_BASE_SPEC_ITEM						vehicle	4D04B4DA	ci_category_vehiclespec_traincar1_base			
+27BA38B1	VEHICLESPEC_TRAILERBOX_BASE_SPEC_ITEM	Trailer		Trailer		27BA38B1	vehicle	197590FD	ci_category_vehiclespec_trailerbox_base			
+291879D0	VEHICLESPEC_216CSTREAMER_BASE_SPEC_ITEM	Streamer 216-C		Streamer 216-C		291879D0	vehicle	DDA7E751	ci_category_vehiclespec_216cstreamer_base			
+294D2B94	VEHICLESPEC_ALLANDER_BASE_SPEC_ITEM	Allander		Allander		294D2B94	vehicle	F70660A2	ci_category_vehiclespec_allander_base	10500	350	
+29975587	VEHICLESPEC_COMETRETRO_BASE_SPEC_ITEM	Comet (1988)		'88 Comet		29975587	vehicle	F01A9FA8	ci_category_vehiclespec_cometretro_base	370000	7300	
+29B6C8BC	VEHICLESPEC_INTRUDER_BASE_SPEC_ITEM	Intruder		Intruder		29B6C8BC	vehicle	EA1516E7	ci_category_vehiclespec_intruder_base	11000	350	
+2A9F101A	VEHICLESPEC_MAVERICK_BASE_SPEC_ITEM	Maverick		Maverick		2A9F101A	vehicle	B6239FD8	ci_category_vehiclespec_maverick_base			
+2AA39613	VEHICLESPEC_INFLATABLETOWRING_BASE_SPEC_ITEM	Reboque inflável		Inflatable Towring		2AA39613	vehicle	F1F122F1	ci_category_vehiclespec_inflatabletowring_base	300	50	
+2C4D4706	VEHICLESPEC_VIGERO3_BASE_SPEC_ITEM	Vigero ZX		Vigero ZX		2C4D4706	vehicle	09485F51	ci_category_vehiclespec_vigero3_base	149000	4750	
+2C777342	VEHICLESPEC_FORKLIFT_BASE_SPEC_ITEM	Lifta		Lifta		2C777342	vehicle	133A3B08	ci_category_vehiclespec_forklift_base	7500	250	
+2C9FE006	VEHICLESPEC_COMET7_BASE_SPEC_ITEM	Comet S2		Comet S2		2C9FE006	vehicle	6646E76D	ci_category_vehiclespec_comet7_base	250000	7050	
+2CE8C1E0	VEHICLESPEC_MERITLX_BASE_SPEC_ITEM	Impaler (2020)		'20 Impaler		2CE8C1E0	vehicle	97B6A772	ci_category_vehiclespec_meritlx_base	21500	700	
+2D0EB984	VEHICLESPEC_TRAILERULD2_BASE_SPEC_ITEM	Trailer		Trailer		2D0EB984	vehicle	A747C50F	ci_category_vehiclespec_traileruld2_base			
+2D22FA8D	VEHICLESPEC_BISON900_BASE_SPEC_ITEM	Bison 900 (1995)		'95 Bison 900		2D22FA8D	vehicle	EC20F9B4	ci_category_vehiclespec_bison900_base	29500	950	
+2E4C2F34	VEHICLESPEC_GRANGER_POLICE_SPEC						vehicle	CA0D3DD2	ci_category_vehiclespec_granger_police			
+2E990E83	VEHICLESPEC_AMBULANCE2_BASE_SPEC_ITEM	Ambulância		Ambulance		2E990E83	vehicle	B3B17842	ci_category_vehiclespec_ambulance2_base	52500	1700	
+2F6FEBE0	VEHICLESPEC_PULSEBIKE_BASE_SPEC_ITEM	Moto-jato		Pulsebike		2F6FEBE0	vehicle	C0068104	ci_category_vehiclespec_pulsebike_base	28500	900	
+2FD02B02	VEHICLESPEC_RAGNO_BASE_SPEC_ITEM	Ragno		Ragno		2FD02B02	vehicle	F9C0A044	ci_category_vehiclespec_ragno_base	8900	300	
+30261540	VEHICLESPEC_TEMPESTA_BASE_SPEC_ITEM	Tempesta		Tempesta		30261540	vehicle	7A704D75	ci_category_vehiclespec_tempesta_base	550000	7650	
+30291860	VEHICLESPEC_SPRITZ_BASE_SPEC_ITEM	Spritz		Spritz		30291860	vehicle	7084ADFA	ci_category_vehiclespec_spritz_base	56000	1800	
+303221AE	VEHICLESPEC_LANDSTALKER2_POLICE_SPEC						vehicle	8BEE7866	ci_category_vehiclespec_landstalker2_police			
+3076FC95	VEHICLESPEC_SCORCHER_BASE_SPEC_ITEM	Scorcher		Scorcher		3076FC95	vehicle	43EECEFC	ci_category_vehiclespec_scorcher_base	1350	250	
+308367B5	VEHICLESPEC_SCHAFTERS_BASE_SPEC_ITEM	Schafter S		Schafter S		308367B5	vehicle	E4FD9A7E	ci_category_vehiclespec_schafters_base	48500	1550	
+30D2C28B	VEHICLESPEC_RIPLEY_BASE_SPEC_ITEM	Ripley		Ripley		30D2C28B	vehicle	0F399BB8	ci_category_vehiclespec_ripley_base	170000	5450	
+318D0040	VEHICLESPEC_PRIMO_BASE_SPEC_ITEM	Primo		Primo		318D0040	vehicle	3484F744	ci_category_vehiclespec_primo_base	9000	300	
+31CD4FAF	VEHICLESPEC_THRAX_BASE_SPEC_ITEM	Thrax		Thrax		31CD4FAF	vehicle	99FE9DE2	ci_category_vehiclespec_thrax_base	3000000	10000	
+3262A68D	VEHICLESPEC_BALLER8_BASE_SPEC_ITEM	Baller ST-D		Baller ST-D		3262A68D	vehicle	6324D39B	ci_category_vehiclespec_baller8_base	104000	3300	
+332FF6E4	VEHICLESPEC_ALEUTIAN_BASE_SPEC_ITEM	Aleutian		Aleutian		332FF6E4	vehicle	180A1E1F	ci_category_vehiclespec_aleutian_base	32500	1050	
+34483CAE	VEHICLESPEC_AZURE_BASE_SPEC_ITEM	Azure		Azure		34483CAE	vehicle	0CBB66FD	ci_category_vehiclespec_azure_base	8500	300	
+344E3DBF	VEHICLESPEC_DUSTER_BASE_SPEC_ITEM	Duster		Duster		344E3DBF	vehicle	061C97D6	ci_category_vehiclespec_duster_base			
+349DD2DA	VEHICLESPEC_TRAILERGOOSENECK_BASE_SPEC_ITEM	Reboque pescoço de ganso		Gooseneck Trailer		349DD2DA	vehicle	C8A48B6D	ci_category_vehiclespec_trailergooseneck_base			
+34F0C579	VEHICLESPEC_BOGAN_BASE_SPEC_ITEM	Bogan		Bogan		34F0C579	vehicle	EB287593	ci_category_vehiclespec_bogan_base	8500	300	
+3546AF9F	VEHICLESPEC_TRAILERBOATS1_BASE_SPEC_ITEM	Reboque de barco		Boat Trailer		3546AF9F	vehicle	10EA9B1C	ci_category_vehiclespec_trailerboats1_base			
+35AA3A7C	VEHICLESPEC_COQUETTE2_BASE_SPEC_ITEM	Coquette (1964)		'64 Coquette		35AA3A7C	vehicle	E1881160	ci_category_vehiclespec_coquette2_base	165000	5300	
+3699E536	VEHICLESPEC_MARQUIS_BASE_SPEC_ITEM	Marquis		Marquis		3699E536	vehicle	FEC9A6B6	ci_category_vehiclespec_marquis_base	195000	6250	
+3708E892	VEHICLESPEC_MUCKSPREADER_BASE_SPEC_ITEM	Estercor		Mucker		3708E892	vehicle	2334C741	ci_category_vehiclespec_muckspreader_base			
+381809F8	VEHICLESPEC_STANIER55_BASE_SPEC_ITEM	Stanier (1955)		'55 Stanier		381809F8	vehicle	9AB15831	ci_category_vehiclespec_stanier55_base	58000	1850	
+383E3797	VEHICLESPEC_TOROS_BASE_SPEC_ITEM	Toros		Toros		383E3797	vehicle	9B8E78B4	ci_category_vehiclespec_toros_base	195000	6250	
+38535C4C	VEHICLESPEC_FLATDECK_BASE_SPEC_ITEM	Barco plataforma		Flatdeck		38535C4C	vehicle	E10B47B4	ci_category_vehiclespec_flatdeck_base	1750000	10000	
+385556E0	VEHICLESPEC_TRAILERBOATS3_BASE_SPEC_ITEM	Reboque de barco		Boat Trailer		385556E0	vehicle	7F4164E7	ci_category_vehiclespec_trailerboats3_base			
+38A895D6	VEHICLESPEC_WYMAN_TRANSGRESSOR_BASE_SPEC_ITEM	Transgressor do Wyman (1967)		Wyman '67 Transgressor		38A895D6	vehicle	D734DF0F	ci_category_vehiclespec_wyman_transgressor_base	86000	2750	
+38B94886	VEHICLESPEC_COQUETTE_BASE_SPEC_ITEM	Coquette		Coquette		38B94886	vehicle	146B9326	ci_category_vehiclespec_coquette_base	96000	3100	
+3A96D083	VEHICLESPEC_PENUMBRAFF_BASE_SPEC_ITEM	Penumbra FF (1997)		'97 Penumbra FF		3A96D083	vehicle	EF381FB1	ci_category_vehiclespec_penumbraff_base	27000	850	
+3AD64076	VEHICLESPEC_SPREADER_BASE_SPEC_ITEM	Caminhão dispersor		Spreader		3AD64076	vehicle	9F062FA2	ci_category_vehiclespec_spreader_base			
+3C1D32DA	VEHICLESPEC_STOCKADE_BASE_SPEC_ITEM	Stockade (1999)		'99 Stockade		3C1D32DA	vehicle	E9FEFBD5	ci_category_vehiclespec_stockade_base	105000	3350	
+3D3FA7D9	VEHICLESPEC_PICADOR_BASE_SPEC_ITEM	Picador (1972)		'72 Picador		3D3FA7D9	vehicle	BF16458D	ci_category_vehiclespec_picador_base	39500	1250	
+3D8026C3	VEHICLESPEC_AMBULANCE2_POLICE_SPEC						vehicle	09577CC6	ci_category_vehiclespec_ambulance2_police			
+3E1B44B7	VEHICLESPEC_VALKYRIE_POLICE_SPEC_ITEM	Valkyrie policial		Police Valkyrie		3E1B44B7	vehicle	93ED2AD7	ci_category_vehiclespec_valkyrie_police			
+3E470834	VEHICLESPEC_TRAILERLIVESTOCK_BASE_SPEC_ITEM	Trailer		Trailer		3E470834	vehicle	22A7A492	ci_category_vehiclespec_trailerlivestock_base			
+3E9B1465	VEHICLESPEC_MONTAGNEXL_BASE_SPEC_ITEM	Montagne XL		Montagne XL		3E9B1465	vehicle	895F0587	ci_category_vehiclespec_montagnexl_base	13500	450	
+3EDBDAA2	VEHICLESPEC_TRIBIKE_BASE_SPEC_ITEM	Aerobike		Aerobike		3EDBDAA2	vehicle	C6721D13	ci_category_vehiclespec_tribike_base	2500	250	
+3EEB5437	VEHICLESPEC_WALTON_BASE_SPEC_ITEM	Walton (1981)		'81 Walton		3EEB5437	vehicle	FEF1449A	ci_category_vehiclespec_walton_base	13500	450	
+3FB92C59	VEHICLESPEC_RECLAIMERCLASSIC_BASE_SPEC_ITEM	Reclaimer (1970)		'70 Reclaimer		3FB92C59	vehicle	A7ED5DF9	ci_category_vehiclespec_reclaimerclassic_base	30000	950	
+3FD018F2	VEHICLESPEC_STALLION_BASE_SPEC_ITEM	Stallion (1968)		'68 Stallion		3FD018F2	vehicle	76612AFA	ci_category_vehiclespec_stallion_base	42500	1350	
+4004CE02	VEHICLESPEC_MB210_BASE_SPEC_ITEM	MB2-10		MB2-10		4004CE02	vehicle	4A4C698D	ci_category_vehiclespec_mb210_base	46500	1500	
+4100255F	VEHICLESPEC_DINGHY_BASE_SPEC_ITEM	Como		Como		4100255F	vehicle	A799253B	ci_category_vehiclespec_dinghy_base	22500	700	
+4135760F	VEHICLESPEC_DEVIANT_BASE_SPEC_ITEM	Deviant (1972)		'72 Deviant		4135760F	vehicle	46258965	ci_category_vehiclespec_deviant_base	29500	950	
+417B2EE2	VEHICLESPEC_RUINER_BASE_SPEC_ITEM	Ruiner (1982)		'82 Ruiner		417B2EE2	vehicle	412C9618	ci_category_vehiclespec_ruiner_base	25500	800	
+42015956	VEHICLESPEC_SEASPARROW_BASE_SPEC_ITEM	Sea Sparrow		Sea Sparrow		42015956	vehicle	183E87D6	ci_category_vehiclespec_seasparrow_base			
+421E1234	VEHICLESPEC_PACKER_BASE_SPEC_ITEM	Packer		Packer		421E1234	vehicle	6D121A3E	ci_category_vehiclespec_packer_base	42500	1350	
+42A39B7A	VEHICLESPEC_VIVANITE_BASE_SPEC_ITEM	Vivanite		Vivanite		42A39B7A	vehicle	230701A4	ci_category_vehiclespec_vivanite_base	39500	1250	
+43502B13	VEHICLESPEC_TRAILERADVERT_BASE_SPEC_ITEM	Trailer publicitário		Advert Trailer		43502B13	vehicle	5AFE24D8	ci_category_vehiclespec_traileradvert_base			
+43E58E02	VEHICLESPEC_BIFF_BASE_SPEC_ITEM	Biff		Biff		43E58E02	vehicle	CD707149	ci_category_vehiclespec_biff_base	114500	3650	
+451F9125	VEHICLESPEC_IMPALER6_BASE_SPEC_ITEM	Impaler (1980)		'80 Impaler		451F9125	vehicle	874824A7	ci_category_vehiclespec_impaler6_base	14000	450	
+458FA98C	VEHICLESPEC_FREIGHT_BASE_SPEC_ITEM	Cargueiro (1986)		Freight '86		458FA98C	vehicle	E98178BB	ci_category_vehiclespec_freight_base			
+459ED3D6	VEHICLESPEC_GUARDIANTX2_BASE_SPEC_ITEM	Guardian TX2		Guardian TX2		459ED3D6	vehicle	3C8DD455	ci_category_vehiclespec_guardiantx2_base	49500	1600	
+45B721D7	VEHICLESPEC_BMX_BASE_SPEC_ITEM	BMX		BMX		45B721D7	vehicle	1B3117EB	ci_category_vehiclespec_bmx_base	1150	200	
+47A92CFE	VEHICLESPEC_AIRTUG_BASE_SPEC_ITEM	Airtug		Airtug		47A92CFE	vehicle	930DA99A	ci_category_vehiclespec_airtug_base	12500	400	
+483A9B33	VEHICLESPEC_DINGHY_POLICE_SPEC_ITEM	Como policial		Police Como		483A9B33	vehicle	4EAC9766	ci_category_vehiclespec_dinghy_police			
+4AA25307	VEHICLESPEC_ZOMBIEB_BASE_SPEC_ITEM	Zombie Bobber		Zombie Bobber		4AA25307	vehicle	BF4EAD46	ci_category_vehiclespec_zombieb_base	50000	1600	
+4B124547	VEHICLESPEC_BUS2_BANK_HIEST_SPEC						vehicle	5A091CBB	ci_category_vehiclespec_bus2_bank_hiest			
+4B163BA1	VEHICLESPEC_VERUS_POLICE_SPEC_ITEM	Verus policial		Police Verus		4B163BA1	vehicle	86B4169A	ci_category_vehiclespec_verus_police			
+4B536AFF	VEHICLESPEC_FREIGHTCAR_FLATBED_SPEC_ITEM	Vagão de carga com plataforma		Freight Car Flatbed		4B536AFF	vehicle	DD58E2EB	ci_category_vehiclespec_freightcar_flatbed			
+4CF2E1EC	VEHICLESPEC_TRACTOR2_BASE_SPEC_ITEM	Fieldmaster (1999)		'99 Fieldmaster		4CF2E1EC	vehicle	7B052A9D	ci_category_vehiclespec_tractor2_base	38000	1200	
+4D6DE464	VEHICLESPEC_SKIVVY_POLICE_SPEC						vehicle	5D13E4D9	ci_category_vehiclespec_skivvy_police			
+4E1CA958	VEHICLESPEC_SCHUTZEN_PLOUGH_SPEC						vehicle	369B9186	ci_category_vehiclespec_schutzen_plough			
+4F026032	VEHICLESPEC_MOOCHER_BASE_SPEC_ITEM	Moocher (1983)		'83 Moocher		4F026032	vehicle	29721DDE	ci_category_vehiclespec_moocher_base	43000	1400	
+505BCC5F	VEHICLESPEC_ERODE_BASE_SPEC_ITEM	Erode		Erode		505BCC5F	vehicle	68BC414A	ci_category_vehiclespec_erode_base	4750	250	
+5082E933	VEHICLESPEC_RHINO_BASE_SPEC_ITEM	Tanque Rhino		Rhino Tank		5082E933	vehicle	DDB86F9E	ci_category_vehiclespec_rhino_base			
+514F90BC	VEHICLESPEC_BLAST_POLICE_SPEC_ITEM	Blast policial		Police Blast		514F90BC	vehicle	7FBF0161	ci_category_vehiclespec_blast_police			
+5151E9DD	VEHICLESPEC_TIPTRUCK_BASE_SPEC_ITEM	Tipper		Tipper		5151E9DD	vehicle	B525BF88	ci_category_vehiclespec_tiptruck_base	50500	1600	
+51534844	VEHICLESPEC_SANDKINGXT_POLICE_SPEC_ITEM	Sandking XT policial		Police Sandking XT		51534844	vehicle	962AC7C0	ci_category_vehiclespec_sandkingxt_police			
+51957FDF	VEHICLESPEC_ASTRON_BASE_SPEC_ITEM	Astron		Astron		51957FDF	vehicle	7A2117D4	ci_category_vehiclespec_astron_base	62000	2000	
+523624C2	VEHICLESPEC_TAO_BASE_SPEC_ITEM	Tao		Tao		523624C2	vehicle	E7A79AFD	ci_category_vehiclespec_tao_base	46500	1500	
+5251F9A6	VEHICLESPEC_MINIVAN_TAXI_SPEC_ITEM	Táxi minivan		Minivan Taxi		5251F9A6	vehicle	0B906D20	ci_category_vehiclespec_minivan_taxi	26000	850	
+5323C3A3	VEHICLESPEC_VECTRE_BASE_SPEC_ITEM	Vectre		Vectre		5323C3A3	vehicle	87093A8D	ci_category_vehiclespec_vectre_base	59000	1900	
+53700765	VEHICLESPEC_KAMACHO_BASE_SPEC_ITEM	Kamacho		Kamacho		53700765	vehicle	2D285AC8	ci_category_vehiclespec_kamacho_base	89000	2850	
+542676C6	VEHICLESPEC_LASSO_BASE_SPEC_ITEM	Lasso (1990)		'90 Lasso		542676C6	vehicle	4FD0A28B	ci_category_vehiclespec_lasso_base	55000	1750	
+559DCCA3	VEHICLESPEC_SKIVVY_BASE_SPEC_ITEM	L20S		L20S		559DCCA3	vehicle	29FA8F7C	ci_category_vehiclespec_skivvy_base	24500	800	
+55CA9055	VEHICLESPEC_PMP700_BASE_SPEC_ITEM	PMP 700		PMP 700		55CA9055	vehicle	6213E134	ci_category_vehiclespec_pmp700_base	21500	700	
+57884951	VEHICLESPEC_REBEL_BASE_SPEC_ITEM	Rebel (1984)		'84 Rebel		57884951	vehicle	518B2489	ci_category_vehiclespec_rebel_base	27000	850	
+57F26216	VEHICLESPEC_LOWLINE_BASE_SPEC_ITEM	Lowline		Lowline		57F26216	vehicle	00C50B0B	ci_category_vehiclespec_lowline_base	19000	600	
+583FE6A0	VEHICLESPEC_VERUS_LIFEGUARD_SPEC_ITEM	Verus Lifeguard		Lifeguard Verus		583FE6A0	vehicle	8084E04E	ci_category_vehiclespec_verus_lifeguard			
+58D8A5AB	VEHICLESPEC_BUFFALO6_POLICE_SPEC						vehicle	95642637	ci_category_vehiclespec_buffalo6_police			
+593936C7	VEHICLESPEC_TRAILERBOATS5_BASE_SPEC_ITEM	Reboque de barco		Boat Trailer		593936C7	vehicle	3CA6FB7F	ci_category_vehiclespec_trailerboats5_base			
+5A192435	VEHICLESPEC_DIGGER_BUCKET_MOD_SPEC_ITEM	Modificação para caçamba de escavadeira		Digger Bucket Mod		5A192435	vehicle	3A2A5EC3	ci_category_vehiclespec_digger_bucket			
+5B716ABD	VEHICLESPEC_CADDY_BASE_SPEC_ITEM	Carrinho de golfe		Caddy		5B716ABD	vehicle	4C1F84D2	ci_category_vehiclespec_caddy_base	4000	250	
+5BAB7D3F	VEHICLESPEC_WINDSOR2_BASE_SPEC_ITEM	Windsor Drop		Windsor Drop		5BAB7D3F	vehicle	AD1803DF	ci_category_vehiclespec_windsor2_base	265000	7100	
+5BFD5860	VEHICLESPEC_TRAILERBOX_POLICE_SPEC						vehicle	51490672	ci_category_vehiclespec_trailerbox_police			
+5C6DB91F	VEHICLESPEC_BFINJECTION4_BASE_SPEC_ITEM	Injection (1973)		'73 Injection		5C6DB91F	vehicle	934BC5B8	ci_category_vehiclespec_bfinjection4_base	18500	600	
+5C9A1F3D	VEHICLESPEC_MONTAGNE_POLICE_SPEC_ITEM	Montagne policial		Police Montagne		5C9A1F3D	vehicle	79508559	ci_category_vehiclespec_montagne_police			
+5D8569F9	VEHICLESPEC_CRAKE_BASE_SPEC_ITEM	Crake		Crake		5D8569F9	vehicle	46FA0AB0	ci_category_vehiclespec_crake_base			
+5D8D764D	VEHICLESPEC_TAILGATER2_BASE_SPEC_ITEM	Tailgater S		Tailgater S		5D8D764D	vehicle	BF16192E	ci_category_vehiclespec_tailgater2_base	30500	1000	
+5DE81160	VEHICLESPEC_QUADTRAILER_BASE_SPEC_ITEM	Carreta quadrada		Quad Trailer		5DE81160	vehicle	F5315A80	ci_category_vehiclespec_quadtrailer_base			
+5F9464CA	VEHICLESPEC_JUBILEE_BASE_SPEC_ITEM	Jubilee		Jubilee		5F9464CA	vehicle	6B08BD09	ci_category_vehiclespec_jubilee_base	395000	7350	
+609E6002	VEHICLESPEC_MALLARD_BASE_SPEC_ITEM	Mallard		Mallard		609E6002	vehicle	69FFC087	ci_category_vehiclespec_mallard_base	310000	7200	
+616AAD01	VEHICLESPEC_BLISTA2_BASE_SPEC_ITEM	Blista (1985)		'85 Blista		616AAD01	vehicle	0A5EED50	ci_category_vehiclespec_blista2_base	11000	350	
+62201986	VEHICLESPEC_TELEHANDLER_BASE_SPEC_ITEM	Manipulador telescópico TH42		TH42 Telehandler		62201986	vehicle	9D9346B3	ci_category_vehiclespec_telehandler_base	44000	1400	
+6262BBA5	VEHICLESPEC_VOYAGER_BASE_SPEC_ITEM	Voyager		Voyager		6262BBA5	vehicle	4EF8B6AA	ci_category_vehiclespec_voyager_base	47500	1500	
+629D02CC	VEHICLESPEC_MAMBAGT_BASE_SPEC_ITEM	Mamba GT (1964)		'64 Mamba GT		629D02CC	vehicle	C2E8EFEC	ci_category_vehiclespec_mambagt_base	179000	5700	
+62C87711	VEHICLESPEC_BENSON_BASE_SPEC_ITEM	Benson (1997)		'97 Benson		62C87711	vehicle	0A15CAF5	ci_category_vehiclespec_benson_base	30000	950	
+62C96B13	VEHICLESPEC_METROMULE_BASE_SPEC_ITEM	Metromule		Metromule		62C96B13	vehicle	DECD4F00	ci_category_vehiclespec_metromule_base			
+64E480BD	VEHICLESPEC_TORLAN_BASE_SPEC	Torlan		Torlan		64E480BD	vehicle	066E6CD9	ci_category_vehiclespec_torlan_base	129000	4100	
+65132744	VEHICLESPEC_SLAMVAN_BASE_SPEC_ITEM	Slamvan (1956)		'56 Slamvan		65132744	vehicle	2AD45E72	ci_category_vehiclespec_slamvan_base	70000	2250	
+65C5392B	VEHICLESPEC_ARCTURUS_BASE_SPEC_ITEM	Arcturus (1993)		'93 Arcturus		65C5392B	vehicle	64EE6B7E	ci_category_vehiclespec_arcturus_base	13000	400	
+661952A8	VEHICLESPEC_MULE_BASE_SPEC_ITEM	Mule		Mule		661952A8	vehicle	E7EFEFFE	ci_category_vehiclespec_mule_base	20000	650	
+667E1AD0	VEHICLESPEC_CAVALCADE3_BASE_SPEC_ITEM	Cavalcade XL		Cavalcade XL		667E1AD0	vehicle	9457564C	ci_category_vehiclespec_cavalcade3_base	130000	4150	
+66A60AE5	VEHICLESPEC_BANSHEE_BASE_SPEC_ITEM	Banshee		Banshee		66A60AE5	vehicle	1BDD950C	ci_category_vehiclespec_banshee_base	98000	3150	
+673FFFAF	VEHICLESPEC_TRAILERTIP_BASE_SPEC_ITEM	Trailer		Trailer		673FFFAF	vehicle	7203669E	ci_category_vehiclespec_trailertip_base			
+689E38FB	VEHICLESPEC_BALLER2_BASE_SPEC_ITEM	Baller		Baller		689E38FB	vehicle	FE1F6193	ci_category_vehiclespec_baller2_base	40000	1300	
+69E4EB10	VEHICLESPEC_JET_BASE_SPEC_ITEM	020		020		69E4EB10	vehicle	0A2938F2	ci_category_vehiclespec_jet_base			
+69F6929E	VEHICLESPEC_TULIP2_BASE_SPEC_ITEM	Tulip M-100 (1978)		'78 Tulip M-100		69F6929E	vehicle	459A45AD	ci_category_vehiclespec_tulip2_base	32750	1050	
+6BE1FC10	VEHICLESPEC_AIRBUS_BASE_SPEC_ITEM	Ônibus do aeroporto		Airport Bus		6BE1FC10	vehicle	63996027	ci_category_vehiclespec_airbus_base	129000	4100	
+6C96C013	VEHICLESPEC_TRAILERJETFUEL_BASE_SPEC_ITEM	Trailer		Trailer		6C96C013	vehicle	B5ECA6AC	ci_category_vehiclespec_trailerjetfuel_base			
+6CCE2D16	VEHICLESPEC_DORADO_BASE_SPEC_ITEM	Dorado (2000)		Dorado '00		6CCE2D16	vehicle	E6AF248C	ci_category_vehiclespec_dorado_base	16000	500	
+6F41C811	VEHICLESPEC_ZION2_BASE_SPEC_ITEM	APOC		APOC		6F41C811	vehicle	FDE5A536	ci_category_vehiclespec_zion2_base	24000	750	
+6F433A91	VEHICLESPEC_PHOENIX_BASE_SPEC_ITEM	Phoenix (1977)		'77 Phoenix		6F433A91	vehicle	26284487	ci_category_vehiclespec_phoenix_base	47500	1500	
+70695C3F	VEHICLESPEC_INFLATABLEFLAMINGO_BASE_SPEC_ITEM	Flamingo inflável		Inflatable Flamingo		70695C3F	vehicle	008C9612	ci_category_vehiclespec_inflatableflamingo_base	150	50	
+70B62180	VEHICLESPEC_CYPHER_BASE_SPEC_ITEM	Cypher		Cypher		70B62180	vehicle	E459AD6A	ci_category_vehiclespec_cypher_base	92000	2950	
+739C0710	VEHICLESPEC_LOWLINE_POLICE_SPEC_ITEM	Lowline policial		Police Lowline		739C0710	vehicle	17CA04AE	ci_category_vehiclespec_lowline_police			
+742044F6	VEHICLESPEC_DECLASSE500_BASE_SPEC_ITEM	Bobcat 500 (1955)		'55 Bobcat 500		742044F6	vehicle	F27D59E9	ci_category_vehiclespec_declasse500_base	59000	1900	
+74C07A41	VEHICLESPEC_COQUETTE4_POLICE_SPEC						vehicle	5280AF17	ci_category_vehiclespec_coquette4_police			
+75ADB811	VEHICLESPEC_WHEELCHAIR_BASE_SPEC_ITEM	Cadeira de rodas		Wheelchair		75ADB811	vehicle	0EDEC51B	ci_category_vehiclespec_wheelchair_base	400	50	
+75C79DA4	VEHICLESPEC_SUNGRAZER_BASE_SPEC_ITEM	Sungrazer (1961)		'61 Sungrazer		75C79DA4	vehicle	74D093E8	ci_category_vehiclespec_sungrazer_base	62000	2000	
+7632B9C2	VEHICLESPEC_BUFFALO_BASE_SPEC_ITEM	Buffalo (2007)		'07 Buffalo		7632B9C2	vehicle	A1C32824	ci_category_vehiclespec_buffalo_base	32000	1000	
+76A6C58C	VEHICLESPEC_JET2_BASE_SPEC	015A		015A		76A6C58C	vehicle	A55ACEB1	ci_category_vehiclespec_jet2_base	50000000	10000	
+772F2378	VEHICLESPEC_SPEEDO_BASE_SPEC_ITEM	Speedo		Speedo		772F2378	vehicle	85F39A09	ci_category_vehiclespec_speedo_base	26900	850	
+77D0F825	VEHICLESPEC_TRAILERSMOKER_BASE_SPEC_ITEM	Trailer		Trailer		77D0F825	vehicle	CCB01882	ci_category_vehiclespec_trailersmoker_base			
+77FF1497	VEHICLESPEC_NIGHTBLADE2_BASE_SPEC_ITEM	Nightblade		Nightblade		77FF1497	vehicle	41B4ACBD	ci_category_vehiclespec_nightblade2_base	37000	1200	
+78FC475F	VEHICLESPEC_SPRAYER_BASE_SPEC_ITEM	Caminhão pulverizador		Sprayer		78FC475F	vehicle	E561CA35	ci_category_vehiclespec_sprayer_base			
+7A068821	VEHICLESPEC_FURIA_BASE_SPEC_ITEM	Furia		Furia		7A068821	vehicle	F2573B4B	ci_category_vehiclespec_furia_base	1650000	9850	
+7A0C9E46	VEHICLESPEC_CHINO_BASE_SPEC_ITEM	Chino (1965)		'65 Chino		7A0C9E46	vehicle	5F228061	ci_category_vehiclespec_chino_base	71000	2300	
+7A190FE3	VEHICLESPEC_BUS2_BASE_SPEC_ITEM	Ônibus		Bus		7A190FE3	vehicle	68EE50FD	ci_category_vehiclespec_bus2_base	139000	4450	
+7A64F672	VEHICLESPEC_YOUGA2_BASE_SPEC_ITEM	Youga (1974)		'74 Youga		7A64F672	vehicle	2909B2A9	ci_category_vehiclespec_youga2_base	21500	700	
+7A9B7105	VEHICLESPEC_TRAILERS_CONTAINER_SPEC_ITEM	Contêiner para reboques		Trailers Container		7A9B7105	vehicle	A7E6E2A5	ci_category_vehiclespec_trailers_container			
+7BA67316	VEHICLESPEC_WYMANKITCAR_BASE_SPEC	Kit Car		Kit Car		7BA67316	vehicle	9AECDF2B	ci_category_vehiclespec_wymankitcar_base	10000		
+7E08FAD1	VEHICLESPEC_BUS2_FRAG_BASE_SPEC						vehicle	74B77EA7	ci_category_vehiclespec_bus2_frag_base			
+7E6C995F	VEHICLESPEC_TRAIN_BASE_SPEC_ITEM	AML 205		AML 205		7E6C995F	vehicle	27216DC7	ci_category_vehiclespec_train_base			
+7F79EDEE	VEHICLESPEC_BUZZARD_MILITARY_SPEC_ITEM	Buzzard militar		Buzzard Military		7F79EDEE	vehicle	EA0618C6	ci_category_vehiclespec_buzzard_military			
+7FEDBFCF	VEHICLESPEC_TRAINCAR2_BASE_SPEC_ITEM	AML C2		AML C2		7FEDBFCF	vehicle	5D50B505	ci_category_vehiclespec_traincar2_base			
+817B35AF	VEHICLESPEC_NEPA_BASE_SPEC_ITEM	Nepa		Nepa		817B35AF	vehicle	3AE0ED33	ci_category_vehiclespec_nepa_base	225000	7000	
+82B26445	VEHICLESPEC_ANIMUS_BASE_SPEC_ITEM	Animus		Animus		82B26445	vehicle	A96AF222	ci_category_vehiclespec_animus_base	34500	1100	
+82C56CD2	VEHICLESPEC_DZY80_BASE_SPEC						vehicle	F8536833	ci_category_vehiclespec_dzy80_base			
+83E6FB1E	VEHICLESPEC_AKANE_BASE_SPEC_ITEM	Akane		Akane		83E6FB1E	vehicle	4854CBE8	ci_category_vehiclespec_akane_base	21000	700	
+850EB5A6	VEHICLESPEC_GROUSE_BASE_SPEC_ITEM	Grouse (1992)		'92 Grouse		850EB5A6	vehicle	4CD48199	ci_category_vehiclespec_grouse_base	5500	250	
+857D2C7C	VEHICLESPEC_COACH_BASE_SPEC_ITEM	Dashound		Dashound		857D2C7C	vehicle	289574B0	ci_category_vehiclespec_coach_base	150000	4800	
+85D66B73	VEHICLESPEC_SCHAFTER3_BASE_SPEC_ITEM	Schafter V12		Schafter V12		85D66B73	vehicle	72E5D7E6	ci_category_vehiclespec_schafter3_base	42500	1350	
+866FC728	VEHICLESPEC_IMPALER5_BASE_SPEC_ITEM	Impaler SZ (1995)		'95 Impaler SZ		866FC728	vehicle	38EEE57B	ci_category_vehiclespec_impaler5_base	21500	700	
+86C1DB22	VEHICLESPEC_HEMMING_BASE_SPEC_ITEM	Hemming (1985)		'85 Hemming		86C1DB22	vehicle	CE8AAD1A	ci_category_vehiclespec_hemming_base	98000	3150	
+87A27C3B	VEHICLESPEC_CHAVOSXS_BASE_SPEC_ITEM	Chavos XS		Chavos XS		87A27C3B	vehicle	055AEDD9	ci_category_vehiclespec_chavosxs_base	16000	500	
+89218095	VEHICLESPEC_RIATACLASSIC_BASE_SPEC_ITEM	Riata (1970)		'70 Riata		89218095	vehicle	C051C2D0	ci_category_vehiclespec_riataclassic_base	80000	2550	
+893F984B	VEHICLESPEC_DOMINATOR_BASE_SPEC_ITEM	Dominator		Dominator		893F984B	vehicle	2F838963	ci_category_vehiclespec_dominator_base	39500	1250	
+89D63C9B	VEHICLESPEC_DOMINATOR7_BASE_SPEC_ITEM	Dominator ASP		Dominator ASP		89D63C9B	vehicle	347B0329	ci_category_vehiclespec_dominator7_base	45000	1450	
+8A88CB61	VEHICLESPEC_RIATA_BASE_SPEC_ITEM	Riata		Riata		8A88CB61	vehicle	E33B6066	ci_category_vehiclespec_riata_base	45000	1450	
+8B205D2B	VEHICLESPEC_BLAST_BASE_SPEC_ITEM	Blast		Blast		8B205D2B	vehicle	ABA3963B	ci_category_vehiclespec_blast_base	18500	600	
+8B35D728	VEHICLESPEC_POLMAV_POLICE_SPEC						vehicle	F1725160	ci_category_vehiclespec_polmav_police			
+8C1C772F	VEHICLESPEC_DOMINATORBUGGY_BASE_SPEC_ITEM	Dominator Buggy (1967)		'67 Dominator Buggy		8C1C772F	vehicle	E89CAD15	ci_category_vehiclespec_dominatorbuggy_base	44000	1400	
+8C75E61F	VEHICLESPEC_DUSTER2_BASE_SPEC	300-H		300-H		8C75E61F	vehicle	8F52E28E	ci_category_vehiclespec_duster2_base	800000	8150	
+8E3CDC75	VEHICLESPEC_TRAILERS_BOX_SPEC_ITEM	Caixa para trailers		Trailers Box		8E3CDC75	vehicle	08503739	ci_category_vehiclespec_trailers_box			
+8E8123FA	VEHICLESPEC_FR36_BASE_SPEC_ITEM	FR36		FR36		8E8123FA	vehicle	89DCF5A2	ci_category_vehiclespec_fr36_base	14500	450	
+8EC6F5C1	VEHICLESPEC_SEACAB_BASE_SPEC_ITEM	Seacab		Seacab		8EC6F5C1	vehicle	F628A577	ci_category_vehiclespec_seacab_base	115000	3700	
+8F56A9B6	VEHICLESPEC_BISON4_BASE_SPEC_ITEM	Bison (1995)		'95 Bison		8F56A9B6	vehicle	4ACF384B	ci_category_vehiclespec_bison4_base	41000	1300	
+909C7668	VEHICLESPEC_BLAZER4_BASE_SPEC_ITEM	Street Blazer		Street Blazer		909C7668	vehicle	33812537	ci_category_vehiclespec_blazer4_base	18500	600	
+91BD3041	VEHICLESPEC_PENUMBRA_BASE_SPEC_ITEM	Penumbra		Penumbra		91BD3041	vehicle	65BBE341	ci_category_vehiclespec_penumbra_base	17000	550	
+91CAE007	VEHICLESPEC_STANIERG2_TAXI_SPEC_ITEM	Stanier G2 táxi		Stanier G2 Taxi		91CAE007	vehicle	DFAF2027	ci_category_vehiclespec_stanierg2_taxi			
+91CBDDAA	VEHICLESPEC_GRANGER3600LX_BASE_SPEC_ITEM	Granger 3600LX		Granger 3600LX		91CBDDAA	vehicle	0852CB1D	ci_category_vehiclespec_granger3600lx_base	32500	1050	
+92ED7092	VEHICLESPEC_EMERUS_BASE_SPEC_ITEM	Emerus		Emerus		92ED7092	vehicle	FE5A5859	ci_category_vehiclespec_emerus_base	1395000	9350	
+9403E517	VEHICLESPEC_NIMBUS_BASE_SPEC_ITEM	Nimbus		Nimbus		9403E517	vehicle	17A59A29	ci_category_vehiclespec_nimbus_base			
+9414CEB9	VEHICLESPEC_CARACARA4X4_BASE_SPEC_ITEM	Caracara 4x4		Caracara 4x4		9414CEB9	vehicle	A0261823	ci_category_vehiclespec_caracara4x4_base	74000	2350	
+94B0054A	VEHICLESPEC_RAIDEN_BASE_SPEC_ITEM	Raiden		Raiden		94B0054A	vehicle	DA1EF89D	ci_category_vehiclespec_raiden_base	110000	3500	
+95DCB724	VEHICLESPEC_TRAILERWYMAN_BASE_SPEC_ITEM	Trailer do Wyman		Wyman Trailer		95DCB724	vehicle	775B0396	ci_category_vehiclespec_trailerwyman_base			
+978C9EE7	VEHICLESPEC_TRAILERCAR_BASE_SPEC_ITEM	Trailer		Trailer		978C9EE7	vehicle	09C982B0	ci_category_vehiclespec_trailercar_base			
+97F01789	VEHICLESPEC_LAZER_BASE_SPEC_ITEM	P-996 LAZER		P-996 LAZER		97F01789	vehicle	37C2F340	ci_category_vehiclespec_lazer_base			
+981CF7EA	VEHICLESPEC_GAUNTLET4_BASE_SPEC_ITEM	Gauntlet Hellfire		Gauntlet Hellfire		981CF7EA	vehicle	81FA6B24	ci_category_vehiclespec_gauntlet4_base	135000	4300	
+98653EB9	VEHICLESPEC_PARKLAND_BASE_SPEC_ITEM	Parkland (1971)		'71 Parkland		98653EB9	vehicle	735CFCAB	ci_category_vehiclespec_parkland_base	42000	1350	
+99B9B00B	VEHICLESPEC_SHAMAL_BASE_SPEC_ITEM	Shamal		Shamal		99B9B00B	vehicle	F6F8BA79	ci_category_vehiclespec_shamal_base			
+99BA31C6	VEHICLESPEC_RUMPO_BASE_SPEC_ITEM	Rumpo		Rumpo		99BA31C6	vehicle	97A089A6	ci_category_vehiclespec_rumpo_base	9950	300	
+99D65C7A	VEHICLESPEC_MESA_BASE_SPEC_ITEM	Mesa		Mesa		99D65C7A	vehicle	A7EFFD39	ci_category_vehiclespec_mesa_base	32000	1000	
+9A481610	VEHICLESPEC_NIMBE_BASE_SPEC_ITEM	Nimbe		Nimbe		9A481610	vehicle	C3791543	ci_category_vehiclespec_nimbe_base	6800	250	
+9ACF6D9C	VEHICLESPEC_RHODE_BASE_SPEC_ITEM	Rhode		Rhode		9ACF6D9C	vehicle	EE48339B	ci_category_vehiclespec_rhode_base	600000	7750	
+9B4BFEA3	VEHICLESPEC_TROTTER_BASE_SPEC_ITEM	Trotter (1995)		'95 Trotter		9B4BFEA3	vehicle	A53380A6	ci_category_vehiclespec_trotter_base	235000	7050	
+9C138DD2	VEHICLESPEC_CRUISER_BASE_SPEC_ITEM	Cruiser		Cruiser		9C138DD2	vehicle	F8901ED8	ci_category_vehiclespec_cruiser_base	500	100	
+9E17E24F	VEHICLESPEC_APC_BASE_SPEC						vehicle	D75AE094	ci_category_vehiclespec_apc_base			
+9E30AB53	VEHICLESPEC_TRAILERS_TANKER_SPEC_ITEM	Semirreboques tanque		Trailers Tanker		9E30AB53	vehicle	02563F0A	ci_category_vehiclespec_trailers_tanker			
+9F3DEE85	VEHICLESPEC_FUTO_BASE_SPEC_ITEM	Futo (1985)		'85 Futo		9F3DEE85	vehicle	C44136F3	ci_category_vehiclespec_futo_base	19000	600	
+A0315D24	VEHICLESPEC_LOMBIKE_BASE_SPEC_ITEM	Lombike		Lombike		A0315D24	vehicle	77926D9C	ci_category_vehiclespec_lombike_base	900	200	
+A0ABD19C	VEHICLESPEC_CARBONRS_BASE_SPEC_ITEM	Carbon RS		Carbon RS		A0ABD19C	vehicle	A603B722	ci_category_vehiclespec_carbonrs_base	35000	1100	
+A25C8B08	VEHICLE_FALLBACK						vehicle	3465720E	ci_category_vehicle			
+A2B0B1D7	VEHICLESPEC_JUGULAR_BASE_SPEC_ITEM	Jugular		Jugular		A2B0B1D7	vehicle	7E5AE6CF	ci_category_vehiclespec_jugular_base	142000	4550	
+A2E8FF9E	VEHICLESPEC_PATRIOT3_BASE_SPEC_ITEM	Patriot (1992)		'92 Patriot		A2E8FF9E	vehicle	C31EC8CB	ci_category_vehiclespec_patriot3_base	145000	4650	
+A4C91100	VEHICLESPEC_WOODLAND_BASE_SPEC_ITEM	Woodland (1985)		'85 Woodland		A4C91100	vehicle	DEF69E3B	ci_category_vehiclespec_woodland_base	29500	950	
+A4DBFA98	VEHICLESPEC_MINIVAN_BASE_SPEC_ITEM	Sojourn		Sojourn		A4DBFA98	vehicle	546AAB96	ci_category_vehiclespec_minivan_base	26000	850	
+A6818353	VEHICLESPEC_BUFFALO6_BASE_SPEC_ITEM	Buffalo (2019)		'19 Buffalo		A6818353	vehicle	F8C43FFD	ci_category_vehiclespec_buffalo6_base	45000	1450	
+A710EAE3	VEHICLESPEC_JOURNEY_BASE_SPEC_ITEM	Journey (1978)		'78 Journey		A710EAE3	vehicle	83CA28F1	ci_category_vehiclespec_journey_base	16900	550	
+A81E48B0	VEHICLESPEC_TRAILERULD1_BASE_SPEC_ITEM	Trailer		Trailer		A81E48B0	vehicle	C0E3A485	ci_category_vehiclespec_traileruld1_base			
+A87A2B1D	VEHICLESPEC_RUBBLE_BASE_SPEC_ITEM	Rubble		Rubble		A87A2B1D	vehicle	834226F5	ci_category_vehiclespec_rubble_base	64500	2050	
+AA0CEEC1	VEHICLESPEC_DZY_BASE_SPEC						vehicle	1F238DF3	ci_category_vehiclespec_dzy_base			
+AA1FD368	VEHICLESPEC_SUBMERSIBLE_BASE_SPEC_ITEM	Minissubmarino		Submersible		AA1FD368	vehicle	2A95E805	ci_category_vehiclespec_submersible_base	5250000	10000	
+AA3B9841	VEHICLESPEC_EMPEROR_BASE_SPEC_ITEM	Emperor (1985)		'85 Emperor		AA3B9841	vehicle	46441BC6	ci_category_vehiclespec_emperor_base	22500	700	
+AC74C599	VEHICLESPEC_SHASA_BASE_SPEC_ITEM	Shasa		Shasa		AC74C599	vehicle	020ED4A4	ci_category_vehiclespec_shasa_base	135000	4300	
+ACCBAF9B	VEHICLESPEC_RIOT_POLICE_SPEC						vehicle	AEFEA32D	ci_category_vehiclespec_riot_police			
+ADBF6A2C	VEHICLESPEC_CRETACEAN_BASE_SPEC_ITEM	Cretacean		Cretacean		ADBF6A2C	vehicle	34499C2F	ci_category_vehiclespec_cretacean_base	60000	1900	
+AEC8C7F0	VEHICLESPEC_BALETRAILER_BASE_SPEC_ITEM	Caçamba de feno		Bale Trailer		AEC8C7F0	vehicle	4BB8C724	ci_category_vehiclespec_baletrailer_base			
+AF5A0B0B	VEHICLESPEC_AIRMULE_BASE_SPEC_ITEM	Airmule		Airmule		AF5A0B0B	vehicle	04EAD052	ci_category_vehiclespec_airmule_base			
+AF9D338F	VEHICLESPEC_REBLAGTS_BASE_SPEC_ITEM	Rebla GTS		Rebla GTS		AF9D338F	vehicle	CDEC661A	ci_category_vehiclespec_reblagts_base	76500	2450	
+B11851F8	VEHICLESPEC_GRANGER_BASE_SPEC_ITEM	Granger		Granger		B11851F8	vehicle	79CE343C	ci_category_vehiclespec_granger_base	25500	800	
+B1377CD4	VEHICLESPEC_GAUNTLET5_BASE_SPEC_ITEM	Gauntlet personalizado (1969)		'69 Gauntlet Custom		B1377CD4	vehicle	C6AF7345	ci_category_vehiclespec_gauntlet5_base	95000	3050	
+B1B38ECA	VEHICLESPEC_PACKER_PLOUGH_SPEC						vehicle	E0862BE8	ci_category_vehiclespec_packer_plough			
+B34E1586	VEHICLESPEC_TRAILERS_BASE_SPEC_ITEM	Trailers		Trailers		B34E1586	vehicle	727B093D	ci_category_vehiclespec_trailers_base			
+B355E4A7	VEHICLESPEC_HELLION_BASE_SPEC_ITEM	Hellion (1995)		'95 Hellion		B355E4A7	vehicle	6249CB97	ci_category_vehiclespec_hellion_base	17500	550	
+B3B4BC71	VEHICLESPEC_YOSEMITE1500_BASE_SPEC_ITEM	Yosemite 1500		Yosemite 1500		B3B4BC71	vehicle	0C2BD745	ci_category_vehiclespec_yosemite1500_base	23000	750	
+B4421473	VEHICLESPEC_XLS_BASE_SPEC_ITEM	XLS		XLS		B4421473	vehicle	B6ECBB44	ci_category_vehiclespec_xls_base	64000	2050	
+B454E4A5	VEHICLESPEC_COASTGUARD_POLICE_SPEC_ITEM	Garda policial		Police Garda		B454E4A5	vehicle	3FD2B2C7	ci_category_vehiclespec_coastguard_police			
+B4B2C12F	VEHICLESPEC_ALVINOV1_BASE_SPEC_ITEM	Alvino V1		Alvino V1		B4B2C12F	vehicle	208CE788	ci_category_vehiclespec_alvinov1_base	36500	1150	
+B52A3F73	VEHICLESPEC_TRANSGRESSOR_BASE_SPEC_ITEM	Transgressor (1967)		'67 Transgressor		B52A3F73	vehicle	96BEFCFF	ci_category_vehiclespec_transgressor_base	86000	2750	
+B53451E9	VEHICLESPEC_BOBCATXL_BASE_SPEC_ITEM	Bobcat XL (1984)		'84 Bobcat XL		B53451E9	vehicle	96066D2A	ci_category_vehiclespec_bobcatxl_base	29000	900	
+B5434732	VEHICLESPEC_MONTAGNEPU_BASE_SPEC_ITEM	Picape Montagne		Montagne Pickup		B5434732	vehicle	0851CA1D	ci_category_vehiclespec_montagnepu_base	21500	700	
+B5A818D2	VEHICLESPEC_BUFFALO_POLICE_SPEC_ITEM	Buffalo policial		Police Buffalo		B5A818D2	vehicle	7449B116	ci_category_vehiclespec_buffalo_police			
+B624A8E8	VEHICLESPEC_CLARION_BASE_SPEC_ITEM	Clarion		Clarion		B624A8E8	vehicle	98205F7A	ci_category_vehiclespec_clarion_base	470000	7500	
+B6D96B85	VEHICLESPEC_FIRETRUK2_BASE_SPEC_ITEM	Pumper		Pumper		B6D96B85	vehicle	41F41766	ci_category_vehiclespec_firetruk2_base	74000	2350	
+B96CACEA	VEHICLESPEC_PARAGON_BASE_SPEC_ITEM	Paragon		Paragon		B96CACEA	vehicle	B5630AEC	ci_category_vehiclespec_paragon_base	255000	7100	
+BA7D8B65	VEHICLESPEC_CALDER_BASE_SPEC_ITEM	CB69		CB69		BA7D8B65	vehicle	99D050D3	ci_category_vehiclespec_calder_base	1985000	10000	
+BA9ECB15	VEHICLESPEC_MAVERICK_POLICE_SPEC						vehicle	6EC180BC	ci_category_vehiclespec_maverick_police			
+BAA20821	VEHICLESPEC_SCHUTZEN_BASE_SPEC_ITEM	Schutzen		Schutzen		BAA20821	vehicle	F4716697	ci_category_vehiclespec_schutzen_base	270000	7100	
+BAEB4025	VEHICLESPEC_KAYAK_BASE_SPEC_ITEM	Caiaque		Kayak		BAEB4025	vehicle	2DE9B59D	ci_category_vehiclespec_kayak_base	1500	250	
+BB31B336	VEHICLESPEC_SANDKINGXT_BASE_SPEC_ITEM	Sandking XT		Sandking XT		BB31B336	vehicle	1870203B	ci_category_vehiclespec_sandkingxt_base	84000	2700	
+BB488490	VEHICLESPEC_SANCHEZ_BASE_SPEC_ITEM	Sanchez		Sanchez		BB488490	vehicle	7B411156	ci_category_vehiclespec_sanchez_base	15800	500	
+BC658DD9	VEHICLESPEC_RIOT_BASE_SPEC_ITEM	Riot policial		Police Riot		BC658DD9	vehicle	517DEA39	ci_category_vehiclespec_riot_base			
+BCACC6FB	VEHICLESPEC_LANDSTALKER2_BASE_SPEC_ITEM	Landstalker XL		Landstalker XL		BCACC6FB	vehicle	872349AC	ci_category_vehiclespec_landstalker2_base	62000	2000	
+BE2BCF33	VEHICLESPEC_MOBILITYSCOOTER_BASE_SPEC_ITEM	Boomazoom		Boomazoom		BE2BCF33	vehicle	3BC1894E	ci_category_vehiclespec_mobilityscooter_base	1200	200	
+BF2E27CA	VEHICLESPEC_SUPERVOLITO_BASE_SPEC_ITEM	SuperVolito		SuperVolito		BF2E27CA	vehicle	0357E491	ci_category_vehiclespec_supervolito_base			
+BF5A505E	VEHICLESPEC_BULLDOZER_BASE_SPEC_ITEM	Trator de esteira		Bulldozer		BF5A505E	vehicle	91FEAC8F	ci_category_vehiclespec_bulldozer_base	21500	700	
+C0B7755B	VEHICLESPEC_BOXVILLE_BASE_SPEC_ITEM	Boxville		Boxville		C0B7755B	vehicle	FB6FC416	ci_category_vehiclespec_boxville_base	29500	950	
+C2FD9030	VEHICLESPEC_BARRAGE_BASE_SPEC_ITEM	Barrage		Barrage		C2FD9030	vehicle	D66204C3	ci_category_vehiclespec_barrage_base			
+C3A950AD	VEHICLESPEC_TRAILERBAGGAGE2_BASE_SPEC_ITEM	Reboque de bagagem		Baggage Trailer		C3A950AD	vehicle	2CEAB7B6	ci_category_vehiclespec_trailerbaggage2_base			
+C40F1449	VEHICLESPEC_SEDNA_BASE_SPEC_ITEM	Sedna		Sedna		C40F1449	vehicle	27D3EFD4	ci_category_vehiclespec_sedna_base	15000	500	
+C4132B34	VEHICLESPEC_VALKYRIE_BASE_SPEC_ITEM	Valkyrie		Valkyrie		C4132B34	vehicle	B7A02471	ci_category_vehiclespec_valkyrie_base			
+C601EB74	VEHICLESPEC_CALYPSO_BASE_SPEC_ITEM	Calypso		Calypso		C601EB74	vehicle	71924199	ci_category_vehiclespec_calypso_base			
+C79273DF	VEHICLESPEC_CONTENDER_BASE_SPEC_ITEM	Contender		Contender		C79273DF	vehicle	73A86ADA	ci_category_vehiclespec_contender_base	165000	5300	
+C806C320	VEHICLESPEC_STANIER_BASE_SPEC_ITEM	Stanier (1998)		'98 Stanier		C806C320	vehicle	F084ADDC	ci_category_vehiclespec_stanier_base	13500	450	
+C9A7B5F8	VEHICLESPEC_FREIGHTCAR_BASE_SPEC_ITEM	Vagão de carga		Freight Car		C9A7B5F8	vehicle	A7887BF6	ci_category_vehiclespec_freightcar_base			
+CA1CB05D	VEHICLESPEC_HUSTLER_BASE_SPEC_ITEM	Hustler (1932)		'32 Hustler		CA1CB05D	vehicle	F3DC1AA1	ci_category_vehiclespec_hustler_base	87500	2800	
+CAC34113	VEHICLESPEC_ASTEROPE2_BASE_SPEC_ITEM	Asterope GZ		Asterope GZ		CAC34113	vehicle	7B6DC890	ci_category_vehiclespec_asterope2_base	6500	250	
+CB65C5C9	VEHICLESPEC_SWAMP_BASE_SPEC_ITEM	Swamp Blaster		Swamp Blaster		CB65C5C9	vehicle	D1D00FCE	ci_category_vehiclespec_swamp_base	20000	650	
+CB7D618D	VEHICLESPEC_MAMMATUS_BASE_SPEC_ITEM	Mammatus		Mammatus		CB7D618D	vehicle	D1983E31	ci_category_vehiclespec_mammatus_base			
+CC038C12	VEHICLESPEC_CRAWLER_BASE_SPEC_ITEM	Crawler (1982)		'82 Crawler		CC038C12	vehicle	A9FA3E3E	ci_category_vehiclespec_crawler_base	31500	1000	
+CDA6A1A1	VEHICLESPEC_BURRITO_BASE_SPEC_ITEM	Burrito (1998)		'98 Burrito		CDA6A1A1	vehicle	B3BA8330	ci_category_vehiclespec_burrito_base	32000	1000	
+CE469824	VEHICLESPEC_BANDITO_BASE_SPEC_ITEM	Bandito (1977)		'77 Bandito		CE469824	vehicle	7F4983C6	ci_category_vehiclespec_bandito_base	19000	600	
+CED71527	VEHICLESPEC_AIRGATOR_BASE_SPEC_ITEM	Aerobarco 09		Airboat 09		CED71527	vehicle	D2614081	ci_category_vehiclespec_airgator_base	60000	1900	
+CF363EA4	VEHICLESPEC_TACO_MRTASTYROBBERY_SPEC	Mr. Tasty		Mr Tasty		CF363EA4	vehicle	7ED469F8	ci_category_vehiclespec_taco_mrtastyrobbery	22500	700	
+D29F94CD	VEHICLESPEC_BISON_BASE_SPEC_ITEM	Bison		Bison		D29F94CD	vehicle	97A49A24	ci_category_vehiclespec_bison_base	36000	1150	
+D3E3D569	VEHICLESPEC_POLMAV_BASE_SPEC_ITEM	Maverick policial		Police Maverick		D3E3D569	vehicle	856658AC	ci_category_vehiclespec_polmav_base			
+D44CF553	VEHICLESPEC_RANCHER_BASE_SPEC_ITEM	Rancher (1986)		'86 Rancher		D44CF553	vehicle	1ADADA93	ci_category_vehiclespec_rancher_base	19000	600	
+D496E859	VEHICLESPEC_NEON_BASE_SPEC_ITEM	Neon		Neon		D496E859	vehicle	75C3FD6A	ci_category_vehiclespec_neon_base	97000	3100	
+D4BEDE66	VEHICLESPEC_FURROWTC2350_BASE_SPEC_ITEM	Furrow TC 2350		Furrow TC 2350		D4BEDE66	vehicle	4C8CC6A7	ci_category_vehiclespec_furrowtc2350_base	50500	1600	
+D5270EA7	VEHICLESPEC_PHANTOM3_BASE_SPEC_ITEM	Phantom personalizado (1981)		'81 Phantom Custom		D5270EA7	vehicle	4FBE48FA	ci_category_vehiclespec_phantom3_base	58500	1900	
+D54ADED9	VEHICLESPEC_TRAILERMOTORBIKE_BASE_SPEC_ITEM	Trailer		Trailer		D54ADED9	vehicle	EB7F5645	ci_category_vehiclespec_trailermotorbike_base			
+D5F56270	VEHICLESPEC_GANADO_BASE_SPEC_ITEM	Ganado (1970)		'70 Ganado		D5F56270	vehicle	16A66FE1	ci_category_vehiclespec_ganado_base	26000	850	
+D7BEA08E	VEHICLESPEC_YAKURUNA_BASE_SPEC_ITEM	Yakuruna		Yakuruna		D7BEA08E	vehicle	2EADA84B	ci_category_vehiclespec_yakuruna_base	2400000	10000	
+DA7F50BA	VEHICLESPEC_FREIGHTCONT1_BASE_SPEC_ITEM	Contêiner de carga		Freight Container		DA7F50BA	vehicle	08F61331	ci_category_vehiclespec_freightcont1_base			
+DC91EBD7	VEHICLESPEC_PONTOON_BASE_SPEC_ITEM	Pontoon		Pontoon		DC91EBD7	vehicle	0C9B9640	ci_category_vehiclespec_pontoon_base	950000	8450	
+DD431655	VEHICLESPEC_BOMBORA_BASE_SPEC_ITEM	Bombora		Bombora		DD431655	vehicle	B5CD01AC	ci_category_vehiclespec_bombora_base	29000	900	
+DD757AA7	VEHICLESPEC_WASTELANDER_BASE_SPEC_ITEM	Wastelander		Wastelander		DD757AA7	vehicle	0088C177	ci_category_vehiclespec_wastelander_base	85000	2700	
+DEB9BAA9	VEHICLESPEC_INFERNUS2_BASE_SPEC_ITEM	Infernus (1996)		'96 Infernus		DEB9BAA9	vehicle	66DC8218	ci_category_vehiclespec_infernus2_base	390000	7350	
+E0A7310B	VEHICLESPEC_AMBULANCE_BASE_SPEC_ITEM	Ambulância		Ambulance		E0A7310B	vehicle	C79CDC8B	ci_category_vehiclespec_ambulance_base	47500	1500	
+E19A4242	VEHICLESPEC_TRAILERS_FLATBED_SPEC_ITEM	Plataforma de trailer		Trailers Flatbed		E19A4242	vehicle	43EE77B4	ci_category_vehiclespec_trailers_flatbed			
+E2D35A72	VEHICLESPEC_BLADE500_BASE_SPEC_ITEM	500		500		E2D35A72	vehicle	8DB94951	ci_category_vehiclespec_blade500_base	675000	7900	
+E318F7DF	VEHICLESPEC_CHEETAH2_BASE_SPEC_ITEM	Cheetah (1995)		'95 Cheetah		E318F7DF	vehicle	313C3B31	ci_category_vehiclespec_cheetah2_base	310000	7200	
+E373055E	VEHICLESPEC_DOMINATORCLASSIC_BASE_SPEC_ITEM	Dominator (1965)		'65 Dominator		E373055E	vehicle	94A89361	ci_category_vehiclespec_dominatorclassic_base	27500	900	
+E41B75B3	VEHICLESPEC_ITALIRSX_BASE_SPEC_ITEM	Itali RSX		Itali RSX		E41B75B3	vehicle	81D1F58E	ci_category_vehiclespec_italirsx_base	625000	7800	
+E4CBF4DE	VEHICLESPEC_LUREPREDATOR_BASE_SPEC_ITEM	L35P		L35P		E4CBF4DE	vehicle	F053644B	ci_category_vehiclespec_lurepredator_base	199000	6350	
+E569D872	VEHICLESPEC_BRIGADE_BASE_SPEC_ITEM	Brigade		Brigade		E569D872	vehicle	0E47A886	ci_category_vehiclespec_brigade_base			
+E608545A	VEHICLESPEC_BISON4_EMPTY_SPEC_ITEM	Bison Turret (1995)		'95 Bison Turret		E608545A	vehicle	EA69F755	ci_category_vehiclespec_bison4_empty			
+E6FEF239	VEHICLESPEC_BISON900_POLICE_SPEC						vehicle	7D493436	ci_category_vehiclespec_bison900_police			
+E74AD09B	VEHICLESPEC_MANANA_BASE_SPEC_ITEM	Mañana (1977)		'77 Manana		E74AD09B	vehicle	84C10C2D	ci_category_vehiclespec_manana_base	19500	600	
+E7812671	VEHICLESPEC_SENTINELCLASSIC2_BASE_SPEC_ITEM	Sentinel (1985)		'85 Sentinel		E7812671	vehicle	5FB6A885	ci_category_vehiclespec_sentinelclassic2_base	24000	750	
+E7F24DFC	VEHICLESPEC_COQUETTE4_BASE_SPEC_ITEM	Coquette D10		Coquette D10		E7F24DFC	vehicle	7CFC0663	ci_category_vehiclespec_coquette4_base	125000	4000	
+E8162FA5	VEHICLESPEC_BISON1800_BASE_SPEC_ITEM	Bison 1800		Bison 1800		E8162FA5	vehicle	C09AE431	ci_category_vehiclespec_bison1800_base	33000	1050	
+E9A74852	VEHICLESPEC_SCORCHER_POLICE_SPEC						vehicle	FAECC07A	ci_category_vehiclespec_scorcher_police			
+E9B7A78A	VEHICLESPEC_TRAILERBOATS2_BASE_SPEC_ITEM	Reboque de barco		Boat Trailer		E9B7A78A	vehicle	33947609	ci_category_vehiclespec_trailerboats2_base			
+E9DF306F	VEHICLESPEC_SOVEREIGN107_POLICE_SPEC_ITEM	Sovereign 107 policial		Police Sovereign 107		E9DF306F	vehicle	45526BDE	ci_category_vehiclespec_sovereign107_police			
+EA61B00B	VEHICLESPEC_ZORRUSSO_BASE_SPEC_ITEM	Zorrusso		Zorrusso		EA61B00B	vehicle	1596D90B	ci_category_vehiclespec_zorrusso_base	2495000	10000	
+ED00EFBA	VEHICLESPEC_CLIFFHANGER_BASE_SPEC_ITEM	Cliffhanger (1972)		'72 Cliffhanger		ED00EFBA	vehicle	2F076C01	ci_category_vehiclespec_cliffhanger_base	37500	1200	
+ED0206AA	VEHICLESPEC_TRAILERGENERATOR_BASE_SPEC_ITEM	Trailer		Trailer		ED0206AA	vehicle	78AE40F2	ci_category_vehiclespec_trailergenerator_base			
+ED062465	VEHICLESPEC_STANIERG2_POLICE_SPEC_ITEM	Stanier G2 policial		Police Stanier G2		ED062465	vehicle	0B380412	ci_category_vehiclespec_stanierg2_police			
+ED78ADEE	VEHICLESPEC_TRAILERFOOD_BASE_SPEC_ITEM	Trailer		Trailer		ED78ADEE	vehicle	3AC9CC8C	ci_category_vehiclespec_trailerfood_base			
+EEAC0F47	VEHICLESPEC_BUS2_DMG_BASE_SPEC						vehicle	8244D3C2	ci_category_vehiclespec_bus2_dmg_base			
+EEE54143	VEHICLESPEC_APHID_BASE_SPEC_ITEM	Aphid		Aphid		EEE54143	vehicle	CCB46E9A	ci_category_vehiclespec_aphid_base	3600	250	
+EEF17F72	VEHICLESPEC_CARBONIZZARE_BASE_SPEC_ITEM	Carbonizzare		Carbonizzare		EEF17F72	vehicle	5E34EE10	ci_category_vehiclespec_carbonizzare_base	132000	4200	
+EF4E56BD	VEHICLESPEC_SANDKING_4DR_BASE_SPEC_ITEM	Sandking XL		Sandking XL		EF4E56BD	vehicle	C8D7C1E1	ci_category_vehiclespec_sandking_4dr_base	59000	1900	
+EFE1DB01	VEHICLESPEC_TRAILERBOATS4_BASE_SPEC_ITEM	Reboque de barco		Boat Trailer		EFE1DB01	vehicle	327D341E	ci_category_vehiclespec_trailerboats4_base			
+F0ED4BFC	VEHICLESPEC_SUGOI_BASE_SPEC_ITEM	Sugoi		Sugoi		F0ED4BFC	vehicle	0056054D	ci_category_vehiclespec_sugoi_base	46500	1500	
+F0EE7D0F	VEHICLESPEC_TRAILERBAGGAGE1_BASE_SPEC_ITEM	Reboque de bagagem		Baggage Trailer		F0EE7D0F	vehicle	23566EA3	ci_category_vehiclespec_trailerbaggage1_base			
+F1108618	VEHICLESPEC_TANKERCAR_BASE_SPEC_ITEM	Vagão tanque		Tanker		F1108618	vehicle	A8A910A0	ci_category_vehiclespec_tankercar_base			
+F193D8B3	VEHICLESPEC_LUREPREDATOR_POLICE_SPEC_ITEM	Cutter Predator		Cutter Predator		F193D8B3	vehicle	344FE971	ci_category_vehiclespec_lurepredator_police			
+F1CDCB6B	VEHICLESPEC_BURRITO_POLICE_SPEC						vehicle	14801403	ci_category_vehiclespec_burrito_police			
+F395BA8D	VEHICLESPEC_TRAILERSMALL_BASE_SPEC_ITEM	Trailer		Trailer		F395BA8D	vehicle	67BF97B2	ci_category_vehiclespec_trailersmall_base			
+F3E14308	VEHICLESPEC_STOCKADE_POLICE_SPEC						vehicle	86595BEB	ci_category_vehiclespec_stockade_police			
+F3F52084	VEHICLESPEC_CARGOBOB_BASE_SPEC_ITEM	Cargobob		Cargobob		F3F52084	vehicle	AC26C963	ci_category_vehiclespec_cargobob_base			
+F42AAB8B	VEHICLESPEC_BLAST_LIFEGUARD_SPEC_ITEM	Blast Lifeguard		Lifeguard Blast		F42AAB8B	vehicle	F06A2F52	ci_category_vehiclespec_blast_lifeguard			
+F44E8EE3	VEHICLESPEC_AVARUS_BASE_SPEC_ITEM	Avarus		Avarus		F44E8EE3	vehicle	12A68756	ci_category_vehiclespec_avarus_base	28000	900	
+F522D8D0	VEHICLESPEC_MONTAGNE_BASE_SPEC_ITEM	Montagne		Montagne		F522D8D0	vehicle	AC254CA7	ci_category_vehiclespec_montagne_base	10500	350	
+F55B5EA0	VEHICLESPEC_IOTA_BASE_SPEC_ITEM	Iota		Iota		F55B5EA0	vehicle	3DEC3199	ci_category_vehiclespec_iota_base	15000	500	
+F578F9D4	VEHICLESPEC_DUBSTA_BASE_SPEC_ITEM	Dubsta		Dubsta		F578F9D4	vehicle	634B3B05	ci_category_vehiclespec_dubsta_base	83000	2650	
+F58270E3	VEHICLESPEC_BUCCANEER_BASE_SPEC_ITEM	Buccaneer (1965)		'65 Buccaneer		F58270E3	vehicle	D63B3E6B	ci_category_vehiclespec_buccaneer_base	37500	1200	
+F6E35FF6	VEHICLESPEC_FIRETRUK_BASE_SPEC_ITEM	Caminhão de bombeiro		Fire Truck		F6E35FF6	vehicle	F282A0B3	ci_category_vehiclespec_firetruk_base	270000	7100	
+F703A778	VEHICLESPEC_SOVEREIGN107_BASE_SPEC_ITEM	Sovereign 107		Sovereign 107		F703A778	vehicle	760B84E6	ci_category_vehiclespec_sovereign107_base	24500	800	
+F856EFDB	VEHICLESPEC_ELEGY_BASE_SPEC_ITEM	Elegy (1990)		'90 Elegy		F856EFDB	vehicle	3A1AD33A	ci_category_vehiclespec_elegy_base	57000	1800	
+FA42950D	VEHICLESPEC_BISON1800_POLICE_SPEC						vehicle	CBB6EC4D	ci_category_vehiclespec_bison1800_police			
+FA83B7DA	VEHICLESPEC_DEVANITY_BASE_SPEC_ITEM	Devanity (1959)		'59 Devanity		FA83B7DA	vehicle	69CD2900	ci_category_vehiclespec_devanity_base	87000	2800	
+FB64CD11	VEHICLESPEC_DOUBLE_BASE_SPEC_ITEM	Double-T (2003)		'03 Double-T		FB64CD11	vehicle	0175AE3B	ci_category_vehiclespec_double_base	25000	800	
+FB7F4F4B	VEHICLESPEC_GRESLEYXT_BASE_SPEC_ITEM	Gresley XT		Gresley XT		FB7F4F4B	vehicle	EFE56185	ci_category_vehiclespec_gresleyxt_base	58000	1850	
+FC30A2A8	VEHICLESPEC_STANIERG2_BASE_SPEC_ITEM	Stanier G2		Stanier G2		FC30A2A8	vehicle	17C26567	ci_category_vehiclespec_stanierg2_base	14500	450	
+FC4E8C1A	VEHICLESPEC_VITELLO_BASE_SPEC_ITEM	Vitello		Vitello		FC4E8C1A	vehicle	AD1A0D2E	ci_category_vehiclespec_vitello_base	750000	8050	
+FCDD5EFB	VEHICLESPEC_VOLATUS_BASE_SPEC_ITEM	Volatus		Volatus		FCDD5EFB	vehicle	008C1405	ci_category_vehiclespec_volatus_base			
+FD5F2FCB	VEHICLESPEC_GROWLER_BASE_SPEC_ITEM	Growler		Growler		FD5F2FCB	vehicle	CECC1918	ci_category_vehiclespec_growler_base	178000	5700	
+FF4FB00A	VEHICLESPEC_VAMOS_BASE_SPEC_ITEM	Vamos (1974)		'74 Vamos		FF4FB00A	vehicle	ED4354AE	ci_category_vehiclespec_vamos_base	24000	750	
+FF93B502	VEHICLESPEC_TULIP_BASE_SPEC_ITEM	Tulip (1972)		'72 Tulip		FF93B502	vehicle	45DAD690	ci_category_vehiclespec_tulip_base	37500	1200	

@@ -2,8 +2,8 @@ name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id	posit
 Abe honesto	-549.4	188.9	2.6	B55619A6	poi;map:AE78970F+24	5	07070710				game_table
 Ache o Raul	-331.2	1668.1	3.7	28D10E08	poi	5	05050500				game_table
 Análise de crédito	-359.3	1693.6	3.3	75C603D9	poi	5	07070700				game_table
-Armadilha de turista	-2352.3	-5528.4	7.4	8B35B6CC	poi	5	05050510				game_table
 Armadilha de turista	-3405.6	-6843.2	3.9	8B35B6CC	poi	5	05050500				game_table
+Armadilha de turista	-2352.3	-5528.4	7.4	8B35B6CC	poi	5	05050510				game_table
 Atrações principais	1965.1	1165.9	6.3	125AA80E	poi;map:AE78970F+24	5	07070700				game_table
 Babá de marmanjo	658.5	359.7	4.7	87EA06E1	poi;map:B5C5CBEA+24	5	05050500				game_table
 Bancando a enfermeira	-5362.9	3483.1	67.2	A3E62B5F	poi;map:B5C5CBEA+24	5	05050500				game_table
@@ -28,9 +28,9 @@ Especialista em segurança	-54.7	3620.9	3.3	5288AA0F	poi;map:404EC96F+24	5	07070
 Estaca zero	-2173.7	-1875.1	0.8	34A82283	poi;map:34A82283+24	5	06060601				game_table
 Farinha do mesmo saco	-689.9	1205.9	7.0	D1E3E73E	poi;map:34A82283+24	5	06060600				game_table
 Feng Shui	-2351.5	-5526.7	7.6	2F494854	poi;map:641C4974+24	5	06060600				game_table
-Fim da estrada	-150.2	-916.4	152.9	96F9A142	poi;map:34A82283+24	5	06060600				game_table
-Fim da estrada	-1575.8	635.2	3.9	99D28373	poi;map:34A82283+24	5	06060600				game_table
 Fim da estrada	-2545.0	-5814.9	3.3	16437C4F	poi;map:34A82283+24	5	06060610				game_table
+Fim da estrada	-1575.8	635.2	3.9	99D28373	poi;map:34A82283+24	5	06060600				game_table
+Fim da estrada	-150.2	-916.4	152.9	96F9A142	poi;map:34A82283+24	5	06060600				game_table
 Foi pro brejo	-2542.4	-5829.3	5.4	30F17E42	poi;map:5EFD1F79+24	5	07070700				game_table
 Formação de quadril	1435.3	1740.0	6.0	E3B184F3	poi;map:404EC96F+24	5	07070700				game_table
 Hit na balada	-679.5	1241.8	2.7	FF79E6EC	place;poi;map:AE78970F+24	5	07070700				game_table
@@ -38,7 +38,7 @@ Hora do Boobie	-679.3	1225.5	4.2	CE6EF82C	poi;map:5EFD1F79+24	5	07070700				game
 Injeção de grana	2020.0	394.6	3.3	1B5B1C56	poi;map:404EC96F+24	5	07070700				game_table
 Liberação da Lucia	-2692.4	-2952.0	12.4	11CE1EE2	poi	5	07070701				game_table
 Mais vale um na mão	4.3	-949.5	188.3	5F04E6E1	poi;map:B5C5CBEA+24	5	05050500				game_table
-Moses	-6438.4	3280.1	4.6	6B92D0BA	poi;map:505C423A+336bbb,CC31EF42+24	5	06060600				game_file
+Moses	-6438.4	3280.1	4.6	6B92D0BA	place;poi;map:CC31EF42+24,EEF0A246+1344	5	06060600				game_file
 No flagra	-475.7	1231.3	8.0	5C5386EB	poi;map:AE78970F+24	5	07070710				game_table
 Nossa casa, nossa vida	-2351.3	-5523.4	6.0	1A05C1AB	poi;map:34A82283+24	5	06060600				game_table
 O preço da liberdade	-7.6	-918.3	183.4	74367573	poi	5	05050500				game_table
@@ -49,9 +49,9 @@ Pagamentos atrasados	-5339.9	3508.6	67.4	0BDA9996	poi;map:641C4974+24	5	06060600
 Pagando a conta	-5369.5	3481.8	66.8	0A2F20F8	poi;map:414C3872+2240,AE78970F+24	5	07070701				game_table
 Preparar, apontar...	-2145.4	-5531.0	4.9	CC31EF42	poi;map:CC31EF42+24	5	06060600				game_table
 Primeiras impressões	435.6	204.2	3.0	E0B68A56	poi	5	07070701				game_table
-Procedência duvidosa	-470.7	1234.3	7.7	5C00D590	poi;map:414C3872+2240,AE78970F+24	5	07070700				game_table
-Procedência duvidosa	-625.4	732.3	27.5	5C00D590	poi;map:AE78970F+24,D3FDD3BE+3360	5	07070708				game_table
 Procedência duvidosa	-6847.0	176.5	19.0	AE78970F	place;poi;map:AE78970F+24	5	07070700				game_table
+Procedência duvidosa	-625.4	732.3	27.5	5C00D590	poi;map:AE78970F+24,D3FDD3BE+3360	5	07070708				game_table
+Procedência duvidosa	-470.7	1234.3	7.7	5C00D590	poi;map:414C3872+2240,AE78970F+24	5	07070700				game_table
 Recalibrando	-2351.9	-5529.4	7.9	420623AF	poi;map:641C4974+24	5	06060600				game_table
 Sob custódia	-549.4	188.9	2.6	7ACF21D1	poi;map:AE78970F+24	5	07070708				game_table
 Tempo bom	-6346.6	-6678.3	3.5	FE5BFE97	poi;map:5EFD1F79+24	5	07070710				game_table

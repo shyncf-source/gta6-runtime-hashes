@@ -1,7 +1,7 @@
 name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id	position_check
-A última milha	-2794.8	-4516.7	4.5	62D61024	poi;map:5EFD1F79+24	7	07070700				game_table
-A última milha	-4370.4	5580.8	112.0	62D61024	poi;map:5EFD1F79+24	7	07070708				game_table
 A última milha	-7207.7	3478.2	9.0	62D61024	poi;map:5EFD1F79+24	7	07070700				game_table
+A última milha	-4370.4	5580.8	112.0	62D61024	poi;map:5EFD1F79+24	7	07070708				game_table
+A última milha	-2794.8	-4516.7	4.5	62D61024	poi;map:5EFD1F79+24	7	07070700				game_table
 A última milha	-785.5	4368.7	22.0	62D61024	poi;map:5EFD1F79+24	7	07070708				game_table
 Acrobacias da AudaCity	-1054.2	-881.7	4.2	2F8ACFA0	poi	7	05050500				game_table
 Acrobacias da AudaCity	-522.9	1581.3	3.5	2F8ACFA0	poi	7	05050500				game_table
@@ -22,6 +22,7 @@ Colete o Deviant	-5982.4	-177.2	3.6	35D2B794	poi;map:34A82283+24	7	06060601				g
 Colete o Kit Car	-6013.7	-194.5	4.0	4E937275	poi;map:CC31EF42+24	7	06060600				game_table
 Colete o Mamba GT	-6013.7	-194.5	4.0	A9ADA678	poi;map:CC31EF42+24	7	06060600				game_table
 Colete o Riata	-6013.7	-194.5	4.0	E43AA821	poi;map:641C4974+24	7	06060600				game_table
+Colete o Transgressor	-5982.1	-177.1	3.4	BA85D260	poi;map:BA85D260+24	7	06060600				game_table
 Como fisgar uma baleia	-878.1	4477.3	25.0	612225C1	poi;map:B5C5CBEA+24	7	05050500				game_table
 Disputas marítimas	-2012.2	-5711.2	2.7	8ACCED29	poi;map:5EFD1F79+24	7	07070700				game_table
 Don sumiu	-2683.7	-6050.1	4.4	10BE4C94	poi;map:CC31EF42+24	7	06060600				game_table
@@ -48,7 +49,6 @@ Spin On This	-5158.6	6904.2	39.5	11609837	poi;map:B5C5CBEA+24	7	05050500				game
 Subindo na Cellerarquia	-1435.2	2988.1	14.2	5F4AE7B9	poi;map:34A82283+24,B5C5CBEA+24	7	06060600				game_table
 Só um arranhão	-3089.7	-6606.5	2.4	349C946F	poi;map:5EFD1F79+24,70DB70F1+3584	7	07070700				game_table
 Torce e retorce, esmaga e pega	-6402.2	3926.0	17.3	94E786DF	poi;map:34A82283+24	7	06060600				game_table
-Veteranos de caça	-2787.9	7371.3	70.3	A3BC7019	poi;map:CC31EF42+24	7	06060600				game_table
 Voa, Dodo!	-4085.6	2557.0	9.9	42C1FE07	poi;map:5EFD1F79+24	7	07070700				game_table
 Vê se desencana	-2214.2	-5453.8	4.0	C8513199	poi;map:B5C5CBEA+24	7	05050500				game_table
 ¡Dale Mamba!	537.3	2290.9	5.0	E3D0F7E5	poi	7	05050502				game_table

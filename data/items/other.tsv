@@ -1,0 +1,218 @@
+hash	item	name_pt	variant_pt	name_en	variant_en	name_label	group	category_hash	category	buy_price	sell_price	shop_types
+007845B8	PROPERTY_IMPOUND_VICE_DALE						property	8E41EEF9	ci_category_property_impound			
+00829E1B	TOOL_IMMOBILIZER_BYPASS	Jammer avançado		Advanced Jammer		00829E1B	tool	7778FF43	ci_category_tool			
+0092C032	MISSION_CARRIABLE_FOOD_EMPANADA_001					0092C032	mission	64A8F3D0	ci_category_unique	5		
+012A6404	WEAPONMOD_TOOL_EXTINGUISHER_NOZZLE_02						tool	F6C95A72	ci_category_weaponmod_tool_extinguisher_nozzle			
+0190D798	PROPERTY_IMPOUND_VICE_BEACH						property	8E41EEF9	ci_category_property_impound			
+01C675FB	PROPERTY_BIL_PENTHOUSE						property	6D0143F0	ci_category_property			
+02874CE7	TOOL_PARACHUTE_BACKPACK	Paraquedas		Parachute		02874CE7	tool	7778FF43	ci_category_tool	300		
+03A8C82A	PROPERTY_LAPERLE_GARAGE_SN_16					7606A7DC	property	6D0143F0	ci_category_property			
+03B11851	AMMO_SPORTS_TENNIS_BALL	Bola de tênis		Tennis Ball		03B11851	ammo	A9BF2F76	ci_category_ammo	5		
+04744B07	CURRENCY_CASH_DEBT						currency	CE91D59E	ci_category_currency			
+04A2759B	MISSION_TASK_GROCERY_SOUP					04A2759B	mission	64A8F3D0	ci_category_unique			
+0662F5F3	CURRENCY_CRYPTO_COIN_01					0662F5F3	currency	2E555692	ci_category_currency_crypto			
+07152EAE	CONTAINER_CARRIABLE_EXPLOSIVES_BAG	Bolsa de explosivos		Explosives Bag		07152EAE	container	6960DBE2	ci_category_carriable			
+0984F1A4	VALUABLE_SPECIAL_JEWELRY_002					0984F1A4	valuable	13161367	ci_category_valuable		18500	
+0B16134B	MISSION_CARRIABLE_BAG_CLOTHES_001					0B16134B	mission	6960DBE2	ci_category_carriable			
+0D05319F	AMMO_RIFLE	Munição de fuzil de assalto		Assault Rifle Ammo		0D05319F	ammo	83E3C493	ci_category_ammo_longarm	22		st_ammunation,st_gun_pawn_shop
+0DBBECA3	VALUABLE_ROSEBUD_CRYSTAL_001					0DBBECA3	valuable	13161367	ci_category_valuable		12	
+0F8B3AA4	CONTAINER_CARRIABLE_REPACKED_BAG_008						container	5E6761A0	ci_category_repacked_bag			
+0FBFDA6F	AMMO_SPORTING	Munição de rifle para caça pequena		Small Game Rifle Ammo		0FBFDA6F	ammo	A9BF2F76	ci_category_ammo	20		st_ammunation,st_gun_pawn_shop
+0FD29421	TOOL_LURE_SALTWATER_SMALL_001	Isca de água salgada pequena		Small Saltwater Lure		0FD29421	tool	7778FF43	ci_category_tool	32		
+114B229B	COUPON_KEYS_MODSHOP_TUTORIAL_ENGINE_RESTORE_50_PERCENT						coupon	F870FA8D	ci_category_coupon			
+11B6EA1E	VALUABLE_PERSONAL_DATA	Dados pessoais		Personal Data		11B6EA1E	valuable	13161367	ci_category_valuable			
+13CC7D01	CURRENCY_DUMMY_DEBT_RESULT						currency	CE91D59E	ci_category_currency			
+145128D1	TOOL_LURE_SALTWATER_LARGE_001	Isca de água salgada grande		Large Saltwater Lure		145128D1	tool	7778FF43	ci_category_tool	125		st_ammunation
+153CA05F	VEHICLE_WEAPONSPEC_MISSILE_TURRET_APCROCKETS		Torreta de foguetes APC		Rocket Turret Apc		CF1D734B	3A079157	ci_category_vehicle_weapon			
+163B0DF6	VEHICLE_WEAPONSPEC_TANK_DEFAULT	Canhão de tanque		Tank Cannon		163B0DF6	CF1D734B	3A079157	ci_category_vehicle_weapon			
+16AAABE0	PROPERTY_APARTMENT_KEY						property	6D0143F0	ci_category_property			
+171F0CF9	AMMO_SPECIAL_FLARE	Munição de pistola sinalizadora		Flare Gun Ammo		171F0CF9	ammo	A9BF2F76	ci_category_ammo	50		
+1AEA9365	VOUCHER_KEYS_MODSHOP_TUTORIAL_COSMETIC_GIFT						voucher	73FE450F	ci_category_voucher			
+1D285CDB	PROPERTY_OCEAN_BEACH_GARAGE					B13BD395	property	6D0143F0	ci_category_property	30000		
+1D2920C4	PROPERTY_WASHINGTON_BEACH_GARAGE					7971375D	property	6D0143F0	ci_category_property	42500		
+1D37D4E9	CONTAINER_CARRIABLE_REPACKED_BAG_010						container	5E6761A0	ci_category_repacked_bag			
+1E85EB5A	CONTAINER_CARRIABLE_CUBAN_INTRO_CASH_BAG_001					1E85EB5A	container	6960DBE2	ci_category_carriable			
+1EB41C02	VALUABLE_SPECIAL_JEWELRY_003					1EB41C02	valuable	13161367	ci_category_valuable		20000	
+2144350E	AMMO_THROWN_GRENADE	Granada de fragmentação		Frag Grenade		2144350E	ammo	A9BF2F76	ci_category_ammo	140		st_ammunation,st_gun_pawn_shop
+242F09FB	PROPERTY_SALTON_GARAGE_SS33						property	6D0143F0	ci_category_property			
+25797657	PROPERTY_OCEANBEACH_GARAGE_SB_03					67E84761	property	6D0143F0	ci_category_property	50000		
+27316890	MISSION_UP_PEST_CONTROL_GET_CHEM						mission	64A8F3D0	ci_category_unique			
+291F11D3	TOOL_BOLT_CUTTERS	Corta-vergalhão		Bolt Cutters		291F11D3	tool	7778FF43	ci_category_tool			
+2BFC1C7D	PROPERTY_MOTEL_PORTGELLHORN						property	6D0143F0	ci_category_property			
+2CEBBB86	WEAPONMOD_TOOL_EXTINGUISHER_NOZZLE_03						tool	F6C95A72	ci_category_weaponmod_tool_extinguisher_nozzle			
+2CFAB88F	VALUABLE_SPECIAL_JEWELRY_004					2CFAB88F	valuable	13161367	ci_category_valuable		4700	
+2D4E4656	VALUABLE_SPECIAL_JEWELRY_011						valuable	13161367	ci_category_valuable		3000	
+2DEC0628	TOOL_PLATE_CHANGER	Modificador de placa		Plate Changer		2DEC0628	tool	7778FF43	ci_category_tool			
+2E49AB82	CONTAINER_LOCKER						container	DCFF1D3E	ci_category_locker		100	
+2EE67FFC	CONTAINER_CARRIABLE_PLAYER_BACKPACK	Mochila		Backpack		2EE67FFC	container	6960DBE2	ci_category_carriable			
+2F8097E5	VALUABLE_BLACKMAIL_DATA	Dados de chantagem		Blackmail Data		2F8097E5	valuable	13161367	ci_category_valuable			
+30240037	AMMO_RIFLE_RUBBER	Munição de borracha de fuzil de assalto		Rubber Assault Rifle Ammo		30240037	ammo	83E3C493	ci_category_ammo_longarm	32		
+311B5B76	TOOL_TRACKER_JAMMER	Jammer de rastreador		Tracker Jammer		311B5B76	tool	7778FF43	ci_category_tool			
+32EF3DDB	MISSION_LUCIA_CHAIN_001					32EF3DDB	mission	64A8F3D0	ci_category_unique			
+33B3A657	VEHICLE_WEAPONSPEC_TANK_RIDGWAY		Canhão de tanque		Tank Cannon		CF1D734B	3A079157	ci_category_vehicle_weapon			
+352A05E1	CONTAINER_CARRIABLE_REPACKED_BAG_006						container	5E6761A0	ci_category_repacked_bag			
+35672C17	ACCESSORY_PHONECASE_BEIGE_001						accessory	4A2EAC68	ci_category_accessory			
+35F2E4F3	VOUCHER_MUD_CLUB_CHAR_1_CLOTHING_FREE_001						voucher	73FE450F	ci_category_voucher			
+36E0394F	MISSION_TASK_GROCERY_SANDWICHES					36E0394F	mission	64A8F3D0	ci_category_unique			
+396F1939	CONTAINER_WALLET	Carteira		Wallet		396F1939	container	13161367	ci_category_valuable			
+398A64A7	PROPERTY_STASH_BIGHOUSE_01						property	6D0143F0	ci_category_property	1000		
+3996C5BA	MISSION_TASK_GROCERY_WINE					3996C5BA	mission	64A8F3D0	ci_category_unique			
+3A65E599	PROPERTY_WATSON_BAY_GARAGE_MA_MAR_04					9FBE6A28	property	6D0143F0	ci_category_property	5300		
+3ADCAB33	MISSION_MOTEL_PAINKILLERS_001					3ADCAB33	mission	64A8F3D0	ci_category_unique			
+3BB3EC12	PROPERTY_BIGPINE_GARAGE_MA_MAR05_BKR_1					B13BD395	property	6D0143F0	ci_category_property			
+3BBF01DD	PROPERTY_APARTMENT_BAYSIDE						property	6D0143F0	ci_category_property			
+3CE76600	PROPERTY_STARLET_GARAGE					642CFBE0	property	6D0143F0	ci_category_property	5000		
+3DF292D0	AMMO_SHOTGUN_BAG						ammo	83E3C493	ci_category_ammo_longarm	22		
+4035403B	PROPERTY_CAPRI_GARAGE_TW4_26					81E5D341	property	6D0143F0	ci_category_property	30000		
+40EF866B	CONTAINER_CARRIABLE_TOTE_BAG_001	Sacola		Tote Bag		40EF866B	container	6960DBE2	ci_category_carriable			
+42356B56	VALUABLE_DIAMOND_CHAIN_NECKLACE	Corrente de diamante		Diamond Chain		42356B56	valuable	13161367	ci_category_valuable			
+4585125A	TOOL_CUTOFF_TOOL	Rebarbadora		Cut-Off Tool		4585125A	tool	7778FF43	ci_category_tool			
+48AF2CEB	CONTAINER_CARRIABLE_REPACKED_BAG_005						container	5E6761A0	ci_category_repacked_bag			
+4B38F8A1	AMMO_LAUNCHED_GRENADE_SMOKE						ammo	A9BF2F76	ci_category_ammo	100		
+4B6DC92F	PROPERTY_AMBROSIA_GARAGE_TW3_22					C4D9CFC0	property	6D0143F0	ci_category_property	21000		
+4C98087B	AMMO_SNIPER	Munição de rifle de precisão		Sniper Rifle Ammo		4C98087B	ammo	83E3C493	ci_category_ammo_longarm	45		st_ammunation,st_gun_pawn_shop
+4E585B87	VEHICLE_WEAPONSPEC_MISSILE_TURRET_DEFAULT	Mísseis		Missiles		4E585B87	CF1D734B	3A079157	ci_category_vehicle_weapon			
+4F31C2D3	CHARACTER						character	57D323C8	ci_category_character			
+4FFA2A05	TOOL_LURE_FRESHWATER_SPECIAL_001	Isca de bengala doce		Candy Cane Lure		4FFA2A05	tool	7778FF43	ci_category_tool	90		
+51AAD076	DISCOVERABLE_CONSOLE_GAME_002					51AAD076	discoverable	64A8F3D0	ci_category_unique			
+548EBF93	MISSION_CARRIABLE_TACO_BOMB_BAG					548EBF93	mission	64A8F3D0	ci_category_unique	15		
+54B80379	PROPERTY_HAMLET_GARAGE_TW2_15					6AE47B23	property	6D0143F0	ci_category_property	4400		
+54E65FBA	TOOL_LOCKPICK	Gazua		Lockpick		54E65FBA	tool	7778FF43	ci_category_tool			
+5633F9D5	AMMO_MOLOTOV	Coquetel molotov		Molotov		5633F9D5	ammo	A9BF2F76	ci_category_ammo	75		
+57BD498F	AMMO_LAUNCHED_GRENADE	Munição de lança-granada		Grenade Launcher Ammo		57BD498F	ammo	A9BF2F76	ci_category_ammo	100		st_ammunation,st_gun_pawn_shop
+58477DF4	MISSION_SALTY_SQUID_RUM_001					58477DF4	mission	64A8F3D0	ci_category_unique	40		
+59AF43D5	VEHICLE_WEAPONSPEC_SPRAY	Spray		Spray		59AF43D5	CF1D734B	3A079157	ci_category_vehicle_weapon			
+5AAE9333	VEHICLE_WEAPONSPEC_GUN_TURRET_DEFAULT	Metralhadora		Machine Gun		5AAE9333	CF1D734B	3A079157	ci_category_vehicle_weapon			
+5AD3A3C9	MISSION_UP_IRIS_GET_ART_SUPPLIES					5AD3A3C9	mission	64A8F3D0	ci_category_unique	20		
+5C299A4B	COUPON_KEYS_GUNSHOP_TUTORIAL_WEAPON_75						coupon	F870FA8D	ci_category_coupon			
+5C495342	PROPERTY_IMPOUND_KEY_LENTO						property	8E41EEF9	ci_category_property_impound			
+5C9C70E7	PROPERTY_HOTEL_Y						property	6D0143F0	ci_category_property			
+5CB1C6EB	PROPERTY_IMPOUND_HAMLET						property	8E41EEF9	ci_category_property_impound			
+5D894813	MISSION_TASK_GROCERY_NOODLES					5D894813	mission	64A8F3D0	ci_category_unique			
+5DFB9AD8	VALUABLE_SPECIAL_JEWELRY_009					5DFB9AD8	valuable	13161367	ci_category_valuable		15000	
+5E735873	CONTAINER_CARRIABLE_REPACKED_BAG_007						container	5E6761A0	ci_category_repacked_bag			
+5F1F5AE2	MISSION_FT_DELJA_ITEM_001					5F1F5AE2	mission	64A8F3D0	ci_category_unique	50		
+5F5294A6	PROPERTY_KEY_LENTO_GARAGE_KY_37					9F4FA0F9	property	6D0143F0	ci_category_property			
+617BFD91	COUPON_KEYS_MODSHOP_TUTORIAL_PAINT_50_PERCENT						coupon	F870FA8D	ci_category_coupon			
+6275720B	DISCOVERABLE_CONSOLE_GAME_001					6275720B	discoverable	64A8F3D0	ci_category_unique			
+64356159	AMMO_REVOLVER	Munição de revólver		Revolver Ammo		64356159	ammo	A9BF2F76	ci_category_ammo	32		st_ammunation,st_gun_pawn_shop
+65BBF8FB	CONTAINER_CARRIABLE_LOOT_BAG	Bolsa		Bag		65BBF8FB	container	6960DBE2	ci_category_carriable		100	
+6737239E	CONTAINER_CARRIABLE_CELLERICA_PRODUCTS					6737239E	container	6960DBE2	ci_category_carriable			
+67E45803	AMMO_LAUNCHED_HOMING	Munição de lança-mísseis		Homing Launcher Ammo		67E45803	ammo	A9BF2F76	ci_category_ammo	25		st_ammunation,st_gun_pawn_shop
+69ED8F60	VALUABLE_JEWELRY_DOG_COLLAR_001					69ED8F60	valuable	13161367	ci_category_valuable		2000	
+6A1E2FA5	PROPERTY_SALTON_GARAGE_SS50					E3C6AD10	property	6D0143F0	ci_category_property			
+6AA1343F	AMMO_MG	Munição de metralhadora		Machine Gun Ammo		6AA1343F	ammo	A9BF2F76	ci_category_ammo	260		st_ammunation
+6B73F22B	PROPERTY_PORT_GELLHORN_GARAGE_TW10_11C					61807C2D	property	6D0143F0	ci_category_property	5000		
+6C2352FF	COUPON_AMMO_BREACHING_DISCOUNT_50_PERCENT						coupon	F870FA8D	ci_category_coupon			
+6C7D23B8	AMMO_SMG	Munição de submetralhadora		SMG Ammo		6C7D23B8	ammo	A9BF2F76	ci_category_ammo	28		st_ammunation,st_gun_pawn_shop
+6D3194F3	AMMO_SPORTS_GOLF_BALL	Bola de golfe		Golf Ball		6D3194F3	ammo	A9BF2F76	ci_category_ammo	5		
+6D43D8E2	CONTAINER_CARRIABLE_FISHING_COOLER_001	Cooler		Cooler		6D43D8E2	container	FB86BF5F	ci_category_cooler			
+6FD2D455	VALUABLE_CELL_PHONE	Celular		Cell Phone		6FD2D455	valuable	13161367	ci_category_valuable		10	
+6FEB0CFA	DISCOVERABLE_CONSOLE_GAME_003					6FEB0CFA	discoverable	64A8F3D0	ci_category_unique			
+708FEF72	MISSION_TASK_GROCERY_BREAD					708FEF72	mission	64A8F3D0	ci_category_unique			
+7223969A	PROPERTY_AMBROSIA_GARAGE_TW3_24					AE392273	property	6D0143F0	ci_category_property	27000		
+72254FB4	PROPERTY_OCEAN_BEACH_GARAGE_INT_LOK_4					CC445D5B	property	6D0143F0	ci_category_property			
+725E9683	COUPON_KEYS_MOD_SHOP_TUTORIAL_001						coupon	F870FA8D	ci_category_coupon			
+743D4F54	AMMO_PISTOL	Munição de pistola		Pistol Ammo		743D4F54	ammo	DBB9ABD6		24		st_ammunation,st_gun_pawn_shop
+750A50D2	VEHICLE_WEAPONSPEC_MISSILE_TURRET_JET		Torreta de mísseis de jato		Missile Turret Jet		CF1D734B	3A079157	ci_category_vehicle_weapon			
+7572A56F	VALUABLE_DATA	Dados		Data		7572A56F	valuable	13161367	ci_category_valuable		5	
+785B097B	AMMO_LAUNCHED_SPEAR	Munição de arbalete		Speargun Ammo		785B097B	ammo	A9BF2F76	ci_category_ammo	15		
+7ADE4A3F	TOOL_LURE_SALTWATER_MED_001	Isca de água salgada média		Medium Saltwater Lure		7ADE4A3F	tool	7778FF43	ci_category_tool	56		st_ammunation
+7B719277	CONTAINER_CARRIABLE_REPACKED_BAG_002						container	5E6761A0	ci_category_repacked_bag			
+7BCB8955	AMMO_MARKSMAN	Munição de fuzil tático		Tactical Rifle Ammo		7BCB8955	ammo	A9BF2F76	ci_category_ammo	36		st_ammunation,st_gun_pawn_shop
+7C1785F6	MISSION_TASK_GROCERY_MAKEUP_BAG					7C1785F6	mission	64A8F3D0	ci_category_unique			
+7C407083	CURRENCY_CASH	Dinheiro		Cash		7C407083	currency	CE91D59E	ci_category_currency			
+7E2CAA45	AMMO_FUEL						ammo	A9BF2F76	ci_category_ammo			
+7EE6CAA1	AMMO_SPECIAL_STUN	Carga da Coil Shocker		Coil Shocker Charge		7EE6CAA1	ammo	A9BF2F76	ci_category_ammo			
+7F0AF9FE	TOOL_CROWBAR	Pé-de-cabra		Prybar		7F0AF9FE	tool	7778FF43	ci_category_tool			
+80718941	TOOL_KEY_CLONER	Clonador de chaves		Key Cloner		80718941	tool	7778FF43	ci_category_tool			
+8128E129	COUPON_KEYS_MODSHOP_TUTORIAL_PAINT_FINISH_DISCOUNT_001						coupon	F870FA8D	ci_category_coupon			
+82398B06	PROPERTY_OCEAN_BEACH_GARAGE_SB_05					D771DA91	property	6D0143F0	ci_category_property			
+8328416B	AMMO_SNIPER_NON_LETHAL	Munição não letal de rifle de precisão		Sniper Rifle Non-Lethal Ammo		8328416B	ammo	83E3C493	ci_category_ammo_longarm	45		
+84443A8F	VALUABLE_FINANCIAL_DATA	Dados financeiros		Financial Data		84443A8F	valuable	13161367	ci_category_valuable			
+84648FA4	VALUABLE_SMART_PHONE_001	Smartphone		Smart Phone		84648FA4	valuable	13161367	ci_category_valuable		100	
+846AE545	PROPERTY_BELVILLE_GARAGE_LO_SPL_07					B13BD395	property	6D0143F0	ci_category_property	9500		
+85E41350	VEHICLE_WEAPONSPEC_MANURE_SPRAY	Spray de esterco		Manure Spray		85E41350	CF1D734B	3A079157	ci_category_vehicle_weapon			
+85E736E9	PROPERTY_JASON_SAFEHOUSE						property	6D0143F0	ci_category_property			
+8642D967	TOOL_DYEPACK_JAMMER	Jammer de bomba de tinta		Dye Pack Jammer		8642D967	tool	7778FF43	ci_category_tool			
+8C3A2101	VALUABLE_VIP_DATA	Dados VIP		VIP Data		8C3A2101	valuable	13161367	ci_category_valuable			
+8C703474	CONTAINER_CARRIABLE_REPACKED_BAG_001	Bolsa de espólios		Stash Bag		8C703474	container	5E6761A0	ci_category_repacked_bag			
+8CC22E4A	VEHICLE_WEAPONSPEC_WATER_CANNON_DEFAULT	Canhão de água		Water Cannon		8CC22E4A	CF1D734B	3A079157	ci_category_vehicle_weapon			
+8DB5310B	VALUABLE_CREDIT_CARD_001	Cartão de crédito		Credit Card		8DB5310B	valuable	13161367	ci_category_valuable		50	
+8F43B903	CONTAINER_CARRIABLE_REPACKED_BAG_015						container	5E6761A0	ci_category_repacked_bag			
+8F9CA2BC	VOUCHER_MUD_CLUB_CHAR_0_CLOTHING_FREE_001						voucher	73FE450F	ci_category_voucher			
+90083D3B	AMMO_SHOTGUN	Munição de escopeta		Shotgun Ammo		90083D3B	ammo	83E3C493	ci_category_ammo_longarm	15		st_ammunation,st_gun_pawn_shop
+93E591D7	PROPERTY_IMPOUND_VICE_CITY						property	8E41EEF9	ci_category_property_impound			
+95BFFB5E	CONTAINER_LIFTABLE_CRATE	Caixa		Crate		95BFFB5E	container	7481F782	ci_category_pallet		100	
+96A68870	AMMO_LAUNCHED_RPG	Munição de RPG		RPG Ammo		96A68870	ammo	A9BF2F76	ci_category_ammo	200		st_ammunation,st_gun_pawn_shop
+970D49AE	CONTAINER_CARRIABLE_REPACKED_BAG_004						container	5E6761A0	ci_category_repacked_bag			
+983E9D17	CONTAINER_CARRIABLE_SLING_BAG					983E9D17	container	6960DBE2	ci_category_carriable			
+9AAA64AC	AMMO_THROWN_FLASHBANG	Granada de atordoamento		Flash Grenade		9AAA64AC	ammo	A9BF2F76	ci_category_ammo	30		st_gun_pawn_shop
+9F8BDBF9	VEHICLE_WEAPONSPEC_SEARCHLIGHT_DEFAULT	Holofote		Searchlight		9F8BDBF9	CF1D734B	3A079157	ci_category_vehicle_weapon			
+9F9AD691	CONTAINER_CARRIABLE_WEAPONS_BAG					9F9AD691	container	6960DBE2	ci_category_carriable			
+9FC5C882	AMMO_MINIGUN						ammo	A9BF2F76	ci_category_ammo	20		
+A059B91C	MISSION_TASK_GROCERY_GAUZE					A059B91C	mission	64A8F3D0	ci_category_unique			
+A07B9777	CONTAINER_CARRIABLE_BOMB_BAG_001					A07B9777	container	6960DBE2	ci_category_carriable			
+A15E194B	TOOL_RELAY_BOX	Transmissor		Relay Box		A15E194B	tool	7778FF43	ci_category_tool			
+A17E4910	CONTAINER_CARRIABLE_DONNIE_BAG						container	6960DBE2	ci_category_carriable			
+A2BFE70A	VOUCHER_VEHICLE_CLEAR_HEAT						voucher	73FE450F	ci_category_voucher			
+A59CC17F	PROPERTY_IMPOUND_CAPRI						property	8E41EEF9	ci_category_property_impound			
+A5E222D4	PROPERTY_CROSSTOWN_GARAGE_NM_14					4125F4D7	property	6D0143F0	ci_category_property			
+AC012F8A	COUPON_KEYS_GUNSHOP_TUTORIAL_WEAPON_MOD_75						coupon	F870FA8D	ci_category_coupon			
+AD4C3FAF	TOOL_CABLE_TIE	Abraçadeira		Cable Tie		AD4C3FAF	tool	7778FF43	ci_category_tool			
+AE2777E2	CONTAINER_CARRIABLE_REPACKED_BAG_003						container	5E6761A0	ci_category_repacked_bag			
+AE3A3B10	VALUABLE_SPECIAL_JEWELRY_005					AE3A3B10	valuable	13161367	ci_category_valuable		10000	
+B12A1B9D	MISSION_CARRIABLE_FIREWORKS_BOX_001					B12A1B9D	mission	6960DBE2	ci_category_carriable			
+B15E672F	MISSION_CARRIABLE_SALTY_SQUID_RUM_BOX_001					B15E672F	mission	6960DBE2	ci_category_carriable			
+B1A3C751	TOOL_SLIM_JIM	Slim Jim		Slim Jim		B1A3C751	tool	7778FF43	ci_category_tool			
+B47D4796	VALUABLE_SPECIAL_JEWELRY_006					B47D4796	valuable	13161367	ci_category_valuable		35000	
+B6579B91	VEHICLE_WEAPONSPEC_MISSILE_TURRET_APC		Míssil		Missile		CF1D734B	3A079157	ci_category_vehicle_weapon			
+B705AF17	VALUABLE_GEMSTONES	Pedras preciosas		Gems		B705AF17	valuable	13161367	ci_category_valuable		50	
+B746FE3B	VOUCHER_KEYS_GUNSHOP_TUTORIAL_WEAPON_GIFT						voucher	73FE450F	ci_category_voucher			
+B81389FE	MISSION_MOTEL_GET_PAINKILLERS_MOLLIS_001					B81389FE	mission	64A8F3D0	ci_category_unique			
+B84A523D	WEAPONMOD_TOOL_EXTINGUISHER_NOZZLE_01						tool	F6C95A72	ci_category_weaponmod_tool_extinguisher_nozzle			
+BA1CA319	PROPERTY_BALSERO_GARAGE_ID_16					994FC35B	property	6D0143F0	ci_category_property	5700		
+BAAAE931	PROPERTY_IMPOUND_LEONARD						property	8E41EEF9	ci_category_property_impound			
+BB1C2BF6	PROPERTY_STOCKYARD_GARAGE					05CF41A0	property	6D0143F0	ci_category_property			
+BD1414A3	CONTAINER_CARRIABLE_REPACKED_BAG_012						container	5E6761A0	ci_category_repacked_bag			
+BD68BA40	VOUCHER_KEYS_BOSS_GUNSHOP_CLOTHING_GIFT						voucher	73FE450F	ci_category_voucher			
+BD6E8542	MISSION_FT_DELLU_ITEM_001					BD6E8542	mission	64A8F3D0	ci_category_unique	1		
+C1B6E209	VALUABLE_SPECIAL_JEWELRY_007					C1B6E209	valuable	13161367	ci_category_valuable		6300	
+C2A7045A	AMMO_PISTOL_RUBBER	Munição de borracha de pistola		Rubber Pistol Ammo		C2A7045A	ammo	DBB9ABD6		36		
+C7B2D735	TOOL_SCREWDRIVER	Chave de fenda		Screwdriver		C7B2D735	tool	7778FF43	ci_category_tool			
+C8F1C812	MISSION_CARRIABLE_BAG_DODO_001					C8F1C812	mission	6960DBE2	ci_category_carriable			
+CAF9B06E	CONTAINER_CARRIABLE_REPACKED_BAG_011						container	5E6761A0	ci_category_repacked_bag			
+CB308C9E	PROPERTY_SE_01						property	6D0143F0	ci_category_property			
+CBBC1170	TOOL_POLICE_SCANNER	Rádio da polícia		Police Scanner		CBBC1170	tool	7778FF43	ci_category_tool			
+CC307E0F	MISSION_TASK_GROCERY_PIZZA					CC307E0F	mission	64A8F3D0	ci_category_unique			
+CE97E188	MISSION_TASK_GROCERY_CEREAL					CE97E188	mission	64A8F3D0	ci_category_unique			
+CEA17E4B	VEHICLE_WEAPONSPEC_ROCKET_TURRET_DEFAULT	Foguetes		Rockets		CEA17E4B	CF1D734B	3A079157	ci_category_vehicle_weapon			
+CF9DE583	MISSION_CARRIABLE_BAN_DISTR_BAG						mission	64A8F3D0	ci_category_unique			
+D11302F8	PROPERTY_SALTON_GARAGE					3B90A5A4	property	6D0143F0	ci_category_property	15000		
+D6B5E984	PROPERTY_IMPOUND_AMBROSIA						property	8E41EEF9	ci_category_property_impound			
+D6BB7C59	TOOL_LURE_FRESHWATER_MED_001	Isca de água doce média		Medium Freshwater Lure		D6BB7C59	tool	7778FF43	ci_category_tool	45		st_ammunation
+D8010E9D	VALUABLE_SPECIAL_JEWELRY_008					D8010E9D	valuable	13161367	ci_category_valuable		23500	
+D8FA9DB4	VALUABLE_SPECIAL_JEWELRY_010					D8FA9DB4	valuable	13161367	ci_category_valuable		9000	
+DBEAE94F	MISSION_CARRIABLE_SAHARA_PACKAGE_001					DBEAE94F	mission	6960DBE2	ci_category_carriable			
+DDA6B549	MISSION_CARRIABLE_HANKS_WAFFLES_BAG					DDA6B549	mission	64A8F3D0	ci_category_unique	5		
+DDFAAE18	TOOL_USB_DRIVE	Pen drive		Flash Drive		DDFAAE18	tool	7778FF43	ci_category_tool			
+DECF76CB	VOUCHER_IE_BROKEN_VEHICLE_MOD_SHOP_GIFT_001					DECF76CB	voucher	73FE450F	ci_category_voucher			
+DF585731	PROPERTY_IMPOUND_LUMOX						property	8E41EEF9	ci_category_property_impound			
+DFFCDA74	CONTAINER_CARRIABLE_REPACKED_BAG_014						container	5E6761A0	ci_category_repacked_bag			
+E065DBFB	TOOL_MOBILE_PHONE						tool	7778FF43	ci_category_tool			
+E1C83441	PROPERTY_IMPOUND_GELLHORN						property	8E41EEF9	ci_category_property_impound			
+E5D7AD5F	WEAPONMOD_TOOL_EXTINGUISHER_NOZZLE_04						tool	F6C95A72	ci_category_weaponmod_tool_extinguisher_nozzle			
+EAC6F008	CONTAINER_CARRIABLE_REPACKED_BAG_013						container	5E6761A0	ci_category_repacked_bag			
+EB56E815	PROPERTY_IMPOUND_VICE_BEACH_HEADQUARTERS						property	8E41EEF9	ci_category_property_impound			
+EC34DD35	MISSION_TASK_GROCERY_COFFEE					EC34DD35	mission	64A8F3D0	ci_category_unique			
+ED87D6DF	MISSION_TASK_GROCERY_HAIR_CLIPPERS					ED87D6DF	mission	64A8F3D0	ci_category_unique			
+EE36F420	CONTAINER_CARRIABLE_BRIEFCASE	Maleta		Briefcase		EE36F420	container	6960DBE2	ci_category_carriable		100	
+EE916660	TOOL_SNAP_GUN	Pistola de arrombamento		Snap Gun		EE916660	tool	7778FF43	ci_category_tool			
+EEC1D4F2	VOUCHER_KEYS_MODSHOP_TUTORIAL_ENGINE_GIFT						voucher	73FE450F	ci_category_voucher			
+F84B15C2	AMMO_THROWN_BOMB	Bomba adesiva		Sticky Bomb		F84B15C2	ammo	A9BF2F76	ci_category_ammo	185		st_ammunation
+FAE51158	CONTAINER_CARRIABLE_REPACKED_BAG_009						container	5E6761A0	ci_category_repacked_bag			
+FB475529	VALUABLE_SPECIAL_JEWELRY_001					FB475529	valuable	13161367	ci_category_valuable		28000	
+FBABE0BC	MISSION_DEALER_MISSING_PERSON_DRUGS					FBABE0BC	mission	247B4623				
+FBDE4412	VOUCHER_KEYS_MODSHOP_TUTORIAL_ENGINE_RESTORE_FREE						voucher	73FE450F	ci_category_voucher			
+FC39A6DB	VOUCHER_KEYS_GUNSHOP_TUTORIAL_WEAPON_MOD_GIFT						voucher	73FE450F	ci_category_voucher			
+FDFF976A	TOOL_LURE_FRESHWATER_SMALL_001	Isca de água doce pequena		Small Freshwater Lure		FDFF976A	tool	7778FF43	ci_category_tool	24		st_ammunation

@@ -1,103 +1,168 @@
 # GTA VI runtime data dump: Xbox build 1.0.2.1
 
-This repository holds data read from the memory of the running game (Xbox 1.0.2.1, under the larp emulator). We collected it while building an NPC AI mod.
+Names, texts, items, prices, shops and map positions of GTA VI (Xbox 1.0.2.1), linked by the game's own hashes.
 
-We checked it against the public GTA VI modding projects we know of, such as VISE. Almost none of it is in them, so it may be useful to other people.
+The data was read from the memory of the running game and compared with the game's own files. Where the files had more, the tables were completed from them. Each section below says where its data comes from.
 
-**How it was made:** see [METHOD.md](METHOD.md). **Contributing more indexes:** see [CONTRIBUTING.md](CONTRIBUTING.md). To build your own scanner with an AI assistant, use the prompt in [LLM_PROMPT.md](LLM_PROMPT.md).
+**How it was made:** [METHOD.md](METHOD.md). **Older changes:** [CHANGELOG.md](CHANGELOG.md). **Contributing:** [CONTRIBUTING.md](CONTRIBUTING.md). To build your own scanner with an AI assistant, use [LLM_PROMPT.md](LLM_PROMPT.md).
 
-**Download everything:** go to [Releases](../../releases/latest) and get the zip there. Each version of the data is one release.
+**Download everything:** [Releases](../../releases/latest).
 
-## Files
+## What you can look up
 
-The `.tsv` files are UTF-8 with a header row, one entry per line and tab-separated columns. GitHub shows them as searchable tables. Exact counts for each release are in [`data/meta.json`](data/meta.json).
-
-### Single lists
-
-| File | Entries | Columns |
+| You have | You get | File |
 |---|---|---|
-| [`data/texts.tsv`](data/texts.tsv) | 169,053 | `hash`, `text` (the game's text table) |
-| [`data/streets.tsv`](data/streets.tsv) | 2,193 | `hash`, `street`, `kind` (`location` 1,686, `street` 411, `region` 96: the file name is historic), `label` (the name's text label) |
-| [`data/radio.tsv`](data/radio.tsv) | 1,695 | `hash`, `name` (song, artist or station; the game's `trackid` text table) |
-| [`data/scenarios.tsv`](data/scenarios.tsv) | 742 | `hash`, `scenario` (NPC scenario names, each checked against the game's own scenario table; every hash is also in the game's scenario definition files) |
-| [`data/districts.tsv`](data/districts.tsv) | 445 points, 35 districts | `district`, `x`, `y`, `nearest_place`. The district of any position is the district of its nearest points. |
-| [`data/vehicles.tsv`](data/vehicles.tsv) | 327 | `model_hash` (64-bit), `model_name`, `model_name_guessed`, `label`, `text`, `make_label`, `make`, `class_label`, `class` |
-| [`data/police_speech.tsv`](data/police_speech.tsv) | 6,937 (537 speech names, 36 voices) | `hash`, `speech`, `voice`: police and dispatch speech clips with a known name (see below) |
-| [`data/npc_outfits.json`](data/npc_outfits.json) | 64 | outfit hash (first 4 bytes of the look) and the full look bytes |
-| [`data/meta.json`](data/meta.json) | — | counts, section descriptions, overlap check |
+| An item hash | internal name, shop name, variant, category, price, shop types | `data/items/` |
+| A text hash | the text in Brazilian Portuguese | `data/texts.tsv` |
+| A vehicle | its modification items and their prices | `data/item_links/vehicle_items.tsv` |
+| A weapon | its sights, skins and kits | `data/item_links/weapon_items.tsv` |
+| A store | its position and what it sells | `data/item_links/stores.tsv`, `stock_items.tsv` |
+| A piece an NPC wears | its kind (shoes, hats, hair...) | `data/item_links/ped_kits.tsv` |
+| A place name | its position and where that position comes from | `data/locations/` |
+| A map pin | its own name, its kind ("Loja de armas") and position | `data/map_pins.tsv` |
+| A floor | the position of its elevator stop | `data/elevator_stops.tsv` |
 
-### Lists split by category
+Example: `0008A1AE` is `GARMENT_S01_JACKETBOMBER_MR1_004_001_002`, "Corta-vento com zíper retrô" / "Retro Zipped Windbreaker", Earthy Green, category `ci_category_wardrobe_coats`, $35, sold in men's clothing stores.
 
-Each of these folders has one file per category. All files in a folder have the same columns. The category names were given by us from the content of each table; the game does not name them (see METHOD.md).
+## Items (new)
 
-| Folder | Entries | Columns | Categories |
-|---|---|---|---|
-| [`data/locations/`](data/locations) | 4,328 locations | `name`, `x`, `y`, `z`, `label`, `sources`, `poi_kind`, `poi_flags`, `shop_type`, `shop_subtype`, `shop_id`, `position_check` (`game_file`, `game_table`, `checked_table`, `near_game_location` or `unchecked`, see below) | `places` (named places with no more specific type), `food`, `restaurants_and_bars`, `clothing_stores`, `convenience_stores`, `liquor_stores`, `gun_stores`, `pawn_shops`, `electronics_stores`, `sports_stores`, `souvenir_shops`, `jewelry_stores`, `tattoo_parlors`, `gyms`, `banks`, `loans`, `gas_stations`, `ev_chargers`, `pay_n_spray`, `vehicle_workshops`, `impound_lots`, `shooting_ranges`, `boats`, `building_floors`, `districts`, `areas`, `road_segments`, `venues`, `properties`, `pool_tables`, `story_missions`, `missions`, `side_jobs`, `challenges`, `activities`, `contacts`, `pickups`, `collectibles`, `criminal_businesses`, `meditation_and_vehicles`, `interactables`, `map_filters`, `other_businesses` |
-| [`data/label_tables/`](data/label_tables) | 7,028 names | `label`, `text`, `tables` (every `table_id:index` where it was found) | `animals`, `animal_quality` (pelts as Imaculada / Boa / Arruinada), `fish`, `treasures`, `weapons`, `inventory_items`, `shop_items`, `scavenge_items`, `clothing`, `liveries_and_patterns`, `skin_tones`, `vehicles`, `vehicle_makes`, `vehicle_classes`, `photo_collections`, `card_variants`, `radio_stations`, `water_bodies`, `roads_and_landmarks`, `road_segments`, `road_signs`, `bus_routes`, `place_names` (places with no position), `speakers`, `npc_roles`, `missions_and_objectives`, `races_and_activities`, `phone_and_social`, `map_filters`, `ui_menus`, `player_stats` |
-| [`data/items/`](data/items) | 613 in 4 lists | `list`, `item`, `text` | `food_and_drink`, `weapons_and_variants_2`, `melee_weapons`, `weapons` |
+`data/items/` has one file per item group, 27,114 items in all: every item of the game's catalog. It replaces the four partial lists of 0.1.9, whose items are all included.
 
-**Changed in 0.1.6:** `places.tsv`, `pois/`, `shops/` and `map_points/` are merged into `locations/`. The game keeps the same place in several tables (named places, map POIs, the shop table and other map tables); each real location is now **one row**, and `sources` says where it was found: `place`, `poi`, `shop` and `map:<table ids>`. POI and shop fields are kept in their own columns. Place names that already have a position were removed from `label_tables/`; the rest are in `label_tables/place_names.tsv`.
+Columns: `hash`, `item`, `name_pt`, `variant_pt`, `name_en`, `variant_en`, `name_label`, `group`, `category_hash`, `category`, `buy_price`, `sell_price`, `shop_types`
 
-**Checked against the game files.** Every key in `texts.tsv` was looked up in the game's own pt-BR language files (`brazilian_final`, `brazilian_story000`, `brazilian_minigame000`): 169,012 are there and all of them are identical; the other 41 are short activity and challenge names (such as "Medite" or "Nado (300 m)") whose table is not in those files, so they are read from memory only (read with the escapes described under the file format below: a backslash in a text is written `\\`). The game has about 579,000 pt-BR texts, so `texts.tsv` holds about a quarter of them.
+| File | Items |
+|---|---|
+| `vehicle_mods.tsv` | 14,401 |
+| `clothing.tsv` | 4,859 |
+| `weapon_finishes.tsv` | 1,786 |
+| `weapon_mods.tsv` | 1,555 |
+| `cosmetics.tsv` (hair, make-up, tattoos, nails) | 1,452 |
+| `commodities.tsv` (pelts, drugs, loot) | 689 |
+| `fees.tsv` (food counters, drinks, services) | 598 |
+| `collectibles.tsv` | 587 |
+| `vehicles.tsv` | 388 |
+| `documents.tsv` | 175 |
+| `weapons.tsv` | 131 |
+| `storage.tsv` (bank accounts, garages, trunks) | 130 |
+| `consumables.tsv` | 83 |
+| `phone_cases_and_themes.tsv` | 63 |
+| `other.tsv` (properties, containers, missions, tools, ammo, valuables, vouchers and small groups) | 217 |
 
-The other lists were checked the same way: every `vehicles.tsv` model hash is the MurmurHash3 of its model name and every model has its model file in the game's vehicle archives; every item of every list in `items/` is in the game's item catalog; all `npc_outfits.json` outfits are in the game's population profiles; 453 of the 686 label tables with 5 or more labels have most of their labels in one game data file (the rest, mostly dialogue speaker lists, exist only at run time). Positions are the part the files confirm least: only `game_file` locations are checked against them.
+| Column filled in | Items |
+|---|---|
+| Internal name | 27,114 |
+| Category with a name | 24,148 |
+| Buy price | 24,450 |
+| Shop name in Portuguese and English | 20,366 |
+| Sell price | 6,022 |
 
-**Reading the game files directly.** These lists are collected from the running game and keep growing, but much of the text can also be read straight from the game's archives with an RPF9 reader such as [SparkIV](https://github.com/reditec/SparkIV) (it exports the text tables as `key`, `table`, `text`; the `key` is the same hash as here):
+Items with no shop name are mostly vehicle parts, weapon finishes, documents and collectibles.
+
+## Item links (new)
+
+| File in `data/item_links/` | Rows | Links |
+|---|---|---|
+| `vehicle_items.tsv` | 9,953 | item -> vehicle |
+| `weapon_items.tsv` | 1,789 | sight, skin or kit -> weapon |
+| `stores.tsv` | 1,226 | 667 stores -> position (637 have one) and stock lists. `position_from` says where it comes from |
+| `stock_items.tsv` | 9,970 | stock list -> items, menu entry and price |
+| `menu_items.tsv` | 639 | entry of a shop menu ("Jaqueta") -> its items |
+| `categories.tsv` | 1,439 | category hash -> category name (1,194 named) |
+| `ped_kits.tsv` | 52,701 | piece worn by NPCs -> category (36,326 named). Only 431 pieces have a name |
+| `registry_only.tsv` | 5,477 | item names registered in the running game that are not in the catalog |
+
+## Positions
+
+| File | Rows | Content |
+|---|---|---|
+| `data/locations/` | 2,336 (was 4,328) | places the game itself positions, one file per kind of place |
+| `data/map_pins.tsv` (new) | 1,155 | map pins: name, kind, position. 984 have a kind. `in_locations` says whether `locations/` has the same name within 60 m |
+| `data/elevator_stops.tsv` (new) | 1,508 | elevator stops: floor name and position. `map_object` says whether an object of the map files stands there (777 do) |
+| `data/districts.tsv` | 483 points, 36 districts (was 445) | district reference points. The district of any position is the district of its nearest points |
+
+`position_check` in `locations/` says where a position comes from:
+
+| Value | Rows | Meaning |
+|---|---|---|
+| `game_file` | 568 | matches the game's own shop and location setups, or an interior placed on the map |
+| `game_table` | 1,598 | the game's own place, POI or shop table, read from memory |
+| `checked_table` | 170 | a map table whose names match known positions in most of the cases that can be compared |
+
+- Pins of missions, activities and gangs come and go during the game. `map_pins.tsv` shows the moment it was read.
+- `~1~` in a name ("Estacionamento ~1~") is a number the game fills in.
+
+### Why `locations/` is smaller
+
+The confirmed places did not shrink: 2,326 in 0.1.9, 2,336 now. The 2,002 rows that left were never confirmed:
+
+| Left `locations/` | Rows |
+|---|---|
+| Generic points ("Posto de gasolina", "Bar", "Terraço"...), many with the name of their neighbour | 1,583 |
+| Names of map filters ("Estilo", "Roubos"...), which are not places | 419 |
+
+1,267 of the 1,583 generic positions are still here, now with the name read from the same record: see `map_pins.tsv` and `elevator_stops.tsv`. The other 316 were not found in a good read.
+
+## Corrections to 0.1.9
+
+**If you use positions from 0.1.9 or older, please replace them.**
+
+- **Many generic pins and floors had the name of their neighbour.** The scan took the position of the next record. We read the pin table again with the name and position of the same record. Of the 1,594 generic rows we checked, 832 had a wrong name, 425 were right and 337 could not be decided. A few mission and activity pins may have been right when they were first read. All of them are out of `locations/`; the right pairs are in `map_pins.tsv` and `elevator_stops.tsv`.
+- **`near_game_location` and `unchecked` are gone.** The README called the first "strong" evidence. That was wrong: the place was real, but the name often was not.
+- **Map filter pins removed.** "Estilo", "Roubos", "Comidas e bebidas" and similar names fit their positions no better than shuffled names.
+- **Two district points removed:** Bayside (0, 1936) and Transversal (0, 1153). Their x was read as zero.
+- **The method page was wrong** in saying that nothing comes from game files. Several sections were checked against them or read from them.
+- **16 second positions removed.** The place has one map pin, and this other position was far from it.
+- The player's own vehicles are no longer listed as places.
+
+## Other lists
+
+| File | Entries | Content |
+|---|---|---|
+| `data/texts.tsv` | 207,894 (was 169,053) | hash -> text in Brazilian Portuguese. About 36% of the game's texts |
+| `data/label_tables/` | 7,593 (was 7,028) | names grouped by subject: animals, fish, weapons, characters, missions, menus... `mixed` holds names we could not sort |
+| `data/streets.tsv` | 2,193 | streets, places and regions (`kind`) |
+| `data/radio.tsv` | 1,695 | songs, artists and stations |
+| `data/police_speech.tsv` | 6,937 | police and dispatch speech clips |
+| `data/scenarios.tsv` | 743 (was 742) | NPC scenario names |
+| `data/vehicles.tsv` | 327 | vehicle model -> name, make and class |
+| `data/npc_outfits.json` | 64 | NPC outfits |
+| `data/meta.json` | | counts and section notes |
+
+## How sure is it?
+
+- **Texts:** all 207,894 equal the game's language files.
+- **Items:** every internal name hashes to its item. The 4,859 clothing names read from memory equal the ones in the files.
+- **NPC pieces:** 22,935 categories read from memory equal the files; none differs.
+- **Store positions:** 313 stores have both a setup in the game files and their own map pin. In 312 of them the two agree within 60 m.
+- **Map pins:** 616 of 649 names that can be compared stand where the game itself puts them; shuffled names gave 12.
+- **Elevator stops:** in 45 of 47 elevators with three or more ranked floors, the names rise with the height; shuffled names gave 3.
+- **Category and shop-type names are deduced.** We combined words and kept a name only when its hash matched. Most describe their items well, but a few could be chance matches.
+- **Prices come from the game's files** and were not compared with a shop screen in the game.
+
+## Reading the game files directly
+
+Much of this data can also be read straight from the game's archives with an RPF9 reader such as [SparkIV](https://github.com/reditec/SparkIV) (it exports the text tables as `key`, `table`, `text`; the `key` is the same hash as here):
 
 | What | Where in the game files |
 |---|---|
 | All texts | `data.rpf\data\lang\<language>_final.rpf`, `pack\story000\story000.rpf\data\lang\<language>_story000.rpf` (story and mission dialogue), `pack\shared_minigame000\shared_minigame000.rpf\data\lang\<language>_minigame000.rpf`; 13 languages |
 | `radio.tsv` | the `trackid` table of those files (1,703 keys; 1,695 are here) |
 | `streets.tsv` | `common.rpf\data\levels\americas\locationnamelookups.meta`: map entity (`CustomEntity34_5464`) to text label (`LOCATION_RUSTYANCHOR_NAME`); `hash` here is `joaat` of the entity name |
-| `scenarios.tsv` | the hashes (not the names) in `data.rpf\data\scenario\info\*.zmt`; all 742 are there |
+| `scenarios.tsv` | the hashes (not the names) in `data.rpf\data\scenario\info\*.zmt`; all 743 are there |
 | Shop and location positions | `script.rpf\levels\americas\script\parseddata_final.rpf` (see `position_check` = `game_file`) |
 | Interior positions | `levels.rpf\levels\americas\map\environment\...\<area>_metadata.rpf`, files `*_milo_.zmap` (map placements; see METHOD.md) |
 
 **Police speech (`police_speech.tsv`).** Read from the game files only, not from memory. The 36 police and dispatch voices each have a speech bank, `audio.rpf\sfx\Core.Speech.Ped.rpf\<voice>.awc`; the voice name is the same as the name of that voice's subtitle table in the language files. A bank stores each clip under a 32-bit hash. `speech` is the clip's name, `<CONTEXT>_<NN>` (for example `SHOTS_FIRED_02`), and `hash` is `joaat` of it, the hash the clip is stored under in that voice's bank (the same name has the same hash in every voice). 206 contexts are named, among them `DISPATCH_COPY`, `UNIT_READY`, `BACK_UP`, `OFFICER_DOWN`, `I_HAVE_VISUAL`, `LOST_VISUAL`, `SUSPECT_WENT_THAT_WAY` and `INITIATE_CONTACT_WITH_SUSPECT_ARMED`. The numbering of every context has no gaps. These are about a quarter of the 29,086 clips of these voices; the names of the rest, and of the central radio banks (`Core.Dispatch.Dispatch_central`, `Core.Dispatch.Dispatch_heli`), are not known. The bank does not say which subtitle a clip has.
 
-What the files do not give is how the hashes connect at run time: which label a POI, shop, map point or item list uses, its position and category, and the vehicle, make and class links. That is what this repository adds.
-
-**How sure are the positions?** `position_check` in `locations/` says where each position comes from:
-- `game_file` (567): checked against the game's own files, read from its archives. Either a shop and location setup file (`parseddata_final.rpf`) of one of the location's labels is within 60 m (51 records that were farther off were moved to it), or an interior placed on the map (`*_milo_.zmap`) that holds one of its labels is within 60 m. 333 locations match both, 154 a setup only, 79 an interior only.
-- `game_table` (1,613): the game's own place, POI or shop table, read from memory.
-- `checked_table` (146): a generic map table whose labels land within 60 m of the game's own positions for most of the names that can be compared.
-- `near_game_location` (1,674): a generic map point with nothing to compare by name, but within 60 m of a location the game places itself (mostly generic blips such as "Academia" or "Alto-falante" sitting on a real business). A random point on the map is that close to one only about 5% of the time, so this is strong but indirect evidence.
-- `unchecked` (328): nothing to compare against (mostly building floors and generic place blips). Inside the map and at a possible height, but not proven. Leave these out if you need checked data only.
-
-**Changed in 0.1.9:** more of the running game was read. `texts.tsv` grows to 169,053 (all checked again against the language files, none differs), `locations/` to 4,328, `label_tables/` to 7,028 and `districts.tsv` to 445 points. `police_speech.tsv` is new (see below) and is counted in `meta.json`.
-
-**Changed in 0.1.8:** `streets.tsv` gets `kind` and `label` columns and loses 13 rows that are not names in the game (eleven `_`, one vehicle name, one `FFFFFFFF` hash); every remaining row matches the game's `locationnamelookups.meta`. Locations get the `game_file` check (see below): 566 positions match the game's shop and location setups or its interiors placed on the map, and 41 were moved to the setups. `items/` loses the list-start markers (`00000000`, `00000001`, `00000002`), which are not items, and the lists that only repeat items of larger lists (`food_and_drink_2`, `weapons_and_variants`, and copies seen under other ids): 4 lists, 613 items.
-
-**Changed in 0.1.7:**
-- `label_tables/` has new columns: each name is **one row** (`label`, `text`, `tables`) in one category, even when the game repeats it in many tables; `tables` lists every `table_id:index`. In 0.1.6 each table entry was its own row (`table`, `index`, `label`, `text`).
-- A full check of the data found names split across several label hashes at the same spot, a few map tables read with the wrong field order (impossible heights), and placeholder spots shared by many unrelated names. Same-name rows in `locations/` are now merged and those positions are left out (METHOD.md); `meta.json` counts what was removed.
-- Each name gets a second look after the table vote, so characters, tasks, numbered pickups and shops along roads land in the right `label_tables/` file. New category: `player_stats`.
-
-**Fixed in 0.1.6:** the map-point coordinates in 0.1.4 and 0.1.5 were shifted by one record (most points had the position of their neighbour). The scanner now picks the coordinate offset that matches known positions; 99% of the points that can be checked sit within 60 m of the game's own POI or place position.
-
-`locations` (the `map:` part) and `label_tables` come from a generic scan for any table of text labels (METHOD.md). A table id is its first label and its stride in bytes.
-
 ## Notes
 
-- **Language:** the strings are the game's **Brazilian Portuguese (pt-BR)** localisation. The hashes do not depend on the language, so you can join them with the text of other languages.
-- **Hashes:** 32-bit, upper-case hex, as the game stores them. Vehicle model keys are 64-bit (see METHOD.md).
-- **Escapes:** a tab, newline or backslash inside a value is written as `\t`, `\n` or `\\`.
-- **Source:** everything was observed live in memory. Nothing comes from static RE or from other projects' data.
-- **Overlap with public projects** (checked 2026-12-08 against VISE and the other public repos we know of):
-
-  | Section | Already public |
-  |---|---|
-  | texts | 24 of a 3,000 sample (0.1 data) |
-  | street names | 53 of 1,541 (1 hash) |
-  | scenarios | 2 of 742 |
-  | radio | 93 of 1,580 |
-  | districts | 11 of 33 names, with no positions |
-  | POIs (now in locations) | 24 of 1,136 |
-  | shops (now in locations) | 1 of 139 |
-  | items | 22 of 595 |
-  | vehicles | **all 327** model names and 64-bit keys are already in VISE's static asset catalog. What this repo adds is the runtime confirmation, the pt-BR names, make and class. |
-  | other locations, label_tables | not compared yet |
+- **Format:** UTF-8 `.tsv` with a header row. A tab, newline or backslash inside a value is written as `\t`, `\n` or `\\`.
+- **Language:** texts are the game's Brazilian Portuguese. Items also have the English name. Hashes do not depend on the language.
+- **Hashes:** 32-bit, upper-case hex. Vehicle model keys are 64-bit.
+- **Large files:** GitHub does not show the biggest tables in the browser. Download them from Releases.
+- **Other projects:** no tables from other projects are included. The game files were opened with [SparkIV](https://github.com/reditec/SparkIV). Four NPC piece categories (`beardcolor`, `haircolor`, `mustachecolor`, `browscolor`) were named after a hint from [ExtendedShops](https://github.com/iMex6K/ExtendedShops) and confirmed here.
+- **Also found elsewhere:** other public projects read the same game and files, so some of this data exists there too. For example, the 327 vehicle model names and keys are also in [VISE](https://github.com/letilav0/VISE). We have not measured the overlap for this version.
 
 ## Licence
 
-This is shared for modding research and contains no game files. The strings and names are game text and belong to their owner. Credit is welcome but not required.
+Shared for modding research. It contains no game files. The texts and names belong to their owner. Credit is welcome but not required.

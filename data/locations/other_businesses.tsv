@@ -1,21 +1,29 @@
 name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id	position_check
 All That Glitters	-304.3	93.2	4.3	BECB39D8	place;poi;map:4B893432+24,C1D4E895+64	21	04040400				game_file
+Automotiva Estaleiro	-250.4	1957.7	3.5	F780CAA4	place;poi;map:592B6396+64,CAB5885E+336bb,DD118BDA+224	21	04040400				game_file
 Beach Please	1570.1	1310.1	7.2	220F3734	place;poi;map:90F7D04D+224,B39A4641+64,B57115FE+24	21	04040400				game_file
 Capri Classic	-6633.1	-133.9	7.0	A12C7E4E	place;poi;map:217F8B1A+224,4F032F06+64,F89AB2D9+336	21	04040400				game_file
+Chacey's - Lado Sul	-1769.9	-2504.4	5.8	6376511E	place;poi;map:CAB5885E+336bbb,D4764CC9+224	21	04040400				game_table
 Claws N' All	-343.5	28.7	3.1	B787221E	poi	21	04040400				game_table
 Covgari	-306.8	2307.9	5.0	89602855	place;poi;map:4B893432+24,566EF7FB+256,DD118BDA+224	21	04040400				game_file
 Delights Cabaret	-6378.7	3579.2	7.6	263E0D6A	place;poi;map:B5191682+336bbb,CF7E7A01+448,EB28FF69+24,F836F261+224	21	06060600				game_table
-Florence & Co.	-2792.4	4567.7	23.6	B2660DD9	poi;map:4B893432+24,C121CF0B+224	21	04040400				game_file
+Florence & Co.	-2792.4	4567.7	23.6	B2660DD9	place;poi;map:4B893432+24,C121CF0B+224	21	04040400				game_file
 J'American Roots	-2849.2	695.8	3.8	A4A8DED3	poi;map:B3A16E35+224	21	04040400				game_table
 Jack of Hearts	-699.8	1193.3	3.6	F3CCA870	place;poi;map:A50A3046+336,CD9A26DA+224,D306ECFC+128	21	04040400				game_table
+Kahuna Key Lento	-2177.7	-5768.5	12.1	BE78EE15	poi;map:182B7E58+224,403E50E9+336,B57115FE+24	21	04040400				game_file
 Larry's Lagoon	1844.8	1311.5	7.1	FC09488A	place;poi;map:9263F619+224,B57115FE+24,B5BE7F58+192	21	04040400				game_file
-Loja de Lembrancinhas Little Cuba	-1212.0	16.7	7.7	5FE498BA	poi;map:B57115FE+24	21	04040400				game_file
-Loja de Presentes Billie's Key Lento	-2388.5	-5858.5	8.7	198039BD	poi;map:B57115FE+24	21	04040400				game_file
+Loja de Lembrancinhas Little Cuba	-1212.0	16.7	7.7	5FE498BA	place;poi;map:B57115FE+24	21	04040400				game_file
+Loja de Presentes Billie's Key Lento	-2388.5	-5858.5	8.7	198039BD	place;poi;map:182B7E58+224,B57115FE+24	21	04040400				game_file
+Marbles - Salton	-1281.1	-808.2	4.4	40133175	place;poi;map:CAB5885E+336bbb,D4764CC9+224	21	04040400				game_table
 NINE1NINE	-667.6	471.5	3.2	A8A68D7B	place;poi;map:169AAEDF+64,461C3E5C+336,DB047B4E+224	21	04040400				game_table
-Sunshine Sally's	-307.9	-6.2	3.3	EC515C51	poi;map:594426CA+224,B57115FE+24	21	04040400				game_file
+Sunshine Sally's	-307.9	-6.2	3.3	EC515C51	place;poi;map:594426CA+224,B57115FE+24	21	04040400				game_file
 The Lock Box	-6823.1	253.8	12.6	441F396E	poi;map:217F8B1A+224,4B893432+24,8F0B7B84+336	21	04040400				game_file
-The Siren's Chest	-3177.8	-6659.3	4.0	A392952E	place;poi;map:4B893432+24,9CF85F76+64	21	04040400				game_file
+The Siren's Chest	-3177.8	-6659.3	4.0	A392952E	place;poi;map:4B893432+24,9CF85F76+64,B6854C5F+224	21	04040400				game_file
 The Vault	-786.7	489.8	2.8	142B7313	place;poi;map:461C3E5C+336,594426CA+224,CB7BFC2A+704	21	04040400				game_file
 Timeless Peculiars	-4878.7	-3425.0	6.3	20D8B5DB	place;poi;map:B57115FE+24,B5BE7F58+192	21	04040400				game_file
 VYB	1939.3	1155.7	5.1	9864A5FC	poi;map:90F7D04D+224	21	04040400				game_table
-WHS - Port Gellhorn	-6361.0	3890.1	17.7	8805A4D0	poi;map:B57115FE+24,F836F261+224	21	04040400				game_file
+WHS - Centro	-564.8	-64.9	3.1	01B23334	place;poi;map:A50A3046+336b,B57115FE+24,DB047B4E+224	21	04040400				game_file
+WHS - Centro	-316.7	243.3	8.4	D3B919D6	place;poi;map:B57115FE+24,BECB39D8+224	21	04040400				game_file
+WHS - Port Gellhorn	-6361.0	3890.1	17.7	8805A4D0	place;poi;map:B57115FE+24,F836F261+224	21	04040400				game_file
+Wasteland Off-Road	-6291.9	4226.6	24.0	668B6175	place;poi;map:505C423A+336bbb,F660884F+64	21	04040400				game_file
+Whisler Motorsport	-6407.6	2615.1	17.1	B141812B	place;poi;map:58B3626C+1664	21	04040400				game_file

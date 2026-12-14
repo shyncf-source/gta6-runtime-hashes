@@ -1,0 +1,1227 @@
+setup	label	store	x	y	z	position_from	stock_list	shop_type	items
+ammunation_dn_09_sg10839	94603B73	Quickscope	-648.4	215.6	2.6	setup file	FC36B747	st_clothing_female	17
+ammunation_dn_09_sg10839	94603B73	Quickscope	-648.4	215.6	2.6	setup file	88215D55	st_clothing_male	17
+ammunation_dn_09_sg10839	94603B73	Quickscope	-648.4	215.6	2.6	setup file	EA939636	st_vending_machine	16
+ammunation_dn_09_sg10839	94603B73	Quickscope	-648.4	215.6	2.6	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_dn_09_sg10839	94603B73	Quickscope	-648.4	215.6	2.6	setup file	C52AD443	st_ammunation	33
+ammunation_dn_09_sg10839	94603B73	Quickscope	-648.4	215.6	2.6	setup file	D52C3816	st_ammunation_mods	36
+ammunation_ds_11_sg10908	261E547A	Armas e Munições Tequesta	-1177.0	-1198.3	2.1	setup file	EA939636	st_vending_machine	16
+ammunation_ds_11_sg10908	261E547A	Armas e Munições Tequesta	-1177.0	-1198.3	2.1	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_ds_11_sg10908	261E547A	Armas e Munições Tequesta	-1177.0	-1198.3	2.1	setup file	0D99DF84	st_ammunation	33
+ammunation_ds_11_sg10908	261E547A	Armas e Munições Tequesta	-1177.0	-1198.3	2.1	setup file	1BE0C8EA	st_ammunation_mods	12
+ammunation_fh_shl_04_sg94268	55342BE3	Artigos de Caça Rusty Willis Jr.	-3162.5	6956.8	138.7	setup file	EA939636	st_vending_machine	16
+ammunation_fh_shl_04_sg94268	55342BE3	Artigos de Caça Rusty Willis Jr.	-3162.5	6956.8	138.7	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_fh_shl_04_sg94268	55342BE3	Artigos de Caça Rusty Willis Jr.	-3162.5	6956.8	138.7	setup file	BC85BD5D	st_ammunation	52
+ammunation_fh_shl_04_sg94268	55342BE3	Artigos de Caça Rusty Willis Jr.	-3162.5	6956.8	138.7	setup file	F56CFC03	st_ammunation_mods	73
+ammunation_id_17_sg10954	249CCB7F	Armas de Fogo Jackson	-1718.4	423.1	3.0	setup file	EA939636	st_vending_machine	16
+ammunation_id_17_sg10954	249CCB7F	Armas de Fogo Jackson	-1718.4	423.1	3.0	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_id_17_sg10954	249CCB7F	Armas de Fogo Jackson	-1718.4	423.1	3.0	setup file	D3A0712E	st_ammunation	33
+ammunation_id_17_sg10954	249CCB7F	Armas de Fogo Jackson	-1718.4	423.1	3.0	setup file	EBF465A6	st_ammunation_mods	12
+ammunation_id_23d_sg10968	0E43D9B9	Black Eagle	-2578.3	1371.9	7.6	setup file	EA939636	st_vending_machine	16
+ammunation_id_23d_sg10968	0E43D9B9	Black Eagle	-2578.3	1371.9	7.6	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_id_23d_sg10968	0E43D9B9	Black Eagle	-2578.3	1371.9	7.6	setup file	AAB71F5C	st_ammunation	8
+ammunation_id_23d_sg10968	0E43D9B9	Black Eagle	-2578.3	1371.9	7.6	setup file	DCA6C70B	st_ammunation_mods	93
+ammunation_ky_34_sg11004	BDCB784E	Iscas e Armas Chuck's	-2143.2	-5533.0	4.0	setup file	2A371F16	st_clothing_female	21
+ammunation_ky_34_sg11004	BDCB784E	Iscas e Armas Chuck's	-2143.2	-5533.0	4.0	setup file	FDBCA9B8	st_clothing_male	21
+ammunation_ky_34_sg11004	BDCB784E	Iscas e Armas Chuck's	-2143.2	-5533.0	4.0	setup file	EA939636	st_vending_machine	16
+ammunation_ky_34_sg11004	BDCB784E	Iscas e Armas Chuck's	-2143.2	-5533.0	4.0	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_ky_34_sg11004	BDCB784E	Iscas e Armas Chuck's	-2143.2	-5533.0	4.0	setup file	27AA8F35	st_ammunation	59
+ammunation_ky_34_sg11004	BDCB784E	Iscas e Armas Chuck's	-2143.2	-5533.0	4.0	setup file	851A7B88	st_ammunation_mods	12
+ammunation_lo_spl_06_sg13081	7D65545F	Tactical Outlet Guns	-2018.4	2820.0	22.3	setup file	EA939636	st_vending_machine	16
+ammunation_lo_spl_06_sg13081	7D65545F	Tactical Outlet Guns	-2018.4	2820.0	22.3	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_lo_spl_06_sg13081	7D65545F	Tactical Outlet Guns	-2018.4	2820.0	22.3	setup file	53457076	st_ammunation	33
+ammunation_lo_spl_06_sg13081	7D65545F	Tactical Outlet Guns	-2018.4	2820.0	22.3	setup file	59C5414A	st_ammunation_mods	12
+ammunation_ma_mar_05_sg12775	71600328	Artigos de Caça Richardson	-5569.1	-1451.2	39.5	setup file	EA939636	st_vending_machine	16
+ammunation_ma_mar_05_sg12775	71600328	Artigos de Caça Richardson	-5569.1	-1451.2	39.5	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_ma_mar_05_sg12775	71600328	Artigos de Caça Richardson	-5569.1	-1451.2	39.5	setup file	6E9E1D1B	st_ammunation	33
+ammunation_ma_mar_05_sg12775	71600328	Artigos de Caça Richardson	-5569.1	-1451.2	39.5	setup file	2DE0CD12	st_ammunation_mods	12
+ammunation_nm_05_sg11111	1A7DCA3D	Iron & Oak	-266.0	1836.8	2.6	setup file	D40DBE37	st_clothing_female	20
+ammunation_nm_05_sg11111	1A7DCA3D	Iron & Oak	-266.0	1836.8	2.6	setup file	D0F1C768	st_clothing_male	20
+ammunation_nm_05_sg11111	1A7DCA3D	Iron & Oak	-266.0	1836.8	2.6	setup file	EA939636	st_vending_machine	16
+ammunation_nm_05_sg11111	1A7DCA3D	Iron & Oak	-266.0	1836.8	2.6	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_nm_05_sg11111	1A7DCA3D	Iron & Oak	-266.0	1836.8	2.6	setup file	B721B831	st_ammunation	8
+ammunation_nm_05_sg11111	1A7DCA3D	Iron & Oak	-266.0	1836.8	2.6	setup file	0F862CC9	st_ammunation_mods	105
+ammunation_nm_36_sg11148	96111C13	Pawn & Gun - Transversal	-759.4	651.4	4.3	setup file	FEE647B5	st_ammunation	30
+ammunation_sb_15_sg11176	E3BD1FF0	Armas de Fogo Prestige	1674.6	1371.1	2.5	setup file	D697F7C9	st_clothing_female	11
+ammunation_sb_15_sg11176	E3BD1FF0	Armas de Fogo Prestige	1674.6	1371.1	2.5	setup file	714F90D8	st_clothing_male	11
+ammunation_sb_15_sg11176	E3BD1FF0	Armas de Fogo Prestige	1674.6	1371.1	2.5	setup file	EA939636	st_vending_machine	16
+ammunation_sb_15_sg11176	E3BD1FF0	Armas de Fogo Prestige	1674.6	1371.1	2.5	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_sb_15_sg11176	E3BD1FF0	Armas de Fogo Prestige	1674.6	1371.1	2.5	setup file	3E2F40BE	st_ammunation	8
+ammunation_sb_15_sg11176	E3BD1FF0	Armas de Fogo Prestige	1674.6	1371.1	2.5	setup file	406F120A	st_ammunation_mods	96
+ammunation_sn_15_sg11245	F95106E5	Loja de Penhores Zenon's	-1117.8	1326.3	4.5	setup file	0C97E318	st_ammunation	30
+ammunation_sn_45_sg11284	B489BB73	Loja de Penhores e Armas Vice City	-1251.5	642.0	2.2	setup file	E17C8CE2	st_ammunation	30
+ammunation_ss_21_sg11297	78FA3875	Martez Empeños	-1219.5	130.5	0.1	setup file	F0DB2B9F	st_ammunation	30
+ammunation_ss_41_sg10648	1AE9B45B	Armas de Fogo Vice City	-1368.4	-598.8	2.5	setup file	6CE5A582	st_clothing_female	16
+ammunation_ss_41_sg10648	1AE9B45B	Armas de Fogo Vice City	-1368.4	-598.8	2.5	setup file	7D69A7AC	st_clothing_male	16
+ammunation_ss_41_sg10648	1AE9B45B	Armas de Fogo Vice City	-1368.4	-598.8	2.5	setup file	EA939636	st_vending_machine	16
+ammunation_ss_41_sg10648	1AE9B45B	Armas de Fogo Vice City	-1368.4	-598.8	2.5	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_ss_41_sg10648	1AE9B45B	Armas de Fogo Vice City	-1368.4	-598.8	2.5	setup file	05E05225	st_ammunation	33
+ammunation_ss_41_sg10648	1AE9B45B	Armas de Fogo Vice City	-1368.4	-598.8	2.5	setup file	5C072BA2	st_ammunation_mods	12
+ammunation_ss_72_sg11352	048935D2	Ammu-Nation Phil's	-1792.5	-2463.4	4.0	setup file	349D82F5	st_clothing_female	24
+ammunation_ss_72_sg11352	048935D2	Ammu-Nation Phil's	-1792.5	-2463.4	4.0	setup file	6DDD69AD	st_clothing_male	27
+ammunation_ss_72_sg11352	048935D2	Ammu-Nation Phil's	-1792.5	-2463.4	4.0	setup file	EA939636	st_vending_machine	16
+ammunation_ss_72_sg11352	048935D2	Ammu-Nation Phil's	-1792.5	-2463.4	4.0	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_ss_72_sg11352	048935D2	Ammu-Nation Phil's	-1792.5	-2463.4	4.0	setup file	1B137A77	st_ammunation	8
+ammunation_ss_72_sg11352	048935D2	Ammu-Nation Phil's	-1792.5	-2463.4	4.0	setup file	0A22A56E	st_ammunation_mods	213
+ammunation_tr_abi_02_sg94028	66AA5B2A	Armamentos Barrage	-6415.9	-6343.5	1.7	setup file	EA939636	st_vending_machine	16
+ammunation_tr_abi_02_sg94028	66AA5B2A	Armamentos Barrage	-6415.9	-6343.5	1.7	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_tr_abi_02_sg94028	66AA5B2A	Armamentos Barrage	-6415.9	-6343.5	1.7	setup file	AB0895E3	st_ammunation	33
+ammunation_tr_abi_02_sg94028	66AA5B2A	Armamentos Barrage	-6415.9	-6343.5	1.7	setup file	071CFF8B	st_ammunation_mods	12
+ammunation_tw10_04b_sg8692	685C3489	Pawn & Gun - Port Gellhorn	-6346.8	3364.9	4.9	setup file	BC65B89D	st_ammunation	30
+ammunation_tw10_09b_sg8947	55A97D21	Gellhorn Outfitters	-6742.6	4032.1	2.8	setup file	2BD63148	st_clothing_female	15
+ammunation_tw10_09b_sg8947	55A97D21	Gellhorn Outfitters	-6742.6	4032.1	2.8	setup file	F848C342	st_clothing_male	15
+ammunation_tw10_09b_sg8947	55A97D21	Gellhorn Outfitters	-6742.6	4032.1	2.8	setup file	EA939636	st_vending_machine	16
+ammunation_tw10_09b_sg8947	55A97D21	Gellhorn Outfitters	-6742.6	4032.1	2.8	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_tw10_09b_sg8947	55A97D21	Gellhorn Outfitters	-6742.6	4032.1	2.8	setup file	F5A8B1B6	st_ammunation	33
+ammunation_tw10_09b_sg8947	55A97D21	Gellhorn Outfitters	-6742.6	4032.1	2.8	setup file	31A9D6E4	st_ammunation_mods	12
+ammunation_tw2_05_sg11396	FA34B644	Hamlet Traders	-2573.6	-3050.7	10.2	setup file	831B4615	st_ammunation	30
+ammunation_tw2_05_sg11396	FA34B644	Hamlet Traders	-2573.6	-3050.7	10.2	setup file	52571602	st_ammunation_mods	12
+ammunation_tw2_15_sg11410	89308092	Big Shots	-2323.9	-3397.3	8.3	setup file	60D96831	st_clothing_female	1
+ammunation_tw2_15_sg11410	89308092	Big Shots	-2323.9	-3397.3	8.3	setup file	FC4CDD3C	st_clothing_male	2
+ammunation_tw2_15_sg11410	89308092	Big Shots	-2323.9	-3397.3	8.3	setup file	EA939636	st_vending_machine	16
+ammunation_tw2_15_sg11410	89308092	Big Shots	-2323.9	-3397.3	8.3	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_tw2_15_sg11410	89308092	Big Shots	-2323.9	-3397.3	8.3	setup file	95EE6BBB	st_ammunation	8
+ammunation_tw2_15_sg11410	89308092	Big Shots	-2323.9	-3397.3	8.3	setup file	60A5B29F	st_ammunation_mods	12
+ammunation_tw3_05_sg11428	0A963C4A	Armamentos Biff's	-3298.3	4242.8	30.6	setup file	EA939636	st_vending_machine	16
+ammunation_tw3_05_sg11428	0A963C4A	Armamentos Biff's	-3298.3	4242.8	30.6	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_tw3_05_sg11428	0A963C4A	Armamentos Biff's	-3298.3	4242.8	30.6	setup file	A95096F3	st_ammunation	33
+ammunation_tw3_05_sg11428	0A963C4A	Armamentos Biff's	-3298.3	4242.8	30.6	setup file	F9360395	st_ammunation_mods	12
+ammunation_tw4_30_sg11459	0F75FD72	Woodhatch	-6761.5	-96.3	6.9	setup file	EA939636	st_vending_machine	16
+ammunation_tw4_30_sg11459	0F75FD72	Woodhatch	-6761.5	-96.3	6.9	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_tw4_30_sg11459	0F75FD72	Woodhatch	-6761.5	-96.3	6.9	setup file	45FFD5EB	st_ammunation	8
+ammunation_tw4_30_sg11459	0F75FD72	Woodhatch	-6761.5	-96.3	6.9	setup file	6C12E5E5	st_ammunation_mods	132
+ammunation_tw7_19_sg11490	A728EC1D	Guns Aplenty!	-4836.2	-3368.3	2.2	setup file	EA939636	st_vending_machine	16
+ammunation_tw7_19_sg11490	A728EC1D	Guns Aplenty!	-4836.2	-3368.3	2.2	setup file	4E9B7CD3	st_vending_machine	15
+ammunation_tw7_19_sg11490	A728EC1D	Guns Aplenty!	-4836.2	-3368.3	2.2	setup file	5D0879F0	st_ammunation	52
+ammunation_tw7_19_sg11490	A728EC1D	Guns Aplenty!	-4836.2	-3368.3	2.2	setup file	178AA066	st_ammunation_mods	73
+bar_bk_02_sg96382	CFF7CD50	Bar no Deck Monezza Heights	-186.4	-1215.1	16.0	setup file	F944F97A	st_food_drink	13
+bar_bk_02_sg96383	F5041770	Bar e Piscina Hotel Akio	-385.4	-1257.8	4.9	setup file	27D78155	st_food_drink	9
+bar_dn_02b_sg101334	7085E2A1	Bar The Vault	-761.7	458.9	11.5	setup file	6B23D5DE	st_food_drink	9
+bar_dn_02b_sg101342	6843BCED	Bar The Vault	-779.7	471.3	3.4	setup file	6B23D5DE	st_food_drink	9
+bar_dn_03b_sg96370	1285EC9D	Bar NINE1NINE	-683.8	479.2	3.6	locations/ data	AFF60873	st_food_drink	9
+bar_dn_03b_sg96371	A03B880A	Bar NINE1NINE					AFF60873	st_food_drink	9
+bar_dn_03b_sg96372	82DBCD4B	Bar no Deck Pink	-679.5	470.7	8.0	map pin	31E7A53E	st_food_drink	9
+bar_dn_05_sg103020	4D960C99	Lounge Jagua Club	-209.4	449.1	15.0	map pin	10C633A9	st_food_drink	10
+bar_dn_05_sg95910	B2C82BF7	Bar do Dunk	-206.6	425.9	10.1	setup file	0A526AE3	st_food_drink	9
+bar_dn_11_sg11979	A30773F3	Poppin' Caps	-898.1	94.1	11.0	setup file	59A9B2D7	st_food_drink	9
+bar_dn_14_sg23675	1A59FBD7	Bar Arcadian					64537A4C	st_food_drink	10
+bar_dn_21_sg99402	5F55D97F	Bar Flavors	-516.4	-142.4	3.0	map pin	9EEC5B73	st_food_drink	9
+bar_dn_28_sg101315	1B98EEE1	Bar Externo Spicy Mermaid	-475.1	-208.8	3.4	map pin	10C633A9	st_food_drink	10
+bar_dn_28_sg97051	FBBCC305	Bar de Champanhe Leonida Point					C847B053	st_food_drink	2
+bar_dn_33_sg98648	A85C4039	Bar e Piscina Hotel Rico Huxley	-519.8	-580.7	54.9	locations/ data	70B89312	st_food_drink	8
+bar_dn_33_sg98649	9A94A4AA	Bar no Terraço Hotel Rico Huxley	-578.2	-594.0	183.6	map pin	10C633A9	st_food_drink	10
+bar_dn_34_sg14774	6FDE0A4B	El Jardin	-267.0	-528.9	23.3	map pin	7BA8A8F2	st_food_drink	9
+bar_dn_34_sg99413	9DF93157	Bar La Terraza	-384.5	-561.6	26.5	locations/ data	7BA8A8F2	st_food_drink	9
+bar_ds_01b_sg99320	9D4012FF	Bar no Terraço Neo Paloma	-892.6	-797.0	23.3	locations/ data	F944F97A	st_food_drink	13
+bar_ds_02_sg101299	CD5729CB	Bar de Champanhe Condomínio Aurum					C847B053	st_food_drink	2
+bar_ds_07_sg102984	2CD1559D	Bar de Champanhe Tequesta Tides					C847B053	st_food_drink	2
+bar_ds_07_sg10898	DEAC2D5E	Tides Bar	-507.6	-811.5	158.9	locations/ data	70B89312	st_food_drink	8
+bar_ds_09_sg101384	36F096C2	Bar Condomínio Vice Seven					10C633A9	st_food_drink	10
+bar_ds_10_sg102959	6AB105D5	Bar no Terraço Vesper					70B89312	st_food_drink	8
+bar_ds_13_sg101303	4D879D99	Bar no Saguão Grand Majestic	-1071.2	-1316.7	3.8	locations/ data	039D1F49	st_food_drink	9
+bar_ds_13_sg99330	9899469B	Bar Brasserie Full Plate	-1091.3	-1385.4	4.5	map pin	F1FF802B	st_food_drink	9
+bar_ds_15c_sg95940	ECF905F1	Bar Tequesta Leste	-831.5	-1424.4	5.9	locations/ data	039D1F49	st_food_drink	9
+bar_ds_22_sg12312	532EADD1	Voodoo Tiki	-1273.1	-1630.6	8.8	map pin	32B7979E	st_food_drink	10
+bar_ds_22_sg12930	9CB4B8E4	Bistrô Bonds	-1280.6	-1626.7	4.3	locations/ data	10C633A9	st_food_drink	10
+bar_ds_23_sg96722	5C947BDC	Bodega De Mora	-1175.9	-1732.5	4.0	locations/ data	32B7979E	st_food_drink	10
+bar_ds_32_sg96548	2593E8DB	Bar no Terraço The Fitz-Gerald	-1295.5	-1940.4	10.7	locations/ data	70B89312	st_food_drink	8
+bar_ds_33_sg99354	D613E97E	Bar no Terraço Peacock Bay (norte)	-1154.4	-1995.1	88.7	locations/ data	1D506C43	st_food_drink	9
+bar_ds_33_sg99355	575F6C07	Bar no Terraço Peacock Bay - Torre Sul	-1130.1	-2059.1	89.8	locations/ data	1D506C43	st_food_drink	9
+bar_fh_shl_06_sg97869	ED0F8A63	The Steel Drop	-1882.2	7995.7	3.4	map pin	E265C627	st_food_drink	9
+bar_fi_03_sg86973	B2A427AB	Café Beach Club	1669.1	-1650.7	3.9	locations/ data	10C633A9	st_food_drink	10
+bar_id_23c_sg79838	D08FC69E	Bar Mariposa	-2747.7	704.9	3.0	setup file	59A9B2D7	st_food_drink	9
+bar_ky_27b_sg101333	E6CF5278	Bar Externo The Rusty Anchor	-2271.2	-5270.0	3.0	setup file	3946C66F	st_food_drink	11
+bar_ky_32_sg13713	A57A8E77	Manatee's Rest					59A9B2D7	st_food_drink	9
+bar_ky_39_sg14343	6F6105F6	The Cheeky Mutineer	-2530.1	-5715.6	3.5	map pin	0A526AE3	st_food_drink	9
+bar_ky_39_sg23850	182B7E58	Tiki Touchdown					32B7979E	st_food_drink	10
+bar_ky_47_sg97837	A9382B16	Bar e Piscina Hotel Crastenburg					0A526AE3	st_food_drink	9
+bar_ky_50_sg99131	70DB70F1	Área de piquenique da The Wonder Whale	-2907.2	-6384.2	3.8	locations/ data	59A9B2D7	st_food_drink	9
+bar_ky_51_sg12404	A3A6E7C7	La Medusa	-3307.3	-6592.2	2.1	setup file	59A9B2D7	st_food_drink	9
+bar_lo_dhl_03_sg96550	2F79CEB6	Bar Vinhedo Paradise Wines	-3348.6	5344.7	44.0	setup file	10C633A9	st_food_drink	10
+bar_ma_mar_02_sg13834	697FAC4F	Skeeter's	-2595.6	-3885.7	1.6	setup file	4750D215	st_food_drink	11
+bar_ma_mar_04_sg101735	277938C4	Bar do Parque de Trailers Paradise	-4091.5	-3088.1	6.2	locations/ data	59A9B2D7	st_food_drink	9
+bar_nb_09_sg101304	94CF4125	Bar de Champanhe Maison Estaque					C847B053	st_food_drink	2
+bar_nb_09_sg101305	A9E96B59	Bar de Champanhe Crimson Palms					C847B053	st_food_drink	2
+bar_nb_09_sg99459	0AB28635	Bar Hotel Brandy Carmine	1576.6	2597.3	3.3	locations/ data	1D506C43	st_food_drink	9
+bar_nb_12_sg99468	16BE747B	Bar e Piscina Zaffre	1833.1	2094.1	5.9	locations/ data	70B89312	st_food_drink	8
+bar_nb_13_sg101157	0FD29481	Bar no Terraço La Villette					64537A4C	st_food_drink	10
+bar_nb_13_sg87172	9D21F05D	La Cabine					1D506C43	st_food_drink	9
+bar_nb_13_sg99470	94F901CC	Bar e Piscina La Villette	1948.0	2025.0	2.2	locations/ data	64537A4C	st_food_drink	10
+bar_nb_13b_sg96389	0CA78278	Restaurante Hotel High Tide	1965.3	1858.3	5.1	setup file	9EEC5B73	st_food_drink	9
+bar_nb_13b_sg97189	9D20BDFC	Bar no Terraço Hotel High Tide	1964.3	1874.6	28.1	locations/ data	64537A4C	st_food_drink	10
+bar_nb_13b_sg99471	5B07AF6C	Bar e Piscina Hotel High Tide	2000.8	1885.7	7.1	setup file	64537A4C	st_food_drink	10
+bar_nb_13b_sg99472	44F0833E	Bar Externo Hotel Albany	2008.8	1785.3	8.3	locations/ data	64537A4C	st_food_drink	10
+bar_nb_13b_sg99473	0E739645	Bar e Piscina Hotel Albany	1950.7	1721.9	-2.4	setup file	70B89312	st_food_drink	8
+bar_nb_15b_sg96324	06004F98	Bar Interno Hotel Y	1992.2	1584.7	3.6	setup file	CC7F3FB0	st_food_drink	15
+bar_nb_15b_sg96325	4A355801	Bar Externo Hotel Y	2061.8	1606.9	3.6	setup file	F944F97A	st_food_drink	13
+bar_nb_23_sg101386	1E9AE0C9	Bar no Lounge Hotel Sapphire	1670.8	1861.0	4.3	locations/ data	10C633A9	st_food_drink	10
+bar_nb_23_sg97190	3444E5DA	Bar e Piscina Hotel Sapphire	1738.1	1833.4	2.9	locations/ data	27D78155	st_food_drink	9
+bar_nb_48_sg101306	95E3C5A7	Bar de Champanhe Leaf Links	753.5	2343.4	8.2	locations/ data	C847B053	st_food_drink	2
+bar_nb_54_sg103798	A50CDD12	Bar e Piscina Hotel Valetta	1819.6	1591.2	5.8	locations/ data	1D506C43	st_food_drink	9
+bar_nb_57_sg95988	F84F55DF	Bar Externo Crystal Beach Club	2084.0	1372.9	5.5	locations/ data	27D78155	st_food_drink	9
+bar_nb_nrb_01_sg79996	328963A6	Taverna Jacob's	-1102.5	6478.7	30.8	locations/ data	B5223BF8	st_food_drink	11
+bar_nb_tpk_01_sg99638	07C266D1	Bar no lago					10C633A9	st_food_drink	10
+bar_nm_04_sg103744	FEDE7F1D	Bar Tamarro					5692E59D	st_food_drink	1
+bar_nm_04_sg104345	83E87480	Lot6	-480.6	1789.6	3.2	map pin	C847B053	st_food_drink	2
+bar_nm_05b_sg96615	4CBE5B97	Bar Courtyard	-363.5	1738.1	2.2	setup file	9EEC5B73	st_food_drink	9
+bar_nm_19_sg101343	1E936593	Bar Jack of Hearts	-691.7	1223.9	2.6	setup file	8C372043	st_food_drink	9
+bar_nm_19_sg101344	AC4D0108	Bar Jack of Hearts	-694.8	1204.2	2.6	setup file	8C372043	st_food_drink	9
+bar_nm_33_sg101391	2552BB0D	Bar no Saguão The Sumerian	-364.1	861.0	2.6	locations/ data	10C633A9	st_food_drink	10
+bar_nm_33_sg13098	6DED9D8F	Bistrô Igigi	-330.6	859.9	21.2	locations/ data	27D78155	st_food_drink	9
+bar_nm_33b_sg87167	64FCCFB8	Bar Museu de Arte do Futuro de Leonida	-169.5	615.0	3.8	map pin	10C633A9	st_food_drink	10
+bar_sb12_15_sg99637	548B3C8B	Bar no Terraço Ocean View	1958.2	667.7	21.4	map pin	F1FF802B	st_food_drink	9
+bar_sb12_19_sg99642	4D1E5D04	Bar no Terraço Hotel Glamis					59A9B2D7	st_food_drink	9
+bar_sb_01_sg101335	13A1AA39	Bar VYB	2000.0	1155.7	4.7	setup file	E3E425A9	st_food_drink	4
+bar_sb_01_sg101335	13A1AA39	Bar VYB	2000.0	1155.7	4.7	setup file	711E05A6	st_food_drink	8
+bar_sb_01_sg101393	366DF1E5	Bar no Saguão Doigt d'Or	1956.9	1142.9	4.7	setup file	41034F98	st_food_drink	6
+bar_sb_01_sg11856	EED59399	The Atoll	2087.3	1150.3	5.1	setup file	70B89312	st_food_drink	8
+bar_sb_01_sg12582	16829D42	Eden Grove	1971.9	1081.5	6.1	setup file	F1FF802B	st_food_drink	9
+bar_sb_01b_sg99609	0C2A85B8	Bar e Piscina Golden Sands	2094.2	1043.9	3.6	setup file	1D506C43	st_food_drink	9
+bar_sb_01c_sg12585	31278E91	Bar no Terraço Apartamentos Ocean Bay	2073.9	969.9	54.8	setup file	F944F97A	st_food_drink	13
+bar_sb_04_sg12589	C7590549	Bar no Terraço Hamilton Hotel	1876.8	892.0	16.6	locations/ data	F944F97A	st_food_drink	13
+bar_sb_05_sg96546	90F7D04D	Bar e Piscina no Terraço Calique	1932.4	832.0	16.2	map pin	F944F97A	st_food_drink	13
+bar_sb_05_sg96547	88BDBFD9	Bar no Terraço Calique	1906.9	815.3	15.5	locations/ data	70B89312	st_food_drink	8
+bar_sb_05_sg99621	74F419B9	Cirque de Cuisine	1978.8	807.5	5.8	map pin	10C633A9	st_food_drink	10
+bar_sb_05_sg99622	1256548B	Bar e Piscina The Shores					F944F97A	st_food_drink	13
+bar_sb_07_sg99626	065F74B8	Bar e Piscina Ocean West					70B89312	st_food_drink	8
+bar_sb_12_sg99639	A6113B2A	Bar e Piscina Ocean View	1954.4	655.7	2.9	setup file	59A9B2D7	st_food_drink	9
+bar_sb_13_sg96731	9E7AEC30	Effluvia	1466.9	1338.8	44.1	map pin	9EEC5B73	st_food_drink	9
+bar_sb_18_sg102993	6EC7A41E	Bar Principal The Banana Hole	1939.7	489.9	6.2	map pin	32B7979E	st_food_drink	10
+bar_sb_18_sg12270	BFCC5995	The Banana Hole	1934.6	487.8	7.3	locations/ data	32B7979E	st_food_drink	10
+bar_sb_25_sg11188	59E5AAA1	Bar no Terraço Harrison Harbor	1382.7	241.4	68.0	locations/ data	7BA8A8F2	st_food_drink	9
+bar_sb_33_sg99668	A54820EA	Bar Básica Living	1818.8	65.8	11.3	locations/ data	039D1F49	st_food_drink	9
+bar_sb_37_sg11699	4096E371	The Fitz-Gerald					C847B053	st_food_drink	2
+bar_sb_37_sg97192	AE957629	Bar e Restaurante Romeo Cole	2012.4	-86.2	3.5	map pin	F1FF802B	st_food_drink	9
+bar_sb_37_sg97193	A0865A0B	Bar à Beira-mar Romeo Cole	2015.0	-54.4	2.8	locations/ data	F1FF802B	st_food_drink	9
+bar_sb_37_sg97194	FF37176B	Quiosque de Coquetéis Romeo Cole	2018.4	-70.7	2.7	locations/ data	F1FF802B	st_food_drink	9
+bar_sb_37_sg99667	E04DF1AC	Bar e Piscina The Sumerian	2015.4	27.9	3.5	locations/ data	F944F97A	st_food_drink	13
+bar_sb_38_sg11666	97470E64	Lucciano's	1548.0	-183.1	3.7	locations/ data	7BA8A8F2	st_food_drink	9
+bar_sb_39_sg101310	49D570EE	Bar de Champanhe Positano Towers					C847B053	st_food_drink	2
+bar_sb_40_sg96557	82753B40	Bar VIP Açaí Dreams	1985.1	-326.3	131.0	setup file	40C798C1	st_food_drink	6
+bar_sb_40_sg96558	3005965E	Bar no Terraço Açaí Dreams	1958.5	-329.0	132.0	locations/ data	039D1F49	st_food_drink	9
+bar_sb_40_sg97197	AEC0C782	Bar e Piscina Barra Rosa	2060.5	-274.4	4.4	setup file	64537A4C	st_food_drink	10
+bar_sb_40_sg97198	2ECD479D	Bar e Piscina no Terraço Açaí Dreams	1974.9	-308.2	131.0	setup file	1FC95500	st_food_drink	8
+bar_sb_40_sg97199	E002AA09	Bar VIP na Varanda Açaí Dreams	1997.4	-310.6	130.6	setup file	40C798C1	st_food_drink	6
+bar_sb_40_sg99672	0D9CF71C	Bar Janus	1936.6	-267.8	12.9	locations/ data	F944F97A	st_food_drink	13
+bar_sb_40_sg99673	94C3856B	Bar no Terraço Açaí Dreams	1978.1	-331.5	131.0	setup file	039D1F49	st_food_drink	9
+bar_sb_40_sg99674	A686A8F1	Bar Interno Açaí Dreams	1966.6	-317.1	127.0	setup file	B1F94F47	st_food_drink	7
+bar_sb_40_sg99676	C4C3656A	Banca de Bebidas Barra Rosa	2045.5	-262.6	4.8	locations/ data	1FC95500	st_food_drink	8
+bar_sb_41_sg99677	3CAD7CB8	Bar Fin & Farm	1796.6	-488.8	2.0	setup file	F1FF802B	st_food_drink	9
+bar_sb_44_sg69275	9249B6F6	Bar e Piscina Apartamentos Beach Rose	1163.0	998.3	6.1	locations/ data	27D78155	st_food_drink	9
+bar_sb_44_sg99682	44EBFCF3	Bar e Piscina Apartamentos Beach Rose	1319.9	733.7	6.6	locations/ data	27D78155	st_food_drink	9
+bar_sb_49_sg99727	B1AED06B	Bar no Terraço The Emerald	1691.4	1049.9	24.7	locations/ data	70B89312	st_food_drink	8
+bar_sn_17_sg12641	263E2AAE	Bar Externo Conch King	-973.5	1562.4	3.5	setup file	626A92E2	st_food_drink	6
+bar_ss_14_sg100157	49850E10	Trouble & Strife	-1172.4	224.9	0.9	setup file	32B7979E	st_food_drink	10
+bar_ss_20_sg79324	A2D09CEB	Bar Costeiro Riverbank	-1215.8	-124.3	3.5	map pin	8D47BD7A	st_food_drink	9
+bar_ss_22_sg13128	C4CF404B	Restaurante El Rincón Notorio					A34507A6	st_food_drink	7
+bar_tw10_04_sg99903	509C7FDF	Bar Delights Cabaret	-6381.7	3590.7	6.7	setup file	E0DED73F	st_food_drink	8
+bar_tw10_04_sg99904	39FE52A3	Bar Delights Cabaret	-6378.5	3579.3	6.7	setup file	E0DED73F	st_food_drink	8
+bar_tw3_09_sg95893	9F7B5075	Bar Autódromo Ambrosia	-2966.0	4635.8	25.4	locations/ data	0A526AE3	st_food_drink	9
+bar_tw3_15_sg11562	BB32540E	Anakala Sam's	-2453.5	4218.2	24.0	map pin	32B7979E	st_food_drink	10
+bar_tw4_06_sg98869	03DD8613	Bar e Piscina La Costa	-7096.0	110.1	7.6	locations/ data	70B89312	st_food_drink	8
+bar_tw4_06_sg98870	9E283742	Bar e Piscina Hotel Pier	-7115.8	6.4	6.7	locations/ data	70B89312	st_food_drink	8
+bar_tw7_17_sg13781	AE8B9ADD	Bar Nate's	-4989.0	-3596.2	3.7	map pin	59A9B2D7	st_food_drink	9
+bar_vi_13_sg11583	88C0D82A	Bar e Restaurante The Savannah	466.3	219.5	3.1	map pin	32B7979E	st_food_drink	10
+bar_vi_13_sg97794	480D6074	Bar na Praia Zoológico Wildland	110.8	576.2	3.8	map pin	59A9B2D7	st_food_drink	9
+bar_vk_02_sg12410	4833FB7D	Mojito Mae's	421.1	-1959.1	5.6	locations/ data	32B7979E	st_food_drink	10
+bar_vk_02_sg94038	AFECF08B	Bar na Praia Tipsy Palms					59A9B2D7	st_food_drink	9
+bar_vk_02_sg96549	7E1207EA	Bar Clube de Remo Vice	707.2	-1790.3	7.4	locations/ data	32B7979E	st_food_drink	10
+barber_ds_23_sg10925	48627A12	Au Courant	-1200.2	-1748.3	3.0	setup file	0F223451	st_hairdresser_female	17
+barber_ds_23_sg10925	48627A12	Au Courant	-1200.2	-1748.3	3.0	setup file	0BCF5E37	st_hairdresser_male	22
+barber_id_23c_sg79871	0543CD8F	Salão Bellissima	-2817.2	751.0	2.8	setup file	1D5BD0C4	st_hairdresser_female	24
+barber_id_23c_sg79871	0543CD8F	Salão Bellissima	-2817.2	751.0	2.8	setup file	1A09FAAC	st_hairdresser_male	17
+barber_ky_24_sg10995	FD2D6D37	Barnacle Beauties	-3203.2	-6686.3	2.1	setup file	35F98203	st_hairdresser_female	18
+barber_ky_24_sg10995	FD2D6D37	Barnacle Beauties	-3203.2	-6686.3	2.1	setup file	2CC2202C	st_hairdresser_male	21
+barber_nb_15b_sg11073	FBBF83D9	Oomph!	1905.6	1617.7	4.5	setup file	7C938F1A	st_hairdresser_female	23
+barber_nb_15b_sg11073	FBBF83D9	Oomph!	1905.6	1617.7	4.5	setup file	1A2AFAFA	st_hairdresser_male	17
+barber_nb_15b_sg11073	FBBF83D9	Oomph!	1905.6	1617.7	4.5	setup file	85562FF1	st_nail_salon_female	14
+barber_nm_01b_sg11096	16E4AB92	Salão Onyx	-171.4	2185.7	2.2	setup file	8925ADFE	st_hairdresser_female	26
+barber_nm_01b_sg11096	16E4AB92	Salão Onyx	-171.4	2185.7	2.2	setup file	D1CD66DC	st_hairdresser_male	17
+barber_nm_01b_sg11096	16E4AB92	Salão Onyx	-171.4	2185.7	2.2	setup file	BBCA9795	st_nail_salon_female	14
+barber_nm_05_sg11112	54794605	Clip & Fade	-290.2	1808.4	2.6	setup file	DE39E609	st_food_drink	5
+barber_nm_05_sg11112	54794605	Clip & Fade	-290.2	1808.4	2.6	setup file	715178B2	st_hairdresser_female	21
+barber_nm_05_sg11112	54794605	Clip & Fade	-290.2	1808.4	2.6	setup file	9A097AB9	st_hairdresser_male	41
+barber_nm_19_sg11132	BD239316	Cutz Transversal	-637.3	1193.9	2.0	setup file	B783FF46	st_hairdresser_female	25
+barber_nm_19_sg11132	BD239316	Cutz Transversal	-637.3	1193.9	2.0	setup file	9ED57A0D	st_hairdresser_male	27
+barber_sb_17_sg11178	DB91749F	Gabriel Wexler	1828.2	602.4	3.1	setup file	4FE8BB85	st_hairdresser_female	25
+barber_sb_17_sg11178	DB91749F	Gabriel Wexler	1828.2	602.4	3.1	setup file	86A15085	st_hairdresser_male	14
+barber_sb_17_sg11178	DB91749F	Gabriel Wexler	1828.2	602.4	3.1	setup file	36C08D7F	st_nail_salon_female	14
+barber_sn_27_sg11264	B5BEBDA2	Salão Unissex Fabiola's	-1214.3	1126.1	4.1	setup file	173C3EA1	st_hairdresser_female	29
+barber_sn_27_sg11264	B5BEBDA2	Salão Unissex Fabiola's	-1214.3	1126.1	4.1	setup file	80FCBE68	st_hairdresser_male	16
+barber_sn_27_sg11264	B5BEBDA2	Salão Unissex Fabiola's	-1214.3	1126.1	4.1	setup file	D0FFC8AB	st_nail_salon_female	14
+barber_sn_37_sg11275	A7ECD6D7	Salão Belle	-1307.1	810.4	5.5	setup file	D846C0C7	st_hairdresser_female	24
+barber_sn_37_sg11275	A7ECD6D7	Salão Belle	-1307.1	810.4	5.5	setup file	BB623326	st_hairdresser_male	12
+barber_sn_37_sg11275	A7ECD6D7	Salão Belle	-1307.1	810.4	5.5	setup file	C2B92C1E	st_nail_salon_female	14
+barber_ss_24_sg11301	BE139356	Salão Pérez	-1053.5	149.5	2.2	setup file	489A272C	st_hairdresser_female	25
+barber_ss_24_sg11301	BE139356	Salão Pérez	-1053.5	149.5	2.2	setup file	C3FDCE9D	st_hairdresser_male	30
+barber_tw10_03_sg10563	B9A62751	Salão Pearl House	-6329.3	3282.1	4.5	setup file	6440DE91	st_hairdresser_female	16
+barber_tw10_03_sg10563	B9A62751	Salão Pearl House	-6329.3	3282.1	4.5	setup file	42D74C56	st_hairdresser_male	32
+barber_tw2_14_sg11407	423683F1	Salão Unissex Sara's	-2562.0	-3403.4	9.4	setup file	EA3964AC	st_hairdresser_female	33
+barber_tw2_14_sg11407	423683F1	Salão Unissex Sara's	-2562.0	-3403.4	9.4	setup file	ADA497AB	st_hairdresser_male	26
+barber_tw2_14_sg11407	423683F1	Salão Unissex Sara's	-2562.0	-3403.4	9.4	setup file	B4548F55	st_nail_salon_female	14
+barber_tw2_23_sg11417	32DF8A88	Barbearia Kurt's	-2571.6	-3550.3	8.3	setup file	FF7C9506	st_hairdresser_female	26
+barber_tw2_23_sg11417	32DF8A88	Barbearia Kurt's	-2571.6	-3550.3	8.3	setup file	2042872D	st_hairdresser_male	26
+barber_tw3_13_sg11433	8804B508	Barbearia Captain Starlings	-2769.7	4337.7	22.2	setup file	B8DD07C8	st_hairdresser_female	24
+barber_tw3_13_sg11433	8804B508	Barbearia Captain Starlings	-2769.7	4337.7	22.2	setup file	F69F33D7	st_hairdresser_male	28
+barber_tw4_25_sg11455	4661319F	Hair By Clair	-6942.2	174.7	13.3	setup file	A5A76701	st_hairdresser_female	26
+barber_tw4_25_sg11455	4661319F	Hair By Clair	-6942.2	174.7	13.3	setup file	BCDFBD01	st_hairdresser_male	15
+barber_tw4_25_sg11455	4661319F	Hair By Clair	-6942.2	174.7	13.3	setup file	24B2E964	st_nail_salon_female	14
+barber_tw5_06_sg11462	F2D4F14E	A Better You	-1238.6	2904.8	10.4	setup file	14ADC50C	st_hairdresser_female	27
+barber_tw5_06_sg11462	F2D4F14E	A Better You	-1238.6	2904.8	10.4	setup file	014245B5	st_hairdresser_male	16
+barber_tw5_06_sg11462	F2D4F14E	A Better You	-1238.6	2904.8	10.4	setup file	126CC4D8	st_nail_salon_female	14
+barber_tw7_16_sg11486	27476E39	Salão e Estética Lori Scott	-4949.3	-3352.6	2.8	setup file	2A8FEB2C	st_hairdresser_female	15
+barber_tw7_16_sg11486	27476E39	Salão e Estética Lori Scott	-4949.3	-3352.6	2.8	setup file	E8479728	st_hairdresser_male	23
+bargainstore_nb_17_sg99477	EB2DFF92	Loja de Surfe A&L	1942.4	1304.7	3.2	setup file	73395FCF	st_clothing_female	11
+bargainstore_nb_17_sg99477	EB2DFF92	Loja de Surfe A&L	1942.4	1304.7	3.2	setup file	1C572AC7	st_clothing_male	11
+bargainstore_nb_17_sg99477	EB2DFF92	Loja de Surfe A&L	1942.4	1304.7	3.2	setup file	EA939636	st_vending_machine	16
+bargainstore_nb_17_sg99477	EB2DFF92	Loja de Surfe A&L	1942.4	1304.7	3.2	setup file	4E9B7CD3	st_vending_machine	15
+bargainstore_tw10_05b_sg8824	2ED3E69D	Descontos Sarena's	-6536.2	3608.6	4.0	setup file	42B49A9F	st_clothing_female	19
+bargainstore_tw10_05b_sg8824	2ED3E69D	Descontos Sarena's	-6536.2	3608.6	4.0	setup file	AF9A83D6	st_clothing_male	19
+bargainstore_tw10_05b_sg8824	2ED3E69D	Descontos Sarena's	-6536.2	3608.6	4.0	setup file	EA939636	st_vending_machine	16
+bargainstore_tw10_05b_sg8824	2ED3E69D	Descontos Sarena's	-6536.2	3608.6	4.0	setup file	4E9B7CD3	st_vending_machine	15
+bartankard_id_23c_sg79797	D4FBABC6	Zotico's	-2843.7	840.5	4.3	map pin	A34507A6	st_food_drink	7
+bartankard_ky_27b_sg5464	4D228969	The Rusty Anchor	-2261.1	-5260.9	3.0	setup file	3CF6E57D	st_clothing_female	1
+bartankard_ky_27b_sg5464	4D228969	The Rusty Anchor	-2261.1	-5260.9	3.0	setup file	65215EDF	st_clothing_male	3
+bartankard_ky_27b_sg5464	4D228969	The Rusty Anchor	-2261.1	-5260.9	3.0	setup file	EA939636	st_vending_machine	16
+bartankard_ky_27b_sg5464	4D228969	The Rusty Anchor	-2261.1	-5260.9	3.0	setup file	4E9B7CD3	st_vending_machine	15
+bartankard_ky_27b_sg5464	4D228969	The Rusty Anchor	-2261.1	-5260.9	3.0	setup file	3946C66F	st_food_drink	11
+bartankard_lo_lkl_04_sg23868	57DB8C4C	The Thirsty Wolf	-2022.7	3899.5	34.8	locations/ data	E6D3DFE3	st_food_drink	7
+bartankard_lo_lr4_01_sg13719	9C38A86B	Bar Clube de Lama Caipiração	-3855.9	4975.3	18.7	map pin	0840CC8C	st_food_drink	6
+bartankard_lo_lr4_01_sg97187	EEC4FC57	Tenda de bebidas do Clube de Lama Caipiração	-3770.6	4916.9	18.4	map pin	0840CC8C	st_food_drink	6
+bartankard_ma_cfm_02_sg100061	9F3A1D68	The Hog House Bar	-5395.2	1159.5	59.2	map pin	32B7979E	st_food_drink	10
+bartankard_ss_21_sg11551	1612F291	La Vaca Sabrosa					21299927	st_food_drink	5
+bartankard_tr_abi_02_sg96017	CC840DFC	Bar Tiki Chicky's	-6330.4	-6537.0	3.8	map pin	59A9B2D7	st_food_drink	9
+bartankard_tw2_14_sg14208	802D95A2	Maximo Grill	-2559.4	-3367.5	9.4	map pin	21299927	st_food_drink	5
+bartankard_tw3_08_sg103545	AF8A7EA8	Home Bar	-3146.4	4047.6	26.3	locations/ data	AA33D212	st_food_drink	10
+bikemodshop_tw10_01_sg19210	80AB3A7B	Dirt Merchants	-6406.7	2783.9	9.7	setup file	A6316D12	st_clothing_female	5
+bikemodshop_tw10_01_sg19210	80AB3A7B	Dirt Merchants	-6406.7	2783.9	9.7	setup file	BFAE6FED	st_clothing_male	5
+bikemodshop_tw10_01_sg19210	80AB3A7B	Dirt Merchants	-6406.7	2783.9	9.7	setup file	EA939636	st_vending_machine	16
+bikemodshop_tw10_01_sg19210	80AB3A7B	Dirt Merchants	-6406.7	2783.9	9.7	setup file	4E9B7CD3	st_vending_machine	15
+clothesformal_ds_22_sg10923	403E50E9	Nola - Peacock Bay	-1311.2	-1639.8	7.2	setup file	9156F9F0	st_clothing_female	73
+clothesformal_ds_22_sg10923	403E50E9	Nola - Peacock Bay	-1311.2	-1639.8	7.2	setup file	CF8E24BD	st_clothing_male	67
+clothesformal_ds_22_sg10923	403E50E9	Nola - Peacock Bay	-1311.2	-1639.8	7.2	setup file	EA939636	st_vending_machine	16
+clothesformal_ds_22_sg10923	403E50E9	Nola - Peacock Bay	-1311.2	-1639.8	7.2	setup file	4E9B7CD3	st_vending_machine	15
+clothesformal_nb_lel_02_sg11044	59907ECE	Ferruccio Tucci - Areias Poentes	-175.5	4044.2	5.6	setup file	99FE0B46	st_clothing_female	70
+clothesformal_nb_lel_02_sg11044	59907ECE	Ferruccio Tucci - Areias Poentes	-175.5	4044.2	5.6	setup file	1BD6BD4D	st_clothing_male	56
+clothesformal_nb_lel_02_sg11044	59907ECE	Ferruccio Tucci - Areias Poentes	-175.5	4044.2	5.6	setup file	EA939636	st_vending_machine	16
+clothesformal_nb_lel_02_sg11044	59907ECE	Ferruccio Tucci - Areias Poentes	-175.5	4044.2	5.6	setup file	4E9B7CD3	st_vending_machine	15
+clothesformal_nm_01b_sg11095	9717E189	Ferruccio Tucci - Distrito Decor	-246.2	2208.5	2.0	setup file	99FE0B46	st_clothing_female	70
+clothesformal_nm_01b_sg11095	9717E189	Ferruccio Tucci - Distrito Decor	-246.2	2208.5	2.0	setup file	1BD6BD4D	st_clothing_male	56
+clothesformal_nm_01b_sg11095	9717E189	Ferruccio Tucci - Distrito Decor	-246.2	2208.5	2.0	setup file	EA939636	st_vending_machine	16
+clothesformal_nm_01b_sg11095	9717E189	Ferruccio Tucci - Distrito Decor	-246.2	2208.5	2.0	setup file	4E9B7CD3	st_vending_machine	15
+clothesformal_nm_01b_sg71947	13C92460	Nola - Distrito Decor	-246.3	2169.4	2.0	setup file	9156F9F0	st_clothing_female	73
+clothesformal_nm_01b_sg71947	13C92460	Nola - Distrito Decor	-246.3	2169.4	2.0	setup file	CF8E24BD	st_clothing_male	67
+clothesformal_nm_01b_sg71947	13C92460	Nola - Distrito Decor	-246.3	2169.4	2.0	setup file	EA939636	st_vending_machine	16
+clothesformal_nm_01b_sg71947	13C92460	Nola - Distrito Decor	-246.3	2169.4	2.0	setup file	4E9B7CD3	st_vending_machine	15
+clothesformal_sb_11_sg11170	A157BE14	Ferruccio Tucci - Ocean Beach	1851.4	692.9	3.9	setup file	99FE0B46	st_clothing_female	70
+clothesformal_sb_11_sg11170	A157BE14	Ferruccio Tucci - Ocean Beach	1851.4	692.9	3.9	setup file	1BD6BD4D	st_clothing_male	56
+clothesformal_sb_11_sg11170	A157BE14	Ferruccio Tucci - Ocean Beach	1851.4	692.9	3.9	setup file	EA939636	st_vending_machine	16
+clothesformal_sb_11_sg11170	A157BE14	Ferruccio Tucci - Ocean Beach	1851.4	692.9	3.9	setup file	4E9B7CD3	st_vending_machine	15
+clothesformal_sb_14_sg11174	E9E04003	Ferruccio Tucci - Ocean Beach	1582.7	1303.9	2.0	setup file	99FE0B46	st_clothing_female	70
+clothesformal_sb_14_sg11174	E9E04003	Ferruccio Tucci - Ocean Beach	1582.7	1303.9	2.0	setup file	1BD6BD4D	st_clothing_male	56
+clothesformal_sb_14_sg11174	E9E04003	Ferruccio Tucci - Ocean Beach	1582.7	1303.9	2.0	setup file	EA939636	st_vending_machine	16
+clothesformal_sb_14_sg11174	E9E04003	Ferruccio Tucci - Ocean Beach	1582.7	1303.9	2.0	setup file	4E9B7CD3	st_vending_machine	15
+clothesformal_sb_15_sg12565	F1133594	Nola - Ocean Beach	1666.8	1312.8	2.0	setup file	9156F9F0	st_clothing_female	73
+clothesformal_sb_15_sg12565	F1133594	Nola - Ocean Beach	1666.8	1312.8	2.0	setup file	CF8E24BD	st_clothing_male	67
+clothesformal_sb_15_sg12565	F1133594	Nola - Ocean Beach	1666.8	1312.8	2.0	setup file	EA939636	st_vending_machine	16
+clothesformal_sb_15_sg12565	F1133594	Nola - Ocean Beach	1666.8	1312.8	2.0	setup file	4E9B7CD3	st_vending_machine	15
+clothesformal_sb_39_sg11860	15A46DC3	Nola - Ocean Beach	1751.9	-152.9	3.0	setup file	9156F9F0	st_clothing_female	73
+clothesformal_sb_39_sg11860	15A46DC3	Nola - Ocean Beach	1751.9	-152.9	3.0	setup file	CF8E24BD	st_clothing_male	67
+clothesformal_sb_39_sg11860	15A46DC3	Nola - Ocean Beach	1751.9	-152.9	3.0	setup file	EA939636	st_vending_machine	16
+clothesformal_sb_39_sg11860	15A46DC3	Nola - Ocean Beach	1751.9	-152.9	3.0	setup file	4E9B7CD3	st_vending_machine	15
+clothesformal_tw4_19_sg11450	B9696E72	Ferruccio Tucci - Capri	-6939.8	371.1	9.5	setup file	99FE0B46	st_clothing_female	70
+clothesformal_tw4_19_sg11450	B9696E72	Ferruccio Tucci - Capri	-6939.8	371.1	9.5	setup file	1BD6BD4D	st_clothing_male	56
+clothesformal_tw4_19_sg11450	B9696E72	Ferruccio Tucci - Capri	-6939.8	371.1	9.5	setup file	EA939636	st_vending_machine	16
+clothesformal_tw4_19_sg11450	B9696E72	Ferruccio Tucci - Capri	-6939.8	371.1	9.5	setup file	4E9B7CD3	st_vending_machine	15
+clothesformal_tw4_20_sg11451	044C3C63	Nola - Capri	-6887.4	277.9	13.3	setup file	9156F9F0	st_clothing_female	73
+clothesformal_tw4_20_sg11451	044C3C63	Nola - Capri	-6887.4	277.9	13.3	setup file	CF8E24BD	st_clothing_male	67
+clothesformal_tw4_20_sg11451	044C3C63	Nola - Capri	-6887.4	277.9	13.3	setup file	EA939636	st_vending_machine	16
+clothesformal_tw4_20_sg11451	044C3C63	Nola - Capri	-6887.4	277.9	13.3	setup file	4E9B7CD3	st_vending_machine	15
+clothessports_dn_05_sg16442	DBDEFD6C	Eris	-203.5	397.5	6.6	setup file	7B6E1091	st_clothing_female	139
+clothessports_dn_05_sg16442	DBDEFD6C	Eris	-203.5	397.5	6.6	setup file	819710C0	st_clothing_male	123
+clothessports_dn_05_sg16442	DBDEFD6C	Eris	-203.5	397.5	6.6	setup file	EA939636	st_vending_machine	16
+clothessports_dn_05_sg16442	DBDEFD6C	Eris	-203.5	397.5	6.6	setup file	4E9B7CD3	st_vending_machine	15
+clothessports_dn_05_sg16442_clubstealcar	BDAED411		-203.5	397.5	6.6	setup file	7B6E1091	st_clothing_female	139
+clothessports_dn_05_sg16442_clubstealcar	BDAED411		-203.5	397.5	6.6	setup file	819710C0	st_clothing_male	123
+clothessports_dn_05_sg16442_clubstealcar	BDAED411		-203.5	397.5	6.6	setup file	EA939636	st_vending_machine	16
+clothessports_dn_05_sg16442_clubstealcar	BDAED411		-203.5	397.5	6.6	setup file	4E9B7CD3	st_vending_machine	15
+clothessports_dn_05c_sg10833	D6E5C34F	Endzone - Centro	-170.6	-106.3	2.3	setup file	298B6F0D	st_clothing_female	61
+clothessports_dn_05c_sg10833	D6E5C34F	Endzone - Centro	-170.6	-106.3	2.3	setup file	6975D96E	st_clothing_male	59
+clothessports_dn_05c_sg10833	D6E5C34F	Endzone - Centro	-170.6	-106.3	2.3	setup file	EA939636	st_vending_machine	16
+clothessports_dn_05c_sg10833	D6E5C34F	Endzone - Centro	-170.6	-106.3	2.3	setup file	4E9B7CD3	st_vending_machine	15
+clothessports_dn_27_sg10877	44F2DBF4	Alpha Sports - Centro	-659.5	-282.7	2.0	setup file	73510297	st_clothing_female	73
+clothessports_dn_27_sg10877	44F2DBF4	Alpha Sports - Centro	-659.5	-282.7	2.0	setup file	9E82438E	st_clothing_male	59
+clothessports_dn_27_sg10877	44F2DBF4	Alpha Sports - Centro	-659.5	-282.7	2.0	setup file	EA939636	st_vending_machine	16
+clothessports_dn_27_sg10877	44F2DBF4	Alpha Sports - Centro	-659.5	-282.7	2.0	setup file	4E9B7CD3	st_vending_machine	15
+clothessports_nb_57_sg11088	F3608310	Endzone - Washington Beach	1887.9	1370.5	3.2	setup file	298B6F0D	st_clothing_female	61
+clothessports_nb_57_sg11088	F3608310	Endzone - Washington Beach	1887.9	1370.5	3.2	setup file	6975D96E	st_clothing_male	59
+clothessports_nb_57_sg11088	F3608310	Endzone - Washington Beach	1887.9	1370.5	3.2	setup file	EA939636	st_vending_machine	16
+clothessports_nb_57_sg11088	F3608310	Endzone - Washington Beach	1887.9	1370.5	3.2	setup file	4E9B7CD3	st_vending_machine	15
+clothessports_nb_lel_02_sg11051	D675A6D4	Alpha Sports - Areias Poentes	-154.4	3947.2	5.6	setup file	73510297	st_clothing_female	73
+clothessports_nb_lel_02_sg11051	D675A6D4	Alpha Sports - Areias Poentes	-154.4	3947.2	5.6	setup file	9E82438E	st_clothing_male	59
+clothessports_nb_lel_02_sg11051	D675A6D4	Alpha Sports - Areias Poentes	-154.4	3947.2	5.6	setup file	EA939636	st_vending_machine	16
+clothessports_nb_lel_02_sg11051	D675A6D4	Alpha Sports - Areias Poentes	-154.4	3947.2	5.6	setup file	4E9B7CD3	st_vending_machine	15
+clothessports_sb_04_sg11163	1C5D5755	De'Luge Swimwear	1859.4	856.6	7.5	setup file	0059FB7F	st_clothing_female	116
+clothessports_sb_04_sg11163	1C5D5755	De'Luge Swimwear	1859.4	856.6	7.5	setup file	C4970F3E	st_clothing_male	82
+clothessports_sb_04_sg11163	1C5D5755	De'Luge Swimwear	1859.4	856.6	7.5	setup file	EA939636	st_vending_machine	16
+clothessports_sb_04_sg11163	1C5D5755	De'Luge Swimwear	1859.4	856.6	7.5	setup file	4E9B7CD3	st_vending_machine	15
+clothessports_sb_22_sg11183	02D33CB6	Endzone - Ocean Beach	1740.0	433.6	2.7	setup file	298B6F0D	st_clothing_female	61
+clothessports_sb_22_sg11183	02D33CB6	Endzone - Ocean Beach	1740.0	433.6	2.7	setup file	6975D96E	st_clothing_male	59
+clothessports_sb_22_sg11183	02D33CB6	Endzone - Ocean Beach	1740.0	433.6	2.7	setup file	EA939636	st_vending_machine	16
+clothessports_sb_22_sg11183	02D33CB6	Endzone - Ocean Beach	1740.0	433.6	2.7	setup file	4E9B7CD3	st_vending_machine	15
+clothessports_sb_27_sg5525	F588CCE5	Alpha Sports - Ocean Beach	1590.0	247.0	14.0	setup file	73510297	st_clothing_female	73
+clothessports_sb_27_sg5525	F588CCE5	Alpha Sports - Ocean Beach	1590.0	247.0	14.0	setup file	9E82438E	st_clothing_male	59
+clothessports_sb_27_sg5525	F588CCE5	Alpha Sports - Ocean Beach	1590.0	247.0	14.0	setup file	EA939636	st_vending_machine	16
+clothessports_sb_27_sg5525	F588CCE5	Alpha Sports - Ocean Beach	1590.0	247.0	14.0	setup file	4E9B7CD3	st_vending_machine	15
+clothessports_sb_27_sg5528	03506874	Endzone - Ocean Beach	1578.2	211.1	14.0	setup file	298B6F0D	st_clothing_female	61
+clothessports_sb_27_sg5528	03506874	Endzone - Ocean Beach	1578.2	211.1	14.0	setup file	6975D96E	st_clothing_male	59
+clothessports_sb_27_sg5528	03506874	Endzone - Ocean Beach	1578.2	211.1	14.0	setup file	EA939636	st_vending_machine	16
+clothessports_sb_27_sg5528	03506874	Endzone - Ocean Beach	1578.2	211.1	14.0	setup file	4E9B7CD3	st_vending_machine	15
+clothessports_sb_39_sg11204	47056B70	Alpha Sports - Ocean Beach	1719.7	-154.3	3.0	setup file	73510297	st_clothing_female	73
+clothessports_sb_39_sg11204	47056B70	Alpha Sports - Ocean Beach	1719.7	-154.3	3.0	setup file	9E82438E	st_clothing_male	59
+clothessports_sb_39_sg11204	47056B70	Alpha Sports - Ocean Beach	1719.7	-154.3	3.0	setup file	EA939636	st_vending_machine	16
+clothessports_sb_39_sg11204	47056B70	Alpha Sports - Ocean Beach	1719.7	-154.3	3.0	setup file	4E9B7CD3	st_vending_machine	15
+clothessports_sb_46_sg11213	8DEEE3CD	Alpha Sports - Ocean Beach	1719.4	1181.6	4.1	setup file	73510297	st_clothing_female	73
+clothessports_sb_46_sg11213	8DEEE3CD	Alpha Sports - Ocean Beach	1719.4	1181.6	4.1	setup file	9E82438E	st_clothing_male	59
+clothessports_sb_46_sg11213	8DEEE3CD	Alpha Sports - Ocean Beach	1719.4	1181.6	4.1	setup file	EA939636	st_vending_machine	16
+clothessports_sb_46_sg11213	8DEEE3CD	Alpha Sports - Ocean Beach	1719.4	1181.6	4.1	setup file	4E9B7CD3	st_vending_machine	15
+clothessports_sb_47_sg89073	3AD2838C	Alpha Sports - Ocean Beach	1815.3	1307.7	2.9	setup file	73510297	st_clothing_female	73
+clothessports_sb_47_sg89073	3AD2838C	Alpha Sports - Ocean Beach	1815.3	1307.7	2.9	setup file	9E82438E	st_clothing_male	59
+clothessports_sb_47_sg89073	3AD2838C	Alpha Sports - Ocean Beach	1815.3	1307.7	2.9	setup file	EA939636	st_vending_machine	16
+clothessports_sb_47_sg89073	3AD2838C	Alpha Sports - Ocean Beach	1815.3	1307.7	2.9	setup file	4E9B7CD3	st_vending_machine	15
+clothesthrift_ky_44_sg11011	14D9CAC7	Nifty Threads Island Wear	-2682.7	-6111.7	3.7	setup file	1DA27A91	st_clothing_female	93
+clothesthrift_ky_44_sg11011	14D9CAC7	Nifty Threads Island Wear	-2682.7	-6111.7	3.7	setup file	EB285406	st_clothing_male	110
+clothesthrift_ky_44_sg11011	14D9CAC7	Nifty Threads Island Wear	-2682.7	-6111.7	3.7	setup file	EA939636	st_vending_machine	16
+clothesthrift_ky_44_sg11011	14D9CAC7	Nifty Threads Island Wear	-2682.7	-6111.7	3.7	setup file	4E9B7CD3	st_vending_machine	15
+clothesthrift_nm_04_sg23946	C7E86A75	Dr Froogal	-383.4	1814.0	1.4	setup file	CB5D513A	st_clothing_female	82
+clothesthrift_nm_04_sg23946	C7E86A75	Dr Froogal	-383.4	1814.0	1.4	setup file	383E56DB	st_clothing_male	80
+clothesthrift_nm_04_sg23946	C7E86A75	Dr Froogal	-383.4	1814.0	1.4	setup file	EA939636	st_vending_machine	16
+clothesthrift_nm_04_sg23946	C7E86A75	Dr Froogal	-383.4	1814.0	1.4	setup file	4E9B7CD3	st_vending_machine	15
+clothesthrift_sn_16_sg11249	69AA2FF2	Brechó Aline's	-1011.2	1425.4	2.7	setup file	FA3B44D3	st_clothing_female	92
+clothesthrift_sn_16_sg11249	69AA2FF2	Brechó Aline's	-1011.2	1425.4	2.7	setup file	81FB65F7	st_clothing_male	86
+clothesthrift_sn_16_sg11249	69AA2FF2	Brechó Aline's	-1011.2	1425.4	2.7	setup file	EA939636	st_vending_machine	16
+clothesthrift_sn_16_sg11249	69AA2FF2	Brechó Aline's	-1011.2	1425.4	2.7	setup file	4E9B7CD3	st_vending_machine	15
+clothesthrift_tw10_01_sg10561	77DC764B	Bargain World	-6366.4	2774.5	11.4	setup file	3E77BC3B	st_clothing_female	135
+clothesthrift_tw10_01_sg10561	77DC764B	Bargain World	-6366.4	2774.5	11.4	setup file	9ACEB354	st_clothing_male	138
+clothesthrift_tw10_01_sg10561	77DC764B	Bargain World	-6366.4	2774.5	11.4	setup file	EA939636	st_vending_machine	16
+clothesthrift_tw10_01_sg10561	77DC764B	Bargain World	-6366.4	2774.5	11.4	setup file	4E9B7CD3	st_vending_machine	15
+clothesthrift_tw10_01_sg10561_motclo	82F945EC		-6370.1	2775.8	11.4	setup file	3E77BC3B	st_clothing_female	135
+clothesthrift_tw10_01_sg10561_motclo	82F945EC		-6370.1	2775.8	11.4	setup file	9ACEB354	st_clothing_male	138
+clothesthrift_tw10_01_sg10561_motclo	82F945EC		-6370.1	2775.8	11.4	setup file	EA939636	st_vending_machine	16
+clothesthrift_tw10_01_sg10561_motclo	82F945EC		-6370.1	2775.8	11.4	setup file	4E9B7CD3	st_vending_machine	15
+clothesthrift_tw10_01_sg10561_mtlcont	EBD9DD51		-6366.4	2774.5	11.4	setup file	3E77BC3B	st_clothing_female	135
+clothesthrift_tw10_01_sg10561_mtlcont	EBD9DD51		-6366.4	2774.5	11.4	setup file	9ACEB354	st_clothing_male	138
+clothesthrift_tw10_01_sg10561_mtlcont	EBD9DD51		-6366.4	2774.5	11.4	setup file	EA939636	st_vending_machine	16
+clothesthrift_tw10_01_sg10561_mtlcont	EBD9DD51		-6366.4	2774.5	11.4	setup file	4E9B7CD3	st_vending_machine	15
+clothesthrift_tw2_21_sg11415	3C48A423	Brechó Hamlet	-2613.2	-3589.4	8.2	setup file	9909CBC8	st_clothing_female	67
+clothesthrift_tw2_21_sg11415	3C48A423	Brechó Hamlet	-2613.2	-3589.4	8.2	setup file	5E5F4A4D	st_clothing_male	64
+clothesthrift_tw2_21_sg11415	3C48A423	Brechó Hamlet	-2613.2	-3589.4	8.2	setup file	EA939636	st_vending_machine	16
+clothesthrift_tw2_21_sg11415	3C48A423	Brechó Hamlet	-2613.2	-3589.4	8.2	setup file	4E9B7CD3	st_vending_machine	15
+clothing_dn_15b_sg10848	019F11DC	Suburban	-546.1	-37.5	2.1	setup file	B93EBC57	st_clothing_female	82
+clothing_dn_15b_sg10848	019F11DC	Suburban	-546.1	-37.5	2.1	setup file	96160525	st_clothing_male	95
+clothing_dn_15b_sg10848	019F11DC	Suburban	-546.1	-37.5	2.1	setup file	EA939636	st_vending_machine	16
+clothing_dn_15b_sg10848	019F11DC	Suburban	-546.1	-37.5	2.1	setup file	4E9B7CD3	st_vending_machine	15
+clothing_dn_25_sg14934	CF606978	Slinger - Centro	-759.5	-284.1	2.1	setup file	5BDE9018	st_clothing_female	58
+clothing_dn_25_sg14934	CF606978	Slinger - Centro	-759.5	-284.1	2.1	setup file	2C295CAE	st_clothing_male	50
+clothing_dn_25_sg14934	CF606978	Slinger - Centro	-759.5	-284.1	2.1	setup file	EA939636	st_vending_machine	16
+clothing_dn_25_sg14934	CF606978	Slinger - Centro	-759.5	-284.1	2.1	setup file	4E9B7CD3	st_vending_machine	15
+clothing_ds_09_sg14943	BB5262B2	Slinger - Tequesta	-889.7	-1026.3	6.7	setup file	5BDE9018	st_clothing_female	58
+clothing_ds_09_sg14943	BB5262B2	Slinger - Tequesta	-889.7	-1026.3	6.7	setup file	2C295CAE	st_clothing_male	50
+clothing_ds_09_sg14943	BB5262B2	Slinger - Tequesta	-889.7	-1026.3	6.7	setup file	EA939636	st_vending_machine	16
+clothing_ds_09_sg14943	BB5262B2	Slinger - Tequesta	-889.7	-1026.3	6.7	setup file	4E9B7CD3	st_vending_machine	15
+clothing_ds_22_sg10924	4C1CEE71	Slinger - Peacock Bay	-1297.3	-1646.1	3.4	setup file	5BDE9018	st_clothing_female	58
+clothing_ds_22_sg10924	4C1CEE71	Slinger - Peacock Bay	-1297.3	-1646.1	3.4	setup file	2C295CAE	st_clothing_male	50
+clothing_ds_22_sg10924	4C1CEE71	Slinger - Peacock Bay	-1297.3	-1646.1	3.4	setup file	EA939636	st_vending_machine	16
+clothing_ds_22_sg10924	4C1CEE71	Slinger - Peacock Bay	-1297.3	-1646.1	3.4	setup file	4E9B7CD3	st_vending_machine	15
+clothing_ky_34_sg96475	903454C4	Brechó de garagem em Key Lento	-2265.9	-5564.2	2.4	setup file	7504FF3A	st_clothing_female	3
+clothing_ky_34_sg96475	903454C4	Brechó de garagem em Key Lento	-2265.9	-5564.2	2.4	setup file	486AD9EC	st_clothing_male	4
+clothing_ky_34_sg96475	903454C4	Brechó de garagem em Key Lento	-2265.9	-5564.2	2.4	setup file	EA939636	st_vending_machine	16
+clothing_ky_34_sg96475	903454C4	Brechó de garagem em Key Lento	-2265.9	-5564.2	2.4	setup file	4E9B7CD3	st_vending_machine	15
+clothing_nb_lel_02_sg11055	D494779F	MID - Areias Poentes	-154.3	4018.8	5.6	setup file	64C9E6B1	st_clothing_female	175
+clothing_nb_lel_02_sg11055	D494779F	MID - Areias Poentes	-154.3	4018.8	5.6	setup file	83A48F27	st_clothing_male	123
+clothing_nb_lel_02_sg11055	D494779F	MID - Areias Poentes	-154.3	4018.8	5.6	setup file	EA939636	st_vending_machine	16
+clothing_nb_lel_02_sg11055	D494779F	MID - Areias Poentes	-154.3	4018.8	5.6	setup file	4E9B7CD3	st_vending_machine	15
+clothing_nb_lel_02_sg11060	E8712BC0	This / That - Areias Poentes	-240.2	3945.0	5.6	setup file	F46785AA	st_clothing_female	139
+clothing_nb_lel_02_sg11060	E8712BC0	This / That - Areias Poentes	-240.2	3945.0	5.6	setup file	D91A3A15	st_clothing_male	133
+clothing_nb_lel_02_sg11060	E8712BC0	This / That - Areias Poentes	-240.2	3945.0	5.6	setup file	EA939636	st_vending_machine	16
+clothing_nb_lel_02_sg11060	E8712BC0	This / That - Areias Poentes	-240.2	3945.0	5.6	setup file	4E9B7CD3	st_vending_machine	15
+clothing_nm_01_sg11090	C0C6B2E1	Slinger - Distrito Decor	-337.6	2097.1	2.2	setup file	5BDE9018	st_clothing_female	58
+clothing_nm_01_sg11090	C0C6B2E1	Slinger - Distrito Decor	-337.6	2097.1	2.2	setup file	2C295CAE	st_clothing_male	50
+clothing_nm_01_sg11090	C0C6B2E1	Slinger - Distrito Decor	-337.6	2097.1	2.2	setup file	EA939636	st_vending_machine	16
+clothing_nm_01_sg11090	C0C6B2E1	Slinger - Distrito Decor	-337.6	2097.1	2.2	setup file	4E9B7CD3	st_vending_machine	15
+clothing_nm_02_sg11101	4CBB1968	This / That - Distrito Decor	-233.1	2314.3	2.2	setup file	F46785AA	st_clothing_female	139
+clothing_nm_02_sg11101	4CBB1968	This / That - Distrito Decor	-233.1	2314.3	2.2	setup file	D91A3A15	st_clothing_male	133
+clothing_nm_02_sg11101	4CBB1968	This / That - Distrito Decor	-233.1	2314.3	2.2	setup file	EA939636	st_vending_machine	16
+clothing_nm_02_sg11101	4CBB1968	This / That - Distrito Decor	-233.1	2314.3	2.2	setup file	4E9B7CD3	st_vending_machine	15
+clothing_nm_05_sg70893	1E1B9ED1	Stock 305	-343.5	1773.7	2.0	setup file	25C0E85C	st_clothing_female	99
+clothing_nm_05_sg70893	1E1B9ED1	Stock 305	-343.5	1773.7	2.0	setup file	010D09FA	st_clothing_male	78
+clothing_nm_05_sg70893	1E1B9ED1	Stock 305	-343.5	1773.7	2.0	setup file	EA939636	st_vending_machine	16
+clothing_nm_05_sg70893	1E1B9ED1	Stock 305	-343.5	1773.7	2.0	setup file	4E9B7CD3	st_vending_machine	15
+clothing_nm_19_sg72179	547657F9	Urban Legendz	-647.2	1179.8	2.2	setup file	4DF7B876	st_clothing_female	26
+clothing_nm_19_sg72179	547657F9	Urban Legendz	-647.2	1179.8	2.2	setup file	FEA50DD1	st_clothing_male	25
+clothing_nm_19_sg72179	547657F9	Urban Legendz	-647.2	1179.8	2.2	setup file	EA939636	st_vending_machine	16
+clothing_nm_19_sg72179	547657F9	Urban Legendz	-647.2	1179.8	2.2	setup file	4E9B7CD3	st_vending_machine	15
+clothing_sb_15_sg13879	0985D8B4	Slinger - Ocean Beach	1671.9	1350.0	2.2	setup file	5BDE9018	st_clothing_female	58
+clothing_sb_15_sg13879	0985D8B4	Slinger - Ocean Beach	1671.9	1350.0	2.2	setup file	2C295CAE	st_clothing_male	50
+clothing_sb_15_sg13879	0985D8B4	Slinger - Ocean Beach	1671.9	1350.0	2.2	setup file	EA939636	st_vending_machine	16
+clothing_sb_15_sg13879	0985D8B4	Slinger - Ocean Beach	1671.9	1350.0	2.2	setup file	4E9B7CD3	st_vending_machine	15
+clothing_sb_17_sg11180	256FB94F	This / That - Ocean Beach	1743.1	579.9	2.3	setup file	F46785AA	st_clothing_female	139
+clothing_sb_17_sg11180	256FB94F	This / That - Ocean Beach	1743.1	579.9	2.3	setup file	D91A3A15	st_clothing_male	133
+clothing_sb_17_sg11180	256FB94F	This / That - Ocean Beach	1743.1	579.9	2.3	setup file	EA939636	st_vending_machine	16
+clothing_sb_17_sg11180	256FB94F	This / That - Ocean Beach	1743.1	579.9	2.3	setup file	4E9B7CD3	st_vending_machine	15
+clothing_sb_27_sg5532	F8124DAF	MID - Ocean Beach	1636.4	229.5	14.0	setup file	64C9E6B1	st_clothing_female	175
+clothing_sb_27_sg5532	F8124DAF	MID - Ocean Beach	1636.4	229.5	14.0	setup file	83A48F27	st_clothing_male	123
+clothing_sb_27_sg5532	F8124DAF	MID - Ocean Beach	1636.4	229.5	14.0	setup file	EA939636	st_vending_machine	16
+clothing_sb_27_sg5532	F8124DAF	MID - Ocean Beach	1636.4	229.5	14.0	setup file	4E9B7CD3	st_vending_machine	15
+clothing_sb_39_sg11203	A848126F	This / That - Ocean Beach	1702.9	-157.2	2.6	setup file	F46785AA	st_clothing_female	139
+clothing_sb_39_sg11203	A848126F	This / That - Ocean Beach	1702.9	-157.2	2.6	setup file	D91A3A15	st_clothing_male	133
+clothing_sb_39_sg11203	A848126F	This / That - Ocean Beach	1702.9	-157.2	2.6	setup file	EA939636	st_vending_machine	16
+clothing_sb_39_sg11203	A848126F	This / That - Ocean Beach	1702.9	-157.2	2.6	setup file	4E9B7CD3	st_vending_machine	15
+clothing_sb_47_sg11214	A54F2E44	MID - Ocean Beach	1784.3	1363.0	3.0	setup file	64C9E6B1	st_clothing_female	175
+clothing_sb_47_sg11214	A54F2E44	MID - Ocean Beach	1784.3	1363.0	3.0	setup file	83A48F27	st_clothing_male	123
+clothing_sb_47_sg11214	A54F2E44	MID - Ocean Beach	1784.3	1363.0	3.0	setup file	EA939636	st_vending_machine	16
+clothing_sb_47_sg11214	A54F2E44	MID - Ocean Beach	1784.3	1363.0	3.0	setup file	4E9B7CD3	st_vending_machine	15
+clothing_sn_17_sg20044	5DBF59AB	Drip Drops	-1009.0	1489.7	3.5	setup file	4B4F6F0E	st_clothing_female	22
+clothing_sn_17_sg20044	5DBF59AB	Drip Drops	-1009.0	1489.7	3.5	setup file	39DBF813	st_clothing_male	21
+clothing_sn_17_sg20044	5DBF59AB	Drip Drops	-1009.0	1489.7	3.5	setup file	EA939636	st_vending_machine	16
+clothing_sn_17_sg20044	5DBF59AB	Drip Drops	-1009.0	1489.7	3.5	setup file	4E9B7CD3	st_vending_machine	15
+clothing_ss_72_sg11350	2FA8A029	Slinger - Lado Sul	-1763.0	-2424.0	9.4	setup file	5BDE9018	st_clothing_female	58
+clothing_ss_72_sg11350	2FA8A029	Slinger - Lado Sul	-1763.0	-2424.0	9.4	setup file	2C295CAE	st_clothing_male	50
+clothing_ss_72_sg11350	2FA8A029	Slinger - Lado Sul	-1763.0	-2424.0	9.4	setup file	EA939636	st_vending_machine	16
+clothing_ss_72_sg11350	2FA8A029	Slinger - Lado Sul	-1763.0	-2424.0	9.4	setup file	4E9B7CD3	st_vending_machine	15
+clothing_tw10_02b_sg96314	D7118077	Brechó de garagem em Port Gellhorn	-6525.0	2958.6	3.9	setup file	30CB59CB	st_clothing_female	4
+clothing_tw10_02b_sg96314	D7118077	Brechó de garagem em Port Gellhorn	-6525.0	2958.6	3.9	setup file	DF282305	st_clothing_male	4
+clothing_tw10_02b_sg96314	D7118077	Brechó de garagem em Port Gellhorn	-6525.0	2958.6	3.9	setup file	EA939636	st_vending_machine	16
+clothing_tw10_02b_sg96314	D7118077	Brechó de garagem em Port Gellhorn	-6525.0	2958.6	3.9	setup file	4E9B7CD3	st_vending_machine	15
+convenience_dn_11_sg10842	0BAB32CE	247 - Centro	-896.9	105.7	11.0	setup file	839BB438	st_clothing_female	2
+convenience_dn_11_sg10842	0BAB32CE	247 - Centro	-896.9	105.7	11.0	setup file	098E3378	st_clothing_male	2
+convenience_dn_11_sg10842	0BAB32CE	247 - Centro	-896.9	105.7	11.0	setup file	EA939636	st_vending_machine	16
+convenience_dn_11_sg10842	0BAB32CE	247 - Centro	-896.9	105.7	11.0	setup file	4E9B7CD3	st_vending_machine	15
+convenience_ds_01_sg10888	EC919F83	Mercado Xero - Tequesta	-1104.9	-880.0	1.7	setup file	EA939636	st_vending_machine	16
+convenience_ds_01_sg10888	EC919F83	Mercado Xero - Tequesta	-1104.9	-880.0	1.7	setup file	4E9B7CD3	st_vending_machine	15
+convenience_fh_shl_01_sg70901	4CE53748	Huck's Pump N Go	-5756.4	6617.3	13.8	setup file	EA939636	st_vending_machine	16
+convenience_fh_shl_01_sg70901	4CE53748	Huck's Pump N Go	-5756.4	6617.3	13.8	setup file	4E9B7CD3	st_vending_machine	15
+convenience_fh_shl_05_sg84236	2B95ADF0	Posto de Gasolina 247 - West Kalaga	-4042.5	7170.5	64.8	setup file	33993E4A	st_clothing_female	2
+convenience_fh_shl_05_sg84236	2B95ADF0	Posto de Gasolina 247 - West Kalaga	-4042.5	7170.5	64.8	setup file	FA40252A	st_clothing_male	2
+convenience_fh_shl_05_sg84236	2B95ADF0	Posto de Gasolina 247 - West Kalaga	-4042.5	7170.5	64.8	setup file	EA939636	st_vending_machine	16
+convenience_fh_shl_05_sg84236	2B95ADF0	Posto de Gasolina 247 - West Kalaga	-4042.5	7170.5	64.8	setup file	4E9B7CD3	st_vending_machine	15
+convenience_id_20_sg10959	D8E7CB0B	Delgado & Sons	-1839.6	367.0	2.3	setup file	79603316	st_clothing_female	2
+convenience_id_20_sg10959	D8E7CB0B	Delgado & Sons	-1839.6	367.0	2.3	setup file	23F46B69	st_clothing_male	2
+convenience_id_20_sg10959	D8E7CB0B	Delgado & Sons	-1839.6	367.0	2.3	setup file	EA939636	st_vending_machine	16
+convenience_id_20_sg10959	D8E7CB0B	Delgado & Sons	-1839.6	367.0	2.3	setup file	4E9B7CD3	st_vending_machine	15
+convenience_id_23e_sg10970	A8F78A48	RON Stop'n'Snack - Balsero	-2761.5	917.2	3.2	setup file	EA939636	st_vending_machine	16
+convenience_id_23e_sg10970	A8F78A48	RON Stop'n'Snack - Balsero	-2761.5	917.2	3.2	setup file	4E9B7CD3	st_vending_machine	15
+convenience_id_25_sg10971	4B7F9792	RON Stop'n'Snack - Balsero	-2067.5	1151.1	5.6	setup file	EA939636	st_vending_machine	16
+convenience_id_25_sg10971	4B7F9792	RON Stop'n'Snack - Balsero	-2067.5	1151.1	5.6	setup file	4E9B7CD3	st_vending_machine	15
+convenience_ky_28_sg10999	AEE411C4	247 - Key Lento	-1988.9	-5346.5	5.2	setup file	5AD6B3FF	st_clothing_female	2
+convenience_ky_28_sg10999	AEE411C4	247 - Key Lento	-1988.9	-5346.5	5.2	setup file	504BFACF	st_clothing_male	2
+convenience_ky_28_sg10999	AEE411C4	247 - Key Lento	-1988.9	-5346.5	5.2	setup file	EA939636	st_vending_machine	16
+convenience_ky_28_sg10999	AEE411C4	247 - Key Lento	-1988.9	-5346.5	5.2	setup file	4E9B7CD3	st_vending_machine	15
+convenience_ky_46_sg11013	5FF9FCD3	Mercadinho Leonida Key Lento	-2804.7	-6301.0	3.4	setup file	5B1005A6	st_food_drink	5
+convenience_lo_dhl_02_sg86595	D62EC2CE	Loja Rural Fazendas Bunch	-4004.6	5720.8	89.6	setup file	679BCEF0	st_food_drink	6
+convenience_lo_int1_02_sg13176	B1B87B00	Loja de Conveniência Alpha - Gellhorn	-5280.1	3585.8	64.2	setup file	74439041	st_clothing_female	5
+convenience_lo_int1_02_sg13176	B1B87B00	Loja de Conveniência Alpha - Gellhorn	-5280.1	3585.8	64.2	setup file	67ECA79E	st_clothing_male	7
+convenience_lo_int1_02_sg13176	B1B87B00	Loja de Conveniência Alpha - Gellhorn	-5280.1	3585.8	64.2	setup file	EA939636	st_vending_machine	16
+convenience_lo_int1_02_sg13176	B1B87B00	Loja de Conveniência Alpha - Gellhorn	-5280.1	3585.8	64.2	setup file	4E9B7CD3	st_vending_machine	15
+convenience_lo_int1_02_sg13176	B1B87B00	Loja de Conveniência Alpha - Gellhorn	-5280.1	3585.8	64.2	setup file	88C14F79	st_food_drink	6
+convenience_lo_orc_01_sg13770	73D254B9	Tucker's Citrus Farms	-3761.4	2953.0	29.1	setup file	5147A244	st_food_drink	8
+convenience_lo_orc_02_sg10713	45BB24F9	247 - Emerald Springs	-3379.6	2821.2	11.7	setup file	75E5CE7E	st_clothing_female	2
+convenience_lo_orc_02_sg10713	45BB24F9	247 - Emerald Springs	-3379.6	2821.2	11.7	setup file	960A9312	st_clothing_male	2
+convenience_lo_orc_02_sg10713	45BB24F9	247 - Emerald Springs	-3379.6	2821.2	11.7	setup file	EA939636	st_vending_machine	16
+convenience_lo_orc_02_sg10713	45BB24F9	247 - Emerald Springs	-3379.6	2821.2	11.7	setup file	4E9B7CD3	st_vending_machine	15
+convenience_lo_spl_07_sg81512	F3C726B7	Mercado Xero - Belville	-1421.1	2522.9	13.7	setup file	36B75022	st_clothing_female	3
+convenience_lo_spl_07_sg81512	F3C726B7	Mercado Xero - Belville	-1421.1	2522.9	13.7	setup file	A85937AF	st_clothing_male	3
+convenience_lo_spl_07_sg81512	F3C726B7	Mercado Xero - Belville	-1421.1	2522.9	13.7	setup file	EA939636	st_vending_machine	16
+convenience_lo_spl_07_sg81512	F3C726B7	Mercado Xero - Belville	-1421.1	2522.9	13.7	setup file	4E9B7CD3	st_vending_machine	15
+convenience_ma_cfm_02_sg10714	8C147A96	Mercado Xero - Sul do Distrito Kelly	-5313.3	1088.5	56.5	setup file	EA939636	st_vending_machine	16
+convenience_ma_cfm_02_sg10714	8C147A96	Mercado Xero - Sul do Distrito Kelly	-5313.3	1088.5	56.5	setup file	4E9B7CD3	st_vending_machine	15
+convenience_ma_cnw_02_sg10715	FAEC63B5	247 - Distrito Vice-Dale (oeste)	-4486.2	221.3	9.4	setup file	04212E6D	st_clothing_female	2
+convenience_ma_cnw_02_sg10715	FAEC63B5	247 - Distrito Vice-Dale (oeste)	-4486.2	221.3	9.4	setup file	32541C3F	st_clothing_male	2
+convenience_ma_cnw_02_sg10715	FAEC63B5	247 - Distrito Vice-Dale (oeste)	-4486.2	221.3	9.4	setup file	EA939636	st_vending_machine	16
+convenience_ma_cnw_02_sg10715	FAEC63B5	247 - Distrito Vice-Dale (oeste)	-4486.2	221.3	9.4	setup file	4E9B7CD3	st_vending_machine	15
+convenience_ma_mar_04_sg10716	B36C8845	Mercado Xero - Grassrivers	-4098.4	-2359.7	25.7	setup file	EA939636	st_vending_machine	16
+convenience_ma_mar_04_sg10716	B36C8845	Mercado Xero - Grassrivers	-4098.4	-2359.7	25.7	setup file	4E9B7CD3	st_vending_machine	15
+convenience_ma_mar_04_sg10716	B36C8845	Mercado Xero - Grassrivers	-4098.4	-2359.7	25.7	setup file	88C14F79	st_food_drink	6
+convenience_ma_mar_05_sg11031	1D4EB308	Mercado Xero - Grassrivers	-6231.3	-789.6	6.8	setup file	EA939636	st_vending_machine	16
+convenience_ma_mar_05_sg11031	1D4EB308	Mercado Xero - Grassrivers	-6231.3	-789.6	6.8	setup file	4E9B7CD3	st_vending_machine	15
+convenience_ma_ssf_02_sg81826	7563E914	Mercado Xero - Pântano Buckskin	-3635.9	730.4	3.2	setup file	EA939636	st_vending_machine	16
+convenience_ma_ssf_02_sg81826	7563E914	Mercado Xero - Pântano Buckskin	-3635.9	730.4	3.2	setup file	4E9B7CD3	st_vending_machine	15
+convenience_ma_ssf_02_sg81826	7563E914	Mercado Xero - Pântano Buckskin	-3635.9	730.4	3.2	setup file	88C14F79	st_food_drink	6
+convenience_nb_02_sg11066	B250C982	247 - Washington Beach	943.2	2911.8	5.6	setup file	71BD107B	st_clothing_female	2
+convenience_nb_02_sg11066	B250C982	247 - Washington Beach	943.2	2911.8	5.6	setup file	1DD95C0E	st_clothing_male	2
+convenience_nb_02_sg11066	B250C982	247 - Washington Beach	943.2	2911.8	5.6	setup file	EA939636	st_vending_machine	16
+convenience_nb_02_sg11066	B250C982	247 - Washington Beach	943.2	2911.8	5.6	setup file	4E9B7CD3	st_vending_machine	15
+convenience_nb_25_sg11082	D9E40FE7	RON Stop'n'Snack - Washington Beach	1648.2	1729.4	3.2	setup file	EA939636	st_vending_machine	16
+convenience_nb_25_sg11082	D9E40FE7	RON Stop'n'Snack - Washington Beach	1648.2	1729.4	3.2	setup file	4E9B7CD3	st_vending_machine	15
+convenience_nb_lel_01_sg81524	CB1A5297	247 - Areias Poentes	-307.9	4246.8	4.4	setup file	EA939636	st_vending_machine	16
+convenience_nb_lel_01_sg81524	CB1A5297	247 - Areias Poentes	-307.9	4246.8	4.4	setup file	4E9B7CD3	st_vending_machine	15
+convenience_nb_nrb_01_sg70898	EF5C3BD1	Supermercado Trotman's	-1124.9	6479.5	30.5	setup file	EDF9345B	st_clothing_female	2
+convenience_nb_nrb_01_sg70898	EF5C3BD1	Supermercado Trotman's	-1124.9	6479.5	30.5	setup file	A8855564	st_clothing_male	2
+convenience_nb_nrb_01_sg70898	EF5C3BD1	Supermercado Trotman's	-1124.9	6479.5	30.5	setup file	EA939636	st_vending_machine	16
+convenience_nb_nrb_01_sg70898	EF5C3BD1	Supermercado Trotman's	-1124.9	6479.5	30.5	setup file	4E9B7CD3	st_vending_machine	15
+convenience_nb_nrb_01_sg80004	D1C33C01	Mercado Xero - Millport	-1271.0	6341.3	39.2	setup file	EA939636	st_vending_machine	16
+convenience_nb_nrb_01_sg80004	D1C33C01	Mercado Xero - Millport	-1271.0	6341.3	39.2	setup file	4E9B7CD3	st_vending_machine	15
+convenience_nb_nrb_01_sg80004	D1C33C01	Mercado Xero - Millport	-1271.0	6341.3	39.2	setup file	88C14F79	st_food_drink	6
+convenience_nb_tpk_05_sg70889	02AC6134	247 - Millport	-1432.0	6361.8	40.2	setup file	C031D775	st_clothing_female	2
+convenience_nb_tpk_05_sg70889	02AC6134	247 - Millport	-1432.0	6361.8	40.2	setup file	DEB76E25	st_clothing_male	2
+convenience_nb_tpk_05_sg70889	02AC6134	247 - Millport	-1432.0	6361.8	40.2	setup file	EA939636	st_vending_machine	16
+convenience_nb_tpk_05_sg70889	02AC6134	247 - Millport	-1432.0	6361.8	40.2	setup file	4E9B7CD3	st_vending_machine	15
+convenience_nm_06b_sg10717	59E19801	RON Stop'n'Snack - Bayside	-66.4	1928.6	2.3	setup file	EA939636	st_vending_machine	16
+convenience_nm_06b_sg10717	59E19801	RON Stop'n'Snack - Bayside	-66.4	1928.6	2.3	setup file	4E9B7CD3	st_vending_machine	15
+convenience_nm_08_sg11118	59124834	247 - Bayside	-422.3	1623.8	3.0	setup file	DB5E0635	st_clothing_female	2
+convenience_nm_08_sg11118	59124834	247 - Bayside	-422.3	1623.8	3.0	setup file	A41DC2F2	st_clothing_male	2
+convenience_nm_08_sg11118	59124834	247 - Bayside	-422.3	1623.8	3.0	setup file	EA939636	st_vending_machine	16
+convenience_nm_08_sg11118	59124834	247 - Bayside	-422.3	1623.8	3.0	setup file	4E9B7CD3	st_vending_machine	15
+convenience_nm_24_sg11137	65689E79	Mercado XYZ	-785.5	986.6	2.1	setup file	949CA5C3	st_clothing_female	2
+convenience_nm_24_sg11137	65689E79	Mercado XYZ	-785.5	986.6	2.1	setup file	D594FC88	st_clothing_male	2
+convenience_nm_24_sg11137	65689E79	Mercado XYZ	-785.5	986.6	2.1	setup file	EA939636	st_vending_machine	16
+convenience_nm_24_sg11137	65689E79	Mercado XYZ	-785.5	986.6	2.1	setup file	4E9B7CD3	st_vending_machine	15
+convenience_nm_36_sg10719	975D27C5	Centro Alimentício Globe Oil - Transversal	-768.1	660.5	2.1	setup file	EA939636	st_vending_machine	16
+convenience_nm_36_sg10719	975D27C5	Centro Alimentício Globe Oil - Transversal	-768.1	660.5	2.1	setup file	4E9B7CD3	st_vending_machine	15
+convenience_sb_28b_sg7964	6B1D9C99	247 - Ocean Beach	1794.6	317.2	2.8	setup file	CBD6B6F9	st_clothing_female	2
+convenience_sb_28b_sg7964	6B1D9C99	247 - Ocean Beach	1794.6	317.2	2.8	setup file	2F6E9D1C	st_clothing_male	2
+convenience_sb_28b_sg7964	6B1D9C99	247 - Ocean Beach	1794.6	317.2	2.8	setup file	EA939636	st_vending_machine	16
+convenience_sb_28b_sg7964	6B1D9C99	247 - Ocean Beach	1794.6	317.2	2.8	setup file	4E9B7CD3	st_vending_machine	15
+convenience_sb_33_sg11200	16703B0B	Mercado ¡Superprecios!	1800.3	43.3	2.5	setup file	B17FA41B	st_food_drink	7
+convenience_sn_02_sg10720	16942E4A	Mercado Xero - La Perle	-619.8	1921.0	2.1	setup file	EA939636	st_vending_machine	16
+convenience_sn_02_sg10720	16942E4A	Mercado Xero - La Perle	-619.8	1921.0	2.1	setup file	4E9B7CD3	st_vending_machine	15
+convenience_sn_17_sg11250	AA24DF40	Minimercado Vetiver	-1001.2	1541.0	3.6	setup file	1E56D3F0	st_food_drink	4
+convenience_sn_20_sg11257	F2F92FFF	Mercado Blessed Food	-1100.7	1203.3	3.4	setup file	EA939636	st_vending_machine	16
+convenience_sn_20_sg11257	F2F92FFF	Mercado Blessed Food	-1100.7	1203.3	3.4	setup file	4E9B7CD3	st_vending_machine	15
+convenience_sn_20_sg11257	F2F92FFF	Mercado Blessed Food	-1100.7	1203.3	3.4	setup file	F42DC910	st_food_drink	4
+convenience_sn_28_sg10721	242B298C	Mercado Xero - Rockridge	-1286.7	996.3	3.9	setup file	EA939636	st_vending_machine	16
+convenience_sn_28_sg10721	242B298C	Mercado Xero - Rockridge	-1286.7	996.3	3.9	setup file	4E9B7CD3	st_vending_machine	15
+convenience_sn_28_sg10721	242B298C	Mercado Xero - Rockridge	-1286.7	996.3	3.9	setup file	88C14F79	st_food_drink	6
+convenience_sn_35_sg11270	C79987F5	Hugo's Quick-Mart	-888.7	888.3	2.5	setup file	EA939636	st_vending_machine	16
+convenience_sn_35_sg11270	C79987F5	Hugo's Quick-Mart	-888.7	888.3	2.5	setup file	4E9B7CD3	st_vending_machine	15
+convenience_sn_37_sg11274	2E364EAA	Loja de Conveniência Rico's	-1288.3	796.5	4.5	setup file	FD34BAC1	st_clothing_female	2
+convenience_sn_37_sg11274	2E364EAA	Loja de Conveniência Rico's	-1288.3	796.5	4.5	setup file	54AE4CE8	st_clothing_male	2
+convenience_sn_37_sg11274	2E364EAA	Loja de Conveniência Rico's	-1288.3	796.5	4.5	setup file	EA939636	st_vending_machine	16
+convenience_sn_37_sg11274	2E364EAA	Loja de Conveniência Rico's	-1288.3	796.5	4.5	setup file	4E9B7CD3	st_vending_machine	15
+convenience_sn_44_sg11278	9ADFDA57	Mercado do Centro Automotivo Emilio's	-1105.7	726.9	3.6	setup file	EA939636	st_vending_machine	16
+convenience_sn_44_sg11278	9ADFDA57	Mercado do Centro Automotivo Emilio's	-1105.7	726.9	3.6	setup file	4E9B7CD3	st_vending_machine	15
+convenience_ss_16_sg11293	C7ABE44A	RON Stop'n'Snack - Little Cuba	-1053.0	221.5	2.2	setup file	EA939636	st_vending_machine	16
+convenience_ss_16_sg11293	C7ABE44A	RON Stop'n'Snack - Little Cuba	-1053.0	221.5	2.2	setup file	4E9B7CD3	st_vending_machine	15
+convenience_ss_21_sg101316	B86E5F9B	Tropik Haze	-1221.7	85.9	0.1	setup file	8BB989D2	st_convenience_store	1
+convenience_tw10_04_sg10553	FFB926CB	247 - Port Gellhorn	-6361.7	3532.3	5.9	setup file	54998B15	st_clothing_female	2
+convenience_tw10_04_sg10553	FFB926CB	247 - Port Gellhorn	-6361.7	3532.3	5.9	setup file	863EF0CC	st_clothing_male	2
+convenience_tw10_04_sg10553	FFB926CB	247 - Port Gellhorn	-6361.7	3532.3	5.9	setup file	EA939636	st_vending_machine	16
+convenience_tw10_04_sg10553	FFB926CB	247 - Port Gellhorn	-6361.7	3532.3	5.9	setup file	4E9B7CD3	st_vending_machine	15
+convenience_tw2_03_sg10724	9D630954	Leonida Truck Stop	-3282.0	-2953.7	7.9	setup file	88C14F79	st_food_drink	6
+convenience_tw2_05_sg10725	9B4C698D	Mercado LTD - Hamlet	-2585.9	-3052.8	10.2	setup file	EA939636	st_vending_machine	16
+convenience_tw2_05_sg10725	9B4C698D	Mercado LTD - Hamlet	-2585.9	-3052.8	10.2	setup file	4E9B7CD3	st_vending_machine	15
+convenience_tw2_06_sg11397	590F5F17	Mercadinho Ramon's	-2589.9	-3289.1	7.6	setup file	EA939636	st_vending_machine	16
+convenience_tw2_06_sg11397	590F5F17	Mercadinho Ramon's	-2589.9	-3289.1	7.6	setup file	4E9B7CD3	st_vending_machine	15
+convenience_tw2_06_sg11397	590F5F17	Mercadinho Ramon's	-2589.9	-3289.1	7.6	setup file	C7E28C20	st_food_drink	5
+convenience_tw2_10_sg10711	31211E9A	247 - Hamlet	-2223.0	-3187.8	9.1	setup file	7FBDD2F9	st_clothing_female	2
+convenience_tw2_10_sg10711	31211E9A	247 - Hamlet	-2223.0	-3187.8	9.1	setup file	A0A21F0A	st_clothing_male	2
+convenience_tw2_10_sg10711	31211E9A	247 - Hamlet	-2223.0	-3187.8	9.1	setup file	EA939636	st_vending_machine	16
+convenience_tw2_10_sg10711	31211E9A	247 - Hamlet	-2223.0	-3187.8	9.1	setup file	4E9B7CD3	st_vending_machine	15
+convenience_tw3_14_sg11435	59E0DB98	Mercado Xero - Ambrosia	-2656.3	4157.5	22.8	setup file	3257AAA3	st_clothing_female	2
+convenience_tw3_14_sg11435	59E0DB98	Mercado Xero - Ambrosia	-2656.3	4157.5	22.8	setup file	5FE730FC	st_clothing_male	2
+convenience_tw3_14_sg11435	59E0DB98	Mercado Xero - Ambrosia	-2656.3	4157.5	22.8	setup file	EA939636	st_vending_machine	16
+convenience_tw3_14_sg11435	59E0DB98	Mercado Xero - Ambrosia	-2656.3	4157.5	22.8	setup file	4E9B7CD3	st_vending_machine	15
+convenience_tw4_14_sg10727	4647837B	Mercado LTD - Capri	-6843.6	539.4	1.7	setup file	EA939636	st_vending_machine	16
+convenience_tw4_14_sg10727	4647837B	Mercado LTD - Capri	-6843.6	539.4	1.7	setup file	4E9B7CD3	st_vending_machine	15
+convenience_tw5_12b_sg81520	779F8D42	Loja de Conveniência Alpha - Belville	-797.6	2942.1	7.6	setup file	EA939636	st_vending_machine	16
+convenience_tw5_12b_sg81520	779F8D42	Loja de Conveniência Alpha - Belville	-797.6	2942.1	7.6	setup file	4E9B7CD3	st_vending_machine	15
+convenience_tw5_12b_sg81520	779F8D42	Loja de Conveniência Alpha - Belville	-797.6	2942.1	7.6	setup file	72D48272	st_food_drink	6
+convenience_tw7_18_sg11487	7F6F79AD	Loja de Conveniência Poppers	-4931.2	-3426.7	2.1	setup file	CF56D04F	st_clothing_female	2
+convenience_tw7_18_sg11487	7F6F79AD	Loja de Conveniência Poppers	-4931.2	-3426.7	2.1	setup file	430255AF	st_clothing_male	2
+convenience_tw7_18_sg11487	7F6F79AD	Loja de Conveniência Poppers	-4931.2	-3426.7	2.1	setup file	EA939636	st_vending_machine	16
+convenience_tw7_18_sg11487	7F6F79AD	Loja de Conveniência Poppers	-4931.2	-3426.7	2.1	setup file	4E9B7CD3	st_vending_machine	15
+convenience_tw7_19_sg11489	AA369FCC	Postão de Gasolina Randy's	-4847.8	-3374.2	2.2	setup file	EA939636	st_vending_machine	16
+convenience_tw7_19_sg11489	AA369FCC	Postão de Gasolina Randy's	-4847.8	-3374.2	2.2	setup file	4E9B7CD3	st_vending_machine	15
+counter_dn_05_sg101381	B06B6DD0	Homeslice - Centro	-215.4	445.6	11.2	map pin	7F0E8081	st_food_drink	6
+counter_dn_05_sg101397	FF679A4B	Blazed Burgers	-220.0	451.4	11.4	map pin	4C3AC57D	st_food_drink	6
+counter_dn_05b_sg10827	5CD74F39	Chacey's - Centro	-283.8	283.1	2.4	setup file	E514DCF7	st_food_drink	6
+counter_dn_05b_sg12412	482CF592	Burger Shot - Centro	-283.8	172.0	2.4	setup file	AD88B061	st_food_drink	10
+counter_dn_05b_sg5577	08891D21	Marbles - Centro	-283.8	94.6	2.4	setup file	476778D9	st_food_drink	10
+counter_dn_05c_sg10836	3A127545	Pollo Diablo - Centro	-216.9	-42.9	2.4	setup file	9D295DFC	st_food_drink	6
+counter_dn_05c_sg10837	4B799833	Peewees - Centro	-160.9	-69.1	2.4	setup file	8A61FDAA	st_food_drink	12
+counter_dn_11_sg11535	C5540659	Lanchonete The Metro	-854.8	88.0	3.4	map pin	55A507E2	st_food_drink	5
+counter_dn_11_sg11536	373EEA2D	Café e Deli Coffee Break	-854.1	75.9	12.7	map pin	BBA4B53F	st_food_drink	6
+counter_dn_11_sg12519	6B2283C9	The Good Dough Bagel Co. - Centro	-859.8	88.1	3.6	map pin	8E5D6EBC	st_food_drink	7
+counter_ds_22_sg12317	34377454	The Good Dough Bagel Co. - Peacock Bay	-1307.1	-1614.8	8.9	map pin	8E5D6EBC	st_food_drink	7
+counter_fh_shl_01_sg87278	C042F50F	Lanchonete Lennie's	-5173.8	6900.4	39.0	locations/ data	4C3AC57D	st_food_drink	6
+counter_id_23c_sg79821	FB988362	Comida Mexicana Fresca	-2835.4	564.2	4.3	map pin	C7E28C20	st_food_drink	5
+counter_id_23c_sg79912	9ED36D90	Restaurante Santiago	-2780.1	744.5	4.5	map pin	55A507E2	st_food_drink	5
+counter_ky_44_sg14346	8BF1E0DE	Doces Key Lento	-2662.4	-6094.1	5.2	map pin	DE31FC06	st_food_drink	6
+counter_lo_lr4_01_sg96354	536A517B	Tenda de grelhados do Clube de Lama Caipiração	-4092.6	4710.8	33.0	map pin	C7E28C20	st_food_drink	5
+counter_lo_lr4_01_sg96354	536A517B	Tenda de grelhados do Clube de Lama Caipiração	-4092.6	4710.8	33.0	map pin	E4E18FAC	st_food_drink	6
+counter_lo_lr4_01_sg97202	3B777688	Tenda de grelhados do Clube de Lama Caipiração	-3768.7	4909.7	18.6	map pin	E4E18FAC	st_food_drink	6
+counter_lo_orc_02_sg11756	549FC059	Rustler's Grill	-3322.9	2912.6	10.9	map pin	E4E18FAC	st_food_drink	6
+counter_ma_mar_04_sg81803	414C3872	The Cherry Popper	-4076.8	-2517.8	20.1	map pin	DE31FC06	st_food_drink	6
+counter_ma_mar_04_sg81804	C00E35E4	Cone Castle	-4113.0	-2473.4	22.9	map pin	DE31FC06	st_food_drink	6
+counter_nb_lel_02_sg97687	480B6CEB	Café e Sorvete	-339.9	3749.9	9.1	locations/ data	DE31FC06	st_food_drink	6
+counter_nm_05_sg96542	1C657C50	Slam Coffee Co.	-294.1	1796.3	4.1	map pin	88C14F79	st_food_drink	6
+counter_sb_37_sg97205	D30D554D	Sorvete Romeo Cole	1988.5	-87.6	3.6	map pin	EFF99F95	st_food_drink	7
+counter_sb_41_sg13166	1C76F73B	Merry Berry	1916.7	-499.7	4.6	locations/ data	EFF99F95	st_food_drink	7
+counter_sn_17_sg12252	BC93F723	Restaurante Jeudy's	-939.3	1553.2	4.7	map pin	03ACEE30	st_food_drink	4
+counter_ss_03_sg95997	E265A47D	Alderney Joe's - Salton	-1972.2	160.9	4.5	map pin	72D48272	st_food_drink	6
+counter_ss_24_sg12279	23637061	Restaurante Las Palomas	-1015.0	164.4	1.5	map pin	B17FA41B	st_food_drink	7
+counter_ss_31_sg12282	B6A807F3	Pit Stop Dave's	-1514.9	-600.0	4.2	map pin	3EB7D38D	st_food_drink	6
+counter_tr_sby_01_sg13775	2535BB59	Under The Bun	-2638.0	-4667.1	3.6	map pin	4C3AC57D	st_food_drink	6
+counter_tw3_04_sg80853	B2F2922D	Bareback Bronc BBQ	-3244.3	4371.8	29.0	map pin	E4E18FAC	st_food_drink	6
+counter_tw3_04_sg96020	2370A5C7	Bareback Bronc BBQ	-3244.4	4361.5	29.1	map pin	E4E18FAC	st_food_drink	6
+counter_tw4_19_sg81403	217F8B1A	Café Bandstand	-6975.4	276.2	17.2	map pin	BBA4B53F	st_food_drink	6
+counter_tw4_20_sg81448	1F7B4C0C	Rise and Roast	-6855.6	293.2	13.5	map pin	88C14F79	st_food_drink	6
+counter_tw4_21_sg13992	92853ECF	Sweet Releaf	-6823.6	259.0	13.5	map pin	BBA4B53F	st_food_drink	6
+counter_tw4_21_sg81435	F3FF6219	Padaria Janet's	-6829.8	255.5	13.5	map pin	3DF37033	st_food_drink	6
+counter_tw4_26_sg81443	D9CB6218	Sugar Shack	-6850.3	162.4	12.6	locations/ data	DE31FC06	st_food_drink	6
+counter_tw4_26_sg81444	CC0AC697	Café Alleyway	-6861.1	146.1	13.1	map pin	BBA4B53F	st_food_drink	6
+counter_tw7_11_sg11971	2F3FC0D5	Queen's Cream	-5224.1	-3454.4	5.0	map pin	DE31FC06	st_food_drink	6
+deli_dn_05b_sg10671	0560EC1B	Alderney Joe's - Centro	-294.1	163.6	7.3	setup file	72D48272	st_food_drink	6
+deli_dn_05b_sg10672	F01BC191	Pães Torreri - Centro	-334.0	231.2	2.4	setup file	3DF37033	st_food_drink	6
+deli_dn_05b_sg10673	3A10D57A	Brewtiful Coffee Co. - Centro	-294.0	156.1	7.3	setup file	BBA4B53F	st_food_drink	6
+deli_dn_05b_sg10674	14D08AFA	Spin-Itch! - Centro	-294.3	117.2	7.3	setup file	679BCEF0	st_food_drink	6
+deli_dn_05c_sg10675	38971A44	Lovemunch	-226.1	-78.9	2.3	setup file	679BCEF0	st_food_drink	6
+deli_dn_05c_sg10676	A644F59E	Milk King - Centro	-204.0	-87.5	8.5	map pin	EFF99F95	st_food_drink	7
+deli_dn_11_sg10668	077428A0	Pães Torreri - Centro	-897.0	106.4	2.0	setup file	3DF37033	st_food_drink	6
+deli_dn_15b_sg14996	A829A502	The Baker's Rack	-546.5	43.1	2.1	setup file	3DF37033	st_food_drink	6
+deli_dn_24_sg10634	78744379	Café Down Time	-816.9	-243.3	2.0	setup file	3EB7D38D	st_food_drink	6
+deli_dn_25_sg12415	2FAD8CA2	Café Mamma Cita's - Centro	-722.0	-212.9	2.1	setup file	3EB7D38D	st_food_drink	6
+deli_dn_28_sg64519	EB43741F	Volcano Coffee Co. - Centro	-501.0	-215.2	2.2	setup file	BBA4B53F	st_food_drink	6
+deli_dn_30_sg10650	600E0C10	Café Mamma Cita's - Centro	-538.4	-445.8	3.6	setup file	3EB7D38D	st_food_drink	6
+deli_dn_32d_sg70664	594426CA	Bimyou	-769.9	-565.0	2.2	setup file	F399A090	st_food_drink	4
+deli_ds_09_sg10680	3BC24496	Mezzasega Espresso - Tequesta	-900.7	-1091.3	6.7	setup file	BBA4B53F	st_food_drink	6
+deli_ds_09_sg11580	71129BD7	Tasty Temaki - Tequesta	-910.1	-1068.9	1.8	setup file	F399A090	st_food_drink	4
+deli_ds_09_sg11646	90877E69	Sorvete de Nitrogênio Gino's	-987.7	-1012.2	1.7	setup file	8AB46011	st_food_drink	6
+deli_ds_09_sg11667	AC0EB327	Café Mamma Cita's - Tequesta	-937.1	-992.1	1.6	setup file	3EB7D38D	st_food_drink	6
+deli_ds_11_sg10681	0EC3D8A4	Los Bollos - Tequesta	-1164.9	-1185.4	2.1	setup file	B17FA41B	st_food_drink	7
+deli_ds_13_sg10686	69F52D9E	Spin-Itch! - Tequesta	-1060.1	-1243.1	2.2	setup file	679BCEF0	st_food_drink	6
+deli_ds_22_sg12311	DCCE557D	Cafeteria Blend	-1248.9	-1613.8	7.1	setup file	88C14F79	st_food_drink	6
+deli_ds_22_sg12924	DF99360C	Milk King - Peacock Bay	-1270.8	-1659.5	7.1	setup file	EFF99F95	st_food_drink	7
+deli_ds_28_sg10652	89319FD0	Los Bollos - Peacock Bay	-1219.4	-1813.0	4.3	map pin	B17FA41B	st_food_drink	7
+deli_id_23c_sg79849	6A4CC90A	Aletha's Panadería y Cafetería	-2839.2	763.3	4.4	map pin	B17FA41B	st_food_drink	7
+deli_id_23c_sg79914	B2F0C63C	Balcão de comida cubana	-2792.1	730.6	4.7	map pin	0C0DD62C	st_food_drink	5
+deli_ky_46_sg11962	54B90294	Shrimp & Save	-2812.4	-6320.6	4.7	map pin	5B1005A6	st_food_drink	5
+deli_lo_orc_01_sg13770	767A584E	Café Tucker's Citrus Farms	-3736.7	2955.1	30.7	map pin	3EB7D38D	st_food_drink	6
+deli_lo_slv_01_sg70932	6A65C8FA	Café Black Bear	-4097.7	2808.0	8.5	setup file	3EB7D38D	st_food_drink	6
+deli_ma_mar_05_sg10684	00BE4C69	Gator Shack	-5558.1	-1453.5	39.5	setup file	D9B58BFB	st_food_drink	5
+deli_ma_ssf02_sg103541	CC06388D	Lanchonete do minigolfe	-3882.4	705.8	4.0	setup file	E8E35558	st_clothing_female	1
+deli_ma_ssf02_sg103541	CC06388D	Lanchonete do minigolfe	-3882.4	705.8	4.0	setup file	44046A94	st_clothing_male	1
+deli_ma_ssf02_sg103541	CC06388D	Lanchonete do minigolfe	-3882.4	705.8	4.0	setup file	EA939636	st_vending_machine	16
+deli_ma_ssf02_sg103541	CC06388D	Lanchonete do minigolfe	-3882.4	705.8	4.0	setup file	4E9B7CD3	st_vending_machine	15
+deli_ma_ssf02_sg103541	CC06388D	Lanchonete do minigolfe	-3882.4	705.8	4.0	setup file	EC629620	st_food_drink	6
+deli_ma_ssf_04_sg100329	1D44AAA5	Café e Bar Kowaachobee	-4135.3	1009.0	4.8	locations/ data	24505BE8	st_food_drink	8
+deli_ma_ssf_05_sg100341	C5C1CFCF	The Chomp Stop	-3293.9	1459.1	5.2	map pin	BC34243D	st_food_drink	10
+deli_nb_24_sg97207	AF3BC026	Deli/Café Academia Ajax	1416.5	1747.3	14.1	map pin	6AD0C544	st_food_drink	7
+deli_nb_lel_02_sg10692	ABDDF5DC	Alderney Joe's - Areias Poentes	-211.6	4015.2	5.6	setup file	72D48272	st_food_drink	6
+deli_nb_lel_02_sg10693	B98B913F	Tasty Temaki - Areias Poentes	-210.3	3999.1	5.6	setup file	F399A090	st_food_drink	4
+deli_nb_lel_02_sg10694	35998955	Mezzasega Espresso - Areias Poentes	-211.6	3975.6	5.6	setup file	BBA4B53F	st_food_drink	6
+deli_nb_lel_02_sg10695	4464A6EB	Milk King - Areias Poentes	-173.3	4007.2	5.6	setup file	EFF99F95	st_food_drink	7
+deli_nm_01_sg10636	420D80EE	Mezzasega Espresso - Distrito Decor	-337.4	2085.4	2.4	setup file	BBA4B53F	st_food_drink	6
+deli_nm_02_sg10637	7EB6A348	Padaria Robinson's	-295.6	2297.7	2.6	setup file	3DF37033	st_food_drink	6
+deli_nm_02_sg10638	C90CB7F3	Sipster	-331.3	2306.2	2.1	setup file	BBA4B53F	st_food_drink	6
+deli_nm_05_sg12146	E429FD09	Pith Heads	-254.2	1802.4	2.3	setup file	679BCEF0	st_food_drink	6
+deli_nm_05_sg14881	A6D60F50	Chido! - Estaleiro	-263.2	1788.4	2.3	setup file	C7E28C20	st_food_drink	5
+deli_nm_05b_sg12307	CC31DDA4	Fresco	-340.1	1722.7	2.1	setup file	BBA4B53F	st_food_drink	6
+deli_nm_06b_sg97215	DA987E69	RON Stop'n'Snack - Bayside	-67.3	1917.5	3.7	map pin	3DF37033	st_food_drink	6
+deli_nm_08_sg10666	BD00B6D8	Deli Perkins	-393.5	1541.6	2.1	setup file	72D48272	st_food_drink	6
+deli_nm_28_sg10670	6F58710E	Alderney Joe's - Bayside	-428.6	870.4	2.4	setup file	72D48272	st_food_drink	6
+deli_nm_34_sg101392	C4C68ABA	Deli da Casa de Ópera Galina Ballet	-495.0	685.9	2.1	setup file	EA939636	st_vending_machine	16
+deli_nm_34_sg101392	C4C68ABA	Deli da Casa de Ópera Galina Ballet	-495.0	685.9	2.1	setup file	4E9B7CD3	st_vending_machine	15
+deli_nm_34_sg101392	C4C68ABA	Deli da Casa de Ópera Galina Ballet	-495.0	685.9	2.1	setup file	3EB7D38D	st_food_drink	6
+deli_nm_35_sg74861	8CC0951B	Pizza Pete	-601.3	674.4	2.2	setup file	7F0E8081	st_food_drink	6
+deli_sb_11_sg11917	CCE9677D	Yuma Taco	1755.7	749.5	3.5	map pin	C7E28C20	st_food_drink	5
+deli_sb_13_sg105694	4CFF1EEA	Lanchonete Urban Edge	1499.5	1346.3	4.2	map pin	BBA4B53F	st_food_drink	6
+deli_sb_13_sg11708	9DB8DBD4	Pães Torreri - Ocean Beach	1418.7	1273.0	2.0	setup file	3DF37033	st_food_drink	6
+deli_sb_13_sg11711	BB849F23	Homeslice - Ocean Beach	1420.4	1259.5	2.0	setup file	7F0E8081	st_food_drink	6
+deli_sb_14_sg11871	1DF1C1EA	Lickety Split	1558.4	1264.7	2.5	setup file	8AB46011	st_food_drink	6
+deli_sb_14_sg11873	20C6C798	Mezzasega Espresso - Ocean Beach	1593.2	1310.3	2.0	setup file	BBA4B53F	st_food_drink	6
+deli_sb_15_sg11864	A33152B7	Café Mamma Cita's - Ocean Beach	1682.5	1348.3	2.2	setup file	3EB7D38D	st_food_drink	6
+deli_sb_15_sg11878	4957A06D	Craw Mama!	1700.5	1252.4	3.8	setup file	5B1005A6	st_food_drink	5
+deli_sb_15_sg11921	A6E0BFB7	Cafeteria Italiana Marzoli	1675.9	1313.6	2.1	setup file	BBA4B53F	st_food_drink	6
+deli_sb_15_sg12325	D821EAF5	Chido! - Ocean Beach	1646.7	1347.7	2.0	setup file	C7E28C20	st_food_drink	5
+deli_sb_17_sg10663	44A76170	Bistrô Promenade	1743.3	545.8	3.1	setup file	72D48272	st_food_drink	6
+deli_sb_22_sg8990	E803B343	Cafeteria Robusta	1786.3	473.3	2.6	setup file	3EB7D38D	st_food_drink	6
+deli_sb_27_sg5510	818A8FB6	Milk King - Ocean Beach	1632.4	310.4	2.1	setup file	EFF99F95	st_food_drink	7
+deli_sb_27_sg80483	0A1D014E	Tasty Temaki - Ocean Beach	1639.5	306.1	2.1	setup file	F399A090	st_food_drink	4
+deli_sb_39_sg11861	11D46A89	Grubbies	1743.2	-149.2	3.2	setup file	3EB7D38D	st_food_drink	6
+deli_sb_39_sg71431	FD706141	Fate's Brew	1730.2	-149.2	3.2	setup file	88C14F79	st_food_drink	6
+deli_sb_40_sg16418	AC47FDC5	Milk King - Ocean Beach	1931.2	-173.6	1.5	setup file	EFF99F95	st_food_drink	7
+deli_sb_46_sg10646	D91405EA	Café Orquídea	1704.7	1127.7	3.6	setup file	B17FA41B	st_food_drink	7
+deli_sb_47_sg12359	7DC408C9	Milk King - Ocean Beach	1825.7	1356.4	3.1	setup file	EFF99F95	st_food_drink	7
+deli_sb_49_sg11914	047C65A0	Homeslice - Ocean Beach	1729.4	1047.2	3.8	setup file	7F0E8081	st_food_drink	6
+deli_sb_49_sg11943	192F1295	Taco Jonudo	1729.4	1052.5	3.8	setup file	C7E28C20	st_food_drink	5
+deli_sn_03_sg10669	00CAB041	Calypso's Crab House	-1048.0	1595.9	3.6	setup file	5B1005A6	st_food_drink	5
+deli_sn_16_sg10631	1D83E7B5	Comida Afetiva Aunt Zola's	-941.0	1314.2	2.8	setup file	1E56D3F0	st_food_drink	4
+deli_sn_18_sg10632	0993B464	Restaurante Chez Lovelie	-1255.3	1189.2	4.0	setup file	1E56D3F0	st_food_drink	4
+deli_sn_36_sg23726	4BF307AF	Café Bump & Grind	-1381.4	799.4	3.7	setup file	BBA4B53F	st_food_drink	6
+deli_sn_44_sg71492	155ACC78	Cafeteria La Madre	-1205.0	687.6	3.3	setup file	B17FA41B	st_food_drink	7
+deli_ss_10_sg10682	FF628F3D	Café Cubano Rosita's	-1289.6	401.3	2.5	map pin	B17FA41B	st_food_drink	7
+deli_ss_11_sg10640	937A8F65	Café Aleja's	-1234.7	214.6	0.1	setup file	B17FA41B	st_food_drink	7
+deli_ss_24_sg23376	599E0938	Restaurante Safia	-1053.0	142.4	2.2	setup file	C7E28C20	st_food_drink	5
+deli_ss_61_sg10677	BC58C561	Comida Afetiva Reggie's Family	-1977.1	-1998.1	4.1	setup file	03ACEE30	st_food_drink	4
+deli_tr_sby_01_sg5465	E88DA75D	Café e Deli Grassrivers	-2667.2	-4724.9	3.0	map pin	72D48272	st_food_drink	6
+deli_tw10_03_sg10597	9DA91DEA	Asian Fusion	-6329.9	3294.5	4.4	setup file	F399A090	st_food_drink	4
+deli_tw2_05_sg10642	9206C039	Cafeteria Mariana's	-2595.4	-3180.3	8.2	setup file	C7E28C20	st_food_drink	5
+deli_tw2_14_sg14202	2377AA5F	Cozinha Cubana Valentín's	-2542.8	-3443.4	8.5	setup file	B17FA41B	st_food_drink	7
+deli_tw3_06_sg10667	DE4FB19F	Cantina Lola's	-3197.3	4268.0	27.4	setup file	C7E28C20	st_food_drink	5
+deli_tw3_12_sg14388	6C8A9AD5	Café The Sweetie Pie	-2736.2	4395.8	22.6	setup file	3EB7D38D	st_food_drink	6
+deli_tw4_13_sg10683	1A4EC97E	Volcano Coffee Co. - Capri	-6960.0	460.9	6.0	setup file	BBA4B53F	st_food_drink	6
+deli_tw4_20_sg81411	039255CF	Mezzasega Espresso - Capri	-6798.6	371.8	8.8	setup file	BBA4B53F	st_food_drink	6
+deli_tw4_21_sg11807	535D1894	Brewtiful Coffee Co. - Capri	-6804.0	204.1	11.5	setup file	BBA4B53F	st_food_drink	6
+deli_tw4_26_sg10653	FEAA72B4	Deli e Padaria Vegan VIVI'S	-6880.8	175.2	13.1	setup file	679BCEF0	st_food_drink	6
+deli_tw4_30_sg81431	1D31F93E	Sushi e Cozinha Tailandesa Chang	-6701.5	-116.9	6.8	setup file	F399A090	st_food_drink	4
+deli_tw5_06_sg23548	2187C7D1	Health, Self & Happiness	-1322.8	2902.5	10.4	setup file	679BCEF0	st_food_drink	6
+deli_tw7_19_sg11964	3A5131FC	Carla's Pantry	-4870.7	-3427.2	6.3	setup file	3EB7D38D	st_food_drink	6
+drivethru_fh_shl_05_sg101849	35A7DCBA	Alto-falante de drive-thru	-4245.9	7192.3	66.0	setup file	AF0BFE3E	st_food_drink	4
+drivethru_lo_int1_02_sg101850	094D83BF	Alto-falante de drive-thru	-5232.6	3529.9	65.1	setup file	AF0BFE3E	st_food_drink	4
+drivethru_ma_cnw_02_sg101852	4C732090	Alto-falante de drive-thru	-4394.3	227.7	11.1	setup file	B8028BDD	st_food_drink	4
+drivethru_nb_lel01_sg101853	0132EB03	Alto-falante de drive-thru	-619.0	4853.0	24.2	setup file	A08FE224	st_food_drink	3
+drivethru_nb_lel_01_sg101848	7CE8F9D7	Alto-falante de drive-thru	-1.8	4217.8	5.0	setup file	AF0BFE3E	st_food_drink	4
+drivethru_nb_tpk_05_sg101855	EBC89332	Alto-falante de drive-thru	-1385.2	6441.7	39.5	setup file	A08FE224	st_food_drink	3
+drivethru_sn_47_sg101857	AA9256B4	Alto-falante de drive-thru	-1347.6	505.3	2.9	setup file	EBE2F50D	st_food_drink	5
+drivethru_ss_01_sg101858	9FB885DC	Alto-falante de drive-thru	-2305.5	150.8	3.6	setup file	7E24DFA2	st_food_drink	3
+drivethru_ss_30_sg101859	35AE654D	Alto-falante de drive-thru	-1622.8	-479.4	3.3	setup file	A08FE224	st_food_drink	3
+drivethru_ss_43_sg101860	56BEE069	Alto-falante de drive-thru	-1260.3	-803.0	3.7	setup file	B8028BDD	st_food_drink	4
+drivethru_ss_72_sg101862	518F8D7E	Alto-falante de drive-thru	-1665.3	-2370.4	5.4	map pin	EBE2F50D	st_food_drink	5
+drivethru_ss_72_sg101863	7FC669EB	Alto-falante de drive-thru	-1779.1	-2519.3	5.1	setup file	7E24DFA2	st_food_drink	3
+drivethru_tw2_08_sg101864	E60972C1	Alto-falante de drive-thru	-2358.0	-3254.7	10.7	setup file	A08FE224	st_food_drink	3
+drivethru_tw3_06_sg101866	CDF6F0BF	Alto-falante de drive-thru	-3076.0	4300.4	25.1	setup file	B8028BDD	st_food_drink	4
+drivethru_tw5_05_sg101867	CBE26957	Alto-falante de drive-thru	-1386.3	2898.5	11.4	setup file	EBE2F50D	st_food_drink	5
+drivethru_tw5_11_sg101868	6039C5EC	Taco Bomb - Belville	-1275.0	2524.1	11.4	setup file	AF0BFE3E	st_food_drink	4
+electronics_dn_11_sg10843	41E60DB3	Simply Sound	-854.4	101.9	2.0	setup file	EA939636	st_vending_machine	16
+electronics_dn_11_sg10843	41E60DB3	Simply Sound	-854.4	101.9	2.0	setup file	4E9B7CD3	st_vending_machine	15
+electronics_dn_25_sg10871	A56C7B52	Electronick	-774.2	-282.9	2.1	setup file	EA939636	st_vending_machine	16
+electronics_dn_25_sg10871	A56C7B52	Electronick	-774.2	-282.9	2.1	setup file	4E9B7CD3	st_vending_machine	15
+electronics_ds_02_sg10890	E316CB9B	TechPoint - Tequesta	-695.4	-833.6	2.3	setup file	EA939636	st_vending_machine	16
+electronics_ds_02_sg10890	E316CB9B	TechPoint - Tequesta	-695.4	-833.6	2.3	setup file	4E9B7CD3	st_vending_machine	15
+electronics_id_23c_sg79837	49E334CE	Vice City Wireless	-2768.0	700.8	3.0	setup file	EA939636	st_vending_machine	16
+electronics_id_23c_sg79837	49E334CE	Vice City Wireless	-2768.0	700.8	3.0	setup file	4E9B7CD3	st_vending_machine	15
+electronics_id_23c_sg79848	B3A16E35	Atacadão de Eletrônicos Gadget Jim's	-2844.9	768.1	2.8	setup file	EA939636	st_vending_machine	16
+electronics_id_23c_sg79848	B3A16E35	Atacadão de Eletrônicos Gadget Jim's	-2844.9	768.1	2.8	setup file	4E9B7CD3	st_vending_machine	15
+electronics_id_23c_sg79883	961CB7BC	Hard Cell	-2768.8	786.6	2.9	setup file	EA939636	st_vending_machine	16
+electronics_id_23c_sg79883	961CB7BC	Hard Cell	-2768.8	786.6	2.9	setup file	4E9B7CD3	st_vending_machine	15
+electronics_nm_08_sg11119	6D81D31D	Electric Boulevard	-380.9	1562.5	2.1	setup file	EA939636	st_vending_machine	16
+electronics_nm_08_sg11119	6D81D31D	Electric Boulevard	-380.9	1562.5	2.1	setup file	4E9B7CD3	st_vending_machine	15
+electronics_nm_25_sg11140	818C93EB	Cell Phone Zone	-733.9	891.3	2.6	setup file	EA939636	st_vending_machine	16
+electronics_nm_25_sg11140	818C93EB	Cell Phone Zone	-733.9	891.3	2.6	setup file	4E9B7CD3	st_vending_machine	15
+electronics_sb_04_sg11164	D74CABF5	ACPC	1774.2	904.6	3.2	setup file	EA939636	st_vending_machine	16
+electronics_sb_04_sg11164	D74CABF5	ACPC	1774.2	904.6	3.2	setup file	4E9B7CD3	st_vending_machine	15
+electronics_sb_15_sg64512	26C8485E	TechPoint - Ocean Beach	1456.1	1323.2	2.0	setup file	EA939636	st_vending_machine	16
+electronics_sb_15_sg64512	26C8485E	TechPoint - Ocean Beach	1456.1	1323.2	2.0	setup file	4E9B7CD3	st_vending_machine	15
+electronics_sb_47_sg11216	A57376F8	Eletrônicos Easy	1831.6	1200.6	3.6	setup file	EA939636	st_vending_machine	16
+electronics_sb_47_sg11216	A57376F8	Eletrônicos Easy	1831.6	1200.6	3.6	setup file	4E9B7CD3	st_vending_machine	15
+electronics_sb_47_sg12336	9C5DA48D	Áudio e Eletrônicos Beta	1784.7	1304.9	2.9	setup file	EA939636	st_vending_machine	16
+electronics_sb_47_sg12336	9C5DA48D	Áudio e Eletrônicos Beta	1784.7	1304.9	2.9	setup file	4E9B7CD3	st_vending_machine	15
+electronics_sb_53_sg11226	26C63C26	Aural Expert	1571.3	519.5	2.5	setup file	EA939636	st_vending_machine	16
+electronics_sb_53_sg11226	26C63C26	Aural Expert	1571.3	519.5	2.5	setup file	4E9B7CD3	st_vending_machine	15
+electronics_sn_06_sg11239	25AAC4D7	Eletrônicos Best Priced	-931.9	1643.3	4.2	setup file	EA939636	st_vending_machine	16
+electronics_sn_06_sg11239	25AAC4D7	Eletrônicos Best Priced	-931.9	1643.3	4.2	setup file	4E9B7CD3	st_vending_machine	15
+electronics_ss_11b_sg11290	AD7AAA33	Súper Friki Inc.	-1248.0	285.1	-0.0	setup file	EA939636	st_vending_machine	16
+electronics_ss_11b_sg11290	AD7AAA33	Súper Friki Inc.	-1248.0	285.1	-0.0	setup file	4E9B7CD3	st_vending_machine	15
+electronics_tw10_05e_sg8219	68866258	Game Horde	-6368.3	3879.7	16.7	setup file	EA939636	st_vending_machine	16
+electronics_tw10_05e_sg8219	68866258	Game Horde	-6368.3	3879.7	16.7	setup file	4E9B7CD3	st_vending_machine	15
+electronics_tw5_06_sg11461	2AC28A8B	Eletrônicos Empowered	-1308.0	2903.8	10.4	setup file	EA939636	st_vending_machine	16
+electronics_tw5_06_sg11461	2AC28A8B	Eletrônicos Empowered	-1308.0	2903.8	10.4	setup file	4E9B7CD3	st_vending_machine	15
+electronicspawn_tw2_05_sg11395	02A97E0B	Zekes Gadgets	-2596.6	-3170.0	9.3	setup file	EA939636	st_vending_machine	16
+electronicspawn_tw2_05_sg11395	02A97E0B	Zekes Gadgets	-2596.6	-3170.0	9.3	setup file	4E9B7CD3	st_vending_machine	15
+fastfood_ds_11_sg11640	E94367CE	Frank's Waffles	-1206.8	-1221.7	2.0	setup file	7BB467C1	st_food_drink	10
+fastfood_ky_28_sg8563	BC291D78	Marbles - Key Lento	-1992.0	-5332.6	5.2	setup file	476778D9	st_food_drink	10
+fastfood_ky_28_sg8563_kypsy	6C98DAED		-1997.9	-5338.9	5.7	setup file	476778D9	st_food_drink	10
+fastfood_sb_27_sg10617	FEA7BB55	Burger Shot - Ocean Beach	1604.6	293.9	2.1	setup file	AD88B061	st_food_drink	10
+fastfood_sb_27_sg5508	EBDE8FCE	Chacey's - Ocean Beach	1601.2	298.8	2.1	setup file	E514DCF7	st_food_drink	6
+fastfood_sb_27_sg5511	B11F8471	Pollo Diablo - Ocean Beach	1641.2	282.0	2.4	setup file	9D295DFC	st_food_drink	6
+fastfood_sb_28_sg12780	EAA6DA44	Burger Shot - Ocean Beach	1719.5	182.1	2.1	setup file	AD88B061	st_food_drink	10
+fastfood_tw10_08e_sg5476	04CEDA3C	Hank's Waffles	-6192.3	4522.6	13.9	setup file	53C2C3F7	st_food_drink	6
+fastfooddrivethru_fh_shl_05_sg84234	D6237945	Taco Bomb - West Kalaga	-4257.5	7162.9	66.1	map pin	EB37F05F	st_food_drink	7
+fastfooddrivethru_lo_int1_02_sg13191	4CB2501F	Taco Bomb - Gellhorn	-5255.5	3525.7	64.3	setup file	EB37F05F	st_food_drink	7
+fastfooddrivethru_ma_cnw_02_sg11912	1A6EE210	Marbles - Distrito Vice-Dale (oeste)	-4418.5	246.9	11.3	map pin	476778D9	st_food_drink	10
+fastfooddrivethru_nb_lel01_sg81522	973C2C49	Pollo Diablo - Areias Poentes					9D295DFC	st_food_drink	6
+fastfooddrivethru_nb_lel_01_sg94031	B6F080E3	Taco Bomb - Areias Poentes	-20.2	4206.1	5.3	map pin	EB37F05F	st_food_drink	7
+fastfooddrivethru_nb_tpk_05_sg64454	09A89ABC	Pollo Diablo - Millport	-1388.1	6437.8	39.7	map pin	9D295DFC	st_food_drink	6
+fastfooddrivethru_sn_47_sg10621	677722E1	Peewees - Rockridge	-1339.4	538.6	3.0	map pin	8A61FDAA	st_food_drink	12
+fastfooddrivethru_ss_01_sg24008	D4764CC9	Chacey's - Salton	-2318.3	168.9	3.6	map pin	E514DCF7	st_food_drink	6
+fastfooddrivethru_ss_30_sg12395	C6160D96	Pollo Diablo - Aeroporto Internacional de Vice City	-1622.8	-482.9	2.1	setup file	9D295DFC	st_food_drink	6
+fastfooddrivethru_ss_43_sg11951	40133175	Marbles - Salton	-1291.4	-807.5	3.7	map pin	476778D9	st_food_drink	10
+fastfooddrivethru_ss_72_sg24053	3AB1FF72	Peewees - Lado Sul	-1653.5	-2365.7	4.0	setup file	8A61FDAA	st_food_drink	12
+fastfooddrivethru_ss_72_sg24054	6376511E	Chacey's - Lado Sul	-1768.3	-2494.2	5.1	map pin	E514DCF7	st_food_drink	6
+fastfooddrivethru_tw2_08_sg11398	69F05D99	Pollo Diablo - Hamlet	-2351.9	-3260.9	9.7	setup file	9D295DFC	st_food_drink	6
+fastfooddrivethru_tw3_06_sg11429	3F25A897	Marbles - Ambrosia	-3087.0	4309.4	24.0	setup file	476778D9	st_food_drink	10
+fastfooddrivethru_tw5_05_sg24168	91475D35	Peewees - Belville	-1388.3	2872.6	11.4	map pin	8A61FDAA	st_food_drink	12
+fastfooddrivethru_tw5_11_sg81020	B2D46CFC	Taco Bomb - Belville	-1296.8	2525.8	11.5	map pin	EB37F05F	st_food_drink	7
+foodtruck_dn_05_sg96251	BA460858	Crust Fund - Centro	-386.5	322.0	4.0	map pin	7F0E8081	st_food_drink	6
+foodtruck_dn_05b_sg13215	0B0832E4	Cozinha Bembe's	-355.0	44.0	3.8	map pin	B17FA41B	st_food_drink	7
+foodtruck_dn_05c_sg96253	B787221E	Claws N' All	-341.8	27.4	4.0	map pin	5B1005A6	st_food_drink	5
+foodtruck_dn_05d_sg96250	DB047B4E	Aficiona Dough	18.8	165.0	3.5	map pin	7F0E8081	st_food_drink	6
+foodtruck_dn_05d_sg96284	5222E881	Blazed Burgers	-28.5	70.8	3.5	map pin	4C3AC57D	st_food_drink	6
+foodtruck_dn_05d_sg96285	9E218075	Lizzy's Glizzies	-16.2	100.2	3.4	map pin	55A507E2	st_food_drink	5
+foodtruck_dn_17_sg96759	91C89F28	Chihuahua Hotdogs - Centro	-840.2	-60.0	3.4	map pin	55A507E2	st_food_drink	5
+foodtruck_dn_27_sg96254	379019DC	Señorita Co.	-577.3	-233.6	3.9	map pin	C7E28C20	st_food_drink	5
+foodtruck_dn_31_sg96757	D26578FC	Chihuahua Hotdogs - Centro	-360.2	-155.7	3.0	map pin	55A507E2	st_food_drink	5
+foodtruck_id_23c_sg96280	37AD04E1	Café Cubano Chicha's	-2880.9	770.7	4.4	map pin	B17FA41B	st_food_drink	7
+foodtruck_id_23c_sg96281	A4A8DED3	J'American Roots	-2847.2	700.4	4.6	map pin	F42DC910	st_food_drink	4
+foodtruck_id_23c_sg96283	84B39EE9	Comida Afetiva Tisha-Wocka	-2768.5	690.1	4.5	map pin	03ACEE30	st_food_drink	4
+foodtruck_ky_33_sg97768	143A7AA8	Chihuahua Hotdogs - Key Lento	-2177.3	-5749.9	5.1	map pin	55A507E2	st_food_drink	5
+foodtruck_lo_lkl_04_sg93362	91E23D92	La Parrilla Cubana	-1561.4	4379.6	25.8	locations/ data	B17FA41B	st_food_drink	7
+foodtruck_lo_lr4_01_sg96019	D81E9A0A	Pizzaria Skully's	-3772.7	4902.2	18.9	map pin	7F0E8081	st_food_drink	6
+foodtruck_lo_lr4_01_sg96272	075C0D27	Buck's Burgers	-3774.1	4922.3	18.4	map pin	4C3AC57D	st_food_drink	6
+foodtruck_lo_rtrk_02_sg96267	FE3961F6	Famosa Hamburgueria Cody's - Gellhorn	-7389.5	2202.5	6.2	map pin	4C3AC57D	st_food_drink	6
+foodtruck_lo_shc_01_sg96286	EC40635C	Dicken Buns	-5705.9	4246.7	25.2	map pin	55A507E2	st_food_drink	5
+foodtruck_lo_slv_01_sg97046	0B21663A	Chihuahua Hotdogs - Emerald Springs	-4193.8	2653.6	8.5	map pin	55A507E2	st_food_drink	5
+foodtruck_ma_cfm_05_sg96264	7DA64059	Donuts e Café Crop Circles	-5918.3	0.4	5.5	locations/ data	88C14F79	st_food_drink	6
+foodtruck_ma_cnw_02_sg96266	2A51293D	Café Watering Hole	-4486.1	109.3	12.0	map pin	3EB7D38D	st_food_drink	6
+foodtruck_ma_cnw_06_sg96265	29D41200	The Best Burgers	-4282.5	-336.2	12.7	map pin	4C3AC57D	st_food_drink	6
+foodtruck_ma_mar_04_sg96259	0752DC8A	Marshland Burger Shack	-3586.2	-2911.2	3.4	map pin	4C3AC57D	st_food_drink	6
+foodtruck_ma_mar_04_sg96260	084ED23E	Snappy's Meat Shack	-3575.2	-2824.9	5.0	map pin	D9B58BFB	st_food_drink	5
+foodtruck_ma_mar_04_sg97181	B0DB3705	Chihuahua Hotdogs - Grassrivers	-3553.5	-2989.3	2.3	map pin	55A507E2	st_food_drink	5
+foodtruck_nb_tpk_07_sg96277	D19C4C2F	A-Roamer Wild Coffee	-2794.3	6755.8	118.7	locations/ data	88C14F79	st_food_drink	6
+foodtruck_nm_01b_sg101759	DD118BDA	The Toss Spot - Distrito Decor	-300.4	2201.7	3.8	map pin	679BCEF0	st_food_drink	6
+foodtruck_nm_05_sg101154	AC079CFF	Sugar Hook'd	-243.0	1841.0	4.2	map pin	5B1005A6	st_food_drink	5
+foodtruck_nm_05_sg101155	2D6A1FB6	Crust Fund - Estaleiro	-251.3	1827.0	4.2	map pin	7F0E8081	st_food_drink	6
+foodtruck_nm_05_sg97272	8BD907E9	Gelato Soy Boy	-258.8	1816.4	4.2	map pin	46A34F5C	st_food_drink	4
+foodtruck_sb_48_sg96249	863D1E71	Hambúrguer Vegano Plantfaced	1497.3	856.0	4.9	locations/ data	759DB1FC	st_food_drink	5
+foodtruck_ss_52_sg97242	F472B57B	Chihuahua Hotdogs - Salton	-1430.4	-1469.0	3.2	map pin	55A507E2	st_food_drink	5
+foodtruck_ss_55_sg96752	35C24D2F	Chihuahua Hotdogs - Lado Sul	-1604.1	-1947.5	5.3	map pin	55A507E2	st_food_drink	5
+foodtruck_ss_56_sg100586	FC6EE4FE	Lucky Longhorn					4C3AC57D	st_food_drink	6
+foodtruck_tr_sby_01_sg96257	9F922489	Café Déjà Brew	-2651.7	-4659.8	3.4	map pin	88C14F79	st_food_drink	6
+foodtruck_tw10_04_sg96767	F836F261	Po' Co Po'Boys	-6331.2	3491.6	7.7	map pin	5B1005A6	st_food_drink	5
+foodtruck_tw10_10b_sg96279	8AB42149	Grill e Bar Grill Seekers	-6574.0	3755.9	8.1	map pin	21299927	st_food_drink	5
+foodtruck_tw2_04_sg96258	8679D84B	Comida Afetiva LaDonna's	-2941.1	-3258.4	9.7	map pin	03ACEE30	st_food_drink	4
+foodtruck_tw2_18_sg97495	9F9D5CCD	Mariscos Chumbox	-2270.9	-3475.8	8.9	map pin	5B1005A6	st_food_drink	5
+foodtruck_tw3_23_sg95900	3F3F511E	Rib It Up	-2769.4	4129.4	24.4	map pin	03ACEE30	st_food_drink	4
+foodtruck_tw4_23_sg94209	8601666B	The Toss Spot - Capri	-6407.9	367.8	8.7	map pin	679BCEF0	st_food_drink	6
+foodtruck_tw4_23_sg96263	C205902E	Better Bread	-6521.1	459.5	8.7	map pin	3DF37033	st_food_drink	6
+foodtruck_tw7_08_sg96261	3EAA3FD5	Lagostim Cash's	-5195.5	-3237.7	4.2	map pin	5B1005A6	st_food_drink	5
+foodtruck_vi_13_sg97042	91837C54	Chihuahua Hotdogs - Waxman Island	265.5	506.2	4.7	map pin	55A507E2	st_food_drink	5
+foodtruck_vk_01_sg96278	FE69E330	Scoop Daddy	1177.7	-1499.5	2.9	map pin	DE31FC06	st_food_drink	6
+gym_dn_32c_sg10883	005ECB09	Zenith	-825.5	-558.0	2.0	setup file	8C0659CA	st_clothing_female	2
+gym_dn_32c_sg10883	005ECB09	Zenith	-825.5	-558.0	2.0	setup file	DD49E175	st_clothing_male	2
+gym_dn_32c_sg10883	005ECB09	Zenith	-825.5	-558.0	2.0	setup file	EA939636	st_vending_machine	16
+gym_dn_32c_sg10883	005ECB09	Zenith	-825.5	-558.0	2.0	setup file	4E9B7CD3	st_vending_machine	15
+gym_nb_24_sg70282	E4458B5B	Academia Ajax/Teatro Lawton	1428.4	1746.7	6.3	setup file	092862AC	st_clothing_female	3
+gym_nb_24_sg70282	E4458B5B	Academia Ajax/Teatro Lawton	1428.4	1746.7	6.3	setup file	8E0BFD44	st_clothing_male	3
+gym_nb_24_sg70282	E4458B5B	Academia Ajax/Teatro Lawton	1428.4	1746.7	6.3	setup file	EA939636	st_vending_machine	16
+gym_nb_24_sg70282	E4458B5B	Academia Ajax/Teatro Lawton	1428.4	1746.7	6.3	setup file	4E9B7CD3	st_vending_machine	15
+gym_nm_09_sg11121	A5D2A9D0	Dynamix Fitness	-357.9	1508.5	2.2	setup file	3C118BF6	st_clothing_female	1
+gym_nm_09_sg11121	A5D2A9D0	Dynamix Fitness	-357.9	1508.5	2.2	setup file	36040C44	st_clothing_male	1
+gym_nm_09_sg11121	A5D2A9D0	Dynamix Fitness	-357.9	1508.5	2.2	setup file	EA939636	st_vending_machine	16
+gym_nm_09_sg11121	A5D2A9D0	Dynamix Fitness	-357.9	1508.5	2.2	setup file	4E9B7CD3	st_vending_machine	15
+gym_sb_21_sg5550	91C6153B	Venus Fitness	1606.2	376.6	3.8	setup file	6B3E8A87	st_clothing_female	2
+gym_sb_21_sg5550	91C6153B	Venus Fitness	1606.2	376.6	3.8	setup file	804BDA14	st_clothing_male	2
+gym_sb_21_sg5550	91C6153B	Venus Fitness	1606.2	376.6	3.8	setup file	EA939636	st_vending_machine	16
+gym_sb_21_sg5550	91C6153B	Venus Fitness	1606.2	376.6	3.8	setup file	4E9B7CD3	st_vending_machine	15
+juicebar_ky_32b_sg80092	BD4D04B3	Lanchonete Jeb's	-2030.5	-5645.2	4.1	map pin	1AC2C3C5	st_food_drink	4
+juicebar_nb_15b_sg11072	8B9C1610	Zenith no Hotel Y	1899.5	1597.5	10.7	locations/ data	6AD0C544	st_food_drink	7
+juicebar_nb_24_sg97208	8F0FD7F0	Bar e Piscina Academia Ajax	1462.7	1751.2	14.8	map pin	6AD0C544	st_food_drink	7
+juicebar_nm_05_sg96541	709BEF6D	The Ripe Guys	-307.2	1796.7	3.9	map pin	1AC2C3C5	st_food_drink	4
+kiosk_dn_05_sg12238	1C62C94B	Big City Coconuts	-309.0	49.7	4.0	map pin	3B18C901	st_food_drink	1
+kiosk_dn_05_sg23586	21BD4773	Cup & Squeeze	-309.5	104.0	4.1	map pin	7BCEDBAF	st_food_drink	4
+kiosk_dn_05_sg23588	3EC08179	Slushsquatch	-308.7	169.7	4.3	map pin	0CE5381B	st_food_drink	4
+kiosk_dn_05_sg97754	AF4B186D	Lanchonete Brodies - Centro	-304.4	14.0	4.1	map pin	BFDE3D07	st_food_drink	4
+kiosk_fh_shl_01_sg102420	BFB00A6C	Banca de amendoim cozido	-4892.4	6648.2	104.4	map pin	BDB15012	st_food_drink	3
+kiosk_fh_shl_06_sg102419	48A95112	Banca de amendoim cozido	-2774.1	7324.8	71.0	locations/ data	BDB15012	st_food_drink	3
+kiosk_fi_03_sg89343	400E17FA	Toalhas e lanches					39B5C637	st_food_drink	3
+kiosk_id_23c_sg105696	2635CAF3	Chihuahua Hotdogs - Balsero	-2832.4	707.4	3.8	map pin	55A507E2	st_food_drink	5
+kiosk_id_23c_sg79800	ED04A63A	Produtos Agrícolas Hernandez	-2882.5	829.6	3.9	map pin	5D7C45EC	st_food_drink	2
+kiosk_id_23c_sg79803	A33A92A7	Mercado de Frutas Elena's	-2880.8	753.3	4.3	map pin	5D7C45EC	st_food_drink	2
+kiosk_id_23c_sg79888	04DDDF2C	Banca de amendoim cozido	-2748.6	786.4	3.7	map pin	BDB15012	st_food_drink	3
+kiosk_id_23c_sg79890	57D2FD51	Produtos Agrícolas Antonio	-2761.1	772.2	4.2	map pin	5D7C45EC	st_food_drink	2
+kiosk_id_23c_sg79895	83F6559B	Barraca de frutas da feira	-2751.3	722.4	4.2	map pin	5D7C45EC	st_food_drink	2
+kiosk_id_23c_sg79949	268E18F5	Banca de grelhados da feira	-2799.2	694.0	4.0	map pin	E4E18FAC	st_food_drink	6
+kiosk_lo_afm_05_sg104071	6A4C2D08	Quiosque de merchandise do Clube de Lama Caipiração	-4774.8	4440.3	14.2	setup file	7CC11A84	st_clothing_female	24
+kiosk_lo_afm_05_sg104071	6A4C2D08	Quiosque de merchandise do Clube de Lama Caipiração	-4774.8	4440.3	14.2	setup file	1D5BD7ED	st_clothing_male	23
+kiosk_lo_afm_05_sg104071	6A4C2D08	Quiosque de merchandise do Clube de Lama Caipiração	-4774.8	4440.3	14.2	setup file	EA939636	st_vending_machine	16
+kiosk_lo_afm_05_sg104071	6A4C2D08	Quiosque de merchandise do Clube de Lama Caipiração	-4774.8	4440.3	14.2	setup file	4E9B7CD3	st_vending_machine	15
+kiosk_lo_afm_05_sg104071_motelmudclub	A12972BC		-4774.8	4440.3	14.2	setup file	7CC11A84	st_clothing_female	24
+kiosk_lo_afm_05_sg104071_motelmudclub	A12972BC		-4774.8	4440.3	14.2	setup file	1D5BD7ED	st_clothing_male	23
+kiosk_lo_afm_05_sg104071_motelmudclub	A12972BC		-4774.8	4440.3	14.2	setup file	EA939636	st_vending_machine	16
+kiosk_lo_afm_05_sg104071_motelmudclub	A12972BC		-4774.8	4440.3	14.2	setup file	4E9B7CD3	st_vending_machine	15
+kiosk_lo_afm_05_sg104071_motelmudclubcompleted	5A70D773		-4774.8	4440.3	14.2	setup file	7CC11A84	st_clothing_female	24
+kiosk_lo_afm_05_sg104071_motelmudclubcompleted	5A70D773		-4774.8	4440.3	14.2	setup file	1D5BD7ED	st_clothing_male	23
+kiosk_lo_afm_05_sg104071_motelmudclubcompleted	5A70D773		-4774.8	4440.3	14.2	setup file	EA939636	st_vending_machine	16
+kiosk_lo_afm_05_sg104071_motelmudclubcompleted	5A70D773		-4774.8	4440.3	14.2	setup file	4E9B7CD3	st_vending_machine	15
+kiosk_lo_fts_03_sg102391	10A6A3D4	Barraca de produtos agrícolas	-5823.2	5279.1	68.5	locations/ data	5D7C45EC	st_food_drink	2
+kiosk_lo_int1_02_sg99938	CC7C6B7C	Hortifruti Local	-4533.6	3158.1	39.2	map pin	5D7C45EC	st_food_drink	2
+kiosk_lo_int1_03_sg100066	A8A66062	Barraca Terra Oca	-4765.6	2486.0	17.3	setup file	724B6B2A	st_clothing_female	2
+kiosk_lo_int1_03_sg100066	A8A66062	Barraca Terra Oca	-4765.6	2486.0	17.3	setup file	1BA4FD05	st_clothing_male	2
+kiosk_lo_int1_03_sg100066	A8A66062	Barraca Terra Oca	-4765.6	2486.0	17.3	setup file	EA939636	st_vending_machine	16
+kiosk_lo_int1_03_sg100066	A8A66062	Barraca Terra Oca	-4765.6	2486.0	17.3	setup file	4E9B7CD3	st_vending_machine	15
+kiosk_lo_int1_03_sg102421	D573904F	Banca de amendoim cozido	-4837.7	1896.5	13.0	map pin	BDB15012	st_food_drink	3
+kiosk_lo_lr4_01_sg102418	70FBD625	Banca de amendoim cozido	-3768.6	4906.9	18.6	map pin	BDB15012	st_food_drink	3
+kiosk_lo_shc_01_sg102378	C05E5604	Banca de vinhos	-5745.3	4248.4	25.5	map pin	252DB7D5	st_food_drink	3
+kiosk_lo_shc_01_sg102392	45E579A8	Barraca de produtos agrícolas	-5728.3	4242.5	25.7	map pin	5D7C45EC	st_food_drink	2
+kiosk_lo_shc_01_sg102428	EA2AD4A5	Barraca de sucos	-5719.4	4242.2	25.5	map pin	1AC2C3C5	st_food_drink	4
+kiosk_lo_shc_01_sg104131	A3BC53D3						7BCEDBAF	st_food_drink	4
+kiosk_lo_slv_01_sg94150	029B9BA7	Barraca de lanches	-4079.1	2675.3	10.0	map pin	BBA4B53F	st_food_drink	6
+kiosk_lo_slv_01_sg99983	959456DB	Barraca de suco de laranja	-4106.7	2531.2	9.8	map pin	A3F92C03	st_food_drink	1
+kiosk_ma_mar_05_sg102422	16F5ECA7	The Salty Nut Shack	-5597.2	-1429.8	40.1	map pin	BDB15012	st_food_drink	3
+kiosk_nb_06_sg97670	6008FE8C	La Sombrilla - Washington Beach	1503.8	2855.9	1.4	setup file	EA939636	st_vending_machine	16
+kiosk_nb_06_sg97670	6008FE8C	La Sombrilla - Washington Beach	1503.8	2855.9	1.4	setup file	4E9B7CD3	st_vending_machine	15
+kiosk_nb_06_sg97670	6008FE8C	La Sombrilla - Washington Beach	1503.8	2855.9	1.4	setup file	9F75C6AE	st_food_drink	4
+kiosk_nb_06_sg97671	6EF09C5B	Banca de lanches	1560.8	2748.8	3.4	map pin	5D7C45EC	st_food_drink	2
+kiosk_nb_06_sg97673	8B51551C	Basic Beach - Washington Beach	1692.7	2591.1	3.2	map pin	848E393D	st_food_drink	3
+kiosk_nb_06_sg97675	35E32A31	Tamarro - Washington Beach	1728.3	2524.5	3.2	map pin	5692E59D	st_food_drink	1
+kiosk_nb_16_sg97680	9B8576D7	Sorvetes e Shakes Ice City	2171.1	1410.4	2.0	locations/ data	DE31FC06	st_food_drink	6
+kiosk_nb_16_sg97682	BF9A3F00	Bar na Praia Hotel Y	2179.1	1566.2	5.6	map pin	9F75C6AE	st_food_drink	4
+kiosk_nb_16_sg97683	AD999AFF	Basic Beach - Washington Beach					848E393D	st_food_drink	3
+kiosk_nb_16_sg97684	13896709	La Sombrilla - Washington Beach	2135.9	1905.3	4.5	map pin	9F75C6AE	st_food_drink	4
+kiosk_nb_16_sg97685	01CDC392	Quiosque de sucos - Washington Beach	2119.5	1988.5	4.4	map pin	39B5C637	st_food_drink	3
+kiosk_nb_lel_01_sg102423	589A2FA5	Banca de amendoim cozido	-861.1	4267.2	23.2	locations/ data	BDB15012	st_food_drink	3
+kiosk_nb_lel_02_sg97713	CA9202C8	Big City Coconuts - Areias Poentes	-158.1	3961.0	10.2	locations/ data	3B18C901	st_food_drink	1
+kiosk_nb_lel_02_sg97716	4694FACC	Lanchonete Brodies - Areias Poentes	-94.2	3975.5	10.3	locations/ data	BFDE3D07	st_food_drink	4
+kiosk_nb_lel_02_sg97722	A116BC86	Cup & Squeeze	-107.8	4036.1	10.3	locations/ data	7BCEDBAF	st_food_drink	4
+kiosk_nb_lel_02_sg97726	D3BCA1D1	Re:Pear	-214.2	4033.9	5.6	setup file	EA939636	st_vending_machine	16
+kiosk_nb_lel_02_sg97726	D3BCA1D1	Re:Pear	-214.2	4033.9	5.6	setup file	4E9B7CD3	st_vending_machine	15
+kiosk_nb_lel_02_sg97732	52E21142	Slushsquatch	-343.9	4007.2	10.3	locations/ data	0CE5381B	st_food_drink	4
+kiosk_nb_nrb_01_sg102376	9213F350	Banca de sucos tropicais	-1292.2	6397.4	39.0	map pin	1AC2C3C5	st_food_drink	4
+kiosk_nb_nrb_01_sg102376	9213F350	Banca de sucos tropicais	-1292.2	6397.4	39.0	map pin	BDB15012	st_food_drink	3
+kiosk_nb_nrb_01_sg102376	9213F350	Banca de sucos tropicais	-1292.2	6397.4	39.0	map pin	7BCEDBAF	st_food_drink	4
+kiosk_nb_nrb_01_sg102376	9213F350	Banca de sucos tropicais	-1292.2	6397.4	39.0	map pin	5D7C45EC	st_food_drink	2
+kiosk_nm_01_sg99137	2306D958	Barraca de padaria	-288.4	2157.7	3.2	map pin	BBA4B53F	st_food_drink	6
+kiosk_nm_01_sg99142	41BD9821	Barraca de vinhos	-304.2	2153.0	3.1	map pin	252DB7D5	st_food_drink	3
+kiosk_nm_01_sg99147	961640D5	Barraca de sucos	-321.0	2151.4	3.2	map pin	7BCEDBAF	st_food_drink	4
+kiosk_nm_01_sg99149	83939BD0	Barraca de hambúrguer	-315.8	2157.1	3.3	map pin	E4E18FAC	st_food_drink	6
+kiosk_nm_01_sg99153	E5255B62	Barraca de produtos agrícolas	-346.8	2178.9	3.3	map pin	3DF37033	st_food_drink	6
+kiosk_nm_01_sg99155	AD78EC06	Barraca de café	-345.1	2198.9	3.4	map pin	5D7C45EC	st_food_drink	2
+kiosk_nm_06c_sg102380	CD9A26DA	Café Déjà Brew	-274.1	1106.6	4.0	map pin	88C14F79	st_food_drink	6
+kiosk_sb_02_sg97692	7D24108E	Basic Beach - Ocean Beach	2191.3	870.6	2.4	setup file	EA939636	st_vending_machine	16
+kiosk_sb_02_sg97692	7D24108E	Basic Beach - Ocean Beach	2191.3	870.6	2.4	setup file	4E9B7CD3	st_vending_machine	15
+kiosk_sb_02_sg97692	7D24108E	Basic Beach - Ocean Beach	2191.3	870.6	2.4	setup file	848E393D	st_food_drink	3
+kiosk_sb_02_sg97694	C8B2A7AA	Quiosque de sucos - Ocean Beach	2201.4	993.1	3.8	map pin	39B5C637	st_food_drink	3
+kiosk_sb_02_sg97697	B63A02B9	Lanches Ocean Beach	2190.3	1106.6	3.6	map pin	BFDE3D07	st_food_drink	4
+kiosk_sb_24_sg97698	4FED42EA	La Sombrilla - Ocean Beach	2124.1	315.4	4.1	map pin	9F75C6AE	st_food_drink	4
+kiosk_sb_24_sg97699	6DA27E54	Basic Beach - Ocean Beach	2132.8	409.6	2.3	setup file	EA939636	st_vending_machine	16
+kiosk_sb_24_sg97699	6DA27E54	Basic Beach - Ocean Beach	2132.8	409.6	2.3	setup file	4E9B7CD3	st_vending_machine	15
+kiosk_sb_24_sg97699	6DA27E54	Basic Beach - Ocean Beach	2132.8	409.6	2.3	setup file	848E393D	st_food_drink	3
+kiosk_sb_24_sg97700	BC4980E2	Sorvetes e Shakes Ice City	2142.5	476.2	3.4	map pin	DE31FC06	st_food_drink	6
+kiosk_sb_24_sg97702	18DABA07	Banca de lanches	2148.2	586.6	4.1	map pin	5D7C45EC	st_food_drink	2
+kiosk_sb_24_sg97741	E081CDD2	Quiosque de sucos - Ocean Beach	2164.3	760.6	4.1	map pin	39B5C637	st_food_drink	3
+kiosk_sb_37_sg97282	BDB2B6BE	Quiosque de sucos - Ocean Beach	2136.3	-37.6	3.3	map pin	39B5C637	st_food_drink	3
+kiosk_sb_37_sg97703	F661D672	Tamarro - Ocean Beach	2148.2	-95.3	2.8	map pin	5692E59D	st_food_drink	1
+kiosk_sb_37_sg97745	7F25D954	Lanches Ocean Beach	2131.0	52.7	3.7	map pin	BFDE3D07	st_food_drink	4
+kiosk_sb_42_sg97705	3DE16FF3	Sorvetes e Shakes Ice City	2158.7	-352.5	7.5	locations/ data	DE31FC06	st_food_drink	6
+kiosk_ss_17_sg97284	6E1B622C	Volcano Coffee Co. - Salton	-1518.0	-192.6	20.2	map pin	BBA4B53F	st_food_drink	6
+kiosk_tr_sby_01_sg97454	613DC328	Quiosque	-2620.1	-4693.0	3.6	map pin	BFDE3D07	st_food_drink	4
+kiosk_tw2_04_sg102375	40C33655	Barraca de produtos agrícolas	-2946.9	-3253.5	9.6	map pin	5D7C45EC	st_food_drink	2
+kiosk_tw2_04_sg102390	39C0B8EC	Banca de sucos tropicais	-2952.8	-3250.5	9.5	map pin	7BCEDBAF	st_food_drink	4
+kiosk_tw2_04_sg102424	E12D0F68	Banca de amendoim cozido	-2960.3	-3253.2	9.6	map pin	BDB15012	st_food_drink	3
+kiosk_tw3_20_sg102377	C121CF0B	Vinho Caseiro Mamma B's	-2324.6	3809.4	24.4	setup file	EA939636	st_vending_machine	16
+kiosk_tw3_20_sg102377	C121CF0B	Vinho Caseiro Mamma B's	-2324.6	3809.4	24.4	setup file	4E9B7CD3	st_vending_machine	15
+kiosk_tw3_20_sg102377	C121CF0B	Vinho Caseiro Mamma B's	-2324.6	3809.4	24.4	setup file	5D7C45EC	st_food_drink	2
+kiosk_tw3_20_sg102377	C121CF0B	Vinho Caseiro Mamma B's	-2324.6	3809.4	24.4	setup file	3DF37033	st_food_drink	6
+kiosk_tw3_20_sg102377	C121CF0B	Vinho Caseiro Mamma B's	-2324.6	3809.4	24.4	setup file	AD5D98B1	st_food_drink	2
+kiosk_tw3_20_sg102377	C121CF0B	Vinho Caseiro Mamma B's	-2324.6	3809.4	24.4	setup file	280B3429	st_food_drink	3
+kiosk_tw3_20_sg102377	C121CF0B	Vinho Caseiro Mamma B's	-2324.6	3809.4	24.4	setup file	F2D8D330	st_food_drink	3
+kiosk_tw3_20_sg102570	A20F8E32	The Salty Nut Shack	-2328.1	3787.6	26.1	map pin	BDB15012	st_food_drink	3
+kiosk_tw3_20_sg102571	D3E7F1E2	Famosa Hamburgueria Cody's - Ambrosia	-2320.3	3796.9	26.0	map pin	1615F214	st_food_drink	6
+kiosk_tw4_21_sg81434	7FA651CC	The Lock Box	-6820.0	249.1	13.3	map pin	D034B08C	st_food_drink	1
+kiosk_tw4_23_sg94212	15E14F9B	A-Roamer Wild Coffee	-6593.1	288.8	9.1	map pin	BBA4B53F	st_food_drink	6
+kiosk_tw4_26_sg81442	41E30A47	Miller Designs	-6846.7	166.2	13.2	map pin	3DF37033	st_food_drink	6
+kiosk_tw4_26_sg81445	C2C68C10	Pip Slip	-6864.7	143.2	12.9	map pin	7BCEDBAF	st_food_drink	4
+kiosk_tw7_19_sg96762	03B9C146	Banca de amendoim cozido	-4837.8	-3356.4	3.4	map pin	BDB15012	st_food_drink	3
+kiosk_vi_13_sg97384	563DA9C4	Big City Coconuts - Waxman Island	255.5	550.6	4.7	map pin	3B18C901	st_food_drink	1
+kiosk_vk_04_sg97039	F4560E6F	Lanchonete Brodies - Catalan Key	41.7	-1658.4	4.6	map pin	BFDE3D07	st_food_drink	4
+kiosk_vk_04_sg97763	4706A56B	Slushsquatch	62.8	-1693.7	4.5	map pin	0CE5381B	st_food_drink	4
+modshop_ky_24_sg23838	FAB575E7	Cuidados Automotivos Coastal	-3087.8	-6609.7	3.3	setup file	5540AFC6	st_clothing_female	2
+modshop_ky_24_sg23838	FAB575E7	Cuidados Automotivos Coastal	-3087.8	-6609.7	3.3	setup file	2F19FA7E	st_clothing_male	2
+modshop_ky_24_sg23838	FAB575E7	Cuidados Automotivos Coastal	-3087.8	-6609.7	3.3	setup file	EA939636	st_vending_machine	16
+modshop_ky_24_sg23838	FAB575E7	Cuidados Automotivos Coastal	-3087.8	-6609.7	3.3	setup file	4E9B7CD3	st_vending_machine	15
+modshop_nm_05b_sg16427	9ACBA35C	Vice Vinil	-398.6	1689.1	2.6	setup file	5FDA72F1	st_clothing_female	3
+modshop_nm_05b_sg16427	9ACBA35C	Vice Vinil	-398.6	1689.1	2.6	setup file	6DCB2353	st_clothing_male	3
+modshop_nm_05b_sg16427	9ACBA35C	Vice Vinil	-398.6	1689.1	2.6	setup file	EA939636	st_vending_machine	16
+modshop_nm_05b_sg16427	9ACBA35C	Vice Vinil	-398.6	1689.1	2.6	setup file	4E9B7CD3	st_vending_machine	15
+restaurant_sb_40_sg96558	C0EE227F	Bar no Terraço Açaí Dreams					039D1F49	st_food_drink	9
+shoe_dn_05b_sg10824	D3B919D6	WHS - Centro	-326.0	243.9	7.4	setup file	218C1CB4	st_clothing_female	46
+shoe_dn_05b_sg10824	D3B919D6	WHS - Centro	-326.0	243.9	7.4	setup file	0B16E8DE	st_clothing_male	41
+shoe_dn_05b_sg10824	D3B919D6	WHS - Centro	-326.0	243.9	7.4	setup file	EA939636	st_vending_machine	16
+shoe_dn_05b_sg10824	D3B919D6	WHS - Centro	-326.0	243.9	7.4	setup file	4E9B7CD3	st_vending_machine	15
+shoe_dn_05b_sg10825	E4FBBC5B	Podium Sports - Centro	-325.9	117.3	7.4	setup file	76DEC758	st_clothing_female	51
+shoe_dn_05b_sg10825	E4FBBC5B	Podium Sports - Centro	-325.9	117.3	7.4	setup file	88B4E414	st_clothing_male	51
+shoe_dn_21_sg10861	01B23334	WHS - Centro	-563.1	-76.4	2.1	setup file	218C1CB4	st_clothing_female	46
+shoe_dn_21_sg10861	01B23334	WHS - Centro	-563.1	-76.4	2.1	setup file	0B16E8DE	st_clothing_male	41
+shoe_dn_21_sg10861	01B23334	WHS - Centro	-563.1	-76.4	2.1	setup file	EA939636	st_vending_machine	16
+shoe_dn_21_sg10861	01B23334	WHS - Centro	-563.1	-76.4	2.1	setup file	4E9B7CD3	st_vending_machine	15
+shoe_ds_09_sg10906	2806B5E2	Podium Sports - Tequesta	-915.2	-1004.8	1.6	setup file	76DEC758	st_clothing_female	51
+shoe_ds_09_sg10906	2806B5E2	Podium Sports - Tequesta	-915.2	-1004.8	1.6	setup file	88B4E414	st_clothing_male	51
+shoe_ky_40_sg11007	E9197B4F	Casa do Chinelo	-2421.6	-5895.4	2.1	setup file	09908DEC	st_clothing_female	60
+shoe_ky_40_sg11007	E9197B4F	Casa do Chinelo	-2421.6	-5895.4	2.1	setup file	8CC31FB7	st_clothing_male	63
+shoe_ky_40_sg11007	E9197B4F	Casa do Chinelo	-2421.6	-5895.4	2.1	setup file	EA939636	st_vending_machine	16
+shoe_ky_40_sg11007	E9197B4F	Casa do Chinelo	-2421.6	-5895.4	2.1	setup file	4E9B7CD3	st_vending_machine	15
+shoe_nb_lel_02_sg11043	654E08FC	Callus - Areias Poentes	-234.1	4044.4	5.6	setup file	653123FD	st_clothing_female	34
+shoe_nb_lel_02_sg11043	654E08FC	Callus - Areias Poentes	-234.1	4044.4	5.6	setup file	56FB00A1	st_clothing_male	35
+shoe_nb_lel_02_sg11043	654E08FC	Callus - Areias Poentes	-234.1	4044.4	5.6	setup file	EA939636	st_vending_machine	16
+shoe_nb_lel_02_sg11043	654E08FC	Callus - Areias Poentes	-234.1	4044.4	5.6	setup file	4E9B7CD3	st_vending_machine	15
+shoe_nb_lel_02_sg11045	494C50E9	Podium Sports - Areias Poentes	-279.9	3968.8	5.6	setup file	76DEC758	st_clothing_female	51
+shoe_nb_lel_02_sg11045	494C50E9	Podium Sports - Areias Poentes	-279.9	3968.8	5.6	setup file	88B4E414	st_clothing_male	51
+shoe_nm_01b_sg11098	5A44B773	Callus - Distrito Decor	-210.8	2233.4	2.1	setup file	653123FD	st_clothing_female	34
+shoe_nm_01b_sg11098	5A44B773	Callus - Distrito Decor	-210.8	2233.4	2.1	setup file	56FB00A1	st_clothing_male	35
+shoe_nm_01b_sg11098	5A44B773	Callus - Distrito Decor	-210.8	2233.4	2.1	setup file	EA939636	st_vending_machine	16
+shoe_nm_01b_sg11098	5A44B773	Callus - Distrito Decor	-210.8	2233.4	2.1	setup file	4E9B7CD3	st_vending_machine	15
+shoe_sb_13_sg11760	B6EF722F	Callus - Ocean Beach	1443.0	1284.2	2.2	setup file	653123FD	st_clothing_female	34
+shoe_sb_13_sg11760	B6EF722F	Callus - Ocean Beach	1443.0	1284.2	2.2	setup file	56FB00A1	st_clothing_male	35
+shoe_sb_13_sg11760	B6EF722F	Callus - Ocean Beach	1443.0	1284.2	2.2	setup file	EA939636	st_vending_machine	16
+shoe_sb_13_sg11760	B6EF722F	Callus - Ocean Beach	1443.0	1284.2	2.2	setup file	4E9B7CD3	st_vending_machine	15
+shoe_sb_13_sg11769	3DA37F9D	Podium Sports - Ocean Beach	1459.0	1287.4	2.2	setup file	76DEC758	st_clothing_female	51
+shoe_sb_13_sg11769	3DA37F9D	Podium Sports - Ocean Beach	1459.0	1287.4	2.2	setup file	88B4E414	st_clothing_male	51
+shoe_sb_13_sg11769	3DA37F9D	Podium Sports - Ocean Beach	1459.0	1287.4	2.2	setup file	EA939636	st_vending_machine	16
+shoe_sb_13_sg11769	3DA37F9D	Podium Sports - Ocean Beach	1459.0	1287.4	2.2	setup file	4E9B7CD3	st_vending_machine	15
+shoe_sb_14_sg11173	9B4670BE	WHS - Ocean Beach	1571.8	1233.7	2.5	setup file	218C1CB4	st_clothing_female	46
+shoe_sb_14_sg11173	9B4670BE	WHS - Ocean Beach	1571.8	1233.7	2.5	setup file	0B16E8DE	st_clothing_male	41
+shoe_sb_14_sg11173	9B4670BE	WHS - Ocean Beach	1571.8	1233.7	2.5	setup file	EA939636	st_vending_machine	16
+shoe_sb_14_sg11173	9B4670BE	WHS - Ocean Beach	1571.8	1233.7	2.5	setup file	4E9B7CD3	st_vending_machine	15
+shoe_sb_17_sg11177	5D59D165	Callus - Ocean Beach	1764.1	626.8	3.2	setup file	653123FD	st_clothing_female	34
+shoe_sb_17_sg11177	5D59D165	Callus - Ocean Beach	1764.1	626.8	3.2	setup file	56FB00A1	st_clothing_male	35
+shoe_sb_17_sg11177	5D59D165	Callus - Ocean Beach	1764.1	626.8	3.2	setup file	EA939636	st_vending_machine	16
+shoe_sb_17_sg11177	5D59D165	Callus - Ocean Beach	1764.1	626.8	3.2	setup file	4E9B7CD3	st_vending_machine	15
+shoe_sb_27_sg5519	DA93B199	Podium Sports - Ocean Beach	1618.1	207.1	8.0	setup file	76DEC758	st_clothing_female	51
+shoe_sb_27_sg5519	DA93B199	Podium Sports - Ocean Beach	1618.1	207.1	8.0	setup file	88B4E414	st_clothing_male	51
+shoe_sb_27_sg5519	DA93B199	Podium Sports - Ocean Beach	1618.1	207.1	8.0	setup file	EA939636	st_vending_machine	16
+shoe_sb_27_sg5519	DA93B199	Podium Sports - Ocean Beach	1618.1	207.1	8.0	setup file	4E9B7CD3	st_vending_machine	15
+shoe_ss_22_sg11300	1C4D0DC9	WHS - Little Cuba	-1176.5	57.6	0.2	setup file	218C1CB4	st_clothing_female	46
+shoe_ss_22_sg11300	1C4D0DC9	WHS - Little Cuba	-1176.5	57.6	0.2	setup file	0B16E8DE	st_clothing_male	41
+shoe_ss_22_sg11300	1C4D0DC9	WHS - Little Cuba	-1176.5	57.6	0.2	setup file	EA939636	st_vending_machine	16
+shoe_ss_22_sg11300	1C4D0DC9	WHS - Little Cuba	-1176.5	57.6	0.2	setup file	4E9B7CD3	st_vending_machine	15
+shoe_ss_72_sg13915	5DA8564D	Podium Sports - Lado Sul	-1732.2	-2412.4	9.4	setup file	76DEC758	st_clothing_female	51
+shoe_ss_72_sg13915	5DA8564D	Podium Sports - Lado Sul	-1732.2	-2412.4	9.4	setup file	88B4E414	st_clothing_male	51
+shoe_ss_72_sg13915	5DA8564D	Podium Sports - Lado Sul	-1732.2	-2412.4	9.4	setup file	EA939636	st_vending_machine	16
+shoe_ss_72_sg13915	5DA8564D	Podium Sports - Lado Sul	-1732.2	-2412.4	9.4	setup file	4E9B7CD3	st_vending_machine	15
+shoe_tw10_05e_sg8916	8805A4D0	WHS - Port Gellhorn	-6380.0	3894.0	16.7	setup file	218C1CB4	st_clothing_female	46
+shoe_tw10_05e_sg8916	8805A4D0	WHS - Port Gellhorn	-6380.0	3894.0	16.7	setup file	0B16E8DE	st_clothing_male	41
+shoe_tw10_05e_sg8916	8805A4D0	WHS - Port Gellhorn	-6380.0	3894.0	16.7	setup file	EA939636	st_vending_machine	16
+shoe_tw10_05e_sg8916	8805A4D0	WHS - Port Gellhorn	-6380.0	3894.0	16.7	setup file	4E9B7CD3	st_vending_machine	15
+shoe_tw4_19_sg11449	DC29A165	Callus - Capri	-6945.0	332.4	11.1	setup file	653123FD	st_clothing_female	34
+shoe_tw4_19_sg11449	DC29A165	Callus - Capri	-6945.0	332.4	11.1	setup file	56FB00A1	st_clothing_male	35
+shoe_tw4_19_sg11449	DC29A165	Callus - Capri	-6945.0	332.4	11.1	setup file	EA939636	st_vending_machine	16
+shoe_tw4_19_sg11449	DC29A165	Callus - Capri	-6945.0	332.4	11.1	setup file	4E9B7CD3	st_vending_machine	15
+shootingrange_id_24_sg79967	0AE92ECD	Estande de Tiro Griffin	-2318.0	1244.8	5.2	setup file	EA939636	st_vending_machine	16
+shootingrange_id_24_sg79967	0AE92ECD	Estande de Tiro Griffin	-2318.0	1244.8	5.2	setup file	4E9B7CD3	st_vending_machine	15
+shootingrange_id_24_sg79967	0AE92ECD	Estande de Tiro Griffin	-2318.0	1244.8	5.2	setup file	F03424B9	st_ammunation	8
+shootingrange_id_24_sg79967	0AE92ECD	Estande de Tiro Griffin	-2318.0	1244.8	5.2	setup file	502DB187	st_ammunation_mods	63
+shootingrange_lo_shc_01_sg8789	B6145E61	Rancho e Estande de Tiro Rodgers	-5967.8	4544.6	9.7	setup file	EA939636	st_vending_machine	16
+shootingrange_lo_shc_01_sg8789	B6145E61	Rancho e Estande de Tiro Rodgers	-5967.8	4544.6	9.7	setup file	4E9B7CD3	st_vending_machine	15
+shootingrange_lo_shc_01_sg8789	B6145E61	Rancho e Estande de Tiro Rodgers	-5967.8	4544.6	9.7	setup file	32722B4C	st_ammunation	8
+shootingrange_lo_shc_01_sg8789	B6145E61	Rancho e Estande de Tiro Rodgers	-5967.8	4544.6	9.7	setup file	7762E259	st_ammunation_mods	39
+souvenir_dn_05b_sg10816	B1015C40	Telegraphe	-324.4	158.4	7.4	setup file	D82E08C5	st_clothing_female	51
+souvenir_dn_05b_sg10816	B1015C40	Telegraphe	-324.4	158.4	7.4	setup file	52B3A9C2	st_clothing_male	57
+souvenir_dn_05b_sg10816	B1015C40	Telegraphe	-324.4	158.4	7.4	setup file	EA939636	st_vending_machine	16
+souvenir_dn_05b_sg10816	B1015C40	Telegraphe	-324.4	158.4	7.4	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_dn_05c_sg11625	03D58B59	Lembrancinhas do Olho do Cais	-304.5	-15.4	2.4	setup file	FDE7A24F	st_clothing_female	9
+souvenir_dn_05c_sg11625	03D58B59	Lembrancinhas do Olho do Cais	-304.5	-15.4	2.4	setup file	8FC28429	st_clothing_male	9
+souvenir_dn_05c_sg11625	03D58B59	Lembrancinhas do Olho do Cais	-304.5	-15.4	2.4	setup file	EA939636	st_vending_machine	16
+souvenir_dn_05c_sg11625	03D58B59	Lembrancinhas do Olho do Cais	-304.5	-15.4	2.4	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_dn_05c_sg11627	EC515C51	Sunshine Sally's	-310.8	-3.0	2.4	setup file	FDE7A24F	st_clothing_female	9
+souvenir_dn_05c_sg11627	EC515C51	Sunshine Sally's	-310.8	-3.0	2.4	setup file	8FC28429	st_clothing_male	9
+souvenir_dn_05c_sg11627	EC515C51	Sunshine Sally's	-310.8	-3.0	2.4	setup file	EA939636	st_vending_machine	16
+souvenir_dn_05c_sg11627	EC515C51	Sunshine Sally's	-310.8	-3.0	2.4	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_dn_05c_sg11629	41638674	Lembranças da Ilha	-266.2	-40.7	2.4	setup file	FDE7A24F	st_clothing_female	9
+souvenir_dn_05c_sg11629	41638674	Lembranças da Ilha	-266.2	-40.7	2.4	setup file	8FC28429	st_clothing_male	9
+souvenir_dn_05c_sg11629	41638674	Lembranças da Ilha	-266.2	-40.7	2.4	setup file	EA939636	st_vending_machine	16
+souvenir_dn_05c_sg11629	41638674	Lembranças da Ilha	-266.2	-40.7	2.4	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_dn_05c_sg11982	8A812FB9	Quiosque de Pranchas Knick Knack	-267.9	-54.9	2.4	setup file	FDE7A24F	st_clothing_female	9
+souvenir_dn_05c_sg11982	8A812FB9	Quiosque de Pranchas Knick Knack	-267.9	-54.9	2.4	setup file	8FC28429	st_clothing_male	9
+souvenir_dn_05c_sg11982	8A812FB9	Quiosque de Pranchas Knick Knack	-267.9	-54.9	2.4	setup file	EA939636	st_vending_machine	16
+souvenir_dn_05c_sg11982	8A812FB9	Quiosque de Pranchas Knick Knack	-267.9	-54.9	2.4	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_dn_05c_sg11983	73D70265	Coquina Box	-280.3	-46.1	2.4	setup file	FDE7A24F	st_clothing_female	9
+souvenir_dn_05c_sg11983	73D70265	Coquina Box	-280.3	-46.1	2.4	setup file	8FC28429	st_clothing_male	9
+souvenir_dn_05c_sg11983	73D70265	Coquina Box	-280.3	-46.1	2.4	setup file	EA939636	st_vending_machine	16
+souvenir_dn_05c_sg11983	73D70265	Coquina Box	-280.3	-46.1	2.4	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_dn_05c_sg11985	2535651F	Estilo Vice	-302.6	4.8	2.4	setup file	FDE7A24F	st_clothing_female	9
+souvenir_dn_05c_sg11985	2535651F	Estilo Vice	-302.6	4.8	2.4	setup file	8FC28429	st_clothing_male	9
+souvenir_dn_05c_sg11985	2535651F	Estilo Vice	-302.6	4.8	2.4	setup file	EA939636	st_vending_machine	16
+souvenir_dn_05c_sg11985	2535651F	Estilo Vice	-302.6	4.8	2.4	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_dn_05c_sg12012	2CD14432	Lembranças Sea Swell	-304.2	33.3	2.4	setup file	FDE7A24F	st_clothing_female	9
+souvenir_dn_05c_sg12012	2CD14432	Lembranças Sea Swell	-304.2	33.3	2.4	setup file	8FC28429	st_clothing_male	9
+souvenir_dn_05c_sg12012	2CD14432	Lembranças Sea Swell	-304.2	33.3	2.4	setup file	EA939636	st_vending_machine	16
+souvenir_dn_05c_sg12012	2CD14432	Lembranças Sea Swell	-304.2	33.3	2.4	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_dn_05c_sg13315	47BD0BEF	Lembrancinhas Starboard	-314.7	4.1	2.4	setup file	FDE7A24F	st_clothing_female	9
+souvenir_dn_05c_sg13315	47BD0BEF	Lembrancinhas Starboard	-314.7	4.1	2.4	setup file	8FC28429	st_clothing_male	9
+souvenir_dn_05c_sg13315	47BD0BEF	Lembrancinhas Starboard	-314.7	4.1	2.4	setup file	EA939636	st_vending_machine	16
+souvenir_dn_05c_sg13315	47BD0BEF	Lembrancinhas Starboard	-314.7	4.1	2.4	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_dn_05c_sg5575	3CC94B50	Lembrancinhas Washed Ashore	-210.5	-63.6	2.4	setup file	BF7FF544	st_clothing_female	52
+souvenir_dn_05c_sg5575	3CC94B50	Lembrancinhas Washed Ashore	-210.5	-63.6	2.4	setup file	70937E59	st_clothing_male	58
+souvenir_dn_05c_sg5575	3CC94B50	Lembrancinhas Washed Ashore	-210.5	-63.6	2.4	setup file	EA939636	st_vending_machine	16
+souvenir_dn_05c_sg5575	3CC94B50	Lembrancinhas Washed Ashore	-210.5	-63.6	2.4	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_id_23c_sg79879	A12E9333	Loja de lembrancinhas	-2780.0	786.1	3.0	setup file	FDE7A24F	st_clothing_female	9
+souvenir_id_23c_sg79879	A12E9333	Loja de lembrancinhas	-2780.0	786.1	3.0	setup file	8FC28429	st_clothing_male	9
+souvenir_id_23c_sg79879	A12E9333	Loja de lembrancinhas	-2780.0	786.1	3.0	setup file	EA939636	st_vending_machine	16
+souvenir_id_23c_sg79879	A12E9333	Loja de lembrancinhas	-2780.0	786.1	3.0	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_id_23c_sg79902	2CF35049	Dollar Domain	-2780.1	737.9	2.9	setup file	FDE7A24F	st_clothing_female	9
+souvenir_id_23c_sg79902	2CF35049	Dollar Domain	-2780.1	737.9	2.9	setup file	8FC28429	st_clothing_male	9
+souvenir_id_23c_sg79902	2CF35049	Dollar Domain	-2780.1	737.9	2.9	setup file	EA939636	st_vending_machine	16
+souvenir_id_23c_sg79902	2CF35049	Dollar Domain	-2780.1	737.9	2.9	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_ky_24_sg14338	E5780132	Leroy's	-3166.5	-6661.8	2.3	setup file	F8A3E78F	st_clothing_female	53
+souvenir_ky_24_sg14338	E5780132	Leroy's	-3166.5	-6661.8	2.3	setup file	E4116553	st_clothing_male	59
+souvenir_ky_24_sg14338	E5780132	Leroy's	-3166.5	-6661.8	2.3	setup file	EA939636	st_vending_machine	16
+souvenir_ky_24_sg14338	E5780132	Leroy's	-3166.5	-6661.8	2.3	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_ky_32b_sg11894	B6854C5F	Aluguel de Barcos Island Dreams	-2005.6	-5708.3	1.2	setup file	8D160D35	st_clothing_female	8
+souvenir_ky_32b_sg11894	B6854C5F	Aluguel de Barcos Island Dreams	-2005.6	-5708.3	1.2	setup file	7E0FFC65	st_clothing_male	8
+souvenir_ky_33_sg11001	BE78EE15	Kahuna Key Lento	-2168.2	-5764.8	3.9	setup file	A1FD3A3F	st_clothing_female	66
+souvenir_ky_33_sg11001	BE78EE15	Kahuna Key Lento	-2168.2	-5764.8	3.9	setup file	B6C80AC1	st_clothing_male	70
+souvenir_ky_33_sg11001	BE78EE15	Kahuna Key Lento	-2168.2	-5764.8	3.9	setup file	EA939636	st_vending_machine	16
+souvenir_ky_33_sg11001	BE78EE15	Kahuna Key Lento	-2168.2	-5764.8	3.9	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_ky_40_sg11008	198039BD	Loja de Presentes Billie's Key Lento	-2377.5	-5858.2	2.8	setup file	D546A0D5	st_clothing_female	66
+souvenir_ky_40_sg11008	198039BD	Loja de Presentes Billie's Key Lento	-2377.5	-5858.2	2.8	setup file	C7BDACAC	st_clothing_male	72
+souvenir_ky_40_sg11008	198039BD	Loja de Presentes Billie's Key Lento	-2377.5	-5858.2	2.8	setup file	EA939636	st_vending_machine	16
+souvenir_ky_40_sg11008	198039BD	Loja de Presentes Billie's Key Lento	-2377.5	-5858.2	2.8	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_ky_50_sg13807	380B7111	The Wonder Whale	-2942.3	-6399.9	3.2	setup file	AA80A4C6	st_clothing_female	117
+souvenir_ky_50_sg13807	380B7111	The Wonder Whale	-2942.3	-6399.9	3.2	setup file	77CAE99E	st_clothing_male	101
+souvenir_ky_50_sg13807	380B7111	The Wonder Whale	-2942.3	-6399.9	3.2	setup file	EA939636	st_vending_machine	16
+souvenir_ky_50_sg13807	380B7111	The Wonder Whale	-2942.3	-6399.9	3.2	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_ma_mar_05_sg81806	32799967	Lembrancinhas Lost Mines	-6257.0	-695.9	6.8	setup file	E66B431E	st_clothing_female	64
+souvenir_ma_mar_05_sg81806	32799967	Lembrancinhas Lost Mines	-6257.0	-695.9	6.8	setup file	A96D700C	st_clothing_male	70
+souvenir_ma_mar_05_sg81806	32799967	Lembrancinhas Lost Mines	-6257.0	-695.9	6.8	setup file	EA939636	st_vending_machine	16
+souvenir_ma_mar_05_sg81806	32799967	Lembrancinhas Lost Mines	-6257.0	-695.9	6.8	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_sb_14_sg11793	220F3734	Beach Please	1570.6	1302.4	2.1	setup file	6CDFD1A5	st_clothing_female	52
+souvenir_sb_14_sg11793	220F3734	Beach Please	1570.6	1302.4	2.1	setup file	4F3437EB	st_clothing_male	58
+souvenir_sb_14_sg11793	220F3734	Beach Please	1570.6	1302.4	2.1	setup file	EA939636	st_vending_machine	16
+souvenir_sb_14_sg11793	220F3734	Beach Please	1570.6	1302.4	2.1	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_sb_15_sg11175	557589B8	Gifts A GoGo	1688.3	1250.2	3.0	setup file	996F29EA	st_clothing_female	53
+souvenir_sb_15_sg11175	557589B8	Gifts A GoGo	1688.3	1250.2	3.0	setup file	3122D20E	st_clothing_male	59
+souvenir_sb_15_sg11175	557589B8	Gifts A GoGo	1688.3	1250.2	3.0	setup file	EA939636	st_vending_machine	16
+souvenir_sb_15_sg11175	557589B8	Gifts A GoGo	1688.3	1250.2	3.0	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_sb_17_sg11179	0213E27A	Lembrancinhas Coastal	1808.8	512.3	2.6	setup file	72A6B464	st_clothing_female	54
+souvenir_sb_17_sg11179	0213E27A	Lembrancinhas Coastal	1808.8	512.3	2.6	setup file	828A63F5	st_clothing_male	59
+souvenir_sb_17_sg11179	0213E27A	Lembrancinhas Coastal	1808.8	512.3	2.6	setup file	EA939636	st_vending_machine	16
+souvenir_sb_17_sg11179	0213E27A	Lembrancinhas Coastal	1808.8	512.3	2.6	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_sb_47_sg12338	FC09488A	Larry's Lagoon	1837.9	1305.3	3.1	setup file	2D79D13E	st_clothing_female	60
+souvenir_sb_47_sg12338	FC09488A	Larry's Lagoon	1837.9	1305.3	3.1	setup file	9B385396	st_clothing_male	66
+souvenir_sb_47_sg12338	FC09488A	Larry's Lagoon	1837.9	1305.3	3.1	setup file	EA939636	st_vending_machine	16
+souvenir_sb_47_sg12338	FC09488A	Larry's Lagoon	1837.9	1305.3	3.1	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_sb_47_sg12343	9263F619	Waves	1838.8	1358.0	3.1	setup file	231EBC88	st_clothing_female	60
+souvenir_sb_47_sg12343	9263F619	Waves	1838.8	1358.0	3.1	setup file	B90A8F3A	st_clothing_male	66
+souvenir_sb_47_sg12343	9263F619	Waves	1838.8	1358.0	3.1	setup file	EA939636	st_vending_machine	16
+souvenir_sb_47_sg12343	9263F619	Waves	1838.8	1358.0	3.1	setup file	4E9B7CD3	st_vending_machine	15
+souvenir_ss_21_sg11296	5FE498BA	Loja de Lembrancinhas Little Cuba	-1220.0	17.8	0.1	setup file	12F27765	st_clothing_female	56
+souvenir_ss_21_sg11296	5FE498BA	Loja de Lembrancinhas Little Cuba	-1220.0	17.8	0.1	setup file	7A2CA42A	st_clothing_male	62
+souvenir_ss_21_sg11296	5FE498BA	Loja de Lembrancinhas Little Cuba	-1220.0	17.8	0.1	setup file	EA939636	st_vending_machine	16
+souvenir_ss_21_sg11296	5FE498BA	Loja de Lembrancinhas Little Cuba	-1220.0	17.8	0.1	setup file	4E9B7CD3	st_vending_machine	15
+standaloneclothing_dn_05b_sg23584	9D8EF090	Shiners Leonida - Centro	-280.8	50.5	1.9	setup file	EA939636	st_vending_machine	16
+standaloneclothing_dn_05b_sg23584	9D8EF090	Shiners Leonida - Centro	-280.8	50.5	1.9	setup file	4E9B7CD3	st_vending_machine	15
+standaloneclothing_id_23c_sg79944	AC8494B7	Saldo de óculos de sol	-2766.1	768.0	2.9	setup file	EA939636	st_vending_machine	16
+standaloneclothing_id_23c_sg79944	AC8494B7	Saldo de óculos de sol	-2766.1	768.0	2.9	setup file	4E9B7CD3	st_vending_machine	15
+standaloneclothing_nb_lel02_sg97735	D6E83E46	Shiners Leonida - Areias Poentes	-322.1	3956.6	5.6	setup file	EA939636	st_vending_machine	16
+standaloneclothing_nb_lel02_sg97735	D6E83E46	Shiners Leonida - Areias Poentes	-322.1	3956.6	5.6	setup file	4E9B7CD3	st_vending_machine	15
+standaloneclothing_nb_lel_02_sg103984	5F8935B4	Minigolfe Frontier	-284.9	3728.1	7.6	setup file	129EA8CE	st_clothing_female	1
+standaloneclothing_nb_lel_02_sg103984	5F8935B4	Minigolfe Frontier	-284.9	3728.1	7.6	setup file	341FCACB	st_clothing_male	1
+standaloneclothing_nb_lel_02_sg103984	5F8935B4	Minigolfe Frontier	-284.9	3728.1	7.6	setup file	EA939636	st_vending_machine	16
+standaloneclothing_nb_lel_02_sg103984	5F8935B4	Minigolfe Frontier	-284.9	3728.1	7.6	setup file	4E9B7CD3	st_vending_machine	15
+standaloneclothing_tw4_20_sg81449	4C89EA30	Rogue Rag	-6859.6	297.2	11.6	setup file	EA939636	st_vending_machine	16
+standaloneclothing_tw4_20_sg81449	4C89EA30	Rogue Rag	-6859.6	297.2	11.6	setup file	4E9B7CD3	st_vending_machine	15
+standaloneclothing_vi_13_sg97283	1FB0D2B1	Shiners Leonida - Waxman Island	275.9	512.4	3.4	setup file	EA939636	st_vending_machine	16
+standaloneclothing_vi_13_sg97283	1FB0D2B1	Shiners Leonida - Waxman Island	275.9	512.4	3.4	setup file	4E9B7CD3	st_vending_machine	15
+tattoo_dn_25_sg10541	30788FF5	Dominion Ink	-794.6	-296.0	2.1	setup file	BE8BC243	st_tattoo_female	15
+tattoo_dn_25_sg10541	30788FF5	Dominion Ink	-794.6	-296.0	2.1	setup file	028BF220	st_tattoo_male	15
+tattoo_ky_34_sg10545	07D34097	The Inked Mermaid	-2126.4	-5476.8	4.1	setup file	3ADC9E6A	st_tattoo_female	15
+tattoo_ky_34_sg10545	07D34097	The Inked Mermaid	-2126.4	-5476.8	4.1	setup file	1BA20ABA	st_tattoo_male	15
+tattoo_nm_04_sg10546	2EF99CD1	Electric Fang Tattoo	-385.1	1833.3	2.2	setup file	8E25C4FF	st_tattoo_female	262
+tattoo_nm_04_sg10546	2EF99CD1	Electric Fang Tattoo	-385.1	1833.3	2.2	setup file	7532BDDA	st_tattoo_male	260
+tattoo_nm_25_sg8933	D593DC9E	Cross My Heart Tattoos	-747.2	939.1	2.1	setup file	97B9F4A0	st_tattoo_female	15
+tattoo_nm_25_sg8933	D593DC9E	Cross My Heart Tattoos	-747.2	939.1	2.1	setup file	F2C5528B	st_tattoo_male	15
+tattoo_sb_03_sg10552	8C787910	Black Spot Tattoo	1800.1	977.2	3.0	setup file	08435CAA	st_tattoo_female	15
+tattoo_sb_03_sg10552	8C787910	Black Spot Tattoo	1800.1	977.2	3.0	setup file	2431B20B	st_tattoo_male	15
+tattoo_sn_15_sg10537	524FDB02	Twa Ponya Tattoo	-1062.4	1396.1	3.7	setup file	BF304384	st_tattoo_female	14
+tattoo_sn_15_sg10537	524FDB02	Twa Ponya Tattoo	-1062.4	1396.1	3.7	setup file	8E36096E	st_tattoo_male	15
+tattoo_sn_27_sg10536	E6EA2DA1	Inkomplete Tattoo Co.	-1186.8	1114.7	4.4	setup file	D17A6818	st_tattoo_female	15
+tattoo_sn_27_sg10536	E6EA2DA1	Inkomplete Tattoo Co.	-1186.8	1114.7	4.4	setup file	A095AE2D	st_tattoo_male	15
+tattoo_ss_10_sg8712	0D0374EF	Hyper Ink	-1362.1	407.0	1.3	setup file	20332F9A	st_tattoo_female	15
+tattoo_ss_10_sg8712	0D0374EF	Hyper Ink	-1362.1	407.0	1.3	setup file	3F69907C	st_tattoo_male	15
+tattoo_tw10_05_sg10542	392038C4	Freedom Tattoo	-6399.3	3630.7	7.5	setup file	7BE22078	st_tattoo_female	15
+tattoo_tw10_05_sg10542	392038C4	Freedom Tattoo	-6399.3	3630.7	7.5	setup file	7E65D03C	st_tattoo_male	15
+tattoo_tw2_14_sg10550	4327299F	Layin' Ink	-2555.1	-3442.0	8.5	setup file	E5CC3AC5	st_tattoo_female	15
+tattoo_tw2_14_sg10550	4327299F	Layin' Ink	-2555.1	-3442.0	8.5	setup file	C57E9CA8	st_tattoo_male	15
+tattoo_tw3_13_sg10543	A24EED7F	Blood Sugar Tattoo	-2742.0	4359.8	22.6	setup file	6E292177	st_tattoo_female	15
+tattoo_tw3_13_sg10543	A24EED7F	Blood Sugar Tattoo	-2742.0	4359.8	22.6	setup file	BBC4648A	st_tattoo_male	15

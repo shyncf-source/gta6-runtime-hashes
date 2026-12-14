@@ -1,10 +1,8 @@
 name	x	y	z	label	sources	poi_kind	poi_flags	shop_type	shop_subtype	shop_id	position_check
 Animais exóticos	-2478.3	-5968.6	3.4	8F166825	poi	12	06060600				game_table
-Apartamentos Parlor	-1339.7	702.4	4.0	7FC338CB	map:0DC17573+480						near_game_location
 Boca de fumo em La Perle	-785.1	1703.8	4.8	E8D7EA3E	poi;map:5EFD1F79+24	12	07070700				game_table
 Boca de fumo no Lado Sul	-1719.9	-2156.7	7.5	176F79F2	place;poi;map:3F29AE8C+64,70FF4669+240	12	06060600				game_table
 Boliche Kingpin	-6388.3	3216.5	4.2	EE3C39D5	place;poi;map:6BED4AD0+64,8E9F39F5+24	12	07070700				game_table
-Cabanas de pesca	-4504.7	-4432.5	4.4	BC72DC4A	map:0DC17573+480						near_game_location
 Cabanas de pesca dos Kingfishers	-4488.2	-4440.7	2.0	4053C6F5	poi;map:8E9F39F5+24	12	07070700				game_table
 Casa Guardia	-1133.9	383.2	3.9	8E9F39F5	poi;map:0DC17573+480,8E9F39F5+24	12	07070700				game_table
 Casa segura em Watson Bay	-4581.0	-2933.0	0.0	D3280A79	place;poi;map:0CB6EC24+64	12	06060600				game_table
@@ -17,11 +15,9 @@ Esconderijo de motoqueiros	-2028.0	3903.8	26.1	5E60837C	poi	12	06060600				game_
 Ferro-velho da Oficina Nova	-2497.3	-3336.9	9.1	8D0F205E	poi;map:70FF4669+240,8E9F39F5+24	12	07070700				game_table
 Garagem Hog Stars	-2776.9	4067.6	22.7	26175045	poi;map:70FF4669+240	12	06060600				game_table
 Garagem Janjak's	-1250.5	1201.7	5.1	4F032F06	place;map:0DC17573+480,CF7E7A01+448						game_table
-Hotel Manatee	-3016.7	-4114.4	3.0	C81867A4	place;poi;map:0DC17573+480,8E9F39F5+24	12	07070700				game_table
+Hotel Manatee	-3016.7	-4114.4	3.0	C81867A4	place;poi;map:0DC17573+480,28DC9801+448,8E9F39F5+24,CF6175BD+384	12	07070700				game_table
 Importação de charutos	-1071.9	1269.4	4.2	29B974C6	poi	12	06060600				game_table
-Laboratório de metanfetamina Farm Fix	-1200.6	3728.3	35.4	709B2A07	map:0DC17573+480						near_game_location
-Mansão em Vespucci	489.2	1212.5	3.0	89A44221	map:0DC17573+480						unchecked
 Manutenção de Barcos Brooks	-6539.0	4290.1	3.5	6497FB78	place;poi;map:0D02CCC5+704,242BD978+512,8E9F39F5+24	12	07070700				game_table
 Motel La Cascara	-6851.0	3949.6	5.7	36C7DFB2	poi;map:8E9F39F5+24	12	07070700				game_table
 Parque de Trailers Sunrise	-3487.6	-4485.1	1.4	3ABBFC43	poi;map:70FF4669+240,8E9F39F5+24	12	07070700				game_table
-Slator Towing Inc	-1432.8	-1345.2	2.8	6DECB643	place;poi;map:0DC17573+480	12	07070700				game_table
+Slator Towing Inc	-1432.8	-1345.2	2.8	6DECB643	place;poi;map:0DC17573+480,3841A01B+64,C18D44F6+64	12	07070700				game_table

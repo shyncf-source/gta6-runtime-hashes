@@ -1,0 +1,84 @@
+hash	item	name_pt	variant_pt	name_en	variant_en	name_label	group	category_hash	category	buy_price	sell_price	shop_types
+016F1802	CONSUMABLE_FOOD_CANDY_BAR_001	Chocolate ao leite Candybox		Candybox Milk Chocolate		016F1802	consumable	64A6B900	ci_category_food	1		
+06210773	CONSUMABLE_POCKET_MANIFESTICK_001	ManifesTrago Vitalidade		Vitality Manifestick		06210773	consumable	79AE5982	ci_category_consumable	5		
+083E46A4	CONSUMABLE_POCKET_EXPLOSIVES_BAG_001	Pacote de explosivos		Explosives Pack		083E46A4	consumable	79AE5982	ci_category_consumable	1500		st_ammunation
+084E4017	CONSUMABLE_FOOD_READY_MEAL_001	Massa de queijo		Cheese Pasta		084E4017	consumable	64A6B900	ci_category_food	5		
+08C43C79	CONSUMABLE_DRINK_COFFEE_LOW_001	Café		Coffee		08C43C79	consumable	64A6B900	ci_category_food	3		
+0C6E5DB4	CONSUMABLE_DRINK_BEER_PACK_002	Caixa de Patriot com 6		Patriot 6-Pack		0C6E5DB4	consumable	64A6B900	ci_category_food	15		
+11B52F05	CONSUMABLE_POCKET_BULLSHARK_001	Adrenalina		Adrenaline		11B52F05	consumable	79AE5982	ci_category_consumable	8		
+140FB29A	CONSUMABLE_DRINK_SODA_CAN_003	Refrigerante Mr. Enigma		Mr Enigma Soda		140FB29A	consumable	64A6B900	ci_category_food			
+1B00D542	CONSUMABLE_DRINK_BEER_BOTTLE_LOGGER_001	Cerveja Logger		Logger Beer		1B00D542	consumable	64A6B900	ci_category_food	3		
+1B91FBFB	CONSUMABLE_DRINK_BEER_PACK_005	Caixa de Lavazas com 6		Lavazas 6-Pack		1B91FBFB	consumable	64A6B900	ci_category_food	18		
+1BFBEE46	CONSUMABLE_FOOD_CHIPS_PHATCHIPS_001	Phat Chips		Phat Chips		1BFBEE46	consumable	64A6B900	ci_category_food	3		
+24E8FFC5	CONSUMABLE_DRINK_SMOOTHIE_002	Vitamina Blitz de frutas silvestres		Blitz Berry Smoothie		24E8FFC5	consumable	64A6B900	ci_category_food			
+24EF3D35	CONSUMABLE_FOOD_FRUIT_CSS_FARMCW_MUTATED_STRAWBERRY_001					24EF3D35	consumable	64A6B900	ci_category_food			
+258B0101	CONSUMABLE_DRINK_SMOOTHIE_001	Vitamina		Smoothie		258B0101	consumable	64A6B900	ci_category_food			
+2A91A3B2	CONSUMABLE_DRINK_WHISKEY_BOTTLE_001	Uísque Macbeth		Macbeth Whiskey		2A91A3B2	consumable	64A6B900	ci_category_food	52		
+2BEDA44A	CONSUMABLE_FOOD_ENERGY_BAR_001	Barra de proteína Fuel Tank		Fuel Tank Protein Bar		2BEDA44A	consumable	64A6B900	ci_category_food	3		
+2C9435B6	CONSUMABLE_POCKET_CIGARS_001	Charuto Macizo		Macizo Cigar		2C9435B6	consumable	79AE5982	ci_category_consumable	15		st_convenience_store
+2D06662E	CONSUMABLE_POCKET_PILLS_001	Zombix		Zombix		2D06662E	consumable	79AE5982	ci_category_consumable	15		st_convenience_store
+2E232A99	CONSUMABLE_DRINK_WINE_BOTTLE_RED_LOW_001	Tinto: Crimson Harlot		Red: Crimson Harlot		2E232A99	consumable	64A6B900	ci_category_food	12		
+306775F6	CONSUMABLE_FOOD_CANDY_BAR_002	Barra Meteorite		Meteorite Bar		306775F6	consumable	64A6B900	ci_category_food	1		
+342C6FB4	CONSUMABLE_FOOD_HOTDOG_001	Cachorro-quente		Hot Dog		342C6FB4	consumable	64A6B900	ci_category_food	4		
+367DE062	CONSUMABLE_DRINK_BEER_BOTTLE_PATRIOT_001	Cerveja Patriot		Patriot Beer		367DE062	consumable	64A6B900	ci_category_food	3		
+36E74621	CONSUMABLE_FOOD_CEREAL_BOX_003	Musli		Muesli		36E74621	consumable	64A6B900	ci_category_food	7		
+38586BE1	CONSUMABLE_POCKET_MANIFESTICK_002	ManifesTrago Pureza		Pure Manifestick		38586BE1	consumable	79AE5982	ci_category_consumable			
+3C9C3511	CONSUMABLE_POCKET_CIGARETTES_001	Cigarros		Cigarettes		3C9C3511	consumable	79AE5982	ci_category_consumable	10		st_convenience_store
+3F9C09B6	CONSUMABLE_DRINK_SODA_CAN_002	Refrigerante Sprunk		Sprunk Soda		3F9C09B6	consumable	64A6B900	ci_category_food	2		
+40E3C482	CONSUMABLE_DRINK_SODA_CAN_CBD_001	Refrigerante CBD		CBD Soda		40E3C482	consumable	64A6B900	ci_category_food			
+422829A1	CONSUMABLE_DRINK_COFFEE_MID_001	Café		Coffee		422829A1	consumable	64A6B900	ci_category_food	8		
+4C3A3065	CONSUMABLE_DRINK_WINE_GLASS_WHITE_HIGH_001						consumable	64A6B900	ci_category_food			
+507F402D	CONSUMABLE_DRINK_CHAMPAGNE_BOTTLE_LOW_001	Champanhe		Champagne		507F402D	consumable	64A6B900	ci_category_food	140		
+5377EBC6	CONSUMABLE_DRINK_BEER_PACK_006	Caixa de Pindayho com 6		Pindayho 6-Pack		5377EBC6	consumable	64A6B900	ci_category_food	14		
+559C7B9F	CONSUMABLE_DRINK_BOTTLE_PROTEIN_SHAKE_001	Shake de proteína		Protein Shake		559C7B9F	consumable	64A6B900	ci_category_food			
+590FF684	CONSUMABLE_FOOD_CHIPS_BOCADILLOS_001	Salgadinho Bocadillos		Bocadillos Chips		590FF684	consumable	64A6B900	ci_category_food	3		
+5CFD3336	CONSUMABLE_FOOD_MAC_AND_CHEESE_001	Macarrão com queijo		Mac and Cheese		5CFD3336	consumable	64A6B900	ci_category_food	8		
+5D2BDB2E	CONSUMABLE_POCKET_TRAUMA_KIT_001	Kit de emergência		Trauma Kit		5D2BDB2E	consumable	79AE5982	ci_category_consumable	12		
+644970A6	CONSUMABLE_DRINK_BEER_BOTTLE_PINDAYHO_001	Cerveja Pindayho		Pindayho Beer		644970A6	consumable	64A6B900	ci_category_food	6		
+65F8D66F	CONSUMABLE_DRINK_SODA_CAN_004					65F8D66F	consumable	64A6B900	ci_category_food	12		
+69BC5388	CONSUMABLE_DRINK_WATER_BOTTLE_001	Água Rainé		Rainé Water		69BC5388	consumable	64A6B900	ci_category_food	1		
+6CE9804C	CONSUMABLE_DRINK_BEER_CAN_PISSWASSER_001	Lata de Pisswasser		Pißwasser Can		6CE9804C	consumable	64A6B900	ci_category_food	3		
+71368DCF	CONSUMABLE_POCKET_HEALTH_BAR_001	Barra energética		Energy Bar		71368DCF	consumable	79AE5982	ci_category_consumable	4		
+74D97430	CONSUMABLE_DRINK_SODA_CAN_001	Refrigerante eCola		eCola Soda		74D97430	consumable	64A6B900	ci_category_food	2		
+835296DD	CONSUMABLE_FOOD_EMPANADA_001	Empanada		Empanada		835296DD	consumable	64A6B900	ci_category_food	5		
+86C4F67D	CONSUMABLE_POCKET_ITEM_001	Papelote de cocaína		Coke Baggie		86C4F67D	consumable	79AE5982	ci_category_consumable			
+8C89F165	CONSUMABLE_FOOD_CEREAL_BOX_001	Angel-Os		Angel-Os		8C89F165	consumable	64A6B900	ci_category_food	5		
+9323DAC4	CONSUMABLE_FOOD_APPETIZER_001	Tira-gostos		Hors d'Oeuvres		9323DAC4	consumable	79AE5982	ci_category_consumable			
+980A7E5E	CONSUMABLE_DRINK_COFFEE_HIGH_001	Café		Coffee		980A7E5E	consumable	64A6B900	ci_category_food	15		
+98C9086D	CONSUMABLE_POCKET_PETSNACK_001	Petisco para pet	10 petiscos para pet	Pet Snack	Pet Snacks x10	AAFF362C	consumable	79AE5982	ci_category_consumable	6		st_convenience_store
+9A004546	CONSUMABLE_DRINK_BEER_BOTTLE_BARRACHO_001	Cerveja Barracho		Barracho Beer		9A004546	consumable	64A6B900	ci_category_food	4		
+9ACF60DC	CONSUMABLE_FOOD_CANDY_001	Barra de granola		Granola Bar		9ACF60DC	consumable	64A6B900	ci_category_food	2		
+A1DE5A95	CONSUMABLE_POCKET_WEED_420	Baseado		Joint		A1DE5A95	consumable	79AE5982	ci_category_consumable	9		st_convenience_store,st_food_drink
+A3E67035	CONSUMABLE_DRINK_BEER_BOTTLE_DREICH_001	Dreich Pilsner		Dreich Pilsner		A3E67035	consumable	64A6B900	ci_category_food	5		
+A6D437AF	CONSUMABLE_POCKET_VET_PILLS_001	Pílulas veterinárias		Veterinary Pills		A6D437AF	consumable	79AE5982	ci_category_consumable	6		
+A73AAF14	CONSUMABLE_FOOD_CONDIMENT_001	Belial Hot Sauce		Belial Hot Sauce		A73AAF14	consumable	64A6B900	ci_category_food	3		
+A8B4C17A	CONSUMABLE_DRINK_BEER_BOTTLE_LAVAZAS_001	Cerveja Lavazas		Lavazas Beer		A8B4C17A	consumable	64A6B900	ci_category_food	4		
+A97B9828	CONSUMABLE_DRINK_BEER_PACK_001	Caixa de Pisswasser com 6		Pißwasser 6-Pack		A97B9828	consumable	64A6B900	ci_category_food	14		
+AA685F49	CONSUMABLE_DRINK_SODA_CAN_005	Refrigerante Fizzazz		Fizzazz Soda		AA685F49	consumable	64A6B900	ci_category_food	22		
+AEF4A2D2	CONSUMABLE_DRINK_BEER_PACK_003	Caixa de Logger com 6		Logger 6-Pack		AEF4A2D2	consumable	64A6B900	ci_category_food	16		
+B04826AD	CONSUMABLE_DRINK_WINE_GLASS_ROSE_HIGH_001						consumable	64A6B900	ci_category_food			
+B1162090	CONSUMABLE_DRINK_COFFEE_CAPPUCCINO_001					B1162090	consumable	64A6B900	ci_category_food			
+B34B51F9	CONSUMABLE_FOOD_SANDWICH_001	Sanduíche		Sandwich		B34B51F9	consumable	64A6B900	ci_category_food	5		
+B6332257	CONSUMABLE_DRINK_SMOOTHIE_003	Vitamina Blitz verde		Blitz Green Smoothie		B6332257	consumable	64A6B900	ci_category_food			
+B8399391	CONSUMABLE_FOOD_DONUT_001	Donut glaceado		Glazed Donut		B8399391	consumable	64A6B900	ci_category_food	5		
+BD76596E	CONSUMABLE_DRINK_BEER_BOTTLE_STRONZO_001	Cerveja Stronzo		Stronzo Beer		BD76596E	consumable	64A6B900	ci_category_food			
+BFD0C5C4	CONSUMABLE_POCKET_AMMO_BAG_001	Pacote de munição		Ammo Pack		BFD0C5C4	consumable	79AE5982	ci_category_consumable	950		st_ammunation
+C16EC68A	CONSUMABLE_DRINK_SODA_BOTTLE_001	Garrafa de refrigerante		Soda Bottle		C16EC68A	consumable	64A6B900	ci_category_food	2		
+C2AF49A0	CONSUMABLE_FOOD_CHIPS_FLAMINGOS_001	Salgadinho de pimenta Flaming-Os		Flaming O's Chili Chips		C2AF49A0	consumable	64A6B900	ci_category_food			
+C6D70677	CONSUMABLE_DRINK_WINE_GLASS_RED_HIGH_001						consumable	64A6B900	ci_category_food			
+CFA0513A	CONSUMABLE_FOOD_NOODLES_001						consumable	64A6B900	ci_category_food	5		
+D2801C3F	CONSUMABLE_POCKET_FIRST_AID_KIT_001	Kit de primeiros socorros		First Aid Kit		D2801C3F	consumable	79AE5982	ci_category_consumable	10		
+D36B5C2B	CONSUMABLE_DRINK_COFFEE_GROUNDS_001	Café moído		Coffee Grounds		D36B5C2B	consumable	64A6B900	ci_category_food	5		
+DBECA8C0	CONSUMABLE_POCKET_VAPE_001	Vape Driip		Driip Vape		DBECA8C0	consumable	79AE5982	ci_category_consumable	12		st_convenience_store,st_food_drink,st_kiosk
+DD0AC33A	CONSUMABLE_DRINK_CHAMPAGNE_GLASS_001	Champanhe La Nuit Étoilée		La Nuit Étoilée Champagne		DD0AC33A	consumable	64A6B900	ci_category_food	140		
+E4679774	CONSUMABLE_FOOD_CHIPS_QUADS_001	Batatas Quads		Quads Chips		E4679774	consumable	64A6B900	ci_category_food	3		
+E7DB948F	CONSUMABLE_DRINK_BEER_PACK_004	Caixa de Barracho com 6		Barracho 6-Pack		E7DB948F	consumable	64A6B900	ci_category_food	17		
+EB2F2D22	CONSUMABLE_DRINK_COFFEE_MUG_001	Café		Coffee		EB2F2D22	consumable	64A6B900	ci_category_food	3		
+EF98FD0E	CONSUMABLE_FOOD_CAKE_001	Pãezinhos do Bam's		Bam's Buns		EF98FD0E	consumable	64A6B900	ci_category_food	4		
+F1141769	CONSUMABLE_DRINK_ENERGY_DRINK_001	Refrigerante Sprunk Fuel		Sprunk Fuel Soda		F1141769	consumable	64A6B900	ci_category_food	3		
+F3B3957B	CONSUMABLE_FOOD_CHIPS_MAIZEBALLS_001	Maize Balls		Maize Balls		F3B3957B	consumable	64A6B900	ci_category_food	3		
+F4FB87A5	CONSUMABLE_FOOD_RAW_MEAT					F4FB87A5	consumable	64A6B900	ci_category_food			
+F6267653	CONSUMABLE_DRINK_BEER_BOTTLE_PISSWASSER_001	Pisswasser Pilsner		Pißwasser Pilsner		F6267653	consumable	64A6B900	ci_category_food	3		
+F6F998E4	CONSUMABLE_DRINK_COFFEE_LOW_002	Café		Coffee		F6F998E4	consumable	64A6B900	ci_category_food	3		
+F7680B7A	CONSUMABLE_FOOD_FRUIT_APPLE_001	Maçã		Apple		F7680B7A	consumable	64A6B900	ci_category_food	1		
+FB46C2FD	CONSUMABLE_FOOD_ENERGY_BAR_002	Barra de proteína Throb		Throb Protein Bar		FB46C2FD	consumable	64A6B900	ci_category_food	3		

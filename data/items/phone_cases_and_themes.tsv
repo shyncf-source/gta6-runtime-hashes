@@ -1,0 +1,64 @@
+hash	item	name_pt	variant_pt	name_en	variant_en	name_label	group	category_hash	category	buy_price	sell_price	shop_types
+075E9CD4	PHONE_MOD_CASE_F_DEFAULT	Capa de celular simples	Magenta	Plain Color Phone Case	Magenta	46FF014A	89AAD2B0	169EFEFE	ci_category_phone_case			st_electronics_store_female
+0D5A85C0	PHONE_MOD_RINGTONE_07						89AAD2B0	33B185F4	ci_category_phone_ringtone			
+129D682D	PHONE_MOD_CASE_F_COLOR_001	Capa de celular simples	Preto	Plain Color Phone Case	Black	46FF014A	89AAD2B0	169EFEFE	ci_category_phone_case	30		st_electronics_store_female
+176B1B7D	PHONE_MOD_PHONE_HOME_BACKGROUND_LUCIA_01						89AAD2B0	D1AB6259	ci_category_phone_wallpaper			
+1B22214F	PHONE_MOD_RINGTONE_06						89AAD2B0	33B185F4	ci_category_phone_ringtone			
+27CB9281	PHONE_MOD_CASE_F_COLOR_006	Capa de celular simples	Branco	Plain Color Phone Case	White	46FF014A	89AAD2B0	169EFEFE	ci_category_phone_case	30		st_electronics_store_female
+30DA4CBF	PHONE_MOD_RINGTONE_09						89AAD2B0	33B185F4	ci_category_phone_ringtone			
+37607792	PHONE_MOD_TINT_010						89AAD2B0	BEA1783E	ci_category_phone_tint	25		
+3999361C	PHONE_MOD_CASE_F_COLOR_007	Capa de celular simples	Amarelo-acentuado	Plain Color Phone Case	Rich Yellow	46FF014A	89AAD2B0	169EFEFE	ci_category_phone_case	30		st_electronics_store_female
+3E19D4BA	PHONE_MOD_CASE_M_CAMO_003	Capa de celular camuflada	Combate tempestuoso	Camo Phone Case	Battle Storm	CD530DF0	89AAD2B0	169EFEFE	ci_category_phone_case	45		st_electronics_store_male
+3EB4E874	PHONE_MOD_RINGTONE_08						89AAD2B0	33B185F4	ci_category_phone_ringtone			
+40A6167D	PHONE_MOD_TINT_009						89AAD2B0	BEA1783E	ci_category_phone_tint	25		
+41C95C15	PHONE_MOD_CASE_M_CAMO_001	Capa de celular camuflada	Camuflado fragmentado	Camo Phone Case	Camo Splinter	CD530DF0	89AAD2B0	169EFEFE	ci_category_phone_case	45		st_electronics_store_male
+48C7DCD2	PHONE_MOD_CASE_M_PATTERN_002	Capa de celular estampada	Boas-vindas à Leonida	Patterned Phone Case	Welcome to Leonida	FD85EE55	89AAD2B0	169EFEFE	ci_category_phone_case	60		st_electronics_store_male
+4C8A7197	PHONE_MOD_CASE_M_CAMO_002	Capa de celular camuflada	Camuflado urbano	Camo Phone Case	Urban Camo	CD530DF0	89AAD2B0	169EFEFE	ci_category_phone_case	45		st_electronics_store_male
+5285F04E	PHONE_MOD_CASE_M_PATTERN_003	Capa de celular estampada	Couro de dragão	Patterned Phone Case	Dragon Skin	FD85EE55	89AAD2B0	169EFEFE	ci_category_phone_case	60		st_electronics_store_male
+53A18B54	PHONE_MOD_CASE_F_BRANDED_002	Capa de celular de marca	Sessanta Nove	Branded Phone Case	Sessanta Nove	EBCE4AE6	89AAD2B0	169EFEFE	ci_category_phone_case	120		st_electronics_store_female
+559C163E	PHONE_MOD_RINGTONE_03						89AAD2B0	33B185F4	ci_category_phone_ringtone			
+5D409FF8	PHONE_MOD_CASE_F_PATTERN_002	Capa de celular estampada	Groovy retrô	Patterned Phone Case	Retro Groovy	FD85EE55	89AAD2B0	169EFEFE	ci_category_phone_case	60		st_electronics_store_female
+61FE8F47	PHONE_MOD_CASE_M_PATTERN_005	Capa de celular estampada	Cristalino	Patterned Phone Case	Crystal Clear	FD85EE55	89AAD2B0	169EFEFE	ci_category_phone_case	60		st_electronics_store_male
+64270B37	PHONE_MOD_CASE_F_COLOR_003	Capa de celular simples	Sálvia-claro	Plain Color Phone Case	Light Sage	46FF014A	89AAD2B0	169EFEFE	ci_category_phone_case	30		st_electronics_store_female
+645DB3C1	PHONE_MOD_RINGTONE_02						89AAD2B0	33B185F4	ci_category_phone_ringtone			
+6742DE31	PHONE_MOD_CASE_M_BRANDED_004	Capa de celular de marca	Manatees	Branded Phone Case	Manatees	EBCE4AE6	89AAD2B0	169EFEFE	ci_category_phone_case	120		st_electronics_store_male
+6AD98804	PHONE_MOD_WALLPAPER_05						89AAD2B0	D1AB6259	ci_category_phone_wallpaper			
+6AEF3B55	PHONE_MOD_CASE_F_PATTERN_001	Capa de celular estampada	Jardim botânico	Patterned Phone Case	Botanical Garden	FD85EE55	89AAD2B0	169EFEFE	ci_category_phone_case	60		st_electronics_store_female
+6BB8A2BB	PHONE_MOD_CASE_M_PATTERN_004	Capa de celular estampada	Mantenha distância	Patterned Phone Case	Keep Clear	FD85EE55	89AAD2B0	169EFEFE	ci_category_phone_case	60		st_electronics_store_male
+78865683	PHONE_MOD_CASE_F_PATTERN_004	Capa de celular estampada	Pintada	Patterned Phone Case	Spot On	FD85EE55	89AAD2B0	169EFEFE	ci_category_phone_case	60		st_electronics_store_female
+79B1DE69	PHONE_MOD_RINGTONE_05						89AAD2B0	33B185F4	ci_category_phone_ringtone			
+7A74A5AA	PHONE_MOD_CASE_M_COLOR_001	Capa de celular simples	Preto	Plain Color Phone Case	Black	46FF014A	89AAD2B0	169EFEFE	ci_category_phone_case	30		st_electronics_store_male
+7AF30591	PHONE_MOD_CASE_M_BRANDED_005	Capa de celular de marca	Marauder	Branded Phone Case	Marauder	EBCE4AE6	89AAD2B0	169EFEFE	ci_category_phone_case	90		st_electronics_store_male
+7E1EE04E	PHONE_MOD_CASE_F_BRANDED_001	Capa de celular de marca	KOD	Branded Phone Case	KOD	EBCE4AE6	89AAD2B0	169EFEFE	ci_category_phone_case	75		st_electronics_store_female
+7FC1C26C	PHONE_MOD_CASE_F_COLOR_005	Capa de celular simples	Vermelho-neon	Plain Color Phone Case	Neon Red	46FF014A	89AAD2B0	169EFEFE	ci_category_phone_case	30		st_electronics_store_female
+840502D0	PHONE_MOD_CASE_M_DEFAULT	Capa de celular simples	Verde-oliva-escuro	Plain Color Phone Case	Dark Olive	46FF014A	89AAD2B0	169EFEFE	ci_category_phone_case			st_electronics_store_male
+84EAF4DB	PHONE_MOD_RINGTONE_04						89AAD2B0	33B185F4	ci_category_phone_ringtone			
+867BF26E	PHONE_MOD_CASE_F_PATTERN_003	Capa de celular estampada	Amuletos da sorte	Patterned Phone Case	Lucky Charms	FD85EE55	89AAD2B0	169EFEFE	ci_category_phone_case	60		st_electronics_store_female
+88C2A130	PHONE_MOD_CASE_M_BRANDED_002	Capa de celular de marca	Brewski	Branded Phone Case	Brewski	EBCE4AE6	89AAD2B0	169EFEFE	ci_category_phone_case	90		st_electronics_store_male
+8BA43DEF	PHONE_MOD_CASE_F_CAMO_002	Capa de celular camuflada	Camuflado clássico urbano	Camo Phone Case	Classic Urban Camo	CD530DF0	89AAD2B0	169EFEFE	ci_category_phone_case	45		st_electronics_store_female
+8EE560B3	PHONE_MOD_CASE_F_COLOR_002	Capa de celular simples	Azul-frio	Plain Color Phone Case	Cool Blue	46FF014A	89AAD2B0	169EFEFE	ci_category_phone_case	30		st_electronics_store_female
+95A3D1EE	PHONE_MOD_CASE_F_CAMO_001	Capa de celular camuflada	Camuflado tropical	Camo Phone Case	Tropical Camo	CD530DF0	89AAD2B0	169EFEFE	ci_category_phone_case	45		st_electronics_store_female
+9685DF5C	PHONE_MOD_WALLPAPER_03						89AAD2B0	D1AB6259	ci_category_phone_wallpaper			
+9E9FCCEA	PHONE_MOD_CASE_M_BRANDED_003	Capa de celular de marca	Narcos	Branded Phone Case	Narcos	EBCE4AE6	89AAD2B0	169EFEFE	ci_category_phone_case	75		st_electronics_store_male
+A098F382	PHONE_MOD_WALLPAPER_04						89AAD2B0	D1AB6259	ci_category_phone_wallpaper			
+A1C6A903	PHONE_MOD_CASE_F_PATTERN_005	Capa de celular estampada	Suquinho	Patterned Phone Case	Juicy	FD85EE55	89AAD2B0	169EFEFE	ci_category_phone_case	60		st_electronics_store_female
+A75B7F77	PHONE_MOD_CASE_M_COLOR_003	Capa de celular simples	Aqua-clara	Plain Color Phone Case	Light Aqua	46FF014A	89AAD2B0	169EFEFE	ci_category_phone_case	30		st_electronics_store_male
+AB91BB3B	PHONE_MOD_CASE_F_BRANDED_003	Capa de celular de marca	Vice Beach	Branded Phone Case	Vice Beach	EBCE4AE6	89AAD2B0	169EFEFE	ci_category_phone_case	75		st_electronics_store_female
+AC16F4D6	PHONE_MOD_PHONE_HOME_BACKGROUND_JASON_01						89AAD2B0	D1AB6259	ci_category_phone_wallpaper			
+B5971BF2	PHONE_MOD_CASE_M_COLOR_002	Capa de celular simples	Azul-profundo	Plain Color Phone Case	Deep Blue	46FF014A	89AAD2B0	169EFEFE	ci_category_phone_case	30		st_electronics_store_male
+B8E95E3F	PHONE_MOD_RINGTONE_10						89AAD2B0	33B185F4	ci_category_phone_ringtone			
+BD913E1A	PHONE_MOD_CASE_F_COLOR_004	Capa de celular simples	Laranja	Plain Color Phone Case	Orange	46FF014A	89AAD2B0	169EFEFE	ci_category_phone_case	30		st_electronics_store_female
+BFD76AB3	PHONE_MOD_RINGTONE_01						89AAD2B0	33B185F4	ci_category_phone_ringtone			
+C19C33FC	PHONE_MOD_CASE_M_COLOR_005	Capa de celular simples	Laranja	Plain Color Phone Case	Orange	46FF014A	89AAD2B0	169EFEFE	ci_category_phone_case	30		st_electronics_store_male
+C42897FF	PHONE_MOD_CASE_M_BRANDED_001	Capa de celular de marca	Gill Joy	Branded Phone Case	Gill Joy	EBCE4AE6	89AAD2B0	169EFEFE	ci_category_phone_case	75		st_electronics_store_male
+C44ABAE9	PHONE_MOD_WALLPAPER_02						89AAD2B0	D1AB6259	ci_category_phone_wallpaper			
+C76472E0	PHONE_MOD_CASE_F_BRANDED_005	Capa de celular de marca	Eris	Branded Phone Case	Eris	EBCE4AE6	89AAD2B0	169EFEFE	ci_category_phone_case	90		st_electronics_store_female
+D0B953CA	PHONE_MOD_WALLPAPER_01						89AAD2B0	D1AB6259	ci_category_phone_wallpaper			
+D38ECDC3	PHONE_MOD_CASE_F_CAMO_004	Capa de celular camuflada	Camuflado clássico rosa	Camo Phone Case	Pink Classic Camo	CD530DF0	89AAD2B0	169EFEFE	ci_category_phone_case	45		st_electronics_store_female
+DB490F1A	PHONE_MOD_CASE_M_CAMO_004	Capa de celular camuflada	Camuflado clássico azul	Camo Phone Case	Blue Classic Camo	CD530DF0	89AAD2B0	169EFEFE	ci_category_phone_case	45		st_electronics_store_male
+DED56E6E	PHONE_MOD_CASE_M_COLOR_004	Capa de celular simples	Estanho	Plain Color Phone Case	Pewter	46FF014A	89AAD2B0	169EFEFE	ci_category_phone_case	30		st_electronics_store_male
+E16B697C	PHONE_MOD_CASE_F_CAMO_003	Capa de celular camuflada	Camuflado urbano dois tons	Camo Phone Case	Two-Tone Urban Camo	CD530DF0	89AAD2B0	169EFEFE	ci_category_phone_case	45		st_electronics_store_female
+ECF90AB5	PHONE_MOD_CASE_M_COLOR_007	Capa de celular simples	Branco	Plain Color Phone Case	White	46FF014A	89AAD2B0	169EFEFE	ci_category_phone_case	30		st_electronics_store_male
+EE012746	PHONE_MOD_CASE_M_PATTERN_001	Capa de celular estampada	Figurão original	Patterned Phone Case	The OG	FD85EE55	89AAD2B0	169EFEFE	ci_category_phone_case	60		st_electronics_store_male
+FC8AA9D8	PHONE_MOD_CASE_M_COLOR_006	Capa de celular simples	Vermelho	Plain Color Phone Case	Red	46FF014A	89AAD2B0	169EFEFE	ci_category_phone_case	30		st_electronics_store_male
+FD1ADE4C	PHONE_MOD_CASE_F_BRANDED_004	Capa de celular de marca	Vava Voom	Branded Phone Case	Vava Voom	EBCE4AE6	89AAD2B0	169EFEFE	ci_category_phone_case	90		st_electronics_store_female
